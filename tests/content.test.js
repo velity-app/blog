@@ -4,9 +4,9 @@ import { parsePost, normalize } from '../src/content.js'
 import { article, home } from '../src/site.js'
 
 test('Yalın Markdown ilk başlıktan ve paragraftan bilgi alır', () => {
-  const post = parsePost('ornek.md', '# İlk rehber\r\n\r\n**Kısa** bir özet.')
+  const post = parsePost('ornek.md', '# İlk yazı\r\n\r\n**Kısa** bir özet.')
   assert.equal(post.topic, 'genel')
-  assert.equal(post.title, 'İlk rehber')
+  assert.equal(post.title, 'İlk yazı')
   assert.equal(post.description, 'Kısa bir özet.')
   assert.equal(post.path, '/posts/ornek/')
   assert.equal((article(post, [post]).match(/bir özet\.<\/p>/g) || []).length, 1)
@@ -18,9 +18,9 @@ test('Boş dosya ve taslak yayına girmez', () => {
 })
 
 test('Yeni konu, iç içe yol, etiket ve Türkçe arama', () => {
-  const post = parsePost('yeni-konu/alt/rehber.md', '---\ntitle: Işık\ntags: [görünüm]\n---\nÇığ ÖŞÜ')
+  const post = parsePost('yeni-konu/alt/yazi.md', '---\ntitle: Işık\ntags: [görünüm]\n---\nÇığ ÖŞÜ')
   assert.equal(post.label, 'Yeni konu')
-  assert.equal(post.path, '/posts/yeni-konu/alt/rehber/')
+  assert.equal(post.path, '/posts/yeni-konu/alt/yazi/')
   assert.match(post.search, /isik .*gorunum cig osu/)
   assert.equal(normalize('İiIı'), 'iiii')
   assert.match(home([post]), /data-filter="yeni-konu"/)

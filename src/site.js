@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs'
 import { escape as e, topics } from './content.js'
 
 export const origin = 'https://blog.velity.app'
-const name = 'Velity Rehberi'
+export const name = 'Velity Blog'
 const summary = 'İlk adımlardan bot geliştirmeye kadar Velity hakkında bilmek istediklerin.'
 const icons = new Map()
 function icon(id) {
@@ -39,13 +39,13 @@ function layout(
 <body>
 <a class="skip" href="#main">İçeriğe geç</a>
 <header><nav class="wrap">
-<a class="brand" href="/"><img width="43" height="35" src="/assets/velity.png" alt="">velity<span>Rehber</span></a>
+<a class="brand" href="/"><img width="43" height="35" src="/assets/velity.png" alt="">velity<span>Blog</span></a>
 <a id="saved" aria-label="Kaydedilenler" href="/?kayitli=1">${icon('bookmark')}<span>Kaydedilenler</span></a>
 <button id="theme" aria-label="Koyu tema" title="Koyu tema">${icon('moon')}${icon('sun')}</button>
 <a class="visit" href="https://velity.app">Velity’ye git ${icon('arrow-up-right')}</a>
 </nav></header>
 <main id="main">${body}</main>
-<footer class="wrap"><a href="/">Velity Rehberi</a><a href="https://github.com/velity-app/guide">GitHub ${icon('arrow-up-right')}</a><a href="/rss.xml">${icon('rss')} RSS</a></footer>
+<footer class="wrap"><a href="/">${name}</a><a href="https://github.com/velity-app/blog">GitHub ${icon('arrow-up-right')}</a><a href="/rss.xml">${icon('rss')} RSS</a></footer>
 <div role="status" id="toast" hidden></div>
 </body></html>`
 }
@@ -71,7 +71,7 @@ export function home(posts) {
   return layout(`<section class="hero">
     <h1>${name}</h1><p>${summary}</p>
     <form role="search" action="/">
-      ${icon('search')}<input name="q" type="search" aria-label="Rehberlerde ara" placeholder="Rehberlerde ara..." autocomplete="off"><kbd>⌘ K</kbd>
+      ${icon('search')}<input name="q" type="search" aria-label="Yazılarda ara" placeholder="Yazılarda ara..." autocomplete="off"><kbd>⌘ K</kbd>
     </form>
   </section>
   <div class="wrap library">
@@ -84,7 +84,7 @@ export function home(posts) {
     </div>
     <div class="results" hidden><span aria-live="polite"></span><button>Sıfırla ${icon('x')}</button></div>
     <div class="grid">${posts.map(card).join('')}</div>
-    <div class="empty" hidden>${icon('book-open')}<h2></h2><p></p><button class="visit">Tüm rehberlere dön</button></div>
+    <div class="empty" hidden>${icon('book-open')}<h2></h2><p></p><button class="visit">Tüm yazılara dön</button></div>
   </div>`)
 }
 export function article(p, posts) {
@@ -96,7 +96,7 @@ export function article(p, posts) {
     p.date && new Date(p.date).toLocaleDateString('tr-TR', { dateStyle: 'long', timeZone: 'UTC' })
   return layout(
     `<div class="wrap reading">
-  <nav class="crumbs"><a href="/">Tüm rehberler</a>${icon('chevron-right')}<a href="/?konu=${p.topic}">${e(p.label)}</a></nav>
+  <nav class="crumbs"><a href="/">Tüm yazılar</a>${icon('chevron-right')}<a href="/?konu=${p.topic}">${e(p.label)}</a></nav>
   <div class="columns">
   <article class="post"><div class="actions">${meta(p)}${date ? `<time datetime="${p.date}">${date}</time>` : ''}
   <button id="copy" title="Bağlantıyı kopyala" aria-label="Bağlantıyı kopyala">${icon('link')}</button>${bookmark(p)}</div>
@@ -105,22 +105,22 @@ export function article(p, posts) {
   <div class="prose">${p.html}</div></article>
   <aside>${
     p.headings.length
-      ? `<nav aria-label="Bu rehberde"><strong>Bu rehberde</strong>
+      ? `<nav aria-label="Bu yazıda"><strong>Bu yazıda</strong>
   ${p.headings
     .filter((h) => h.level <= 3)
     .map((h) => `<a class="level${h.level}" href="#${h.id}">${e(h.title)}</a>`)
     .join('')}</nav>`
       : ''
   }
-  <a href="/">${icon('chevron-left')} Tüm rehberler</a></aside></div>
-  ${others.length ? `<section class="related"><h2>Diğer rehberler</h2><div class="grid">${others.map(card).join('')}</div></section>` : ''}
+  <a href="/">${icon('chevron-left')} Tüm yazılar</a></aside></div>
+  ${others.length ? `<section class="related"><h2>Diğer yazılar</h2><div class="grid">${others.map(card).join('')}</div></section>` : ''}
   </div>`,
     { ...p, article: true },
   )
 }
 export const missing = () =>
   layout(
-    `<section class="empty"><h1>Rehber bulunamadı</h1>
-<p>Bağlantı değişmiş olabilir.</p><a class="visit" href="/">Tüm rehberlere dön</a></section>`,
+    `<section class="empty"><h1>Sayfa bulunamadı</h1>
+<p>Bağlantı değişmiş olabilir.</p><a class="visit" href="/">Tüm yazılara dön</a></section>`,
     { title: 'Sayfa bulunamadı', path: '/404.html' },
   )

@@ -4,6 +4,11 @@ test('Konu, tam metin, kalıcı yer imi ve tema', async ({ page }, info) => {
   const errors = []
   page.on('pageerror', (e) => errors.push(e.message))
   await page.goto('/')
+  await expect(page).toHaveTitle('Velity Blog')
+  await expect(page.locator('footer a[href^="https://github.com/"]')).toHaveAttribute(
+    'href',
+    'https://github.com/velity-app/blog',
+  )
   await page.evaluate(() => document.fonts.ready)
   await page.screenshot({ path: info.outputPath('home.png') })
   const cards = page.locator('.card:visible')
@@ -34,7 +39,7 @@ test('Konu, tam metin, kalıcı yer imi ve tema', async ({ page }, info) => {
   expect(errors).toEqual([])
 })
 
-test('Rehberler, kod blokları, görseller ve bölüm bağlantıları', async ({ page }, info) => {
+test('Yazılar, kod blokları, görseller ve bölüm bağlantıları', async ({ page }, info) => {
   await page.goto('/')
   await page.getByRole('combobox').selectOption('az')
   const paths = await page.locator('.card a').evaluateAll((links) => links.map((a) => a.pathname))

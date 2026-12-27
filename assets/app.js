@@ -22,14 +22,14 @@ $('#theme').onclick = () => {
   const dark = document.documentElement.classList.toggle('dark')
   theme()
   try {
-    localStorage.setItem('guide-theme', dark ? 'dark' : 'light')
+    localStorage.setItem('blog-theme', dark ? 'dark' : 'light')
   } catch {}
 }
 
 const marks = all('[data-save]')
 function readSaved() {
   try {
-    const paths = JSON.parse(localStorage.getItem('guide-saved') ?? '[]')
+    const paths = JSON.parse(localStorage.getItem('blog-saved') ?? '[]')
     saved.clear()
     if (Array.isArray(paths)) paths.forEach((path) => saved.add(path))
   } catch {}
@@ -51,14 +51,14 @@ marks.forEach(
       readSaved()
       saved.has(path) ? saved.delete(path) : saved.add(path)
       try {
-        localStorage.setItem('guide-saved', JSON.stringify([...saved]))
+        localStorage.setItem('blog-saved', JSON.stringify([...saved]))
       } catch {
         notify('Tarayıcı bu cihazda kaydetmeye izin vermiyor.')
         readSaved()
         return
       }
       updateMark(button)
-      notify(saved.has(path) ? 'Rehber kaydedildi' : 'Kaydedilenlerden çıkarıldı')
+      notify(saved.has(path) ? 'Yazı kaydedildi' : 'Kaydedilenlerden çıkarıldı')
       if (savedOnly) filter()
     }),
 )
@@ -117,10 +117,10 @@ function filter() {
   }
   filters.forEach((b) => b.setAttribute('aria-pressed', String(topic === b.dataset.filter)))
   $('.results').hidden = !(savedOnly || topic || query)
-  $('.results span').textContent = (savedOnly ? 'Kaydedilenler · ' : '') + count + ' rehber'
+  $('.results span').textContent = (savedOnly ? 'Kaydedilenler · ' : '') + count + ' yazı'
   $('.empty').hidden = !!count
   const noSaved = savedOnly && !cards.some((c) => saved.has(c.dataset.path))
-  $('.empty h2').textContent = noSaved ? 'Henüz bir rehber kaydetmedin' : 'Rehber bulunamadı'
+  $('.empty h2').textContent = noSaved ? 'Henüz bir yazı kaydetmedin' : 'Yazı bulunamadı'
   $('.empty p').textContent = noSaved
     ? 'Yer imi simgesine dokunarak bu cihazda bir okuma listesi oluştur.'
     : 'Başka bir konu veya anahtar kelime dene.'

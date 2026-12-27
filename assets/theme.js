@@ -1,3 +1,3 @@
 try {
-  if (localStorage.getItem('guide-theme') === 'dark') document.documentElement.classList.add('dark')
+  if (localStorage.getItem('blog-theme') === 'dark') document.documentElement.classList.add('dark')
 } catch {}

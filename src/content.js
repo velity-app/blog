@@ -126,6 +126,6 @@ export function loadPosts() {
       throw Error(file + ' → ' + error.message, { cause: error })
     }
   }
-  if (!posts.length) throw Error('Yayımlanabilir rehber yok')
+  if (!posts.length) throw Error('Yayımlanabilir yazı yok')
   return posts.sort((a, b) => (b.date ?? '').localeCompare(a.date ?? '') || a.order - b.order)
 }

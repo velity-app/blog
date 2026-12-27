@@ -1,7 +1,7 @@
 import { cpSync, mkdirSync, rmSync, writeFileSync, existsSync } from 'node:fs'
 import { dirname } from 'node:path'
 import { loadPosts, escape as e } from './content.js'
-import { home, article, missing, origin } from './site.js'
+import { home, article, missing, origin, name } from './site.js'
 
 const posts = loadPosts()
 const routes = new Map(posts.map((p) => [p.path, p]))
@@ -55,8 +55,8 @@ ${[...routes.keys()].map((path) => `<url><loc>${origin}${path}</loc></url>`).joi
 write(
   '/rss.xml',
   `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Velity Rehberi</title><link>${origin}/</link>
-<description>Velity kullanım rehberleri</description><language>tr</language>
+<rss version="2.0"><channel><title>${name}</title><link>${origin}/</link>
+<description>Velity hakkında kullanım ve geliştirici yazıları</description><language>tr</language>
 ${posts
   .slice(0, 50)
   .map(
@@ -68,4 +68,4 @@ ${p.date ? '<pubDate>' + new Date(p.date).toUTCString() + '</pubDate>' : ''}</it
   .join('\n')}
 </channel></rss>`,
 )
-console.log(posts.length + ' rehber oluşturuldu.')
+console.log(posts.length + ' yazı oluşturuldu.')
