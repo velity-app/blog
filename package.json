@@ -1,0 +1,26 @@
+{
+  "name": "velity-guide",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.14"
+  },
+  "scripts": {
+    "dev": "node --watch-path=src --watch-path=assets --watch-path=posts src/dev.js",
+    "build": "node src/build.js",
+    "test": "node --test",
+    "check": "npm test && npm run build",
+    "e2e": "playwright test"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "6.0.1",
+    "highlight.js": "11.13.0",
+    "lucide-static": "1.96.0",
+    "markdown-it": "15.2.2",
+    "yaml": "2.9.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1"
+  }
+}
