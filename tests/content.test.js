@@ -1,5 +1,8 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
 import { connect, loadPosts, normalize, parsePost } from '../src/content.js'
 import { article } from '../src/site.js'
 import { pagePath, pager } from '../assets/catalog.js'
@@ -17,6 +20,29 @@ test('H1 ve ilk paragraftan başlık ve özet alınır', () => {
 test('Boş dosya ve taslak yayına girmez', () => {
   assert.equal(parsePost('bos.md', '  \n'), null)
   assert.equal(parsePost('taslak.md', '---\ndraft: true\n---'), null)
+})
+test('Önem ayarı çeviriler arasında paylaşılır ve yalnızca boolean kabul eder', (t) => {
+  const dir = mkdtempSync(join(tmpdir(), 'blog-posts-'))
+  t.after(() => rmSync(dir, { recursive: true, force: true }))
+  for (const id of ['bot/kod', 'bot/alt/yazi']) {
+    mkdirSync(join(dir, id), { recursive: true })
+    for (const lang of ['tr', 'en'])
+      writeFileSync(join(dir, id, lang + '.md'), '---\ndate: 2026-12-28\n---\n# A\n\nB')
+  }
+  const config = join(dir, 'bot/alt/yazi/config.yml')
+  writeFileSync(config, 'important: true')
+  const posts = loadPosts(dir)
+  assert.equal(posts.length, 4)
+  for (const p of posts) assert.equal(p.important, p.id === 'bot/alt/yazi')
+  writeFileSync(config, 'important: false')
+  assert.ok(loadPosts(dir).every((p) => p.important === false))
+  for (const invalid of ['important: "false"', 'important: 1', 'importent: true']) {
+    writeFileSync(config, invalid)
+    assert.throws(() => loadPosts(dir), /bot\/alt\/yazi\/config\.yml/)
+  }
+  writeFileSync(config, '{}')
+  writeFileSync(join(dir, 'bot/config.yml'), 'important: true')
+  assert.throws(() => loadPosts(dir), /bot\/config\.yml/)
 })
 test('Yeni konu, iç içe yol, etiket ve Türkçe arama', () => {
   const p = post('yeni-konu/alt/yazi/tr.md', '# Işık\n\nÇığ ÖŞÜ', 'tags: [görünüm]')

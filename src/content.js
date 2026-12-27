@@ -1,4 +1,5 @@
 import { readFileSync, readdirSync } from 'node:fs'
+import { basename, dirname } from 'node:path'
 import MarkdownIt from 'markdown-it'
 import hljs from 'highlight.js/lib/common'
 import { parse } from 'yaml'
@@ -16,6 +17,7 @@ export const topics = {
 const slug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/
 const postId = z.string().regex(/^[a-z0-9]+(?:[-/][a-z0-9]+)*$/)
 const reserved = ['posts', 'en', 'assets', 'sayfa', 'page', 'recents']
+const postConfig = z.strictObject({ important: z.boolean().default(false) })
 export const root = (lang) => (lang === 'en' ? '/en/' : '/')
 export function category(topic, lang) {
   const fallback = topic.replaceAll('-', ' ').replace(/^./, (c) => c.toLocaleUpperCase(lang))
@@ -227,23 +229,33 @@ export function connect(posts, seriesFiles) {
   return posts
 }
 
-export function loadPosts() {
+export function loadPosts(directory = 'posts') {
   const seriesFiles = new Map()
+  const configs = new Map()
   const posts = []
-  for (const file of readdirSync('posts', { recursive: true }).sort()) {
+  const files = new Set(readdirSync(directory, { recursive: true }).sort())
+  for (const file of files) {
     if (file.endsWith('/series.yml') && !/^[a-z0-9-]+\/series\.yml$/.test(file))
       throw Error('Geçersiz seri yolu: ' + file)
     if (/^[a-z0-9-]+\/series\.yml$/.test(file))
-      seriesFiles.set(file.split('/')[0], readFileSync('posts/' + file, 'utf8'))
-    if (!file.endsWith('.md')) continue
+      seriesFiles.set(file.split('/')[0], readFileSync(directory + '/' + file, 'utf8'))
     try {
-      const post = parsePost(file, readFileSync('posts/' + file, 'utf8'))
+      if (basename(file) === 'config.yml') {
+        const id = dirname(file)
+        if (!files.has(id + '/tr.md') && !files.has(id + '/en.md'))
+          throw Error('config.yml yazının dil dosyalarıyla aynı klasörde olmalı')
+        configs.set(id, postConfig.parse(parse(readFileSync(directory + '/' + file, 'utf8'))))
+        continue
+      }
+      if (!file.endsWith('.md')) continue
+      const post = parsePost(file, readFileSync(directory + '/' + file, 'utf8'))
       if (post) posts.push(post)
     } catch (error) {
       throw Error(file + ' → ' + error.message, { cause: error })
     }
   }
   if (!posts.length) throw Error('Yayımlanabilir yazı yok')
+  for (const post of posts) post.important = configs.get(post.id)?.important ?? false
   return connect(posts, seriesFiles).sort(
     (a, b) => b.date.localeCompare(a.date) || a.order - b.order || a.id.localeCompare(b.id),
   )

@@ -163,9 +163,12 @@ for (const lang of languages) {
     ),
   )
   const recents = JSON.stringify(
-    local
-      .slice(0, 10)
-      .map((p) => ({ seo: p.path.slice(1, -1), url: origin + p.path, date: p.date })),
+    local.slice(0, 10).map(({ path, date, important }) => ({
+      seo: path.slice(1, -1),
+      url: origin + path,
+      date,
+      important,
+    })),
     null,
     2,
   )

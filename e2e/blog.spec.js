@@ -134,7 +134,8 @@ test('JSON, sitemap, RSS ve JavaScript olmadan sayfalama', async ({ page, contex
     expect(items).toEqual(await (await page.request.get(base + 'recents.json')).json())
     const catalog = await (await page.request.get(base + 'search.json')).json()
     expect(items.length).toBe(Math.min(10, catalog.length))
-    items.forEach(({ url, date, seo }, i) => {
+    items.forEach(({ url, date, seo, important }, i) => {
+      expect(typeof important).toBe('boolean')
       expect(url).toBe('https://blog.velity.app/' + seo + '/')
       expect(url).toBe('https://blog.velity.app' + catalog[i].path)
       expect(date).toMatch(/^\d{4}-\d{2}-\d{2}$/)
