@@ -1,6 +1,6 @@
 import './build.js'
 import { createServer } from 'node:http'
-import { readFile } from 'node:fs/promises'
+import { readFile, stat } from 'node:fs/promises'
 import { extname, resolve, sep } from 'node:path'
 
 const types = {
@@ -20,9 +20,18 @@ createServer(async (req, res) => {
     const path = decodeURIComponent(new URL(req.url, 'http://localhost').pathname)
     const file = resolve(root, '.' + path + (path.endsWith('/') ? 'index.html' : ''))
     if (!file.startsWith(root)) throw Error()
+    if (!path.endsWith('/') && (await stat(file)).isDirectory()) {
+      const url = new URL(req.url, 'http://localhost')
+      res.writeHead(301, { Location: url.pathname + '/' + url.search }).end()
+      return
+    }
     const data = await readFile(file)
     res
-      .writeHead(200, { 'Content-Type': types[extname(file).slice(1)] ?? 'text/plain; charset=utf-8' })
+      .writeHead(200, {
+        'Content-Type':
+          types[path.endsWith('/recents') ? 'json' : extname(file).slice(1)] ??
+          'text/plain; charset=utf-8',
+      })
       .end(data)
   } catch {
     res.writeHead(404, { 'Content-Type': 'text/html' }).end(await readFile(root + '404.html'))

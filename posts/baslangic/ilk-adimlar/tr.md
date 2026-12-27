@@ -3,6 +3,7 @@ title: Velity’ye ilk adım
 description: Hesabını oluştur, profilini düzenle ve ilk paylaşımın için hazırlan.
 date: 2026-12-28
 order: 1
+related: [gizlilik/hesap, paylasim/hikaye]
 tags: [kayıt, profil, kullanıcı adı, hesap]
 ---
 
@@ -23,4 +24,4 @@ Profilindeki **Profili düzenle** düğmesine dokun. Biyografine birkaç kelimey
 
 ## İlk paylaşımını seç
 
-Bir fotoğrafı yalnızca takipçilerinle paylaşmak istiyorsan önce [gizli hesap ayarını](/posts/gizlilik/hesap/#hesabini-gizle) kontrol et. Bir anı 24 saatliğine paylaşmak içinse [ilk hikâyeni oluştur](/posts/paylasim/hikaye/). Fotoğrafı yayımlamadan önce kadrajını ve üzerindeki metni düzenleyebilirsin.
+Bir fotoğrafı yalnızca takipçilerinle paylaşmak istiyorsan önce [gizli hesap ayarını](/gizlilik/hesap/#hesabini-gizle) kontrol et. Bir anı 24 saatliğine paylaşmak içinse [ilk hikâyeni oluştur](/paylasim/hikaye/). Fotoğrafı yayımlamadan önce kadrajını ve üzerindeki metni düzenleyebilirsin.

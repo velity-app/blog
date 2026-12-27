@@ -3,6 +3,7 @@ title: Sohbette mesaj arama
 description: Eski bir mesajı, bağlantıyı veya belgeyi konuşmayı geriye kaydırmadan bul.
 date: 2026-12-28
 order: 2
+related: [gizlilik/hesap]
 tags: [sohbet, grup, dosya, arama]
 ---
 

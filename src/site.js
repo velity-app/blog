@@ -1,9 +1,9 @@
+import { t, pagePath, pager, meta, card, bookmark } from '../assets/catalog.js'
 import { readFileSync } from 'node:fs'
-import { escape as e, topics } from './content.js'
+import { escape as e, root } from './content.js'
 
 export const origin = 'https://blog.velity.app'
 export const name = 'Velity Blog'
-const summary = 'İlk adımlardan bot geliştirmeye kadar Velity hakkında bilmek istediklerin.'
 const icons = new Map()
 function icon(id) {
   if (!icons.has(id)) {
@@ -12,115 +12,216 @@ function icon(id) {
   }
   return icons.get(id)
 }
-function layout(
-  body,
-  { title = name, path = '/', description = summary, cover = 'lake', article = false } = {},
-) {
+export const summary = (lang) =>
+  t(lang)(
+    'Velity’den yenilikler, kullanım ipuçları ve teknik yazılar.',
+    'Product updates, practical tips and technical articles from Velity.',
+  )
+const sprite = ['bookmark', 'clock-3', 'chevron-left', 'chevron-right']
+  .map(
+    (id) =>
+      `<symbol id="icon-${id}" viewBox="0 0 24 24">${icon(id).split(/<\/?svg[^>]*>/)[1]}</symbol>`,
+  )
+  .join('')
+const locale = (lang) => (lang === 'tr' ? 'tr_TR' : 'en_US')
+function layout(body, page) {
+  const {
+    lang,
+    path,
+    variants = {},
+    title,
+    description = summary(lang),
+    cover = 'lake',
+    date,
+    updated,
+    prev,
+    next,
+    missing,
+  } = page
+  const l = t(lang),
+    other = l('en', 'tr'),
+    home = root(lang)
+  const alternatives = { ...variants, 'x-default': variants.tr || variants.en }
+  const url = origin + path,
+    image = origin + '/assets/' + cover + '.webp'
+  const site = { '@type': 'WebSite', name, url: origin + home, inLanguage: lang }
+  const publisher = { '@type': 'Organization', name: 'Velity', url: 'https://velity.app' }
+  const crumbs = [{ title: name, path: home }]
+  if (page.topic) crumbs.push({ title: page.label, path: page.base })
+  if (path !== crumbs.at(-1).path) crumbs.push({ title, path })
+  const graph = [
+    site,
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: crumbs.map((c, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: c.title,
+        item: origin + c.path,
+      })),
+    },
+  ]
+  if (date)
+    graph.push({
+      '@type': 'BlogPosting',
+      headline: title,
+      description,
+      url,
+      mainEntityOfPage: url,
+      image,
+      datePublished: date,
+      dateModified: updated || date,
+      inLanguage: lang,
+      author: publisher,
+      publisher,
+      articleSection: page.label,
+      keywords: page.tags,
+    })
+  else if (page.items)
+    graph.push({
+      '@type': 'ItemList',
+      itemListElement: page.items.map((p, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        url: origin + p.path,
+        name: p.title,
+      })),
+    })
+  const save = l('Kaydedilenler', 'Saved')
   return `<!doctype html>
-<html lang="tr">
+<html lang="${lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${e(title)}${title === name ? '' : ' · ' + name}</title>
 <meta name="description" content="${e(description)}">
-<link rel="canonical" href="${origin}${path}">
-<meta property="og:url" content="${origin}${path}">
-<meta property="og:type" content="${article ? 'article' : 'website'}">
+${
+  missing
+    ? '<meta name="robots" content="noindex">'
+    : `<link rel="canonical" href="${url}">
+${Object.entries(alternatives)
+  .filter(([, value]) => value)
+  .map(([key, value]) => `<link rel="alternate" hreflang="${key}" href="${origin}${value}">`)
+  .join('\n')}
+${prev ? `<link rel="prev" href="${origin}${prev}">` : ''}${next ? `<link rel="next" href="${origin}${next}">` : ''}
+<meta property="og:url" content="${url}">
+<meta property="og:site_name" content="${name}">
+<meta property="og:locale" content="${locale(lang)}">
+${variants[other] ? `<meta property="og:locale:alternate" content="${locale(other)}">` : ''}
+<meta property="og:type" content="${date ? 'article' : 'website'}">
+${date ? `<meta property="article:published_time" content="${date}"><meta property="article:modified_time" content="${updated || date}">` : ''}
 <meta property="og:title" content="${e(title)}">
 <meta property="og:description" content="${e(description)}">
-<meta property="og:image" content="${origin}/assets/${cover}.webp">
+<meta property="og:image" content="${image}">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replaceAll('<', '\\u003c')}</script>`
+}
 <link rel="icon" href="/assets/velity.png">
-<link rel="alternate" type="application/rss+xml" href="/rss.xml" title="${name}">
+<link rel="alternate" type="application/rss+xml" href="${home}rss.xml" title="${name}">
 <script src="/assets/theme.js"></script>
 <link rel="stylesheet" href="/assets/style.css">
-<script src="/assets/app.js" defer></script>
+<script type="module" src="/assets/app.js"></script>
 </head>
 <body>
-<a class="skip" href="#main">İçeriğe geç</a>
+<svg width="0" height="0" style="position:absolute;width:0;height:0" aria-hidden="true">${sprite}</svg>
+<a class="skip" href="#main">${l('İçeriğe geç', 'Skip to content')}</a>
 <header><nav class="wrap">
-<a class="brand" href="/"><img width="43" height="35" src="/assets/velity.png" alt="">velity<span>Blog</span></a>
-<a id="saved" aria-label="Kaydedilenler" href="/?kayitli=1">${icon('bookmark')}<span>Kaydedilenler</span></a>
-<button id="theme" aria-label="Koyu tema" title="Koyu tema">${icon('moon')}${icon('sun')}</button>
-<a class="visit" href="https://velity.app">Velity’ye git ${icon('arrow-up-right')}</a>
+<a class="brand" href="${home}"><img width="43" height="35" src="/assets/velity.png" alt="">velity<span>Blog</span></a>
+<a id="saved" aria-label="${save}" href="${home}?kayitli=1">${icon('bookmark')}<span>${save}</span></a>
+<button id="theme" aria-label="${l('Koyu tema', 'Dark mode')}" title="${l('Koyu tema', 'Dark mode')}">${icon('moon')}${icon('sun')}</button>
+${variants[other] ? `<a id="language" lang="${other}" hreflang="${other}" href="${variants[other]}" aria-label="${l('English', 'Türkçe')}">${icon('globe')}${other.toUpperCase()}</a>` : `<span title="${l('İngilizce çeviri henüz yok', 'Turkish translation unavailable')}">${lang.toUpperCase()}</span>`}
+<a class="visit portal" href="https://velity.app" aria-label="${l('Velity’ye git', 'Go to Velity')}"><i aria-hidden="true"></i><span>${l('Velity’ye git', 'Go to Velity')}</span>${icon('arrow-up-right')}</a>
 </nav></header>
 <main id="main">${body}</main>
-<footer class="wrap"><a href="/">${name}</a><a href="https://github.com/velity-app/blog">GitHub ${icon('arrow-up-right')}</a><a href="/rss.xml">${icon('rss')} RSS</a></footer>
+<footer class="wrap"><a href="${home}">${name}</a><a href="https://github.com/velity-app/blog">GitHub ${icon('arrow-up-right')}</a><a href="${home}rss.xml">${icon('rss')} RSS</a></footer>
 <div role="status" id="toast" hidden></div>
 </body></html>`
 }
-
-function bookmark(p) {
-  return `<button class="bookmark" data-save="${p.path}" aria-pressed="false" aria-label="Kaydet · ${e(p.title)}" title="Kaydet">${icon('bookmark')}</button>`
+function outline(series, current) {
+  const l = t(series.steps[0].lang)
+  return `<details class="outline" ${current ? 'open' : ''}><summary>${icon('list-ordered')}<span>${e(series.title)}</span><small>${current ? current.step + ' / ' : ''}${series.steps.length}${current ? '' : l(' adım', ' steps')}</small></summary>
+ ${series.sections.map((section) => `<strong>${e(section.title)}</strong>${section.posts.map((p) => `<a href="${p.path}" data-step="${p.id}" ${p === current ? 'aria-current="step"' : ''}><span>${p.step}</span>${e(p.title)}</a>`).join('')}`).join('')}</details>`
 }
-function meta(p) {
-  return `<div class="meta"><span class="tag topic-${p.topic}">${e(p.label)}</span>${icon('clock-3')}${p.minutes} dk okuma</div>`
-}
-function card(p, i) {
-  return `<article class="card" data-topic="${p.topic}" data-path="${p.path}">
-    <a href="${p.path}">
-    <div class="picture"><img src="/assets/${p.cover}.webp" alt="" width="720" height="358" ${i >= 3 ? 'loading="lazy"' : ''}></div>
-    ${meta(p)}
-    <h2>${e(p.title)}</h2><p>${e(p.description)}</p></a>${bookmark(p)}
-  </article>`
-}
-export function home(posts) {
-  const list = [...new Set([...Object.keys(topics), ...posts.map((p) => p.topic)])]
-    .map((id) => posts.find((p) => p.topic === id))
-    .filter(Boolean)
-  return layout(`<section class="hero">
-    <h1>${name}</h1><p>${summary}</p>
-    <form role="search" action="/">
-      ${icon('search')}<input name="q" type="search" aria-label="Yazılarda ara" placeholder="Yazılarda ara..." autocomplete="off"><kbd>⌘ K</kbd>
-    </form>
-  </section>
-  <div class="wrap library">
-    <div class="tools">
-    <nav aria-label="Konular" class="topics">
-    <button data-filter="" aria-pressed="true">${icon('grid-2x2')}Tümü</button>
-    ${list.map((p) => `<button data-filter="${p.topic}" aria-pressed="false">${icon(p.icon)}${e(p.label)}</button>`).join('')}
-    </nav>
-    <label class="sort">${icon('arrow-up-down')}<select aria-label="Sırala"><option value="new">En yeni</option><option value="old">En eski</option><option value="az">A → Z</option></select>${icon('chevron-down')}</label>
-    </div>
-    <div class="results" hidden><span aria-live="polite"></span><button>Sıfırla ${icon('x')}</button></div>
-    <div class="grid">${posts.map(card).join('')}</div>
-    <div class="empty" hidden>${icon('book-open')}<h2></h2><p></p><button class="visit">Tüm yazılara dön</button></div>
-  </div>`)
+export function home(page, topics, series) {
+  const { lang, topic, label, base, n, total, items } = page,
+    l = t(lang)
+  const all = l('Tümü', 'All'),
+    search = l('Yazılarda ara', 'Search articles')
+  const tracks = series
+    .map(
+      (s) =>
+        `<section class="track">${outline(s)}<a class="start" data-start href="${s.steps[0].path}">${l('Seriye başla', 'Start series')} ${icon('arrow-right')}</a></section>`,
+    )
+    .join('')
+  return layout(
+    `<section class="hero ${topic ? 'compact' : ''}">
+ <h1>${e(label || name)}</h1><p>${e(page.description)}</p>
+ <form role="search" action="${base}">${icon('search')}<input name="q" type="search" aria-label="${search}" placeholder="${search}…" autocomplete="off"><kbd>⌘ K</kbd></form>
+ </section>
+ <div class="wrap library" id="library" data-base="${base}" data-topic="${topic || ''}" data-page="${n}">
+ <div class="tools">
+ <nav aria-label="${l('Konular', 'Topics')}" class="topics">
+ ${[{ topic: '', base: root(lang), label: all, icon: 'grid-2x2' }, ...topics].map((c) => `<a data-filter="${c.topic}" href="${c.base}" ${c.base === base ? 'aria-current="page"' : ''}>${icon(c.icon)}${e(c.label)}</a>`).join('')}
+ </nav>
+ <label class="sort">${icon('arrow-up-down')}<select aria-label="${l('Sırala', 'Sort')}"><option value="new">${l('En yeni', 'Newest')}</option><option value="old">${l('En eski', 'Oldest')}</option><option value="az">A → Z</option></select>${icon('chevron-down')}</label></div>
+ ${tracks}
+ <div class="results" hidden><span aria-live="polite"></span><a href="${base}">${l('Sıfırla', 'Reset')} ${icon('x')}</a></div>
+ <div class="grid">${items.map(card).join('')}</div>
+ <nav class="pager" aria-label="${l('Sayfalar', 'Pages')}">${pager(lang, n, total, (i) => pagePath(base, i, lang))}</nav>
+ <div class="empty" hidden>${icon('book-open')}<h2></h2><p></p><a class="visit" href="${root(lang)}">${l('Tüm yazılara dön', 'All articles')}</a></div>
+ </div>`,
+    page,
+  )
 }
 export function article(p, posts) {
-  const others = posts
-    .filter((x) => x !== p)
-    .sort((a, b) => Number(b.topic === p.topic) - Number(a.topic === p.topic))
+  const { lang, series, step } = p,
+    l = t(lang)
+  const before = series?.steps[step - 2],
+    after = series?.steps[step]
+  const neighbors = [...p.neighbors].map((id) => posts.find((q) => q.id === id))
+  const others = [...new Set([...neighbors, ...posts.filter((q) => q.topic === p.topic)])]
+    .filter((q) => q && q !== p && q !== before && q !== after)
     .slice(0, 3)
-  const date =
-    p.date && new Date(p.date).toLocaleDateString('tr-TR', { dateStyle: 'long', timeZone: 'UTC' })
-  return layout(
-    `<div class="wrap reading">
-  <nav class="crumbs"><a href="/">Tüm yazılar</a>${icon('chevron-right')}<a href="/?konu=${p.topic}">${e(p.label)}</a></nav>
-  <div class="columns">
-  <article class="post"><div class="actions">${meta(p)}${date ? `<time datetime="${p.date}">${date}</time>` : ''}
-  <button id="copy" title="Bağlantıyı kopyala" aria-label="Bağlantıyı kopyala">${icon('link')}</button>${bookmark(p)}</div>
-  <h1>${e(p.title)}</h1>${p.lead ? '<p class="lead">' + e(p.lead) + '</p>' : ''}
-  <img class="cover" src="/assets/${p.cover}.webp" alt="" width="720" height="358">
-  <div class="prose">${p.html}</div></article>
-  <aside>${
-    p.headings.length
-      ? `<nav aria-label="Bu yazıda"><strong>Bu yazıda</strong>
-  ${p.headings
-    .filter((h) => h.level <= 3)
+  const date = (d) =>
+    `<time datetime="${d}">${new Date(d).toLocaleDateString(lang, { dateStyle: 'long', timeZone: 'UTC' })}</time>`
+  const toc = p.headings.filter((h) => h.level <= 3)
+  const back = l('Tüm yazılar', 'All articles')
+  const tocLabel = l('Bu yazıda', 'On this page')
+  const tocLinks = toc
     .map((h) => `<a class="level${h.level}" href="#${h.id}">${e(h.title)}</a>`)
-    .join('')}</nav>`
-      : ''
-  }
-  <a href="/">${icon('chevron-left')} Tüm yazılar</a></aside></div>
-  ${others.length ? `<section class="related"><h2>Diğer yazılar</h2><div class="grid">${others.map(card).join('')}</div></section>` : ''}
-  </div>`,
-    { ...p, article: true },
+    .join('')
+  return layout(
+    `<div id="progress"></div><div class="wrap reading">
+ <nav class="crumbs"><a href="${root(lang)}">${back}</a>${icon('chevron-right')}<a href="${p.base}">${e(p.label)}</a></nav>
+ <div class="columns">
+ <article class="post"><div class="actions">${meta(p)}${date(p.date)}
+ <button id="copy" title="${l('Bağlantıyı kopyala', 'Copy link')}" aria-label="${l('Bağlantıyı kopyala', 'Copy link')}">${icon('link')}</button>${bookmark(p)}</div>
+ <h1>${e(p.title)}</h1>${p.lead ? '<p class="lead">' + e(p.lead) + '</p>' : ''}
+ ${p.updated ? `<small>${l('Güncelleme', 'Updated')} · ${date(p.updated)}</small>` : ''}
+ ${series ? `<div class="step-label"><a href="#series">${icon('list-ordered')} ${e(series.title)} · ${step}/${series.steps.length}</a><span>${e(p.section)}</span></div>` : `<img class="cover" src="/assets/${p.cover}.webp" alt="" width="720" height="358">`}
+ <div class="prose">${p.html}</div>
+ ${
+   series
+     ? `<button class="complete" data-done="${p.id}" aria-pressed="false">${icon('check')}<span>${l('Adımı tamamla', 'Mark complete')}</span></button>
+ <nav class="adjacent">${before ? `<a href="${before.path}"><small>← ${l('Önceki', 'Previous')}</small>${e(before.title)}</a>` : ''}
+ <a href="${after?.path || p.base}"><small>${after ? l('Sonraki', 'Next') : l('Serinin sonu', 'End of series')} →</small>${after ? e(after.title) : e(p.label)}</a></nav>`
+     : ''
+ }</article>
+ <aside id="series">${series ? outline(series, p) : ''}
+ ${
+   toc.length
+     ? `<nav class="desktop-toc" aria-label="${tocLabel}"><strong>${tocLabel}</strong>${tocLinks}</nav>
+ <details class="mobile-toc outline"><summary>${tocLabel}</summary><nav aria-label="${tocLabel}">${tocLinks}</nav></details>`
+     : ''
+ }
+ </aside></div>
+ ${others.length ? `<section class="related"><h2>${l('İlgili yazılar', 'Related articles')}</h2><div class="grid">${others.map(card).join('')}</div></section>` : ''}</div>`,
+    p,
   )
 }
-export const missing = () =>
-  layout(
-    `<section class="empty"><h1>Sayfa bulunamadı</h1>
-<p>Bağlantı değişmiş olabilir.</p><a class="visit" href="/">Tüm yazılara dön</a></section>`,
-    { title: 'Sayfa bulunamadı', path: '/404.html' },
+export function missing() {
+  return layout(
+    `<section class="empty"><h1>Sayfa bulunamadı</h1><p lang="en">Page not found</p><a class="visit" href="/">Tüm yazılar</a> <a lang="en" class="visit" href="/en/">All articles</a></section>`,
+    { lang: 'tr', title: '404', missing: true, variants: { tr: '/', en: '/en/' } },
   )
+}

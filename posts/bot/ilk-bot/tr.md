@@ -6,7 +6,7 @@ order: 4
 tags: [geliştirici, JavaScript, SDK, komut]
 ---
 
-Bu örnekte kendi bilgisayarında çalışan bir bot yazacaksın. Velity’de sohbete `/ping` yazdığında bot aynı konuşmaya `pong` gönderecek. Node.js 22.14 veya üzeri ve bir Velity hesabı yeterli.
+Bu örnekte kendi bilgisayarında çalışan bir bot yazacaksın. Velity’de sohbete `/ping` yazdığında bot aynı konuşmaya `pong` gönderecek. Node.js 22.14 veya üzeri ve Bot API erişimi açık bir Velity hesabı gerekiyor.
 
 ## Test botunu hazırla
 
@@ -30,12 +30,12 @@ npm install velity
 Aynı klasörde `ping.mjs` dosyası oluştur. Aşağıdaki kod önce komutu dinlemeye başlar. Bot hazır olduğunda komut listesini Velity’ye gönderir.
 
 ```js
-import { Client } from "velity"
+import { Client, intents } from "velity"
 
 const token = process.env.VELITY_BOT_TOKEN
 if (!token) throw new Error("VELITY_BOT_TOKEN eksik")
 
-const bot = new Client()
+const bot = new Client({ intents: [intents.Commands] })
 bot.on("command", ctx => {
   if (ctx.name === "ping") return ctx.send("pong")
 })

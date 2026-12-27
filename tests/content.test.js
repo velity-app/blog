@@ -1,62 +1,114 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { parsePost, normalize } from '../src/content.js'
-import { article, home } from '../src/site.js'
+import { connect, loadPosts, normalize, parsePost } from '../src/content.js'
+import { article } from '../src/site.js'
+import { pagePath, pager } from '../assets/catalog.js'
 
-test('Yalın Markdown ilk başlıktan ve paragraftan bilgi alır', () => {
-  const post = parsePost('ornek.md', '# İlk yazı\r\n\r\n**Kısa** bir özet.')
-  assert.equal(post.topic, 'genel')
-  assert.equal(post.title, 'İlk yazı')
-  assert.equal(post.description, 'Kısa bir özet.')
-  assert.equal(post.path, '/posts/ornek/')
-  assert.equal((article(post, [post]).match(/bir özet\.<\/p>/g) || []).length, 1)
+const post = (file = 'bot/kod/tr.md', text = '# İlk yazı\n\n**Kısa** bir özet.', meta = '') =>
+  parsePost(file, '---\ndate: 2026-12-28\n' + meta + '\n---\n' + text)
+test('H1 ve ilk paragraftan başlık ve özet alınır', () => {
+  const p = post()
+  assert.equal(p.title, 'İlk yazı')
+  assert.equal(p.description, 'Kısa bir özet.')
+  assert.equal(p.path, '/bot/kod/')
+  connect([p], [])
+  assert.equal((article(p, [p]).match(/bir özet\.<\/p>/g) || []).length, 1)
 })
-
 test('Boş dosya ve taslak yayına girmez', () => {
   assert.equal(parsePost('bos.md', '  \n'), null)
   assert.equal(parsePost('taslak.md', '---\ndraft: true\n---'), null)
 })
-
 test('Yeni konu, iç içe yol, etiket ve Türkçe arama', () => {
-  const post = parsePost('yeni-konu/alt/yazi.md', '---\ntitle: Işık\ntags: [görünüm]\n---\nÇığ ÖŞÜ')
-  assert.equal(post.label, 'Yeni konu')
-  assert.equal(post.path, '/posts/yeni-konu/alt/yazi/')
-  assert.match(post.search, /isik .*gorunum cig osu/)
+  const p = post('yeni-konu/alt/yazi/tr.md', '# Işık\n\nÇığ ÖŞÜ', 'tags: [görünüm]')
+  assert.equal(p.label, 'Yeni konu')
+  assert.equal(p.path, '/yeni-konu/alt/yazi/')
+  assert.match(p.search, /isik .*gorunum cig osu/)
   assert.equal(normalize('İiIı'), 'iiii')
-  assert.match(home([post]), /data-filter="yeni-konu"/)
 })
-
-test('Bölüm kimlikleri benzersizdir ve bağlantılar toplanır', () => {
-  const post = parsePost(
-    'bot/kod.md',
+test('Benzersiz bölüm kimlikleri ve bağlantılar', () => {
+  const p = post(
+    undefined,
     '# Bot\n\n[geç](#ilk-adim)\n\n## İlk adım\n\n### İlk adım\n\n## Main\n\n![resim](/assets/bot.webp)',
   )
   assert.deepEqual(
-    post.headings.map((h) => h.id),
+    p.headings.map((h) => h.id),
     ['ilk-adim', 'ilk-adim-2', 'main-2'],
   )
-  assert.deepEqual(post.links, ['#ilk-adim', '/assets/bot.webp'])
+  assert.deepEqual(p.links, ['#ilk-adim', '/assets/bot.webp'])
 })
-
-test('Ham HTML ve başlıktaki özel karakterler metin olarak gösterilir', () => {
-  const post = parsePost('bot.md', '# <script>\n\n<script>alert(1)</script>')
-  for (const page of [home([post]), article(post, [post])]) {
-    assert.doesNotMatch(page, /<script>/)
-    assert.match(page, /&lt;script&gt;/)
+test('Ham HTML ve JSON-LD başlığı güvenli gösterilir', () => {
+  const p = post(undefined, '# </script><script>\n\n<script>alert(1)</script>')
+  connect([p], [])
+  const html = article(p, [p])
+  assert.doesNotMatch(html, /<script>/)
+  assert.match(html, /&lt;script&gt;/)
+  JSON.parse(html.match(/ld\+json">(.+?)<\/script>/)[1])
+})
+test('Geçersiz dosya, tarih, YAML ve başlık hiyerarşisi reddedilir', () => {
+  for (const file of [
+    'bad name/tr.md',
+    'en/a/tr.md',
+    'posts/a/tr.md',
+    'bot/kod.md',
+    'bot/kod/de.md',
+  ])
+    assert.throws(() => post(file))
+  for (const raw of ['---\ntitle: A', '---\ndate: 2026-02-30\n---\n# A\n\nB', '# A\n\nB'])
+    assert.throws(() => parsePost('bot/kod/tr.md', raw))
+  for (const raw of ['# A\n\nB\n\n### C', '# A\n\nB\n\n# C', '# A', 'B'])
+    assert.throws(() => post(undefined, raw))
+  for (const raw of ['dratf: true', 'updated: 2020-01-01', 'slug: ../test'])
+    assert.throws(() => post(undefined, undefined, raw))
+})
+test('Eksik bağlantı, adres çakışması ve hatalı seri derlemeyi durdurur', () => {
+  assert.throws(() => connect([post(undefined, undefined, 'related: [bot/yok]')], []), /Geçersiz/)
+  assert.throws(
+    () => connect([post(), post('bot/diger/tr.md', undefined, 'slug: kod')], []),
+    /çakışması/,
+  )
+  const series = (ids) => [
+    [
+      'bot',
+      JSON.stringify([
+        {
+          title: { tr: 'Seri', en: 'Series' },
+          sections: [{ title: { tr: 'Konu', en: 'Topic' }, posts: ids }],
+        },
+      ]),
+    ],
+  ]
+  assert.throws(() => connect([post()], series(['yok'])), /eksik/)
+  assert.throws(() => connect([post()], series(['kod', 'kod'])), /Tekrarlanan/)
+  assert.throws(
+    () => connect([post(), post('bot/kod/en.md'), post('bot/iki/tr.md')], series(['kod', 'iki'])),
+    /Eksik çeviri/,
+  )
+  const steps = Array.from({ length: 65 }, (_, i) => 'step-' + i)
+  const result = connect(
+    steps.map((id) => post('bot/' + id + '/tr.md')),
+    series(steps),
+  )
+  assert.equal(result.at(-1).step, 65)
+  assert.equal(result[0].series.steps[50].path, '/bot/step-50/')
+})
+test('Bağlantılar iki yönlü, seri sırası iki dilde aynı', () => {
+  const posts = loadPosts()
+  for (const p of posts) {
+    for (const id of p.neighbors)
+      assert.ok(posts.find((q) => q.id === id && p.lang === q.lang).neighbors.has(p.id))
+    for (const path of Object.values(p.variants)) {
+      const q = posts.find((x) => x.path === path)
+      assert.equal(q.id, p.id)
+      assert.equal(q.step, p.step)
+    }
   }
 })
-
-test('Hatalı dosya, YAML ve başlık hiyerarşisi reddedilir', () => {
-  assert.throws(() => parsePost('bad name.md', '# A\n\nB'), /klasör/)
-  for (const raw of [
-    '---\ntitle: A',
-    '---\ndate: 2026-02-30\n---\n# A\n\nB',
-    '---\ndratf: true\n---\n# A\n\nB',
-    '# A\n\nB\n\n### C',
-    '# A\n\nB\n\n# C',
-    '# A',
-    'B',
-  ]) {
-    assert.throws(() => parsePost('post.md', raw))
-  }
+test('Uzun liste ilk, geçerli ve son sayfa bağlantılarını tutar', () => {
+  assert.equal(pagePath('/', 1, 'tr'), '/')
+  assert.equal(pagePath('/en/bots/', 3, 'en'), '/en/bots/page/3/')
+  assert.equal(pager('tr', 1, 1, String), '')
+  const html = pager('tr', 14, 57, (i) => pagePath('/', i, 'tr'))
+  for (const path of ['/', '/sayfa/13/', '/sayfa/14/', '/sayfa/15/', '/sayfa/57/'])
+    assert.ok(html.includes('href="' + path + '"'))
+  assert.ok(!html.includes('/sayfa/4/'))
 })

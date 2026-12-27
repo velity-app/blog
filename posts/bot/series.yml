@@ -1,0 +1,8 @@
+- title:
+    tr: Node.js ile bot geliştirme
+    en: Building a bot with Node.js
+  sections:
+    - title: { tr: Kurulum ve komutlar, en: Setup and commands }
+      posts: [ilk-bot, komutlar, parametreler]
+    - title: { tr: Etkileşimler, en: Interactions }
+      posts: [butonlar, grup-etiketleri]

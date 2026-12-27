@@ -21,4 +21,4 @@ Kapatmak istediğin oturumu seç. Onay penceresinde seçimini doğrula. Liste ye
 
 Yalnızca elindeki cihazda oturumun açık kalsın istiyorsan **Diğer oturumları kapat** seçeneğini kullan. Onay verdiğinde hesabına diğer cihazlardan yeniden giriş yapman gerekir.
 
-Paylaşımlarını kimlerin görebildiğini de değiştirmek istersen [gizlilik ayarlarını incele](/posts/gizlilik/hesap/).
+Paylaşımlarını kimlerin görebildiğini de değiştirmek istersen [gizlilik ayarlarını incele](/gizlilik/hesap/).

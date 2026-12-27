@@ -1,20 +1,20 @@
+import { t, card, pager, size, pagePath } from './catalog.js'
 const $ = (selector) => document.querySelector(selector)
 const all = (selector) => [...document.querySelectorAll(selector)]
-const params = new URLSearchParams(location.search)
-const savedOnly = params.has('kayitli')
-const saved = new Set()
+const lang = document.documentElement.lang,
+  l = t(lang),
+  home = l('/', '/en/')
 const toast = $('#toast')
 let timer
-function notify(message) {
-  toast.textContent = message
+function notify(text) {
+  toast.textContent = text
   toast.hidden = false
   clearTimeout(timer)
   timer = setTimeout(() => (toast.hidden = true), 2300)
 }
-
 function theme() {
   const dark = document.documentElement.classList.contains('dark')
-  $('#theme').title = dark ? 'Açık tema' : 'Koyu tema'
+  $('#theme').title = dark ? l('Açık tema', 'Light mode') : l('Koyu tema', 'Dark mode')
   $('#theme').setAttribute('aria-label', $('#theme').title)
 }
 theme()
@@ -25,128 +25,230 @@ $('#theme').onclick = () => {
     localStorage.setItem('blog-theme', dark ? 'dark' : 'light')
   } catch {}
 }
-
-const marks = all('[data-save]')
-function readSaved() {
+function read(key) {
   try {
-    const paths = JSON.parse(localStorage.getItem('blog-saved') ?? '[]')
-    saved.clear()
-    if (Array.isArray(paths)) paths.forEach((path) => saved.add(path))
+    const entries = JSON.parse(localStorage.getItem(key) ?? '[]')
+    if (Array.isArray(entries))
+      return new Set(
+        entries
+          .filter((x) => typeof x === 'string')
+          .map((x) => x.replace(/^\/posts\/|^\/|\/$/g, '')),
+      )
   } catch {}
-  marks.forEach(updateMark)
+  return new Set()
 }
-function updateMark(button) {
-  const on = saved.has(button.dataset.save)
-  button.setAttribute('aria-pressed', String(on))
-  button.title = on ? 'Kaydedilenlerden çıkar' : 'Kaydet'
-  button.setAttribute(
-    'aria-label',
-    button.title + ' · ' + button.getAttribute('aria-label').split(' · ').slice(1).join(' · '),
-  )
+function toggle(key, id) {
+  const data = read(key)
+  data.has(id) ? data.delete(id) : data.add(id)
+  try {
+    localStorage.setItem(key, JSON.stringify([...data]))
+  } catch {
+    notify(l('Bu cihazda kaydedilemiyor.', 'Storage unavailable on this device.'))
+    return
+  }
+  if (key === 'blog-saved')
+    notify(
+      data.has(id)
+        ? l('Yazı kaydedildi', 'Article saved')
+        : l('Kaydedilenlerden çıkarıldı', 'Removed from saved'),
+    )
+  refresh()
 }
-marks.forEach(
-  (button) =>
-    (button.onclick = () => {
-      const path = button.dataset.save
-      readSaved()
-      saved.has(path) ? saved.delete(path) : saved.add(path)
-      try {
-        localStorage.setItem('blog-saved', JSON.stringify([...saved]))
-      } catch {
-        notify('Tarayıcı bu cihazda kaydetmeye izin vermiyor.')
-        readSaved()
-        return
-      }
-      updateMark(button)
-      notify(saved.has(path) ? 'Yazı kaydedildi' : 'Kaydedilenlerden çıkarıldı')
-      if (savedOnly) filter()
-    }),
-)
-
+function marks() {
+  const saved = read('blog-saved')
+  for (const button of all('[data-save]')) {
+    const on = saved.has(button.dataset.save)
+    button.setAttribute('aria-pressed', String(on))
+    button.title = on ? l('Kaydedilenlerden çıkar', 'Remove from saved') : l('Kaydet', 'Save')
+    button.setAttribute(
+      'aria-label',
+      button.title + ' · ' + button.getAttribute('aria-label').split(' · ').slice(1).join(' · '),
+    )
+  }
+  const done = read('blog-done')
+  for (const step of all('[data-step]')) step.classList.toggle('done', done.has(step.dataset.step))
+  const complete = $('[data-done]')
+  if (complete) {
+    const on = done.has(complete.dataset.done)
+    complete.setAttribute('aria-pressed', String(on))
+    complete.querySelector('span').textContent = on
+      ? l('Tamamlandı', 'Completed')
+      : l('Adımı tamamla', 'Mark complete')
+  }
+  for (const track of all('.track')) {
+    const start = track.querySelector('[data-start]')
+    const steps = [...track.querySelectorAll('[data-step]')]
+    const next = steps.find((a) => !a.classList.contains('done'))
+    const count = steps.filter((a) => a.classList.contains('done')).length
+    start.href = (next || steps[0]).href
+    start.firstChild.textContent =
+      (!next
+        ? l('Yeniden oku', 'Read again')
+        : count
+          ? l('Devam et', 'Continue')
+          : l('Seriye başla', 'Start series')) + ' '
+    track.querySelector('small').textContent = count + ' / ' + steps.length
+  }
+}
+document.addEventListener('click', (event) => {
+  const mark = event.target.closest('[data-save],[data-done]')
+  if (mark)
+    toggle(mark.dataset.save ? 'blog-saved' : 'blog-done', mark.dataset.save || mark.dataset.done)
+})
 async function copy(value) {
   try {
     await navigator.clipboard.writeText(value)
-    notify('Kopyalandı')
+    notify(l('Kopyalandı', 'Copied'))
   } catch {
-    notify('Kopyalanamadı. Tarayıcı iznini kontrol et.')
+    notify(l('Kopyalanamadı. Tarayıcı iznini kontrol et.', 'Check your clipboard permissions.'))
   }
 }
 if ($('#copy')) $('#copy').onclick = () => copy(location.href)
 for (const pre of all('.prose pre')) {
+  const code = pre.querySelector('code')
   const button = document.createElement('button')
-  button.textContent = 'Kopyala'
-  button.onclick = () => copy(pre.querySelector('code').textContent)
-  pre.prepend(button)
+  button.textContent = l('Kopyala', 'Copy')
+  button.onclick = () => copy(code.textContent)
+  const label = document.createElement('span')
+  label.textContent = code.className.replace('language-', '').toUpperCase()
+  pre.prepend(label, button)
 }
-
-const input = $('input[type=search]')
-const cards = all('.library .card')
-const filters = all('[data-filter]')
-const sort = $('.sort select')
-let topic = filters.find((b) => b.dataset.filter === params.get('konu'))?.dataset.filter || ''
+const post = $('.post')
+if (post) {
+  const headings = all('.desktop-toc a').map((link) => [
+    link,
+    document.getElementById(link.hash.slice(1)),
+  ])
+  const outline = $('aside details:not(.mobile-toc)')
+  if (outline && matchMedia('(max-width:920px)').matches) outline.open = false
+  const revealStep = () => {
+    const current = outline?.querySelector('[aria-current]')
+    if (!current || !outline.open) return
+    const offset = current.getBoundingClientRect().top - outline.getBoundingClientRect().top
+    if (offset > outline.clientHeight - 60) outline.scrollTop += offset - outline.clientHeight / 2
+  }
+  outline?.addEventListener('toggle', revealStep)
+  revealStep()
+  $('.step-label a')?.addEventListener('click', () => (outline.open = true))
+  $('.mobile-toc nav')?.addEventListener('click', () => ($('.mobile-toc').open = false))
+  function position() {
+    const rect = post.getBoundingClientRect()
+    $('#progress').style.transform =
+      'scaleX(' +
+      Math.max(0, Math.min(1, scrollY / Math.max(1, scrollY + rect.bottom - innerHeight))) +
+      ')'
+    const active = headings.findLast(([, el]) => el.getBoundingClientRect().top <= 100)
+    for (const row of headings) row[0].classList.toggle('current', row === active)
+  }
+  addEventListener('scroll', position, { passive: true })
+  addEventListener('resize', position)
+  position()
+}
+const input = $('input[type=search]'),
+  sort = $('select'),
+  library = $('.library')
+const params = new URLSearchParams(location.search)
+const savedOnly = params.has('kayitli')
 const normalize = (value) =>
   value.toLocaleLowerCase('tr').normalize('NFD').replace(/\p{M}/gu, '').replaceAll('ı', 'i')
-let index, loading
-function loadIndex() {
-  if (loading || index) return
-  loading = fetch('/search.json')
-    .then((r) => r.json())
-    .then((data) => {
-      index = data
-      filter()
+let pending
+function load() {
+  pending ??= fetch(home + 'search.json')
+    .then((r) => {
+      if (!r.ok) throw Error()
+      return r.json()
     })
     .catch(() => {
-      loading = null
-      notify('Tam metin yüklenemedi. Başlık ve özette aranıyor.')
+      pending = null
+      notify(l('Dizin yüklenemedi. Tekrar dene.', 'Could not load the index. Try again.'))
     })
+  return pending
 }
-function filter() {
-  if (!input) return
+async function filter(reset = false) {
+  const { topic, base } = library.dataset
   const query = input.value.trim()
+  if (query) params.set('q', query)
+  else params.delete('q')
+  if (sort.value === 'new') params.delete('s')
+  else params.set('s', sort.value)
+  if (reset) params.delete('p')
+  const active = query || savedOnly || sort.value !== 'new'
+  const countPage = Number(params.get('p')) || 1
+  const filteredUrl = (i) => {
+    const copy = new URLSearchParams(params)
+    if (i > 1) copy.set('p', i)
+    else copy.delete('p')
+    return base + (copy.size ? '?' + copy : '')
+  }
+  if (!active && !reset) return
+  const request = filteredUrl(countPage)
+  history.replaceState(null, '', request)
+  const language = $('#language')
+  if (language) {
+    const link = new URL(language.href)
+    link.pathname = link.pathname.replace(/\/(sayfa|page)\/\d+\/$/, '/')
+    link.search = params.toString()
+    language.href = link
+  }
+  for (const link of all('[data-filter]')) {
+    const url = new URL(link.href)
+    url.search = params.toString()
+    url.searchParams.delete('p')
+    link.href = url
+  }
+  const index = await load()
+  if (!index || location.pathname + location.search !== request) return
+  const saved = read('blog-saved')
   const words = normalize(query).split(/\s+/)
-  if (query) loadIndex()
-  let count = 0
-  for (const card of cards) {
-    const { path, topic: category } = card.dataset
-    const text = index?.[path] ?? normalize(card.textContent)
-    card.hidden =
-      (savedOnly && !saved.has(path)) ||
-      (topic && topic !== category) ||
-      !words.every((w) => text.includes(w))
-    if (!card.hidden) count++
-  }
-  filters.forEach((b) => b.setAttribute('aria-pressed', String(topic === b.dataset.filter)))
-  $('.results').hidden = !(savedOnly || topic || query)
-  $('.results span').textContent = (savedOnly ? 'Kaydedilenler · ' : '') + count + ' yazı'
-  $('.empty').hidden = !!count
-  const noSaved = savedOnly && !cards.some((c) => saved.has(c.dataset.path))
-  $('.empty h2').textContent = noSaved ? 'Henüz bir yazı kaydetmedin' : 'Yazı bulunamadı'
-  $('.empty p').textContent = noSaved
-    ? 'Yer imi simgesine dokunarak bu cihazda bir okuma listesi oluştur.'
-    : 'Başka bir konu veya anahtar kelime dene.'
-  for (const [key, value] of Object.entries({
-    q: query,
-    konu: topic,
-    s: sort.value === 'new' ? '' : sort.value,
-  })) {
-    value ? params.set(key, value) : params.delete(key)
-  }
-  history.replaceState(null, '', params.size ? '/?' + params : '/')
-}
-function order() {
-  const ordered = [...cards]
-  if (sort.value === 'old') ordered.reverse()
-  if (sort.value === 'az')
-    ordered.sort((a, b) =>
-      a.querySelector('h2').textContent.localeCompare(b.querySelector('h2').textContent, 'tr'),
-    )
-  $('.grid').append(...ordered)
-  filter()
+  const list = index.filter(
+    (p) =>
+      (!savedOnly || saved.has(p.id)) &&
+      (!topic || topic === p.topic) &&
+      words.every((w) => p.search.includes(w)),
+  )
+  if (sort.value === 'old') list.reverse()
+  if (sort.value === 'az') list.sort((a, b) => a.title.localeCompare(b.title, lang))
+  const total = Math.ceil(list.length / size)
+  const current = Math.max(1, Math.min(total, Math.floor(countPage)))
+  history.replaceState(null, '', filteredUrl(current))
+  $('.grid').innerHTML = list
+    .slice((current - 1) * size, current * size)
+    .map(card)
+    .join('')
+  $('.pager').innerHTML = pager(
+    lang,
+    current,
+    total,
+    active ? filteredUrl : (i) => pagePath(base, i, lang),
+  )
+  $('.results').hidden = !active
+  $('.results span').textContent =
+    (savedOnly ? l('Kaydedilenler', 'Saved') + ' · ' : '') +
+    list.length +
+    l(' yazı', list.length === 1 ? ' article' : ' articles')
+  $('.empty').hidden = list.length !== 0
+  const empty = savedOnly && !index.some((p) => saved.has(p.id))
+  $('.empty h2').textContent = empty
+    ? l('Henüz bir yazı kaydetmedin', 'No saved articles yet')
+    : l('Yazı bulunamadı', 'No matches')
+  $('.empty p').textContent = empty
+    ? l(
+        'Yer imi simgesiyle okuma listeni oluştur.',
+        'Use the bookmark icon to build a reading list.',
+      )
+    : l('Başka bir konu veya anahtar kelime dene.', 'Try a different topic or keyword.')
+  for (const track of all('.track')) track.hidden = !!active
+  marks()
 }
 if (input) {
+  const oldTopic = all('[data-filter]').find((a) => a.dataset.filter === params.get('konu'))
+  if (oldTopic) {
+    params.delete('konu')
+    location.replace(oldTopic.pathname + (params.size ? '?' + params : ''))
+  }
   if (savedOnly) {
     $('#saved').classList.add('active')
-    $('#saved').href = '/'
+    $('#saved').href = home
   }
   input.value = params.get('q') ?? ''
   if (['az', 'old'].includes(params.get('s'))) sort.value = params.get('s')
@@ -158,28 +260,24 @@ if (input) {
       input.select()
     }
   })
-  input.onfocus = loadIndex
-  input.oninput = filter
+  input.onfocus = load
+  input.oninput = sort.onchange = () => filter(true)
   input.form.onsubmit = (event) => {
     event.preventDefault()
-    filter()
-    $('.library').scrollIntoView()
+    filter(true)
+    library.scrollIntoView()
   }
-  filters.forEach(
-    (b) =>
-      (b.onclick = () => {
-        topic = b.dataset.filter
-        filter()
-      }),
-  )
-  sort.onchange = order
-  for (const button of all('.results button,.empty button')) button.onclick = () => location.assign('/')
+  const tabs = $('.topics')
+  const selected = $('[aria-current="page"][data-filter]')
+  tabs.scrollLeft =
+    selected.offsetLeft - tabs.offsetLeft - (tabs.clientWidth - selected.offsetWidth) / 2
 }
 function refresh() {
-  readSaved()
-  filter()
+  marks()
+  if (input) filter()
 }
-readSaved()
-if (input) order()
-window.addEventListener('pageshow', refresh)
-window.addEventListener('storage', refresh)
+refresh()
+addEventListener('pageshow', (event) => {
+  if (event.persisted) refresh()
+})
+addEventListener('storage', refresh)
