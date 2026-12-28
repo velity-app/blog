@@ -1,6 +1,6 @@
 ---
-title: Yanıt veren ilk botunu kur
-description: "Node.js ile Velity botu kur, /ping komutunu kaydet, anahtarı ekrana yazdırmadan kontrol et ve yanıt süresinin neyi ölçtüğünü öğren."
+title: "Node.js ile ilk Velity botunu yaz"
+description: "Bilgisayarında çalışan bir bot kur ve özel sohbette /ping komutunu dene. İlk yanıtta süre görünmemesinin nedenini üç örnek ölçümle incele."
 date: 2026-12-28
 updated: 2026-12-29
 order: 4

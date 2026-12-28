@@ -43,6 +43,7 @@ For example, add `posts/bot/events/en.md`.
 ```md
 ---
 title: Listen for bot events
+description: Log the first event your Velity bot receives and check whether a second listener is handling the same event twice.
 date: 2026-12-28
 tags: [bot, events]
 related: [bot/ilk-bot]
@@ -63,7 +64,7 @@ important: false
 - Choose an English slug. The article folder name is the default. The example above publishes at `/bots/events/`. Set category paths, names and fallback artwork in [topics](src/content.js).
 - Add a unique 1200 × 600 WebP cover to [assets/](assets/). Use its filename without the extension for `cover`. Cards, articles and social previews share this file. Keep the subject centered on midnight blue with cool highlights and a small amber accent. Covers named `field-*` use [Lucide](https://lucide.dev/) symbols and a compact banner in the article. The build ships the icon license alongside the images.
 - Set `date` to the publication day in `YYYY-MM-DD` format. Use `updated` for later edits. Lower `order` values appear first on the same day. The default is 100.
-- Use `description` to override the first paragraph on article cards. Use folder IDs for `related` and canonical paths for links in the article.
+- Write a distinct `description` for each published article in each language. It appears on cards, below the headline, in search metadata and in RSS. Use folder IDs for `related` and canonical paths for links in the article.
 - Remove `draft: true` to publish on the next build. Future dates do not delay publication. Drafts committed to this public repository are visible on GitHub.
 
 ## Review a guide
@@ -80,11 +81,13 @@ The [page template](src/site.js) embeds the translation in the English HTML. The
 
 ## Search and sharing
 
-[Page metadata](src/seo.js) gives each article and listing its own title, description and canonical URL. Paginated descriptions use the first titles on that page. Add English and Turkish descriptions when creating a new topic. Each article includes its cover in the sitemap and uses the publication or revision date for `lastmod`.
+[Page metadata](src/seo.js) gives each article and listing its own title, description and canonical URL. Write a title, a short introduction with Markdown links and a standalone search description for each language in [collections](src/collections.js). The home description also appears in the corresponding RSS channel. The build checks introduction links and rejects missing article descriptions and duplicate descriptions within a language.
+
+For a paginated listing, add an optional feature under the collection key using the article folder ID. Its summary and cover appear only when that article is on the page. Without a matching feature, the listing uses the collection label and the first article’s description and cover. Each article includes its cover in the sitemap and uses the publication or revision date for `lastmod`.
 
 Cloudflare serves permanent redirects for old paths that need no section translation. Links with legacy section IDs use an HTML redirect so the browser can translate the fragment. JSON feeds and search indexes carry an HTTP `X-Robots-Tag` header. The browser sets `noindex` on searches, saved articles and custom sort views. These views share the underlying listing URL as their canonical address.
 
-The [SEO test](e2e/seo.spec.js) checks every sitemap entry against the generated HTML, social cards, breadcrumbs, article data and page contents.
+The [SEO tests](e2e/seo.spec.js) check each sitemap entry against the generated HTML, social cards, breadcrumbs and page contents. They also check that the selected language and RSS channel agree after a language switch.
 
 ## Series
 

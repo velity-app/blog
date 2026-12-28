@@ -1,18 +1,26 @@
 import { size, pagePath } from '../assets/catalog.js'
 import { cpSync, mkdirSync, rmSync, writeFileSync, existsSync } from 'node:fs'
 import { dirname } from 'node:path'
-import { loadPosts, escape as e, topics, category } from './content.js'
-import { client, layout, home, article, missing, summary } from './site.js'
+import { loadPosts, escape as e, topics, category, renderIntro } from './content.js'
+import { client, layout, home, article, missing } from './site.js'
+import { collections } from './collections.js'
 import { origin, name, listingMeta } from './seo.js'
 
 import redirects from './redirects.json' with { type: 'json' }
 
 const posts = loadPosts()
 const routes = new Map()
+const descriptions = new Map()
 function register(page, render) {
   const versions = routes.get(page.path) ?? {}
   if (versions[page.lang] || (versions.en && versions.en.page.id !== page.id))
     throw Error('Adres çakışması: ' + page.path)
+  if (page.id && !page.lead) throw Error(`Missing description in posts/${page.id}/${page.lang}.md`)
+  const text = page.description.normalize('NFC').trim().replace(/\s+/g, ' ')
+  const key = page.lang + '/' + text.toLocaleLowerCase(page.lang)
+  if (descriptions.has(key))
+    throw Error(`Duplicate description (${page.lang}): ${page.path} and ${descriptions.get(key)}`)
+  descriptions.set(key, page.path)
   versions[page.lang] = { page, render }
   routes.set(page.path, versions)
 }
@@ -27,6 +35,7 @@ for (const lang of languages) {
   for (const c of [{ base: '/' }, ...labels]) {
     const group = local.filter((p) => !c.topic || p.topic === c.topic)
     const tracks = c.topic ? [...new Set(group.map((p) => p.series).filter(Boolean))] : []
+    const intro = renderIntro(collections[c.topic ?? 'home']?.[lang]?.intro ?? '')
     const total = Math.ceil(group.length / size)
     for (let n = 1; n <= total; n++) {
       const url = (i) => pagePath(c.base, i)
@@ -38,8 +47,8 @@ for (const lang of languages) {
         n,
         total,
         count: group.length,
-        ...listingMeta(c, lang, n, total, group.slice((n - 1) * size, n * size)),
-        intro: tracks[0]?.title ?? c.label,
+        ...listingMeta(c, lang, n, group.slice((n - 1) * size, n * size)),
+        intro,
         prev: n > 1 ? url(n - 1) : null,
         next: n < total ? url(n + 1) : null,
         headings: [{ id: 'main' }, { id: 'library' }],
@@ -63,6 +72,11 @@ function verify(post, target) {
   const page = routes.get(url.pathname)?.[post.lang]?.page
   if (!page || (url.hash && !page.headings.some((h) => h.id === url.hash.slice(1)))) {
     throw Error(file + ' → Kırık bağlantı: ' + target)
+  }
+}
+for (const versions of routes.values()) {
+  for (const { page } of Object.values(versions)) {
+    if (page.n === 1) page.intro.links.forEach((link) => verify(page, link))
   }
 }
 for (const post of posts) {
@@ -188,7 +202,7 @@ for (const lang of languages) {
     '/rss' + suffix + '.xml',
     `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>${name}</title><link>${origin}/</link>
-<description>${summary(lang)}</description><language>${lang}</language>
+<description>${e(collections.home[lang].description)}</description><language>${lang}</language>
 ${local
   .slice(0, 50)
   .map(

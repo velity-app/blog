@@ -1,6 +1,6 @@
 ---
-title: Kayıttan ilk paylaşıma
-description: "Velity hesabını aç, e-postanı doğrula ve profilini hazırla. İlk fotoğrafını örnek bir duyuruyla paylaşırken kimlerin görebileceğini kontrol et."
+title: "Velity hesabı nasıl açılır?"
+description: "E-postanı doğruladıktan sonra bir kullanıcı adı seç ve profilini hazırla. Bir yürüyüş kulübünün ilk duyurusu üzerinden paylaşım ayarlarını incele."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1

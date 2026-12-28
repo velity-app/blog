@@ -1,6 +1,6 @@
 ---
-title: Tek seçimli oylama yap
-description: "Velity sohbetinde iki ila on seçenekli, tek cevaplı anket oluştur. Oy izinlerini kontrol et ve beraberlik halinde ne yapılacağını önceden açıkla."
+title: "Grup sohbetinde tek seçimli anket oluşturma"
+description: "Velity grubunda iki ila on seçenekli bir anket aç. Kimlerin oy verebildiğini, sonuçları kimin görebildiğini ve oylamayı nasıl bitireceğini öğren."
 date: 2026-12-28
 updated: 2026-12-29
 order: 9

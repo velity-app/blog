@@ -25,11 +25,6 @@ function icon(id) {
   }
   return icons.get(id)
 }
-export const summary = (lang) =>
-  t(lang)(
-    'Velity için adım adım anlatımlar ve kod örnekleri.',
-    'Step-by-step instructions and code examples for Velity.',
-  )
 const sprite = ['bookmark', 'clock-3', 'chevron-left', 'chevron-right']
   .map(
     (id) =>
@@ -103,7 +98,7 @@ ${language}
 }
 
 function frame(body, page) {
-  const { lang, title, description = summary(lang) } = page
+  const { lang, title, description } = page
   const l = t(lang)
   const save = l('Kaydedilenler', 'Saved')
   const feed = lang === 'tr' ? '/rss.tr.xml' : '/rss.xml'
@@ -141,7 +136,7 @@ function outline(series, current) {
         )
       : ''
   return `<details class="outline" ${current ? 'open' : ''}><summary>${icon('list-ordered')}<span>${e(series.title)}</span><small>${current ? current.step : 0} / ${series.steps.length}</small></summary>
- <div class="outline-body">${chapters}
+ <div class="outline-body" data-nosnippet>${chapters}
  <div class="chapters">${series.sections.map((section) => `<div class="chapter"><strong>${e(section.title)}</strong>${section.posts.map((p) => `<a href="${p.path}" data-step="${p.id}" ${p === current ? 'aria-current="step"' : ''}><span>${p.step}</span>${e(p.title)}</a>`).join('')}</div>`).join('')}</div></div></details>`
 }
 export function home(page, topics, series) {
@@ -157,12 +152,12 @@ export function home(page, topics, series) {
     .join('')
   return frame(
     `<section class="wrap hero">
- <div class="edition">${icon('book-open')}${page.count} ${l('rehber', 'guides')}<span></span>${topic ? l('Konu dizini', 'Topic index') : topics.length + l(' konu', ' topics')}</div>
- <h1>${label ? e(label) : 'Velity <span>Blog</span>'}</h1><p>${e(topic ? page.intro : summary(lang))}</p>
+ <div class="edition" data-nosnippet>${icon('book-open')}${page.count} ${l('rehber', 'guides')}<span></span>${topic ? l('Konu dizini', 'Topic index') : topics.length + l(' konu', ' topics')}</div>
+ <h1>${label ? e(label) : 'Velity <span>Blog</span>'}</h1><p>${page.intro.html}</p>
  <form role="search" action="${base}">${icon('search')}<input name="q" type="search" aria-label="${search}" placeholder="${search}…" autocomplete="off"><kbd>⌘ K</kbd></form>
  </section>
  <div class="wrap library" id="library" data-base="${base}" data-topic="${topic || ''}" data-page="${n}">
- <div class="tools">
+ <div class="tools" data-nosnippet>
  <nav aria-label="${l('Konular', 'Topics')}" class="topics">
  ${[{ topic: '', base: '/', label: all, icon: 'grid-2x2' }, ...topics].map((c) => `<a data-filter="${c.topic}" href="${c.base}" ${c.base === base ? 'aria-current="page"' : ''}>${icon(c.icon)}${e(c.label)}</a>`).join('')}
  </nav>
@@ -210,7 +205,7 @@ export function article(p, posts) {
      : ''
  }
  </aside>
- <article class="post"><div class="actions">${meta(p)}${date(p.date)}
+ <article class="post"><div class="actions" data-nosnippet>${meta(p)}${date(p.date)}
  <button id="copy" title="${l('Bağlantıyı kopyala', 'Copy link')}" aria-label="${l('Bağlantıyı kopyala', 'Copy link')}">${icon('link')}</button>${bookmark(p)}</div>
  <h1>${e(p.title)}</h1>${p.lead ? '<p class="lead">' + e(p.lead) + '</p>' : ''}
  ${p.updated ? `<small>${l('Güncelleme', 'Updated')} · ${date(p.updated)}</small>` : ''}
@@ -219,7 +214,7 @@ export function article(p, posts) {
  <div class="prose">${p.html}</div>
  ${
    series
-     ? `<div class="step-end">
+     ? `<div class="step-end" data-nosnippet>
  <div class="step-status"><span>${l('Adım', 'Step')} ${step} / ${series.steps.length}</span>
  <button class="complete" data-done="${p.id}" aria-pressed="false">${icon('circle-check')}<span>${l('Adımı tamamla', 'Mark complete')}</span></button></div>
  <nav class="adjacent" aria-label="${l('Seride gezin', 'Browse the series')}">
@@ -227,7 +222,7 @@ export function article(p, posts) {
  <a href="${after?.path || p.base}"><small>${after ? l('Sonraki', 'Next') : l('Serinin sonu', 'End of series')} ${icon('arrow-right')}</small>${after ? e(after.title) : e(p.label)}</a></nav></div>`
      : ''
  }</article></div>
- ${others.length ? `<section class="related"><h2>${l('İlgili yazılar', 'Related articles')}</h2><div class="grid">${others.map(card).join('')}</div></section>` : ''}</div>`,
+ ${others.length ? `<section class="related" data-nosnippet><h2>${l('İlgili yazılar', 'Related articles')}</h2><div class="grid">${others.map(card).join('')}</div></section>` : ''}</div>`,
     p,
   )
 }

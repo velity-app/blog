@@ -1,6 +1,6 @@
 ---
-title: Hesabını gizle ve sana kimlerin ulaşabileceğini seç
-description: "Velity hesabını gizle, mesaj, davet ve etiketleme izinlerini belirle. Sonucu üç farklı takip ilişkisi üzerinden kontrol et."
+title: "Gizli hesapta kimler sana ulaşabilir?"
+description: "Velity’de gizli bir profil aramada görünebilir. Üç örnek üzerinden kimlerin sana mesaj isteği gönderebileceğini ve seni gruba ekleyebileceğini gör."
 date: 2026-12-28
 updated: 2026-12-29
 order: 3

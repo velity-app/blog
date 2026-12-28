@@ -1,61 +1,28 @@
 import { escape as e } from './content.js'
 import { t } from '../assets/catalog.js'
+import { collections, features } from './collections.js'
 
 export const origin = 'https://blog.velity.app'
 export const name = 'Velity Blog'
-const descriptions = {
-  baslangic: [
-    'Velity hesabını oluştur, giriş sorunlarını çöz, profilini düzenle ve bildirimlerini her cihaz için ayrı ayarla.',
-    'Set up your Velity account, troubleshoot sign-in, edit your profile and choose which notifications reach each device.',
-  ],
-  mesajlasma: [
-    'Velity sohbetlerinde mesaj bulmayı, dosya ve konum paylaşmayı, sesli ve görüntülü aramalarda sorun çözmeyi öğren.',
-    'Find messages in a Velity conversation, share files and locations, and troubleshoot audio and video calls.',
-  ],
-  groups: [
-    'Velity gruplarında üyeleri ve izinleri yönet, oylama başlat, bot ekle ve grup sahipliğini devret.',
-    'Manage group members and roles in Velity, start votes, add bots and transfer ownership without losing access.',
-  ],
-  gizlilik: [
-    'Velity’de paylaşımlarını kimlerin görebileceğini seç, açık oturumları kontrol et ve istenmeyen etkileşimleri bildir.',
-    'Choose who can see your Velity posts, review signed-in devices and learn how to block or report unwanted interactions.',
-  ],
-  bot: [
-    'Node.js ile Velity botu geliştir. Komutları kaydetmek, olayları işlemek ve izinleri sınamak için çalışan kod örneklerini kullan.',
-    'Build a Velity bot with Node.js. Try working examples for registering commands, handling events and testing group permissions.',
-  ],
-  paylasim: [
-    'Velity’de gönderi ve hikâye yayınla, görünürlük ayarlarını kontrol et ve arşivdeki içeriklerini bul.',
-    'Publish posts and stories on Velity, check audience settings and find saved or archived content.',
-  ],
-  home: [
-    'Velity’de hesabını yönetmek, mesajlaşmak, gruplar kurmak, gizliliğini ayarlamak ve bot geliştirmek için adım adım rehberler.',
-    'Explore Velity guides for account setup, messaging, groups, privacy and sharing, plus working Node.js examples for bot developers.',
-  ],
-}
-export function listingMeta(c, lang, n, total, items) {
+
+export function listingMeta(c, lang, n, items) {
+  const key = c.topic ?? 'home'
+  const copy = collections[key]?.[lang]
+  if (!copy?.intro || !copy.title || !copy.description)
+    throw Error(`Missing collection copy for ${key} (${lang})`)
+  const { title, description } = copy
+  if (n === 1) return { title, description, items }
+
   const l = t(lang)
   const label = c.label || l('Tüm yazılar', 'All articles')
-  const title =
-    n > 1
-      ? label + ' · ' + l('Sayfa ', 'Page ') + n
-      : c.topic
-        ? label + l(' rehberleri', ' guides')
-        : name + l(' · Rehberler ve örnekler', ' · Guides and examples')
-  const description =
-    n > 1
-      ? label +
-        ' (' +
-        n +
-        '/' +
-        total +
-        ') — ' +
-        items
-          .slice(0, 2)
-          .map((p) => p.title)
-          .join(' · ')
-      : l(...(descriptions[c.topic ?? 'home'] ?? [label + ' rehberleri', label + ' guides']))
-  return { title, description, items }
+  const notes = features[key]
+  const featured = items.find((p) => notes?.[p.id]?.[lang]) ?? items[0]
+  return {
+    title: label + l(' · Sayfa ', ' · Page ') + n,
+    description: notes?.[featured.id]?.[lang] ?? label + ' · ' + featured.description,
+    cover: featured.cover,
+    items,
+  }
 }
 
 export const titleTag = (title) => (title.startsWith(name) ? title : title + ' · ' + name)

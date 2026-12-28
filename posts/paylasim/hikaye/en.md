@@ -1,6 +1,6 @@
 ---
 title: "How to create a 24-hour story on Velity"
-description: "Follow a ferry meetup from camera to publication, with tips for framing a landmark, labeling it and checking the story after sharing."
+description: "Fit a photo into a 9:16 Velity story, add a caption and preview the result. See when the 24 hours start and where the story goes after it expires."
 date: 2026-12-28
 updated: 2026-12-29
 order: 5

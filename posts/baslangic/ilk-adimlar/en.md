@@ -1,6 +1,6 @@
 ---
-title: From sign-up to your first post
-description: "Create a Velity account, verify your email and set up a profile. Walk through a first photo post and check who can see it."
+title: "How to create a Velity account"
+description: "Verify your email, choose a username and set up your profile. Follow a walking club’s first announcement to see how to check who can read your post."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1

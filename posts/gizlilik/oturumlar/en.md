@@ -1,6 +1,6 @@
 ---
-title: Review active sessions and sign out other devices
-description: "Review Velity active sessions, match a device label to its last use, remove one old login or sign out everywhere except your current phone."
+title: "How to sign out of Velity on another device"
+description: "Still signed in on an old phone? Match its last activity to the device list and end that session without signing out on the phone you’re using."
 date: 2026-12-28
 updated: 2026-12-29
 order: 6

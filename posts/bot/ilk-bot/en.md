@@ -1,6 +1,6 @@
 ---
-title: Build a working ping bot
-description: "Build a Velity bot with Node.js, register /ping, check the token without printing it and learn what your bot’s response time actually measures."
+title: "Build your first Velity bot with Node.js"
+description: "Run a bot locally, register /ping and send the command in a private chat. Three sample replies show exactly what the timer measures."
 date: 2026-12-28
 updated: 2026-12-29
 order: 4

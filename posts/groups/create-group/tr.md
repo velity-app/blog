@@ -1,6 +1,6 @@
 ---
-title: Küçük bir ekip için grup kur
-description: "Velity’de grup oluştururken ilk üyeleri seç, mesaj ve davet izinlerini ayrı ayrı ayarla ve ilk duyurudan önce katılımcıları doğrula."
+title: "Velity’de grup kurma ve üye izinlerini ayarlama"
+description: "Bir atölye ekibi için grup sohbeti oluştur. Herkesin yazabildiği ama yalnızca yöneticilerin yeni üye ekleyebildiği bir grubu nasıl kuracağını gör."
 date: 2026-12-28
 updated: 2026-12-29
 order: 7

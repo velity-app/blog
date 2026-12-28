@@ -15,7 +15,7 @@ test('Konu, tam metin, kalıcı yer imi ve Velity görünümü', async ({ page }
   const errors = []
   page.on('pageerror', (e) => errors.push(e.message))
   await page.goto('/')
-  await expect(page).toHaveTitle('Velity Blog · Guides and examples')
+  await expect(page).toHaveTitle('Velity Blog · Messaging, privacy and community guides')
   await expect(page.locator('footer a[href*="github.com"]')).toHaveCount(0)
   await expect(page.locator('html')).toHaveAttribute('lang', 'en')
   await switchLanguage(page, 'tr')
@@ -60,7 +60,7 @@ test('Yazılar, kod blokları, görseller ve bölüm bağlantıları', async ({ 
   }
   test.setTimeout(30000 + 1200 * paths.length)
   await page.goto('/')
-  for (const { path, lang, title, cover } of paths) {
+  for (const { path, lang, title, cover, description } of paths) {
     await page.evaluate((lang) => localStorage.setItem('blog-language', lang), lang)
     const response = await page.goto(path)
     expect(response.status()).toBe(200)
@@ -70,6 +70,8 @@ test('Yazılar, kod blokları, görseller ve bölüm bağlantıları', async ({ 
     )
     await expect(page.locator('html')).toHaveAttribute('lang', lang)
     await expect(page.locator('.post h1')).toHaveText(title)
+    await expect(page.locator('meta[name=description]')).toHaveAttribute('content', description)
+    await expect(page.locator('.post .lead')).toHaveText(description)
     await expect(page.locator('.cover')).toHaveAttribute('src', '/assets/' + cover + '.webp')
     await expect(page.locator('[property="og:image"]')).toHaveAttribute(
       'content',

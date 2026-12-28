@@ -234,12 +234,24 @@ h2 {
 }
 .hero p {
   margin: 10px 0 26px;
-  min-height: 1lh;
-  max-width: 54%;
+  min-height: 2lh;
+  max-width: min(54%, 48ch);
+  text-wrap: balance;
   font-size: clamp(15px, 1.2vw, 17px);
   letter-spacing: -0.025em;
   color: #b0bed2;
   font-weight: 460;
+}
+.hero p a {
+  color: #d2e5f7;
+  text-decoration: underline;
+  text-decoration-color: #7dd3fc66;
+  text-underline-offset: 0.18em;
+  transition: color 150ms, text-decoration-color 150ms;
+}
+.hero p a:is(:hover, :focus-visible) {
+  color: var(--link);
+  text-decoration-color: currentColor;
 }
 form {
   background: #101d32ea;
@@ -764,7 +776,6 @@ pre code {
     gap: 32px 19px;
   }
   .hero p {
-    min-height: 2lh;
     align-content: center;
   }
   .columns {
@@ -854,7 +865,6 @@ pre code {
     max-width: 62%;
     min-height: 3lh;
     margin: 4px 0 18px;
-    text-wrap: balance;
   }
   form {
     width: 100%;

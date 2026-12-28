@@ -1,6 +1,6 @@
 ---
-title: Make your account private and manage who can reach you
-description: "Make a Velity account private, choose who can message, invite or mention you, then check the result with three different follow relationships."
+title: "Who can contact you when your account is private?"
+description: "A private Velity profile can still appear in search. Compare three examples to see who can send a message request, invite you to a group or mention you."
 date: 2026-12-28
 updated: 2026-12-29
 order: 3

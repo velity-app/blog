@@ -1,6 +1,6 @@
 ---
-title: Süre dolmadan mesajı düzelt
-description: "Velity’de gönderdiğin metni 15 dakika içinde düzenle. Düzenleme işaretini kontrol et ve süre dolduğunda ya da kart düzenlenemediğinde düzeltme gönder."
+title: "Gönderdiğin mesajı nasıl düzenlersin?"
+description: "Velity’de mesaj düzenlemek için tanınan 15 dakika ilk gönderimde başlar. Düzenle seçeneği yoksa eski mesaja yanıt vererek hatayı düzeltebilirsin."
 date: 2026-12-28
 updated: 2026-12-29
 order: 8

@@ -1,6 +1,6 @@
 ---
-title: Sohbette dosya veya mesaj bul
-description: "Velity sohbetinde mesaj, anket sorusu veya bağlantı ara. Eşleşmeler arasında gezinerek doğru sürümü bul ve süresi dolmuş ekleri ayırt et."
+title: "Sohbette eski bir mesajı veya dosyayı bulma"
+description: "Bir belgenin birkaç sürümü aynı sohbetteyse hangisini kullanmalısın? Velity’de mesaj metniyle arama yapıp ilgili bağlantıyı ve son düzeltmeyi bul."
 date: 2026-12-28
 updated: 2026-12-29
 order: 2

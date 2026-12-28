@@ -1,6 +1,6 @@
 ---
-title: Start a group for a small team
-description: "Create a Velity group with a clear name, the right initial members and separate rules for sending messages and adding people."
+title: "How to create a group and set member permissions"
+description: "Set up a Velity group for a workshop team. Let everyone join the conversation while keeping invitations in the hands of the admins."
 date: 2026-12-28
 updated: 2026-12-29
 order: 7

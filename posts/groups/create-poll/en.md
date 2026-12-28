@@ -1,6 +1,6 @@
 ---
-title: Run a single-choice vote
-description: "Create a single-choice Velity chat poll with two to ten options, check voting permissions and set a clear rule for choosing the winner."
+title: "How to run a single-choice poll in a group chat"
+description: "Create a Velity group poll with two to ten choices. Check who can vote, whether other members can see their choices and how to close the poll."
 date: 2026-12-28
 updated: 2026-12-29
 order: 9

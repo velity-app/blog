@@ -1,6 +1,6 @@
 ---
-title: Açık oturumları incele ve diğer cihazlardan çık
-description: "Velity açık oturumlarında cihaz adlarını son kullanımla eşleştir. Tek cihazdan veya elindeki telefon dışındaki tüm cihazlardan çıkış yap."
+title: "Açık oturumları bulma ve diğer cihazlardan çıkış"
+description: "Velity hesabın eski telefonunda açık mı kaldı? Son etkinlik saatinden cihazı bul ve kullandığın telefondan çıkış yapmadan o oturumu kapat."
 date: 2026-12-28
 updated: 2026-12-29
 order: 6

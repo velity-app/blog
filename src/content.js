@@ -53,6 +53,15 @@ const md = new MarkdownIt({
   },
 })
 export const escape = md.utils.escapeHtml
+
+export function renderIntro(source) {
+  const tokens = md.parseInline(source, {})
+  const links = tokens[0].children
+    .filter((t) => t.type === 'link_open')
+    .map((t) => t.attrGet('href'))
+  return { html: md.renderer.render(tokens, md.options, {}), links }
+}
+
 // Render the toolbar with the code so adding clipboard support never moves the text.
 for (const type of ['fence', 'code_block']) {
   const render = md.renderer.rules[type]

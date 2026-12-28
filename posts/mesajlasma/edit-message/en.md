@@ -1,6 +1,6 @@
 ---
-title: Correct a message before editing expires
-description: "Edit your sent Velity text within 15 minutes, check the edited label and send a clear correction if the time limit or message type prevents edits."
+title: "How to edit a sent message on Velity"
+description: "You have 15 minutes from the original send time to edit a text message. See which messages support edits and how to correct a mistake after time runs out."
 date: 2026-12-28
 updated: 2026-12-29
 order: 8

@@ -1,6 +1,6 @@
 ---
-title: Find a file or message in a busy chat
-description: "Search a Velity chat for a message, poll question or link, move between matches and tell a missing result from an expired attachment."
+title: "How to find an old message or file in a chat"
+description: "Several versions of a document in one Velity chat? Search for part of a link or a filename mentioned in a message, then check which version was approved."
 date: 2026-12-28
 updated: 2026-12-29
 order: 2
