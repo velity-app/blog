@@ -28,6 +28,12 @@ Open [localhost](http://127.0.0.1:4321/) and refresh after editing. Run `npm run
 
 The homepage and topic pages share a [transparent illustration](assets/journal.webp) over Velity’s blue and amber background. When replacing it, keep the transparency and match the preload in [the page template](src/site.js) to the image in [the stylesheet](assets/style.css).
 
+## Deployment
+
+Cloudflare builds the `main` branch from the repository root with `npm run build`. The connected Workers build runs `npx wrangler deploy` to publish only the static files in `dist/`. [Wrangler](wrangler.jsonc) serves the site's custom 404 page. The [build script](src/build.js) writes `_headers` so the extensionless feeds return JSON.
+
+Run `npm run check` and `npm run e2e` before pushing. To preview the built site locally with Cloudflare routing, run `npx wrangler dev --local`.
+
 ## Write an article
 
 Create a folder under [posts/](posts/) using lowercase letters, digits and hyphens. The folder ID connects translations, related articles, bookmarks and series progress. Keep it stable.

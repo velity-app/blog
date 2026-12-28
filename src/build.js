@@ -125,6 +125,8 @@ const recents = JSON.stringify(
 )
 for (const path of ['/recents', '/recents.json', '/en/recents', '/en/recents.json'])
   write(path, recents)
+// Cloudflare cannot infer a JSON content type from an extensionless feed.
+write('/_headers', '/recents\n  Content-Type: application/json\n/en/recents\n  Content-Type: application/json\n')
 for (const lang of languages) {
   const local = posts.filter((p) => p.lang === lang)
   const suffix = lang === 'en' ? '' : '.tr'
