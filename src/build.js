@@ -104,18 +104,7 @@ function write(path, content) {
 
 rmSync('dist', { recursive: true, force: true })
 cpSync('assets', 'dist/assets', { recursive: true })
-for (const subset of ['latin', 'latin-ext']) {
-  cpSync(
-    `node_modules/@fontsource-variable/inter/files/inter-${subset}-wght-normal.woff2`,
-    `dist/assets/${subset}.woff2`,
-  )
-}
-for (const pkg of ['@fontsource-variable/inter', 'lucide-static']) {
-  cpSync(
-    'node_modules/' + pkg + '/LICENSE',
-    'dist/assets/' + pkg.split('/').at(-1) + '-LICENSE.txt',
-  )
-}
+cpSync('node_modules/lucide-static/LICENSE', 'dist/assets/lucide-static-LICENSE.txt')
 for (const args of libraries) write(args[0].path, home(...args))
 for (const lang of languages) {
   const local = posts.filter((p) => p.lang === lang)
@@ -125,7 +114,7 @@ for (const lang of languages) {
     if (lang === 'tr' && legacy.has(post.id))
       write(
         '/posts/' + post.id + '/',
-        `<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="${origin}${post.path}"><title>${e(post.title)}</title><script>location.replace("${post.path}"+location.search+location.hash)</script><meta http-equiv="refresh" content="0;url=${post.path}"><a href="${post.path}">${e(post.title)}</a></html>`,
+        `<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="color-scheme" content="dark"><style>html{background:#04060e}</style><meta name="robots" content="noindex"><link rel="canonical" href="${origin}${post.path}"><title>${e(post.title)}</title><script>location.replace("${post.path}"+location.search+location.hash)</script><meta http-equiv="refresh" content="0;url=${post.path}"><a href="${post.path}">${e(post.title)}</a></html>`,
       )
   }
   write(

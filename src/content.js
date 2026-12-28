@@ -51,6 +51,16 @@ const md = new MarkdownIt({
   },
 })
 export const escape = md.utils.escapeHtml
+// Render the toolbar with the code so adding clipboard support never moves the text.
+for (const type of ['fence', 'code_block']) {
+  const render = md.renderer.rules[type]
+  md.renderer.rules[type] = (tokens, i, options, env, renderer) => {
+    const language = tokens[i].info.trim().split(/\s+/)[0].toUpperCase()
+    const label = env.lang === 'tr' ? 'Kopyala' : 'Copy'
+    const toolbar = `<span>${escape(language)}</span><button disabled>${label}</button>`
+    return render(tokens, i, options, env, renderer).replace('<pre>', () => '<pre>' + toolbar)
+  }
+}
 const plain = (token) =>
   token.children
     .filter((child) => !child.type.startsWith('html'))
@@ -96,7 +106,6 @@ export function parsePost(file, source) {
   const lead = meta.description
   const ids = new Set([
     'main',
-    'theme',
     'copy',
     'toast',
     'saved',
@@ -155,7 +164,7 @@ export function parsePost(file, source) {
     cover: meta.cover ?? cover,
     minutes: Math.ceil(text.split(/\s+/).length / 200),
     search: normalize([meta.title, label, meta.description, ...meta.tags, text].join(' ')),
-    html: md.renderer.render(tokens, md.options, {}),
+    html: md.renderer.render(tokens, md.options, { lang }),
   }
 }
 

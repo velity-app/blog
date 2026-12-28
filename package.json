@@ -13,7 +13,6 @@
     "e2e": "playwright test"
   },
   "dependencies": {
-    "@fontsource-variable/inter": "6.0.1",
     "highlight.js": "11.13.0",
     "lucide-static": "1.96.0",
     "markdown-it": "15.2.2",

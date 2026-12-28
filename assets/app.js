@@ -5,25 +5,13 @@ const lang = document.documentElement.lang,
   l = t(lang),
   home = l('/', '/en/')
 const toast = $('#toast')
+const motion = matchMedia('(prefers-reduced-motion: no-preference)')
 let timer
 function notify(text) {
   toast.textContent = text
   toast.hidden = false
   clearTimeout(timer)
   timer = setTimeout(() => (toast.hidden = true), 2300)
-}
-function theme() {
-  const dark = document.documentElement.classList.contains('dark')
-  $('#theme').title = dark ? l('Açık tema', 'Light mode') : l('Koyu tema', 'Dark mode')
-  $('#theme').setAttribute('aria-label', $('#theme').title)
-}
-theme()
-$('#theme').onclick = () => {
-  const dark = document.documentElement.classList.toggle('dark')
-  theme()
-  try {
-    localStorage.setItem('blog-theme', dark ? 'dark' : 'light')
-  } catch {}
 }
 function read(key) {
   try {
@@ -91,6 +79,14 @@ function marks() {
   }
 }
 document.addEventListener('click', (event) => {
+  const button = event.target.closest('button')
+  if (button && motion.matches) {
+    const target = button.querySelector('svg') ?? button
+    target.animate(
+      [{ scale: '0.84' }, { scale: '1.1', offset: 0.55 }, { scale: '1' }],
+      { duration: 280, easing: 'ease-out' },
+    )
+  }
   const mark = event.target.closest('[data-save],[data-done]')
   if (mark)
     toggle(mark.dataset.save ? 'blog-saved' : 'blog-done', mark.dataset.save || mark.dataset.done)
@@ -104,14 +100,9 @@ async function copy(value) {
   }
 }
 if ($('#copy')) $('#copy').onclick = () => copy(location.href)
-for (const pre of all('.prose pre')) {
-  const code = pre.querySelector('code')
-  const button = document.createElement('button')
-  button.textContent = l('Kopyala', 'Copy')
-  button.onclick = () => copy(code.textContent)
-  const label = document.createElement('span')
-  label.textContent = code.className.replace('language-', '').toUpperCase()
-  pre.prepend(label, button)
+for (const button of all('.prose pre button')) {
+  button.onclick = () => copy(button.parentElement.querySelector('code').textContent)
+  button.disabled = false
 }
 const post = $('.post')
 if (post) {
@@ -120,7 +111,6 @@ if (post) {
     document.getElementById(link.hash.slice(1)),
   ])
   const outline = $('aside details:not(.mobile-toc)')
-  if (outline && matchMedia('(max-width:920px)').matches) outline.open = false
   const revealStep = () => {
     const current = outline?.querySelector('[aria-current]')
     if (!current || !outline.open) return
@@ -130,7 +120,13 @@ if (post) {
   outline?.addEventListener('toggle', revealStep)
   revealStep()
   $('.step-label a')?.addEventListener('click', () => (outline.open = true))
-  $('.mobile-toc nav')?.addEventListener('click', () => ($('.mobile-toc').open = false))
+  // Finish collapsing before the browser calculates the fragment scroll position.
+  const toc = $('.mobile-toc')
+  toc?.querySelector('nav').addEventListener('click', () => {
+    toc.classList.add('jumping')
+    toc.open = false
+    requestAnimationFrame(() => toc.classList.remove('jumping'))
+  })
   function position() {
     const rect = post.getBoundingClientRect()
     $('#progress').style.transform =
@@ -164,6 +160,21 @@ function load() {
     })
   return pending
 }
+// Keep decoded images and focus when consecutive queries return the same cards.
+function showCards(items) {
+  const grid = $('.grid')
+  const cards = new Map([...grid.children].map((el) => [el.dataset.path, el]))
+  const paths = new Set(items.map((item) => item.path))
+  for (const [path, el] of cards) if (!paths.has(path)) el.remove()
+  items.forEach((item, i) => {
+    const el = cards.get(item.path)
+    const next = grid.children[i]
+    if (el) {
+      if (el !== next) grid.insertBefore(el, next ?? null)
+    } else if (next) next.insertAdjacentHTML('beforebegin', card(item, i))
+    else grid.insertAdjacentHTML('beforeend', card(item, i))
+  })
+}
 async function filter(reset = false) {
   const { topic, base } = library.dataset
   const query = input.value.trim()
@@ -180,7 +191,10 @@ async function filter(reset = false) {
     else copy.delete('p')
     return base + (copy.size ? '?' + copy : '')
   }
-  if (!active && !reset) return
+  if (!active && !reset) {
+    document.documentElement.classList.remove('filtering')
+    return
+  }
   const request = filteredUrl(countPage)
   history.replaceState(null, '', request)
   const language = $('#language')
@@ -197,6 +211,7 @@ async function filter(reset = false) {
     link.href = url
   }
   const index = await load()
+  document.documentElement.classList.remove('filtering')
   if (!index || location.pathname + location.search !== request) return
   const saved = read('blog-saved')
   const words = normalize(query).split(/\s+/)
@@ -211,10 +226,7 @@ async function filter(reset = false) {
   const total = Math.ceil(list.length / size)
   const current = Math.max(1, Math.min(total, Math.floor(countPage)))
   history.replaceState(null, '', filteredUrl(current))
-  $('.grid').innerHTML = list
-    .slice((current - 1) * size, current * size)
-    .map(card)
-    .join('')
+  showCards(list.slice((current - 1) * size, current * size))
   $('.pager').innerHTML = pager(
     lang,
     current,

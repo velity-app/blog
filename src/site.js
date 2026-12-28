@@ -1,9 +1,17 @@
 import { t, pagePath, pager, meta, card, bookmark } from '../assets/catalog.js'
 import { readFileSync } from 'node:fs'
+import { createHash } from 'node:crypto'
 import { escape as e, root } from './content.js'
 
 export const origin = 'https://blog.velity.app'
 export const name = 'Velity Blog'
+// A cached script must match the markup that was built with it.
+function asset(file) {
+  const hash = createHash('sha256').update(readFileSync('assets/' + file)).digest('hex')
+  return '/assets/' + file + '?v=' + hash.slice(0, 12)
+}
+const stylesheet = asset('style.css')
+const script = asset('app.js')
 const icons = new Map()
 function icon(id) {
   if (!icons.has(id)) {
@@ -92,6 +100,9 @@ function layout(body, page) {
 <html lang="${lang}">
 <head>
 <meta charset="utf-8">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#06080f">
+<style>html{background:#04060e;color:#f8fafc}</style>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${e(title)}${title === name ? '' : ' · ' + name}</title>
 <meta name="description" content="${e(description)}">
@@ -118,9 +129,24 @@ ${date ? `<meta property="article:published_time" content="${date}"><meta proper
 }
 <link rel="icon" href="/assets/velity.png">
 <link rel="alternate" type="application/rss+xml" href="${home}rss.xml" title="${name}">
-<script src="/assets/theme.js"></script>
-<link rel="stylesheet" href="/assets/style.css">
-<script type="module" src="/assets/app.js"></script>
+<link rel="stylesheet" href="${stylesheet}">
+${page.items ? '<link rel="preload" as="image" href="/assets/lake.webp" fetchpriority="high">' : ''}
+<link rel="modulepreload" href="/assets/catalog.js">
+<script type="text/javascript">
+  // Listen before the parser reaches any images, including cached ones.
+  document.addEventListener('load', event => {
+    if (event.target instanceof HTMLImageElement) event.target.classList.add('loaded')
+  }, true)
+  document.documentElement.classList.add('js')
+  const filters = new URLSearchParams(location.search)
+  if (filters.has('kayitli') || filters.get('q') || filters.get('s')) {
+    document.documentElement.classList.add('filtering')
+    addEventListener('error', event => {
+      if (event.target instanceof HTMLScriptElement) document.documentElement.classList.remove('filtering')
+    }, true)
+  }
+</script>
+<script type="module" src="${script}"></script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute;width:0;height:0" aria-hidden="true">${sprite}</svg>
@@ -128,7 +154,6 @@ ${date ? `<meta property="article:published_time" content="${date}"><meta proper
 <header><nav class="wrap">
 <a class="brand" href="${home}"><img width="43" height="35" src="/assets/velity.png" alt="">velity<span>Blog</span></a>
 <a id="saved" aria-label="${save}" href="${home}?kayitli=1">${icon('bookmark')}<span>${save}</span></a>
-<button id="theme" aria-label="${l('Koyu tema', 'Dark mode')}" title="${l('Koyu tema', 'Dark mode')}">${icon('moon')}${icon('sun')}</button>
 ${variants[other] ? `<a id="language" lang="${other}" hreflang="${other}" href="${variants[other]}" aria-label="${l('English', 'Türkçe')}">${icon('globe')}${other.toUpperCase()}</a>` : `<span title="${l('İngilizce çeviri henüz yok', 'Turkish translation unavailable')}">${lang.toUpperCase()}</span>`}
 <a class="visit portal" href="https://velity.app" aria-label="${l('Velity’ye git', 'Go to Velity')}"><i aria-hidden="true"></i><span>${l('Velity’ye git', 'Go to Velity')}</span>${icon('arrow-up-right')}</a>
 </nav></header>
@@ -138,8 +163,8 @@ ${variants[other] ? `<a id="language" lang="${other}" hreflang="${other}" href="
 </body></html>`
 }
 function outline(series, current) {
-  const l = t(series.steps[0].lang)
-  return `<details class="outline" ${current ? 'open' : ''}><summary>${icon('list-ordered')}<span>${e(series.title)}</span><small>${current ? current.step + ' / ' : ''}${series.steps.length}${current ? '' : l(' adım', ' steps')}</small></summary>
+  return `<details class="outline" ${current ? 'open' : ''}><summary>${icon('list-ordered')}<span>${e(series.title)}</span><small>${current ? current.step : 0} / ${series.steps.length}</small></summary>
+ ${current ? `<script type="text/javascript">if (matchMedia('(max-width:920px)').matches) document.currentScript.parentElement.open = false</script>` : ''}
  ${series.sections.map((section) => `<strong>${e(section.title)}</strong>${section.posts.map((p) => `<a href="${p.path}" data-step="${p.id}" ${p === current ? 'aria-current="step"' : ''}><span>${p.step}</span>${e(p.title)}</a>`).join('')}`).join('')}</details>`
 }
 export function home(page, topics, series) {
@@ -155,7 +180,8 @@ export function home(page, topics, series) {
     .join('')
   return layout(
     `<section class="hero ${topic ? 'compact' : ''}">
- <h1>${e(label || name)}</h1><p>${e(page.description)}</p>
+ <img class="landscape" src="/assets/lake.webp" width="2172" height="724" alt="" fetchpriority="high">
+ <h1>${label ? e(label) : 'Velity <span>Blog</span>'}</h1><p>${e(page.description)}</p>
  <form role="search" action="${base}">${icon('search')}<input name="q" type="search" aria-label="${search}" placeholder="${search}…" autocomplete="off"><kbd>⌘ K</kbd></form>
  </section>
  <div class="wrap library" id="library" data-base="${base}" data-topic="${topic || ''}" data-page="${n}">
@@ -198,7 +224,7 @@ export function article(p, posts) {
  <button id="copy" title="${l('Bağlantıyı kopyala', 'Copy link')}" aria-label="${l('Bağlantıyı kopyala', 'Copy link')}">${icon('link')}</button>${bookmark(p)}</div>
  <h1>${e(p.title)}</h1>${p.lead ? '<p class="lead">' + e(p.lead) + '</p>' : ''}
  ${p.updated ? `<small>${l('Güncelleme', 'Updated')} · ${date(p.updated)}</small>` : ''}
- ${series ? `<div class="step-label"><a href="#series">${icon('list-ordered')} ${e(series.title)} · ${step}/${series.steps.length}</a><span>${e(p.section)}</span></div>` : `<img class="cover" src="/assets/${p.cover}.webp" alt="" width="720" height="358">`}
+ ${series ? `<div class="step-label"><a href="#series">${icon('list-ordered')} ${e(series.title)} · ${step}/${series.steps.length}</a><span>${e(p.section)}</span></div>` : `<img class="cover" fetchpriority="high" src="/assets/${p.cover}.webp" alt="" width="720" height="358">`}
  <div class="prose">${p.html}</div>
  ${
    series

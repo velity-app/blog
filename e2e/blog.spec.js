@@ -5,7 +5,7 @@ async function pageSize(page, base = '/', n = 2) {
   return Math.min(size, list.length - (n - 1) * size)
 }
 
-test('Konu, tam metin, kalıcı yer imi ve tema', async ({ page }, info) => {
+test('Konu, tam metin, kalıcı yer imi ve Velity görünümü', async ({ page }, info) => {
   const errors = []
   page.on('pageerror', (e) => errors.push(e.message))
   await page.goto('/')
@@ -34,9 +34,10 @@ test('Konu, tam metin, kalıcı yer imi ve tema', async ({ page }, info) => {
   await page.getByRole('link', { name: 'Kaydedilenler' }).click()
   await expect(cards).toHaveCount(1)
   await cards.locator('a').click()
-  await page.getByRole('button', { name: 'Koyu tema' }).click()
+  await page.emulateMedia({ colorScheme: 'light' })
   await page.reload()
-  await expect(page.locator('html')).toHaveClass('dark')
+  await expect(page.locator('#theme')).toHaveCount(0)
+  await expect(page.locator('html')).toHaveCSS('color-scheme', 'dark')
   await expect(page.locator('.post .bookmark')).toHaveAttribute('aria-pressed', 'true')
   await page.locator('.post .bookmark').click()
   await page.getByRole('link', { name: 'Kaydedilenler' }).click()
@@ -144,10 +145,72 @@ test('JSON, sitemap, RSS ve JavaScript olmadan sayfalama', async ({ page, contex
     expect(await (await page.request.get(base + 'rss.xml')).text()).toContain(items[0].url)
   }
   expect(await (await page.request.get('/sitemap.xml')).text()).not.toContain('/posts/')
-  await context.route('**/*.js', (route) => route.abort())
+  await context.route(/\.js(?:\?|$)/, (route) => route.abort())
   await page.goto('/')
   await page.locator('.pager [rel=next]').click()
   await expect(page.locator('.grid .card')).toHaveCount(await pageSize(page))
   await page.locator('.grid .card a').first().click()
   await expect(page.locator('.post h1')).toBeVisible()
+})
+
+test('Geciken görseller ve betikler yerleşimi değiştirmez', async ({ page }) => {
+  await page.addInitScript(() => {
+    window.shifts = []
+    new PerformanceObserver((list) => {
+      for (const entry of list.getEntries()) {
+        if (!entry.hadRecentInput) window.shifts.push(entry.value)
+      }
+    }).observe({ type: 'layout-shift', buffered: true })
+  })
+  await page.route(/\.(webp|js|woff2)(\?|$)/, async (route) => {
+    await new Promise((resolve) => setTimeout(resolve, 300))
+    await route.continue()
+  })
+  for (const path of ['/', '/bot/ilk-bot/', '/en/getting-started/first-steps/']) {
+    await page.goto(path)
+    await expect(page.locator('img:not([loading=lazy]):not(.loaded)')).toHaveCount(0)
+    await page.evaluate(() =>
+      Promise.all(document.getAnimations().filter((a) =>
+        a.effect.getTiming().iterations !== Infinity,
+      ).map((a) => a.finished.catch(() => {}))),
+    )
+    const shift = await page.evaluate(() => window.shifts.reduce((a, b) => a + b, 0))
+    expect(shift, path).toBeLessThan(0.01)
+  }
+})
+
+test('Sayfa ve düğme hareketleri sistem tercihini izler', async ({ page }) => {
+  await page.addInitScript(() => {
+    window.effects = []
+    addEventListener('animationstart', (event) => window.effects.push(event.animationName))
+    addEventListener('pagereveal', (event) => {
+      if (event.viewTransition) window.effects.push('navigation')
+    })
+  })
+  for (const reducedMotion of ['no-preference', 'reduce']) {
+    await page.emulateMedia({ reducedMotion })
+    await page.goto('/')
+    const motion = reducedMotion === 'no-preference'
+    await expect(page.locator('html')).toHaveCSS('scroll-behavior', motion ? 'smooth' : 'auto')
+    await page.locator('.card .bookmark').first().click()
+    await expect(page.locator('#toast')).toBeVisible()
+    expect(await page.evaluate(() => window.effects.includes('rise'))).toBe(motion)
+    await page.locator('.card a').first().click()
+    await expect(page.locator('.post')).toBeVisible()
+    await page.evaluate(() => new Promise(requestAnimationFrame))
+    expect(await page.evaluate(() => window.effects.includes('navigation'))).toBe(motion)
+    if (!motion) expect(await page.evaluate(() => document.getAnimations().length)).toBe(0)
+  }
+})
+
+test('Bölüm bağlantısı seçilen başlığa kaydırır', async ({ page }) => {
+  await page.goto('/bot/ilk-bot/')
+  const mobile = page.viewportSize().width <= 920
+  if (mobile) await page.locator('.mobile-toc summary').click()
+  const links = page.locator(mobile ? '.mobile-toc a' : '.desktop-toc a')
+  await links.nth(1).click()
+  await expect(page.locator('.prose :target')).toBeInViewport()
+  await expect.poll(() => page.locator('.prose :target').evaluate(
+    (heading) => Math.abs(heading.getBoundingClientRect().top - 30),
+  )).toBeLessThan(2)
 })

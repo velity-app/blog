@@ -13,6 +13,12 @@ npm run dev
 
 Open [localhost](http://127.0.0.1:4321/) and refresh after editing. Run `npm run check` to test the content and build the site in `dist/`. For browser tests, run `npx playwright install chromium` once, then `npm run e2e`.
 
+## Appearance and motion
+
+The blog uses Velity’s dark palette and system fonts. The [stylesheet](assets/style.css) defines the colors, page transitions and control states. Browsers that support cross-document view transitions animate internal navigation. Other browsers use the page entrance animations. The system’s reduced motion setting disables both.
+
+Keep image dimensions in the generated HTML and reserve space for controls before JavaScript runs. The [browser tests](e2e/blog.spec.js) check the layout with slow assets and reduced motion.
+
 ## Write an article
 
 Create `posts/<topic>/<article>/` using lowercase letters, digits and hyphens. Keep this path stable. It connects translations, bookmarks and series progress.
