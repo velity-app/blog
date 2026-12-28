@@ -66,6 +66,8 @@ List article folders in reading order in `posts/<topic>/series.yml`. See the [bo
 
 Each article can belong to one series. Include every step in each language the series supports. The build generates the outline and previous and next links.
 
+The outline comes before the article in the HTML so it can load without moving the title. It starts collapsed on mobile when JavaScript is enabled and opens beside the article on desktop.
+
 ## Recent articles
 
 [recents.json](https://blog.velity.app/recents.json) and [recents](https://blog.velity.app/recents) list the latest 10 articles in publication order. Both languages use the same feed.

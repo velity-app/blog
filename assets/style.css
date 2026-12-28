@@ -514,6 +514,8 @@ footer svg {
   background: var(--wash);
 }
 aside {
+  grid-column: 2;
+  grid-row: 1;
   position: sticky;
   top: 40px;
   align-self: start;
@@ -1205,7 +1207,6 @@ pre button:hover {
     gap: 0;
   }
   aside {
-    order: -1;
     position: static;
     max-height: none;
     width: 100%;
@@ -1317,6 +1318,10 @@ pre button:hover {
   }
   aside .outline:not(.mobile-toc) {
     margin-bottom: 8px;
+  }
+  /* Match the collapsed mobile outline while the article HTML is still arriving. */
+  .js:not(.prepared) aside .outline-body {
+    display: none;
   }
   aside .outline summary {
     z-index: 1;

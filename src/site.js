@@ -253,6 +253,14 @@ export function article(p, posts) {
     `<div id="progress"></div><div class="wrap reading">
  <nav class="crumbs"><a href="/">${back}</a>${icon('chevron-right')}<a href="${p.base}">${e(p.label)}</a></nav>
  <div class="columns">
+ <aside id="series">${series ? outline(series, p) : ''}
+ ${
+   toc.length
+     ? `<nav class="desktop-toc" aria-label="${tocLabel}"><strong>${tocLabel}</strong>${tocLinks}</nav>
+ <details class="mobile-toc outline"><summary>${tocLabel}</summary><nav class="outline-body" aria-label="${tocLabel}">${tocLinks}</nav></details>`
+     : ''
+ }
+ </aside>
  <article class="post"><div class="actions">${meta(p)}${date(p.date)}
  <button id="copy" title="${l('Bağlantıyı kopyala', 'Copy link')}" aria-label="${l('Bağlantıyı kopyala', 'Copy link')}">${icon('link')}</button>${bookmark(p)}</div>
  <h1>${e(p.title)}</h1>${p.lead ? '<p class="lead">' + e(p.lead) + '</p>' : ''}
@@ -266,15 +274,7 @@ export function article(p, posts) {
  <nav class="adjacent">${before ? `<a href="${before.path}"><small>← ${l('Önceki', 'Previous')}</small>${e(before.title)}</a>` : ''}
  <a href="${after?.path || p.base}"><small>${after ? l('Sonraki', 'Next') : l('Serinin sonu', 'End of series')} →</small>${after ? e(after.title) : e(p.label)}</a></nav>`
      : ''
- }</article>
- <aside id="series">${series ? outline(series, p) : ''}
- ${
-   toc.length
-     ? `<nav class="desktop-toc" aria-label="${tocLabel}"><strong>${tocLabel}</strong>${tocLinks}</nav>
- <details class="mobile-toc outline"><summary>${tocLabel}</summary><nav class="outline-body" aria-label="${tocLabel}">${tocLinks}</nav></details>`
-     : ''
- }
- </aside></div>
+ }</article></div>
  ${others.length ? `<section class="related"><h2>${l('İlgili yazılar', 'Related articles')}</h2><div class="grid">${others.map(card).join('')}</div></section>` : ''}</div>`,
     p,
   )

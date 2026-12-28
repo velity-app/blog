@@ -1,4 +1,4 @@
-// Inlined after the page markup so a saved preference applies before the first paint.
+// Inlined after the page markup to apply preferences without waiting for the app bundle.
 {
   const html = document.documentElement
   const translation = document.getElementById('translation')
@@ -34,4 +34,5 @@
   }
   if (html.lang === 'tr') window.renderLanguage('tr')
   else preparePage()
+  html.classList.add('prepared')
 }

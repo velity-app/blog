@@ -210,6 +210,29 @@ test('Geciken görseller ve betikler yerleşimi değiştirmez', async ({ page })
   }
 })
 
+test('Yazının devamı gelirken seri menüsü başlığı kaydırmaz', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' })
+  // Pause the parser after the article header, before the remaining HTML arrives.
+  const resume = Promise.withResolvers()
+  await page.route('**/pause.js', async (route) => {
+    await resume.promise
+    await route.fulfill({ contentType: 'text/javascript', body: '' })
+  })
+  await page.route('**/bots/first-bot/', async (route) => {
+    const response = await route.fetch()
+    const body = (await response.text()).replace(
+      '<div class="prose">',
+      '<script src="/pause.js"></script><div class="prose">',
+    )
+    await route.fulfill({ response, body })
+  })
+  await page.goto('/bots/first-bot/', { waitUntil: 'commit' })
+  const top = () => page.locator('.post h1').evaluate((el) => el.getBoundingClientRect().top)
+  const initial = await top().finally(() => resume.resolve())
+  await page.waitForLoadState('load')
+  expect(await top()).toBe(initial)
+})
+
 test('Sayfa ve düğme hareketleri sistem tercihini izler', async ({ page }) => {
   await page.addInitScript(() => {
     window.effects = []
