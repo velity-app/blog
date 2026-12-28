@@ -1,7 +1,8 @@
 ---
 title: Grubu duyuru kanalına dönüştür
-description: Programın yanıtlar arasında kaybolmasını önle.
+description: "Velity grubunda yalnızca yöneticilerin mesaj göndermesini sağla, programı sabitle ve davet ayarını değiştirmeden soru saatini aç."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1043
 related:
   - mesajlasma/pin-chat
@@ -9,10 +10,20 @@ related:
   - groups/invite-policy
 ---
 
-**Grup bilgisi → Yalnız yöneticiler yazabilir**
+Otobüs 08.30’da kalkacak. Buluşma yeri üç kez değiştiği için yolcular eski haritaya yanıt yazmaya devam ediyor. Güncel bilgileri tek duyuruda topla ve grubun ne zaman yazışmaya açılacağını belirt.
 
-Sahip veya yönetici olarak yazma kısıtlamasını aç. Programı paylaş ve sıradan bir üyeden yazma alanını kontrol etmesini iste. Yönetici ekranında gönderim hâlâ açıktır.
+## Duyuru düzenine geç
 
-> **Uygulamada** · Açıldığında yalnızca grup sahibi ve yöneticiler mesaj gönderebilir.
+1. Sahip veya yönetici olarak **Grup bilgisi** bölümünde **Yalnız yöneticiler yazabilir** seçeneğini aç. Mevcut grupta değişiklik başarılı olduğunda kural devreye girer.
+2. Üye listesine bak. Sahip ve tüm yöneticiler mesaj gönderebilir. Hâlâ çok kişi yazabiliyorsa [geçici yöneticilikleri](/groups/demote/) gözden geçir.
+3. Önceki duyurunun yerine geçecek bilgileri eksiksiz yaz. Yolcular kolayca bulabilsin diye [mesajı sabitle](/messaging/pin-message/).
 
-Soru saati için kısıtlamayı kaldır. Kitlenin de sabit kalması gerekiyorsa davetleri ayrıca yönet.
+> 18 Mayıs Cumartesi · 08.15’te doğu kapısında buluşuyoruz. Otobüs 08.30’da kalkıyor. Önceki batı kapısı haritasını dikkate almayın. Bugün 18.00–18.30 arasında soruları burada yanıtlayacağız.
+
+## Yolcunun gördüklerini kontrol et
+
+Senin mesaj alanın açık kalır. Yönetici olmayan bir yolcuya duyuruyu görüp görmediğini ve yazma alanının kapalı olup olmadığını sor. Yazabiliyorsa rolünü kontrol et ve grup bilgisine dönerek anahtarın açık kaldığını doğrula. [Üye ekleme izni](/groups/invite-policy/) ayrı bir ayardır.
+
+## Soru saatini başlat
+
+18.00’de yazma kısıtını kaldır. 18.30’da düzeltmeleri tarihli bir iletide topla, kısıtı tekrar aç ve hangi duyurunun sabit olduğunu kontrol et. Yalnızca kendi telefonun sessiz kalsın istiyorsan [sohbeti sessize al](/messaging/mute/).

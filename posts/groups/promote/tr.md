@@ -1,17 +1,28 @@
 ---
 title: İkinci bir yönetici ata
-description: Sahipliği koruyarak günlük işleri devret.
+description: "Velity grubunda bir üyeye yöneticilik ver, hangi izinleri kazandığını kontrol et ve sahipliği değiştirmeden günlük işleri devret."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1063
 related:
   - groups/demote
   - groups/transfer
 ---
 
-**Grup bilgisi → Üyeler → Yönetici yap**
+Yerel bir spor ligi yönetiyorsun. Maça hakemlik ederken saha değişikliklerini Ece sabitlesin ve yedek oyuncuları eklesin istiyorsun. Yöneticilik bu iki işi de kapsar. Ece yalnızca bir duyuru gönderecekse rolün getirdiği diğer yetkileri de önceden konuş.
 
-Grup sahibi olarak üye işlemlerini aç. Kullanıcı adını kontrol edip yönetici yapmayı seç. Listede üyenin yanındaki rolü doğrula.
+## Yöneticilik gerekli mi?
 
-> **Uygulamada** · Bu işlemi yalnızca grubun sahibi yapabilir.
+Yönetici grup bilgilerini değiştirebilir, yazma ve davet kurallarını düzenleyebilir, [normal üyeleri çıkarabilir](/groups/remove-member/). Duyuru düzeninde bile yazabilir. Yönetici atama, sahipliği devretme ve grubu kapatma yetkileri grup sahibinde kalır.
 
-Yeni yönetici normal üyelerin yönetimine yardımcı olabilir. Grup sahibi yapmayı yalnızca sahipliğin kendisini teklif etmek istiyorsan kullan.
+Tek duyuru için Ece’nin metnini sen de gönderebilirsin. Her hafta maç varsa yetkiyi ne zaman gözden geçireceğinizi konuşun. Sezonun son maçı iyi bir tarih olabilir.
+
+## Üyeler listesinden rolü ver
+
+1. **Sahip** hesabıyla **Grup bilgisi → Üyeler** bölümünü aç. Ece katılmadıysa [önce gruba ekle](/groups/add-members/).
+2. Kullanıcı adını karşılaştırıp satırındaki diğer işlemler düğmesine dokun. **Yönetici yap** seçeneği değişikliği doğrudan gönderir. Kararından emin olduğunda seç.
+3. Listeye dön. Ece’nin yanında **Yönetici**, sende **Sahip** yazdığını kontrol et. İşleyişi denemek için Ece’den maç programını sabitlemesini iste.
+
+## Menü farklı görünüyorsa
+
+**Yöneticilikten çıkar** yazıyorsa rol zaten etkin. Mevcut bir yönetici başka bir üyeye yöneticilik veremez. Seçtiğin hesap botsa [bot izinlerini](/groups/bot-permissions/) kullan. Son maçtan sonra Ece’yi takımdan çıkarmadan [görevi bitirebilirsin](/groups/demote/).

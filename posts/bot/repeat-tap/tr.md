@@ -1,7 +1,8 @@
 ---
 title: Tekrarlanan katılım yanıtını yönet
-description: Çalışan süreçte kişi ve kart başına tek yanıt tut.
+description: "Velity botunda tekrarlanan katılım dokunuşlarını yönet. Aynı kartta iki katılımcıyı dene ve birden fazla kart için kalıcı kayıt anahtarı tasarla."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1165
 related:
   - bot/retry-key
@@ -11,6 +12,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Bağlantısı yavaş bir katılımcı Join düğmesine dokunuyor. Onay gelmeden bir kez daha basıyor. İletim tekrarları doğru yönetilse bile iki ayrı etkileşim oluşabilir. Hangisi kontenjanı azaltmalı?
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
@@ -61,3 +64,15 @@ node repeat-tap.mjs
 ```
 
 Aynı kartta iki kez Join seçip yeni kartı dene. İlk iki dokunuş aynı anahtarı kullanır. Sınırlı bellek örneği yeniden başlatılınca veya kayıt çıkarılınca unutur. Gerçek rezervasyonlarda kalıcı benzersizlik kısıtı kullan.
+
+## Üç kayıt denemesini izle
+
+1. Ada A kartına dokunur. Kanal, ileti ve kullanıcı kimliklerinden yeni bir anahtar oluşur. `Added for this demo` yanıtını görür.
+2. Ada tekrar A’ya dokunur. Aynı anahtar `Already on the list` döndürür. Bora’nın kullanıcı kimliği farklı olduğu için o hâlâ katılabilir.
+3. Aynı buluşma için tekrar `/rsvp` gönder. İleti kimliği değiştiğinden Ada B kartından da katılabilir.
+
+Kontrol ve ekleme ilk ağ beklemesinden önce gerçekleşir. Aralarına yavaş bir sorgu koyarsan iki işlem aynı yeri boş görebilir.
+
+## Rezervasyon hangi kapsamda tekil olmalı?
+
+501. farklı anahtar en eskisini çıkarır. Gerçek buluşmada her kartı sabit bir etkinlik kimliğine bağla. Depolamada etkinlik ve kullanıcı çiftini benzersiz tut. Rezervasyonu ve kontenjan değişikliğini birlikte kaydet, sonra onay gönder. [Yanıtı yeniden göndermen gerekirse](/bots/retry-key/) kontenjana dokunmadan önce kaydı oku.

@@ -1,7 +1,8 @@
 ---
 title: Kayıttan ilk paylaşıma
-description: Kullanıcı adını seç, e-postanı doğrula ve ilk fotoğrafını kimlerin göreceğine karar ver.
+description: "Velity hesabını aç, e-postanı doğrula ve profilini hazırla. İlk fotoğrafını örnek bir duyuruyla paylaşırken kimlerin görebileceğini kontrol et."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1
 related:
   - gizlilik/hesap
@@ -14,7 +15,7 @@ related:
 
 Velity’yi [App Store](https://apps.apple.com/app/id6840405539) veya [Google Play](https://play.google.com/store/apps/details?id=com.kilicdev.velity) üzerinden indir. Başlamadan önce e-postana erişebildiğinden emin ol.
 
-1. **Hesap oluştur** seçeneğine dokun. Adresini girip [doğrulama adımını](/getting-started/email-code/) izle. Görsel soruda resimdeki rakamlar, e-posta adımında gelen kutundaki kod gerekir.
+1. **Hesap oluştur** seçeneğine dokun. Görsel soru çıkarsa resimdeki rakamları yaz. E-posta adresini gir, ardından [doğrulama adımında](/getting-started/email-code/) gelen kutundaki kodu kullan.
 2. En az sekiz karakterlik bir parola belirle. Benzersiz bir kullanıcı adı seç, adını gir ve doğum tarihini doğrula. En az 13 yaşında olmalısın.
 3. Koşulları ve gizlilik politikasını oku. Kabul ediyorsan kaydı tamamla.
 
@@ -27,3 +28,15 @@ Hesabın varsa e-postan veya kullanıcı adınla **Giriş yap**. Gerekirse [paro
 ## İlk paylaşımını seç
 
 Küçük bir kitleye sesleniyorsan önce [gizlilik ayarlarına](/privacy/account/) bak. Gelecek hafta da gerekecek bir program için [gönderiyi](/sharing/new-post/), bugünkü gelişme için [hikâyeyi](/sharing/first-story/) seç. İkinci hesap eklediysen yayımlamadan önce etkin kullanıcı adını kontrol et.
+
+## Yürüyüş kulübü için ilk duyuru
+
+İpek, yürüyüş kulübüne yeni katılanların hesabı tanımasını, cumartesi rotasını bulmasını ve sorularını kime ileteceğini bilmesini istiyor. Toplu fotoğrafı yüklemeden önce yalnızca patikayı gösteren bir kare ve kısa bir duyuruyla başlayabilir.
+
+1. **Yol gösteren bir kare seç.** Parkın iki girişini ayıran bir işaretin fotoğrafını kullan. Kadrajın kenarlarında başkalarının yüzleri veya kişisel bilgileri var mı bak.
+2. **Gözden kaçabilecek değişikliği yaz.** “Cumartesi yürüyüşü saat 09.00’da. Bu hafta doğu kapısındaki çeşmenin önünden başlıyoruz. Su getirmeyi unutmayın.” Yazı daha sonra da okunacaksa tarihi ekle.
+3. **Soruların nereye geleceğini düşün.** Yeni gelenlerden özel mesaj istiyorsan önce [kimlerin istek gönderebileceğini](/privacy/requests/) kontrol et. Diğer durumda en olası sorunun yanıtını açıklamaya ekle.
+
+## Duyuruyu okuyucunun gözünden kontrol et
+
+Profilinden gönderiyi aç. Fotoğrafın yayımlanan hâlinde hangi kapı olduğu anlaşılıyor mu? Bir katılımcıdan kullanıcı adını aramasını, gönderiyi açmasını ve nereye geleceğini söylemesini iste. Profili buluyor ama gönderiyi göremiyorsa aynı duyuruyu ikinci kez yayımlamadan önce [bekleyen takip isteklerine](/getting-started/follow-alerts/) bak.

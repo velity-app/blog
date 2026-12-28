@@ -1,7 +1,8 @@
 ---
-title: From camera to a 24-hour story
-description: Frame a vertical story, add readable text and check what viewers will see.
+title: "How to create a 24-hour story on Velity"
+description: "Follow a ferry meetup from camera to publication, with tips for framing a landmark, labeling it and checking the story after sharing."
 date: 2026-12-28
+updated: 2026-12-29
 order: 5
 related:
   - baslangic/ilk-adimlar
@@ -10,18 +11,22 @@ related:
   - paylasim/story-views
 ---
 
+A story works well for an update that matters today. Imagine six friends heading to a waterfront concert. “Meet by the ferry” could send them to either end of the terminal. A photo of the right sign, with a time and an entrance, can settle the question.
+
 ## Pick a photo
 
-Open **Your story** to add a new item. Tap the shutter for a photo, hold for a clip or choose from your gallery. For an event announcement, start with a clear subject and some empty space for the date.
+Open **Add story**. Tap the shutter for a photo, [hold it for a clip](/sharing/story-camera/) or choose a file from your gallery. For the meetup, step back until the pier number and a recognizable landmark are visible together. Avoid showing tickets, barcodes or nearby strangers' faces.
+
+If you only want the six friends to receive directions, consider sending them in the group chat. Check your [account visibility](/privacy/account/) before sharing a location in a story.
 
 ## Adjust the frame
 
-The story canvas is vertical, 9:16. Try **Fit** for a wide group photo. Choose **Fill** for a close-up, then pinch and drag. Check both outer faces and leave room for the viewer controls. [Compare the framing options](/sharing/fit-or-fill/).
+Velity arranges the story on a vertical **9:16** canvas. Try **Fit** if the wide terminal entrance crosses both edges. For a close-up of the sign use **Fill**, then pinch and drag until the entire number is visible. [Compare both crops](/sharing/fit-or-fill/) before adding text.
 
 ## Add text and share
 
-1. Add one short line, such as “Pier 3 · 18:00”. Move it onto a quiet area.
-2. Preview the result. Add a text background if the lettering blends into the photo.
-3. Slide to share, then open your own story to verify the result.
+1. Tap **Text** and enter “Pier 3 · East entrance · 18:00”. Place it against a quiet area. Add a text background if the sky washes out the letters.
+2. Check the live preview in the editor. Check the sign and the caption independently. They should give the same directions even with sound off.
+3. Slide to share. Open your own story to check the published frame. If the connection drops, [resume the pending publication](/sharing/story-pending/).
 
-The 24 hours start at publication. Find older stories in your [private archive](/sharing/archive/).
+The 24 hours start at publication. Look for older stories in your [private archive](/sharing/archive/).

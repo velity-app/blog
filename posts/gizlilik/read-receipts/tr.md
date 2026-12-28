@@ -1,7 +1,8 @@
 ---
 title: Okundu bilgisinin neden görünmediğini bul
-description: Sessiz bir sohbeti yorumlamadan kendi tercihini kontrol et.
+description: "Velity sohbetinde görüldü bilgisi eksikse karşılıklı paylaşımı, bekleyen istekleri ve kabul edilmiş bir sohbetteki yeni mesajları kontrol et."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1051
 related:
   - gizlilik/online
@@ -13,6 +14,18 @@ related:
 
 Kendi hesabındaki okundu bilgisine bak. Karşılıklı paylaşım istiyorsan aç. Konuşmanın hâlâ mesaj isteği aşamasında olup olmadığını kontrol et.
 
-> **Uygulamada** · Kapatırsan başkalarının görüldü bilgisini de göremezsin.
+> Kapatırsan başkalarının görüldü bilgisini de göremezsin.
+
+## Bir ayarı değiştirmeden önce iki sohbeti karşılaştır
+
+Birlikte çalıştığın ekip arkadaşına buluşma saatini yolladın. Yeni gönüllüye de kendini tanıttın. İki mesajda da beklediğin işareti görmüyorsun. Önce nereye bakacağın sohbetin kabul edilip edilmediğine göre değişir.
+
+1. Gönüllüyle sohbette [bekleyen istek](/messaging/pending/) yazısını ara. Alıcı tanışma mesajını gizli olarak inceleyebilir. Önceden açılmış bir sohbetle aynı sonucu beklemeden önce kabulü bekle.
+2. Ekip arkadaşınla sohbette mesajın gönderildiğini kontrol et. [Gönderim başarısızsa](/messaging/retry-send/) okundu bilgisi beklemeden önce bu sorunu çöz.
+3. Kendi tercihini tekrar oku. Görüldü bilgisini paylaşmamayı seçtiysen kapalı bırak ve iki yönde de bu bilgiyi alamayacağını hesaba kat.
+
+## Zamanı önemli bir mesajı doğrula
 
 Bekleyen istekte gönderen taraf okundu bilgisini göremez. Tek başına bu bilginin olmaması mesajının görülüp görülmediğini kanıtlamaz.
+
+“3 numaralı salona geçtik. Saat 16.00’dan önce gelebileceğini doğrular mısın?” diye sorabilirsin. Açık bir yanıt yeni yerin uygun olup olmadığını söyler. Görüldü işareti tek başına bu bilgiyi veremez. [Aktiflik paylaşımı](/privacy/online/) ayrıca seçilir.

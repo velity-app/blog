@@ -1,7 +1,8 @@
 ---
-title: Depolama sorununu bellek eksikliğinden ayır
-description: Hazırlık sırasında çıkan uyarıya göre çözüm seç.
+title: "Velity yüklemelerinde depolama ve bellek hatalarını giderme"
+description: "Uyarıya göre doğru çözümü seç, dışa aktarma için yer aç ve küçük bir yerel dosyayla fotoğraf veya video sorununu ayır."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1394
 related:
   - paylasim/video-format
@@ -10,10 +11,22 @@ related:
   - baslangic/data-saver
 ---
 
-**Yeni gönderi → Fotoğraf veya video ekle**
+Medya hazırlığını üç farklı sınır kesebilir. Depolama alanı dosyaları tutar, çalışma belleği telefonun dosyaları işlemesini sağlar, yükleme sınırı ise Velity’nin kabul ettiği boyutu belirler. Gereksiz dosya silmemek için önce uyarının tam metnini oku.
 
-Depolama uyarısında cihaz boşluğunu kontrol edip dışa aktarılacak kopyaya yer aç. Sonucu doğrulayana kadar aslını sakla. Bellek uyarısında diğer uygulamaları kapatıp kısa klip dene.
+## Telefonda boş alan gerekiyorsa
 
-> **Uygulamada** · Dosyayı hazırlamak için yeterli boş alan yok. Cihazında yer açıp tekrar dene.
+Video düzenleyici asıl dosya, dışa aktarılan kopya ve geçici işlemler için alana ihtiyaç duyabilir. 90 MB boş alanı olan telefon, dosya bu alandan küçük görünse bile 80 MB’lık videoyu hazırlarken zorlanabilir.
 
-Tek bir küçük yerel dosyayla dene. Bu çalışıyor ama büyük klip hata veriyorsa gönderiyi yeniden hazırlamadan düşük çözünürlüklü kopyayı dene.
+Cihazın depolama alanını kontrol et. Yedeğini doğruladığın dosyaları başka yere taşı veya tekrar indirebileceğin içerikleri kaldır. Sonucu kontrol edene kadar tek kopyası sende olan kaydı sakla. Buluttaki kapasite telefonda ne kadar yer kaldığını göstermez.
+
+## Uyarıda bellek yazıyorsa
+
+Arka planda yoğun çalışan uygulamaları kapatıp daha kısa bir bölümle dene. Yüksek çözünürlüklü bir kare sıkıştırılmış dosyanın boyutundan çok daha fazla bellek gerektirebilir. 4K klipte [1080p veya 720p bir kopya oluştur](/sharing/video-format/) ve sonucu karşılaştır.
+
+## Dosya belirtilen sınırı aşıyorsa
+
+Cihazda yer açmak eki küçültmez. Gereksiz görüntüleri kes veya daha küçük bir kopya oluştur. Hedef için gösterilen sınıra bak. Gönderiye sığan dosya hikâyeye büyük gelebilir.
+
+## Kontrollü bir deneme yap
+
+Tek bir küçük [yerel fotoğrafı](/sharing/local-copy/) yayımlamadan düzenleyicide dene. Çalışırsa asıl dosyayı tek başına dene. Küçük fotoğraf da hata veriyorsa video ayarlarını değiştirmeden önce erişimi ve dosyanın Velity dışında açıldığını kontrol et.

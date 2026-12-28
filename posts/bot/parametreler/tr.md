@@ -1,7 +1,8 @@
 ---
 title: Birden çok kelimelik başlık al
-description: Sondaki STRING alanını oku ve biçimlendirmeden önce boş girdiyi reddet.
+description: "Velity botunda çok kelimeli komut girdilerini al. Tırnakları, boşlukları ve eksik başlıkları bota bağlanmadan CommandOptions ile test et."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1025
 related:
   - bot/komutlar
@@ -13,6 +14,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Bir atölye sorumlusu `/title Sokak fotoğrafçılığına giriş` yazsın. Metni ilk boşlukta kesersen programa yalnızca “Sokak” yazılır. Son sıradaki `STRING` seçeneği kalan kelimeleri topladığı için katılımcı başlığı doğal biçimde yazabilir.
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
@@ -61,3 +64,38 @@ node arguments.mjs
 ```
 
 `/title evening photo walk` dene. Son metin alanı kalan kelimeleri alır. İstemci izin veriyorsa boş argümanla kontrolü sına. Zorunlu değeri yazma alanı da engelleyebilir.
+
+## Ayrıştırmadan sonra hangi metin kalır?
+
+- `/title Kent   turu` yazdığında `Agenda · Kent turu` alırsın. Ayrı kelimeler tek boşlukla birleşir.
+- `/title "Salon  A" bugün` yazarsan tırnak içindeki iki boşluk korunur. Tırnaklar kelimeleri gruplar ve sonuçtan çıkar.
+- `/title "   "` yalnızca boşluk içeren bir değer taşıyabilir. Kenar boşlukları temizlendiğinde başlık boş kaldığı için kod kullanım örneğini gönderir.
+
+Eksik zorunlu alanı ayrıştırıcı bildirir. Boşluklardan oluşan metin ise `getString` aşamasına ulaşabilir. `?.` sayesinde değer yokken `trim` çağırmadan iki durumu da ele alırsın.
+
+## Başlığın tamamını koru
+
+120 birimlik önizleme bu örneğe ait. JavaScript’te `slice` UTF-16 birimlerini sayar ve bir emojiyi ortadan bölebilir. Yayımlanan bir programda daha kısa başlık isteyebilir veya `Intl.Segmenter` ile görünen karakterlere göre bölebilirsin. Salon alanı eklersen önce salonu al, [çok kelimeli salon adlarını tırnakla grupla](/bots/quoted-options/) ve serbest başlığı sona bırak.
+
+## Giriş yapmadan ayrıştırıcıyı sına
+
+Örneğin yanına `check.mjs` dosyasını kaydet. Aynı SDK kurulu dizinde `node check.mjs` çalıştır. Satırlarda sırasıyla ham girdi, beklenen değerler ve hatalı alanlar var. Bir sonuç değişirse hata iletisinde girdiyi görürsün. Çıktı yoksa tüm kontroller geçti.
+
+```js
+import assert from 'node:assert/strict'
+import { CommandOptions } from 'velity'
+
+const cases = [
+  ['evening   photo walk', { text: 'evening photo walk' }, []],
+  ['""', {}, ['text']],
+  ['"Hall  A" today', { text: 'Hall  A today' }, []],
+]
+for (const [text, values, errors] of cases) {
+  const parsed = new CommandOptions(
+    [{ name: 'text', description: 'text', type: 'STRING', required: true }],
+    String(text),
+  )
+  assert.deepEqual(parsed.toJSON(), values, JSON.stringify(text))
+  assert.deepEqual(parsed.errors, errors, JSON.stringify(text))
+}
+```

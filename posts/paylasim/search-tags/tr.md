@@ -1,7 +1,8 @@
 ---
-title: Bir konuyu etiketlerde ve gönderilerde ara
-description: Yalnızca bir anahtar kelime hatırlarken topluluğu bul.
+title: "Velity’de etiket, kelime ve kullanıcı adıyla arama"
+description: "Bir kelimeyle etiketleri keşfet, ilgili gönderilere geç ve kullanıcı adı aramak için @ işaretiyle sonuçları daralt."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1334
 related:
   - paylasim/search-history
@@ -9,10 +10,18 @@ related:
   - paylasim/new-post
 ---
 
-**Ara → Etiketler**
+İlk karakter Velity’nin ne aradığını değiştirir. Konuyu biliyorsan düz bir kelimeyle, etiketi hatırlıyorsan kare işaretiyle, hesabı arıyorsan @ ile başla.
 
-En az iki karakter yaz, örneğin `izmir`. Konu için etiketleri, gönderideki sözcük için gönderileri seç. Kişiler ise hesapları arar.
+## Aynı aramayı üç şekilde dene
 
-> **Uygulamada** · En az iki karakter yaz.
+1. **izmir**. Aramayı açıp en az iki karakter yaz. Biraz bekle. Bir kelimeyle kullanıcılar, eşleşen etiketler ve birkaç gönderi önizlemesi görebilirsin. İlk sonuçların ötesine geçmek için **Daha fazla gönderi** seçeneğini kullan.
+2. **#izmir**. Önerilen etikete dokun veya başına # koyarak yaz. Velity gönderilere geçer. Özellikle birkaç kelimeden oluşan etkinliklerde ilgili gönderide gördüğün bitişik yazımı kullan.
+3. **@izmir**. Kullanıcı adlarını aramak için bu biçimi kullan. Bulduğun hesabın aradığın düzenleyiciye ait olduğundan emin olmak için tam kullanıcı adını ve profil bilgilerini karşılaştır.
 
-Uzun ifade sonuç vermezse kısa ve ayırt edici bir kelime dene. Özel mesaj için ilgili sohbetin içindeki aramaya geç.
+## Adını tam hatırlamadığın etkinliği bul
+
+İzmir’de hafta sonu kurulacak bir seramik pazarı gördüğünü düşün. Uzun bir tarif yazmadan önce “seramik” kelimesini veya mekânın adını dene. İlgili bir gönderiyi açıp etiketlerine bak. Etkinliğe özgü bir etiket varsa dokunarak aynı pazarla ilgili başka gönderileri karşılaştır.
+
+## Kelimeleri nerede gördün?
+
+Boş arama ekranında [son aramaların](/sharing/search-history/) yanında popüler etiketler de görünebilir. Bir etiketin önerilmesi onu daha önce aradığını göstermez. Arkadaşın pazar adresini özel mesajla ilettiyse [sohbet içinde ara](/messaging/search-a-chat/).

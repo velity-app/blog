@@ -1,7 +1,8 @@
 ---
 title: Belirli bir anahtar kelimeyi yanıtla
-description: İlgisiz ifadeleri yakalamadan boşlukları işle.
+description: "Node.js ile Velity özel mesajında tam anahtar kelimeyi eşleştir. Harf büyüklüğü, noktalama ve grup sınırlarını gereksiz yanıt üretmeden sına."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1205
 related:
   - bot/listeners
@@ -13,6 +14,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Bir stüdyo çalışma saatlerini `hours` kelimesiyle paylaşıyor. “I worked six hours” cümlesinde de aynı kelime var. Metnin içinde kelime aramak kişiye ilgisiz bir çalışma takvimi gönderebilir.
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Abonelikler girişte uygulanır.
 
@@ -41,3 +44,15 @@ node keyword.mjs
 ```
 
 Özelde “ HOURS ” ve “What are your hours?” gönder. Yalnızca ilki eşleşir. Messages açık olsa da normal grup mesajları geniş okuma izni gerektirir.
+
+## Kısa bir kabul testi hazırla
+
+- Özel sohbet, ` HOURS `. Uç boşluklar kalkar ve harfler küçülünce `hours` kalır. Hafta içi saatlerini görmelisin.
+- Özel sohbet, `hours?`. Soru işareti kalır. Yanıt bekleme.
+- Grup, `hours`. Bot mesajı okuyabilse bile grup kontrolü eşleşmeyi engeller.
+
+Soru işaretini de kabul etmek istiyorsan dinleyicinin dışında `new Set(['hours', 'hours?'])` oluştur. Girdiyi düzenledikten sonra `.has(key)` ile kümeyi kontrol et.
+
+## İki dilde kısayol
+
+`hours` ve `saatler` anahtarlarına ayrı yanıtlar bağla. Ziyaretçiler uzaktaysa şehri veya saat dilimini ekle. Hafta içi saatleri tek başına tatil günlerindeki değişiklikleri açıklamaz. Grup içinde çalışma saatleri hakkında sohbeti bölmemek için [doğrudan etiketlemeyi](/bots/group-mentions/) tercih et.

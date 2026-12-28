@@ -1,7 +1,8 @@
 ---
 title: Tek bir mesajı bağlamıyla bildir
-description: İnceleyenin çevredeki konuşmanın ne kadarını görebileceğini öğren.
+description: "Velity’de tek bir mesajı çevresindeki konuşmayla birlikte şikâyet et. Nedeni seç, açıklamaya somut ayrıntıları yaz ve gönderimi doğrula."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1141
 related:
   - gizlilik/report-chat
@@ -14,6 +15,17 @@ related:
 
 Sorunlu mesajın işlem menüsünde bildir seçeneğini aç. En yakın nedeni seç. Ek açıklamada hangi ifadenin veya göndermenin önemli olduğunu belirt.
 
-> **Uygulamada** · Yöneticiler bu mesajla birlikte öncesindeki ve sonrasındaki en fazla onar görünür mesajı inceleyebilir.
+> Yöneticiler bu mesajla birlikte öncesindeki ve sonrasındaki en fazla onar görünür mesajı inceleyebilir.
 
-Göndermeden önce kapsamı oku. Tek olay için ilgili mesajdan başlamak, sohbet ilerlese bile incelemenin o mesaja odaklanmasını sağlar.
+## Sorunu gösteren mesajı seç
+
+Biri kulüp yöneticisi olduğunu söyleyip üyelerden doğrulama kodlarını göndermelerini istiyor. Sohbet çoktan yemek planlarına geçmiş. Hatırladığın ifadeyi [sohbette ara](/messaging/search-a-chat/) ve asıl isteğin işlem menüsünü aç. “Ne demek istiyorsun?” gibi yeni bir yanıtı seçersen önemli mesaj inceleme kapsamının dışında kalabilir.
+
+## İşe yarayan bir açıklama yaz
+
+- Gönderenin ne söylediğini, ne istediğini ve çevredeki mesajların neden önemli olduğunu belirt. Örneğin “Bu kişi kendini kulüp yöneticimiz olarak tanıttı ve giriş kodu istedi. Gerçek yöneticinin açıklaması iki mesaj aşağıda.” Kodun kendisini yazma.
+- Açıklamayı 1.500 karakter içinde tut. **Diğer** seçeneği yazılı açıklama gerektirir. Özellikle gönderenle ortak grubun varsa [engelleme seçeneğini](/privacy/block/) ayrıca değerlendir.
+
+## Gönderdikten sonra
+
+Onayı bekle. Geri sayım çıkarsa yeniden denemeden önce bitmesini bekle. Sonucu [Şikâyetlerim](/privacy/my-reports/) bölümünden izle. Sorun son mesajlara yayılmış bir davranışsa seçim yapmadan önce [sohbet şikâyetinin](/privacy/report-chat/) kapsamını karşılaştır.

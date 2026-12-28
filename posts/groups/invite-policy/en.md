@@ -1,7 +1,8 @@
 ---
 title: Limit invitations without limiting replies
-description: Keep a class discussion open to existing members only.
+description: "Restrict Velity group invitations to admins while keeping replies open. Distinguish the group’s policy from a person’s privacy preferences."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1053
 related:
   - gizlilik/group-invites
@@ -10,10 +11,22 @@ related:
   - groups/announcements
 ---
 
-**Group info → Only admins can add members**
+A class wants to discuss assignments freely, but the tutor checks enrollment before anyone joins. Two switches control these goals independently. Changing both would also stop students from asking questions.
 
-Enable administrator-only invitations. Leave the posting restriction off so ordinary members can continue chatting. Verify both switches before closing group settings.
+## Set the class policy
 
-> **In the app** · When enabled, only group owners and admins can add members.
+1. Open **Group info** as the owner or an admin. Enable **Only admins can add members**. Wait for the change to finish.
+2. Leave **Only admins can post** off. If this is a new group, make both choices before creating it.
+3. Ask a student without an admin badge to send a short reply and check whether **Add member** is absent. An administrator should still see it.
 
-An admin still needs the invited person’s permission to add them. If an invitation fails, check the recipient’s privacy choice.
+## Why can’t the tutor add Ela?
+
+Check three separate questions before changing policy for the whole class.
+
+- **Who is inviting?** A student helping with attendance may still be a regular member. Have an existing admin [add Ela](/groups/add-members/).
+- **Is there room?** Review the [member limit](/groups/member-limit/) and see whether Ela already joined.
+- **Who can invite Ela?** If Ela allows invitations from people she follows, the tutor following her is insufficient. An authorized admin she follows can try, with her agreement.
+
+## Opening the next intake
+
+If students can invite classmates next term, switch off the invitation restriction only. Individual [privacy choices](/privacy/group-invites/) still apply. Check existing members separately when the term ends. A new invitation rule does not remove past participants.

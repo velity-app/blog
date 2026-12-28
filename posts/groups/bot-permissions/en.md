@@ -1,7 +1,8 @@
 ---
 title: Grant just the bot permissions you need
-description: Separate reading, pinning and moderation rights.
+description: "Manage a Velity group bot’s reading, pinning, deletion and member-removal permissions, then verify what each bot can do in Chat settings."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1193
 related:
   - bot/ilk-bot
@@ -10,10 +11,22 @@ related:
   - bot/moderator-pin
 ---
 
-**Group info → Bot permissions**
+A schedule bot replies correctly to commands but cannot pin the week’s program. You can grant the pinning permission alone. Giving it broad reading access would change which messages it receives without solving the missing pin permission.
 
-As an administrator, review the bot’s permissions. A schedule bot that pins a command can use pin permission without remove-member access. Review broad reading separately with the group.
+## Locate the correct bot
 
-> **In the app** · The bot cannot remove group admins or delete their messages.
+Open **Chat settings → Bot permissions** in the group. If there are several bots, expand the exact @username. The collapsed row summarizes its active permissions. If there is no list, [confirm a bot was added](/groups/add-bot/) to this conversation.
 
-Test with a harmless member message and withdraw unnecessary grants. Administrator protections apply even when removal permissions are enabled.
+## Match each switch to a task
+
+- **Read all eligible messages** lets the bot receive eligible group messages even when nobody addresses it. Discuss this change with members before enabling it.
+- **Pin messages** is useful for a bot that implements a [pin command](/bots/moderator-pin/).
+- **Delete messages** and **Remove members** are separate moderation powers. A bot cannot remove group admins or delete their messages.
+
+## Test without disrupting the group
+
+1. In a test group, enable pinning as an owner or admin. Wait for the update, then reopen the bot row and check the enabled count.
+2. Send the documented command with harmless sample text. Check the pinned area and remove the test pin afterwards.
+3. Leave the other permissions off. A switch allows an action but cannot teach the bot a new command. If nothing happens, check the implementation with the maintainer.
+
+Disabled switches can indicate insufficient rights, a pending update or an error. When bots are disabled, existing grants may still be switched off while new ones cannot be added.

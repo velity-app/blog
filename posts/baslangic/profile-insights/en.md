@@ -1,7 +1,8 @@
 ---
-title: Read reach alongside impressions
-description: Understand how 90 impressions can come from 60 accounts.
+title: How to read profile reach and impressions
+description: "Read Velity profile impressions and unique accounts over 7, 30 or 90 days. Calculate repeat exposure and interpret the daily chart correctly."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1190
 related:
   - paylasim/post-insights
@@ -11,8 +12,19 @@ related:
 
 **Profile → Insights**
 
-Use the same period and profile for both figures. Divide impressions by unique accounts. In this example the average is 1.5 impressions per reached account.
+Use the same period and profile for both figures. Divide impressions by unique accounts. The result tells you how often a reached account saw your profile on average.
 
-> **In the app** · Profile reach and impressions over the last 7 days
+> Profile reach and impressions over the last 7 days
+
+## Two weeks with the same number of impressions
+
+At the end of each week, open your own profile insights, select 7 days and record both totals. Make the second observation a full week later. If you check again after one day, the two windows overlap by six days.
+
+- **Week one.** 90 impressions divided by 60 unique accounts gives 1.5. After counting each account once, 30 impressions remain. Those extra impressions could come from a handful of accounts.
+- **Week two.** 90 impressions divided by 45 accounts gives 2. The total stayed flat, but you reached 15 fewer accounts. A higher average alone would be a misleading sign of audience growth.
 
 That average cannot identify repeat visitors. If reach is zero, skip the division and check again once there is data.
+
+## When the chart and the totals differ
+
+Switch to 30 or 90 days to see the longer period. The daily chart shows up to the latest 14 available entries. Read the chart’s own date range before comparing its points with a total. To evaluate one announcement, use [post insights](/sharing/post-insights/) and compare the same period.

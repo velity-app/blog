@@ -1,7 +1,8 @@
 ---
-title: Dört fotoğraflık bir dizi oluştur
-description: Genel plan, iki ayrıntı ve sonuç karesiyle kısa bir öykü anlat.
+title: "Velity’de dört fotoğrafı tek gönderide sıralama"
+description: "Dört karelik bir anlatım hazırla, paylaşmadan önce fotoğrafları sağa sola taşı ve taslakta yer kalmadığında seçimi düzelt."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1014
 related:
   - baslangic/photo
@@ -10,8 +11,23 @@ related:
   - mesajlasma/expired-media
 ---
 
-**Yeni gönderi → Fotoğraf veya video ekle**
+İyi bir fotoğraf dizisinde her kare bir soruyu yanıtlar. Örneğin kırık bir fincanın onarımını göstereceksen önce fincanın tamamını çek. Böylece okur yakın planlarda nereye bakacağını bilir. Fotoğrafları seçerken açıklamayı da düşün.
 
-Okuma sırasıyla dört farklı fotoğraf seç. Taslakta zaten iki ek varsa yalnızca iki tane daha ekle. Paylaşmadan her önizlemeyi kontrol et.
+## Dört kareyle bir işlemi anlat
 
-Seçim başarısızsa aynı kaynak dosyayı iki kez ekleyip eklemediğine bak ve tekrarı kaldır. Değişiklikten sonra ilk görseli doğrula.
+1. **Öncesi.** Fincanı düz bir zeminde, kırık kulpu yanında dururken göster. Boyutu anlaşılabilsin diye fincanın ağzı kadrajda kalsın.
+2. **Ayrıntı.** Kırığı yandan çek. İlk karedeki ışığı koru ki parçaların kenarları seçilebilsin.
+3. **Yöntem.** Parçaların nasıl hizalandığını göster. Bu kare, bitmiş ürüne bakarak anlaşılmayacak bir ayrıntıyı açıklar.
+4. **Sonuç.** İlk fotoğraftaki açıya dön. Okur hangi yüze baktığını tahmin etmek zorunda kalmadan birleşim yerini karşılaştırabilir.
+
+## Fotoğrafları doğru sıraya getir
+
+**Yeni gönderi → Fotoğraf veya video ekle** yolunu izle. En fazla dört farklı fotoğraf seç. Kesintisiz bir işlem göstereceksen tek video kullanabilirsin. Taslakta iki fotoğraf varsa iki tane daha ekleyebilirsin. Medya düzenleyicisini tamamlayıp küçük önizlemelere bak.
+
+Önizlemedeki sağ ve sol oklar fotoğrafı birer sıra taşır. Sonuç karesi ikinci sıradaysa iki kez sağa taşı. Açıklamaya “1. Kırık kulp · 2. Kırık yüzey · 3. Hizalama · 4. Onarılmış fincan” yazıp numaraları karelerle karşılaştır.
+
+## Seçim kabul edilmezse
+
+Aynı dosyayı iki kez seçmek işlemi engelleyebilir. Tekrarı kaldırıp eksik fotoğrafı tek başına ekle. Galeride açıldığı hâlde yüklenmiyorsa [cihazdaki kopyayı kontrol et](/sharing/local-copy/). Taslakta oylama varsa fotoğraf ekleyemezsin.
+
+Yeni eklenen kare sona geldiyse sırayı **paylaşmadan önce** düzelt. Oklar gönderi hazırlama ekranındadır. Yayımladıktan sonra profilinden gönderiyi açıp anlatımı baştan sona izle.

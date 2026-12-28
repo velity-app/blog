@@ -1,7 +1,8 @@
 ---
 title: Troubleshoot one-way call audio
-description: Identify which end of the call needs a change.
+description: "Troubleshoot one-way sound in a Velity call by checking the muted microphone indicator, earpiece, speaker and connection in order."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1262
 related:
   - mesajlasma/voice
@@ -9,10 +10,18 @@ related:
   - mesajlasma/call-permissions
 ---
 
-**Voice call → Speaker**
+You can hear Bora, but he cannot hear you. Turning up your speaker changes what reaches your ears. Start instead with the microphone on your side and the listening device on his. A quick two-way test helps identify which control matters.
 
-If you cannot hear the caller, look for their muted indicator. Ask them to unmute via chat. Then check the earpiece or speaker route at your end.
+## Establish which direction failed
 
-> **In the app** · Participant's microphone is muted
+Wait until the call is connected. Agree in the chat to say two different words. You say “orange”, Bora says “blue”. Each person types the word they heard. If you received “blue” and Bora received nothing, focus on your outgoing audio. Change one setting and repeat the same test.
 
-If they cannot hear you, unmute your own microphone. Test each direction with a short sentence before switching audio routes again.
+## Check microphone and output separately
+
+1. If your microphone button offers **Unmute**, tap it to resume sending sound. Ask Bora whether the muted microphone indicator disappeared.
+2. If you cannot hear Bora and see **Participant’s microphone is muted**, ask him in chat to unmute. Your microphone button affects your voice only.
+3. On the listening phone, switch once between **Earpiece** and **Speaker**. Check the in-call volume and whether a connected headset is carrying sound.
+
+## When to try another call
+
+If neither direction works and the call remains on Connecting, check both connections. End the call and try a short voice call when agreed. Review [microphone access](/messaging/call-permissions/) if prompted. A short [voice message](/messaging/voice/) can help test recording separately, though it does not test live call delivery.

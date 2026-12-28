@@ -1,7 +1,8 @@
 ---
-title: Follow a submitted report
-description: Find the review outcome after dismissing a notification.
+title: Find the result of a report in Velity
+description: "Find Velity reports by date and content type, read the outcome after a review and distinguish a submitted report from an account decision."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1161
 related:
   - gizlilik/report-chat
@@ -13,6 +14,18 @@ related:
 
 Open My reports under Your activity. Match the report to the incident and read its current status. Under review means a decision is still pending.
 
-> **In the app** · You can track your reports here.
+> You can track your reports here.
+
+## Match a notification to the right card
+
+On Monday you reported [a message](/privacy/report-message/). On Tuesday you reported [a conversation](/privacy/report-chat/). On Wednesday you dismiss an alert saying a review finished. Start with the dates you submitted the reports, even though both could have been reviewed on Wednesday.
+
+1. Match the type and date on each card. A message report and a conversation report can involve the same person but have separate outcomes.
+2. Read the status first. A resolved card means the review finished. Read **Violation found** or **No violation found** and any explanation shown beneath it to learn the result.
+3. Pull down to refresh. Scroll for older reports if the item you remember is missing from the first screen.
+
+## Before tapping Appeal
+
+An eligible report card can offer an appeal directly. Tapping it submits the request, so confirm the date and type first. An [appeal against an action on your own account](/privacy/appeal/) has a different form with an explanation field.
 
 If the list is empty, check which profile sent the report. Decisions affecting your own account appear in Account status.

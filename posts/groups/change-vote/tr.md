@@ -1,15 +1,28 @@
 ---
 title: Sohbet anketinde oy değiştir veya geri çek
-description: Yeni seçeneğe dokunmakla aynı seçeneğe tekrar dokunmayı ayır.
+description: "Velity sohbet anketinde oyunu başka seçeneğe taşı veya geri çek. Çoklu cevapları kontrol et ve seçiminin neden kaybolduğunu araştır."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1153
 related:
   - groups/availability
   - groups/vote-count
 ---
 
-**Anket → Oyları Gör**
+Sabah vardiyasına yazıldın ama artık yalnızca öğleden sonra gelebileceksin. Yapacağın işlem anketin birden fazla cevap kabul edip etmediğine bağlı. Seçimini değiştirmeden önce karttaki çoklu cevap bilgisini kontrol et.
 
-Açık tek seçimli ankette başka satıra dokunarak oyunu taşı. İşaretli satıra tekrar dokunarak geri al. Her değişiklikte vurguyu kontrol et.
+## Tek seçimli ankette
 
-Çoklu yanıtta her satır bağımsız değişir. Kapalı işareti tüm satırlarda güncellemenin bittiğini gösterir.
+1. İlk anketi bulup hangi satırın vurgulandığına bak. **Sabah** seçiliyse **Öğleden sonra** satırına bir kez dokun.
+2. Kartın güncellenmesini bekle. Sabahın işareti silinir, öğleden sonra seçilir. Toplamda hâlâ bir oyun vardır.
+3. Hiç gelemeyeceksen seçili satıra tekrar dokunup oyunu geri çek. “Uygun değilim” seçeneği varsa onu işaretlemek düzenleyene soruyu yanıtladığını gösterir.
+
+## Çok cevaplı ankette
+
+Her satır bağımsız çalışır. Sabah seçiliyken öğleden sonraya dokunursan **ikisi de** işaretli kalır. Sabahı kaldırmak için o satıra bir kez dokun. [Uygunluk anketinde](/groups/availability/) iki vardiya da sana uyuyorsa ikisini de bırakabilirsin.
+
+En az bir oy olduğunda [Oyları Gör](/groups/vote-count/) ile isim listelerini kontrol et. Tek oyu da geri çektiğinde liste düğmesi kaybolabilir.
+
+## İşaret geri dönüyorsa
+
+Art arda dokunmak yaptığın değişikliği geri alabilir. Bağlantı düzelince sohbeti açıp yeniden denemeden önce seçimine bak. [Kapalı anket](/groups/end-poll/) değişiklik kabul etmez. Yalnızca yöneticiler yazabiliyorsa normal üyenin oyu da kaydedilmeyebilir. Hangi vardiyaya gelebileceğini görevliye doğrudan ilet.

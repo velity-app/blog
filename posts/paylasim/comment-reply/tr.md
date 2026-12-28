@@ -1,7 +1,8 @@
 ---
-title: Doğru yorumu yanıtla
-description: Konuşmayı hedeflediğin kişinin yorumunun altında tut.
+title: "Velity’de belirli bir yoruma nasıl yanıt verilir?"
+description: "Doğru yorumu seç, yanlış kullanıcı etiketini düzelt ve cevabının ilgili konuşmanın altında yer aldığını doğrula."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1274
 related:
   - mesajlasma/reply
@@ -10,10 +11,22 @@ related:
   - paylasim/comment-thread
 ---
 
-**Yorumlar → Yanıtla**
+Aynı gönderide iki kişi çok benzer sorular sorabilir. Cevap vereceğin yorumdaki **Yanıtla** seçeneğini kullan. Boş bir yoruma kullanıcı adı yazmak kişiyi etiketleyebilir. Yanıtla işlemi ayrıca cevabı ilgili yoruma bağlar.
 
-Yorumları açıp ilgili yorumda yanıtla seçeneğine dokun ve görünen adı doğrula. Yanıtı yazıp isim hâlâ görünürken gönder.
+## Yazmadan önce hedefi seç
 
-> **Uygulamada** · Yorumun henüz gönderilmedi.
+Ada “Malzemeler kursa dâhil mi?” diye soruyor. Bora altına “Kendi makasımızı mı getirelim?” yazıyor. Tek başına “Evet” dersen kime yanıt verdiğin belirsiz kalır.
 
-Konumu kontrol etmek için diziyi genişlet. Göndermeden önce vazgeçme uyarısı çıkarsa yazmaya devam ederek taslağa dön.
+1. **Yorumlar** bölümünde [Ada’nın yanıtlarını aç](/sharing/comment-thread/).
+2. Bora’nın sorusunda **Yanıtla** seçeneğine dokun. Klavyenin üzerindeki kullanıcı adıyla yazıya eklenen etiketi kontrol et.
+3. “Makasınızı getirir misiniz? Kâğıt ve tutkalı biz sağlıyoruz.” yaz. Hedef olarak Bora görünürken gönder.
+
+İki mesaj aynı konuşmaya ait olduğu için cevabın Ada’nın ana sorusunun altında görünebilir. Etiket, kimin ek sorusuna yanıt verdiğini açıklar.
+
+## Yanlış kişiyi düzelt
+
+Yanlış ad görünüyorsa yanıt çubuğunu kapatıp doğru yorumda Yanıtla’yı seç. Taslağının ilk kelimelerini yeniden oku. Hedef değiştiğinde baştaki etiket değişebilir. Yanlışlıkla geri gidersen gönderilmeyen yorum uyarısında **Yazmaya devam et** seçeneğini kullan.
+
+## Gönder düğmesi nerede?
+
+[Gönder butonunu gizle](/getting-started/keyboard-send/) açıksa klavyedeki Gönder tuşunu kullan. Gönderinin yorumları kapalıysa yazma alanı görünmez. Aynı cevabı yeniden göndermeden önce yanıtları açıp yerini kontrol et.

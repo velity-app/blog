@@ -1,7 +1,8 @@
 ---
 title: Turn a group into an announcement room
-description: Keep the timetable visible without a flood of replies.
+description: "Use Velity’s admin-only posting switch for a group timetable, check what members see and reopen the chat for questions without changing invitations."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1043
 related:
   - mesajlasma/pin-chat
@@ -9,10 +10,20 @@ related:
   - groups/invite-policy
 ---
 
-**Group info → Only admins can post**
+A bus leaves at 08:30. After three changes to the pickup point, people keep replying to an obsolete map. Use one current announcement and decide when passengers can write in the group.
 
-As owner or admin enable the posting restriction. Publish the schedule and ask a regular member to check their composer. An administrator’s view will still allow sending.
+## Switch to announcements
 
-> **In the app** · When enabled, only group owners and admins can send messages.
+1. As owner or admin, open **Group info**. Turn on **Only admins can post**. The switch applies to the existing group as soon as the change succeeds.
+2. Check the member list. Owners and admins can all send messages. Review [temporary admin assignments](/groups/demote/) if too many people can still post.
+3. Send a complete replacement notice. [Pin it](/messaging/pin-message/) for the trip so passengers can return to it.
 
-Disable the restriction for a question period. Manage invitations separately if the audience must also stay fixed.
+> Saturday, May 18 · Meet at the east gate at 08:15. The bus leaves at 08:30. Ignore the earlier west gate map. We’ll take questions here from 18:00 to 18:30 today.
+
+## Check from a passenger’s perspective
+
+Your own send box remains active. Ask a regular member whether they can see the announcement and whether sending is unavailable. If they can write, confirm their role and reopen group info to verify the switch stayed on. [Who can add members](/groups/invite-policy/) is a separate setting.
+
+## Reopen for questions
+
+At 18:00 turn off the posting restriction. At 18:30 collect corrections into a dated update, turn the restriction back on and check which notice is pinned. If only you need a quiet evening, [mute your chat](/messaging/mute/) instead.

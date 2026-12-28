@@ -1,7 +1,8 @@
 ---
 title: Clear a thread’s unread count
-description: Mark updates you already reviewed in notifications.
+description: "Clear one Velity conversation’s unread count, understand what Mark as read covers and check why a badge can appear again straight away."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1122
 related:
   - mesajlasma/mute
@@ -9,8 +10,22 @@ related:
   - mesajlasma/pin-chat
 ---
 
-**Messages → Mark as read**
+You have read the courier’s “Delivered” update in a notification. The chat still shows one unread message. You can clear that conversation from your list of things to review, provided you know which updates it contains.
 
-Find the unread conversation in Messages, press and hold its row and choose Mark as read. Use this only if you no longer need the unread reminder.
+## Check what you are about to mark
 
-Check the count on that row. A new incoming message can bring it back. To pause future alerts, use Mute.
+**Mark as read** advances the conversation’s read position through the latest message known to the app. It applies to the whole thread up to that point. If the badge says five but the notification showed only the last sentence, open the chat first. Earlier messages might contain delivery instructions or a question.
+
+For example, the first notification may ask “Which floor?” and the last may say “At the entrance.” Marking the whole conversation as read could remove your only reminder to answer the earlier question.
+
+## Clear one conversation
+
+1. In **Messages**, find the courier’s row. Check the account name and latest preview.
+2. Press and hold the row. Choose **Mark as read**. If the option is missing, check whether the conversation still has unread activity.
+3. Wait for the list to refresh. Verify the badge on that row, then check other conversations separately. An overall count can include another chat.
+
+## Why the count can return
+
+If a new photo arrives moments after you marked the delivery note, the photo can create a new unread item. Compare the preview and [message times](/messaging/timestamps/) before repeating the action.
+
+Use [Mute](/messaging/mute/) for future notifications. Review [read receipt visibility](/privacy/read-receipts/) if you care about the sender’s view. Treat marking as read as an actual read action when making that choice.

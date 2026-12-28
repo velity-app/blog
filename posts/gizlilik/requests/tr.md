@@ -1,7 +1,8 @@
 ---
 title: Gelen mesaj isteklerini sınırla
-description: Gelen kutunu herkese açmadan takip ettiklerinin sana yazabilmesini sağla.
+description: "Velity’de mesaj isteği gönderebilen kişileri seç. Herkes, Takip ettiklerim ve Hiç kimse seçeneklerini kitap takası örneğiyle karşılaştır."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1011
 related:
   - baslangic/connections
@@ -14,4 +15,16 @@ related:
 
 Takip ettiklerini seç. Gizlilik listesine dönüp satırın altındaki seçimi kontrol et. Yeni istekleri tamamen durdurmak için hiç kimseyi seç.
 
+## Kitap takasını aşamalı olarak aç
+
+Takas için beş kitabın var. Hafta sonu yeni okurlardan teklif almak, ardından seçtiğin kişilerle teslimatları tamamlamak istiyorsun. Bugün kimlerin sana ilk kez yazabilmesini istediğine göre karar ver.
+
+1. **Herkes.** Açık takas duyurusunda en geniş istek ayarını kullan. [Mesaj isteklerine](/messaging/accept-request/) bakıp her tanışma mesajını kabul etmeden önce oku.
+2. **Takip ettiklerim.** Takas düzenli bir okuma grubuna dönüştüğünde katılımcıları [Takip listende](/getting-started/connections/) ara. Seni takip etse de o listede bulunmayan biri filtrenin dışında kalır.
+3. **Hiç kimse.** Kitaplar için anlaştıktan sonra yeni istekleri durdur. Sonradan görenler için ilk duyuruda takasın bittiğini belirt.
+
+## Mevcut sohbet devam ediyorsa
+
 Geri takip etmediğin takipçi ilk grubun dışında kalır. Mevcut konuşma için istek filtresine güvenmeden önce sohbet denetimlerini incele.
+
+Önceden kabul ettiğin bir sohbette teslimatı konuşabilmen, ilk mesaj filtresini sınamak için uygun bir ölçü değildir. Tek kişiden gelen istenmeyen mesajlar için [engellemeye](/privacy/block/) bak. Yararlı bir sohbetin uyarıları fazlaysa diğer okurlara istekleri kapatmadan [o sohbeti sessize al](/messaging/mute/).

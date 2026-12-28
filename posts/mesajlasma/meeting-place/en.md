@@ -1,17 +1,28 @@
 ---
 title: Send the destination instead of your position
-description: Choose a café for tomorrow while you’re still at home.
+description: "Send a café or venue in Velity without sharing your current position. Check the selected branch, map and share button before sending."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1212
 related:
   - mesajlasma/directions
   - mesajlasma/gps
 ---
 
-**Messages → Add attachment → Location**
+You are at home planning tomorrow’s breakfast. The café has two branches, one near a pier and one inside a shopping center. Choose the venue by name and district so your friends get the correct address without receiving your home coordinates.
 
-Search by business name and district. Select the intended branch, zoom in on the surrounding streets and check the place named on the share button.
+## Search for a destination
 
-> **In the app** · Search places, businesses or addresses…
+1. In the intended chat, open **Add attachment → Location**. Wait for the initial position and map to load. The place search uses a location as its starting point.
+2. Enter the café name and district, or search for its street. Compare the addresses of the results. The nearest branch to you may be the wrong one.
+3. Tap the correct row **once**. This moves the pin to the selected business. Tapping the selected place again can send it, so inspect the map before another tap.
 
-Avoid switching back to GPS before sending. If several branches share a name, follow the location card with the street name.
+If a search for “Harbor” returns a hotel, a café and a ferry terminal, compare the category and street on each row. When you only know the meeting spot is next to the ferry, ask for a street number before choosing a business.
+
+## Check the final button
+
+Zoom in on the pier and adjoining streets. Look for **Share** followed by the venue name. If the button reads **Share Current Location**, stop and reselect the place. Choosing [Use GPS](/messaging/gps/) brings the map back to you.
+
+## Make the entrance easy to find
+
+Send a short follow-up such as “Pier branch, street entrance across from the ferry, 09:30.” Ask a friend to [open directions](/messaging/directions/) and compare the street name. If you picked the wrong branch, [retract the card](/messaging/retract/) where available and send a new one. Location cards cannot be edited as plain text.

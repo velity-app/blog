@@ -1,7 +1,8 @@
 ---
 title: Özel sohbeti listenden kaldır
-description: Özel sohbet ve grup satırındaki onay farkını gör.
+description: "Velity’de özel sohbeti kendi mesaj listenden kaldır. Onay metnini inceleyerek yanlışlıkla gruptan ayrılmayı önle ve yeni mesaj geldiğinde ne olacağını öğren."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1132
 related:
   - mesajlasma/mark-read
@@ -10,10 +11,22 @@ related:
   - groups/close-group
 ---
 
-**Mesajlar → Listemden sil**
+Bilet satıcısı son makbuzu gönderdi. İşi bitmiş bu sohbeti gelen kutundan kaldırmak istiyorsun. İşleme başlamadan önce makbuza tekrar ihtiyacın olup olmayacağını düşün. Özel sohbeti gizlemek mevcut geçmişi de senin görünümünden kaldırabilir.
 
-Gelen kutusunda normal bir özel sohbete basılı tutup kaldırma işlemini seç. Yalnızca onay metni sohbeti gizleyeceğini söylüyorsa onayla.
+## İki işlem adını da oku
 
-> **Uygulamada** · Bu sohbeti gizlemek istediğinizden emin misiniz?
+1. **Mesajlar** içinde bire bir konuşmayı bul. Karşı hesabın kullanıcı adını kontrol et. Saklayabileceğin gerekli makbuzu işlemden önce kaydet.
+2. Satırı basılı tutup **Sohbeti sil** seç. Sonraki iletişim kutusu **bu sohbeti gizlemek** isteyip istemediğini sormalı.
+3. Amacın buysa **Listemden sil** ile onayla. Gelen kutusu yenilendiğinde satırın kaybolduğunu doğrula.
 
-Grup satırında işlem gruptan ayrılmak anlamına gelebilir. Üye kalmak istiyorsan iptal edip sessize al. Sohbeti gizlemek karşı tarafın kopyasını da değiştirmez.
+Soruda **Gruptan ayrıl** yazıyorsa iptal et. Bu işlem üyeliğini sonlandırır. Yalnızca daha az bildirim istiyorsan [grubu sessize al](/messaging/mute/).
+
+Son on alışverişini gözden geçirirken iade ya da değişim bekleyen sohbetleri sakla. Önizlemedeki “Tamamlandı” mesajı kargoyu anlatıyor olabilir. İade henüz sonuçlanmadıysa konuşmayı gizlemeden önce son yazışmayı kontrol et.
+
+## Konuşma geri gelebilir mi?
+
+Yeni etkinlik konuşmayı tekrar görünür yapabilir. Örneğin satıcı ertesi sabah koltuk değişikliği gönderebilir. Yeni mesajı görmek eski makbuzun da geri geleceği anlamına gelmez. Satıcının kopyası bu işlemden etkilenmez.
+
+## Amacın farklıysa
+
+Yanlış gönderdiğin ileti için gizlemeden önce [Herkesten geri al](/messaging/retract/) seçeneğine bak. İstenmeyen temas tekrarlanıyorsa [engellemeyi](/privacy/block/) incele. Sohbeti koruyup sayacı temizlemek için [Okundu olarak işaretle](/messaging/mark-read/) kullan.

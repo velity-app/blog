@@ -1,7 +1,8 @@
 ---
 title: Name the invalid command fields
-description: Tell the sender which dimension needs correction.
+description: "Report invalid command arguments by name in a Velity bot. Test missing integers, multiple errors and range limits before calculating an area."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1105
 related:
   - bot/seat-count
@@ -13,6 +14,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+A print shop takes label sizes in millimetres. When a customer enters `6 blue`, asking them to recheck the height saves them from retyping a correct width. A negative height needs a different explanation.
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
@@ -70,3 +73,45 @@ node option-errors.mjs
 ```
 
 Try `/box 6 blue` where free input is possible. The error list names height. Then try 6 and 4 for an area of 24. Distinguish a missing integer from an out-of-range one.
+
+## Follow a request through both checks
+
+`/box one` produces `Check: width, height`. The first token fails conversion and the second is missing. With `/box 6 blue` the parser retains width 6. Stop before multiplication even though one getter worked.
+
+`/box 0 4` passes integer parsing. Zero is a number, but it would produce an unusable label. The second guard returns `Use 1–1000`. Try `1 1000` and `1001 1` to check both sides of the upper limit.
+
+## Turn errors into instructions
+
+Map `height` to “Enter the second size in whole millimetres, for example /box 6 4”. Mention the resulting unit, mm², in the reply. If the shop starts accepting fractions, change the option type and [test decimal formats](/bots/decimal/) before adjusting the calculation.
+
+## Check the parser without signing in
+
+Save this as `check.mjs` beside the example. Run `node check.mjs` with the same SDK installed. Each row gives the raw arguments, expected values and invalid fields. An assertion failure identifies the input that changed. A silent exit means all cases passed.
+
+```js
+import assert from 'node:assert/strict'
+import { CommandOptions } from 'velity'
+
+const cases = [
+  ['6 blue', { width: 6 }, ['height']],
+  ['one', {}, ['width', 'height']],
+  ['0 4', { width: 0, height: 4 }, []],
+  ['6 4', { width: 6, height: 4 }, []],
+]
+for (const [text, values, errors] of cases) {
+  const parsed = new CommandOptions(
+    [
+      { name: 'width', description: 'width', type: 'INTEGER', required: true },
+      {
+        name: 'height',
+        description: 'height',
+        type: 'INTEGER',
+        required: true,
+      },
+    ],
+    String(text),
+  )
+  assert.deepEqual(parsed.toJSON(), values, JSON.stringify(text))
+  assert.deepEqual(parsed.errors, errors, JSON.stringify(text))
+}
+```

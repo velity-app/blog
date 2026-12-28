@@ -1,7 +1,8 @@
 ---
-title: Kaybolan telefondan çıkış yap
-description: Elindeki bir cihazdan diğer oturumları sonlandır.
+title: Kayıp telefondaki Velity oturumunu kapat
+description: "Kayıp telefondaki Velity oturumunu başka cihazdan kapat. Tek oturumu kaldırma ve diğer oturumları kapatma arasında seçim yap, hesaplarını kontrol et."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1121
 related:
   - baslangic/logout
@@ -14,6 +15,15 @@ related:
 
 Önce **Bu cihaz** işaretini bul. Benzer isimli iki telefonu ayırt edemiyorsan diğer oturumları birlikte kapatıp kapsamı onayla.
 
-> **Uygulamada** · Diğer tüm oturumları sonlandırmak istediğinizden emin misiniz?
+> Diğer tüm oturumları sonlandırmak istediğinizden emin misiniz?
 
-Tabletinde de yeniden giriş yapman gerekecek. Listeyi tekrar açıp beklemediğin şekilde geri gelen oturumları incele.
+## Kaç oturumu kapatacağını belirle
+
+Tren yolculuğundan sonra telefonunu bulamadığını düşün. Yanında dizüstü bilgisayarın ve Velity oturumu açık bir tabletin var. Tabletten başla. Başka bir açık oturumun yoksa kendi kontrolündeki bir telefonda [giriş yap](/getting-started/existing-user/) ve gerekiyorsa [e-posta doğrulamasını](/getting-started/login-code/) tamamla.
+
+- **Tek kayıp telefon, belirgin cihaz adı.** [Açık oturumlarda](/privacy/sessions/) son kullanım saatini yolculukla karşılaştır. Kayıp telefonun yanındaki kaldırma düğmesini seç. Devam etmeden onaydaki adı oku.
+- **Birbirine benzeyen birkaç kayıt.** Elindeki cihazdan diğer oturumları kapat. O profili kullanan diğer cihazların tamamında yeniden giriş gerekir. İşlemi tabletten onayladıysan tablet bağlı kalır.
+
+## Telefonda bulunan tüm profilleri gözden geçir
+
+Hem proje hesabın hem kişisel hesabın varsa her biri için incelemeyi tekrarla. Diğer cihazlarını tekrar bağlamadan önce kayıp telefonun listeden çıktığına bak. Parolanı başka biri biliyor olabilirse [değiştir](/privacy/change-password/). Velity oturumunu sonlandırmak telefondaki verileri silmez.

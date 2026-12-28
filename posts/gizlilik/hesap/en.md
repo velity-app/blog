@@ -1,7 +1,8 @@
 ---
-title: Set boundaries before sharing
-description: Choose who can see a post, start a conversation or check whether you have read a message.
+title: Make your account private and manage who can reach you
+description: "Make a Velity account private, choose who can message, invite or mention you, then check the result with three different follow relationships."
 date: 2026-12-28
+updated: 2026-12-29
 order: 3
 related:
   - baslangic/ilk-adimlar
@@ -30,3 +31,15 @@ Notice the last row. Following a guest allows that person to invite you under th
 ## Adjust activity and read receipts
 
 Set activity sharing and read receipts independently. Disable receipts if you are comfortable losing the ability to see other people’s receipts too. Close and reopen Privacy to confirm all four choices and both switches.
+
+## Test the club setup with three people
+
+Before sharing a members-only photo, use [both connection lists](/getting-started/connections/) to check how the choices above affect individual people. Assume the account is private.
+
+- **Eda follows you, you don’t follow Eda.** She is an approved follower and in your [note audience](/privacy/note-audience/). Your invitation filter excludes her. If she needs to organize events, consider whether you want to follow her.
+- **You follow Can, he hasn’t followed you.** He passes the mention and invitation filters. He needs your approval as a follower to see private posts. Check pending requests if he cannot see the event photo.
+- **You and Deniz don’t follow each other.** Deniz can still send a [message request](/privacy/requests/) under Everyone. Accepting a conversation and approving a follower are two separate decisions.
+
+## After registration closes
+
+If the club no longer takes enquiries, narrow message requests and update any “DM to join” text in your [bio](/getting-started/bio/). Review existing conversations separately. Ask one approved member to locate a harmless test post before you publish anything personal.

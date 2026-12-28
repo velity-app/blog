@@ -1,7 +1,8 @@
 ---
 title: Gelen eki teslim sırasında kontrol et
-description: Erişim geçerliyken özgün olayı kullan.
+description: "Velity botuna gelen ilk belgeyi teslim sırasında oku. Özgün olayı kullan, dosyayı görselden ayır ve geçici medya bağlantısını koru."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1475
 related:
   - bot/text-file
@@ -11,6 +12,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Bir teslim botunun kapak fotoğrafından sonra gelen belgeyi bulması gerekiyor. İlk ek ve ilk dosya farklı konumlarda olabilir. Erişim istemeden önce türe göre seçim yap.
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Abonelikler girişte uygulanır.
 
@@ -41,3 +44,13 @@ node incoming-file.mjs
 ```
 
 İzinli sohbete bir belge gönder. Yalnızca medya türü yazılmalı. Dönen URL’yi kaydetme. Kopyalanmış olay veya gecikmiş çağrı aktif teslim bilgisini yeniden kullanamaz.
+
+## Üç ek düzeni dene
+
+Yalnızca fotoğraf gönder. İşleyici medya istemeden döner. Fotoğrafın arkasına bir belge ekle. `find` fotoğrafı atlar ve günlükte `file` görünür. Son olarak [iki belgeyi birlikte gönder](/bots/two-files/). `find` ilk eşleşmede durduğu için tek satır bekle.
+
+İkisini de incelemek için `for...of` döngüsünde dosya dışındaki türleri atla. Her sorguyu dinleyici içinde bekle. Sonuçları bağlantılarını yazdırmadan yerelde say.
+
+## Arka plan işi neden erişimi kaybeder?
+
+SDK teslim sırasında özgün `m.event` nesnesini teslim bilgisiyle eşleştirir. `{ ...m.event }` gibi bir kopya bu bağı taşımaz. Zamanlayıcı da dinleyici bittikten sonra çalışabilir. Dosyayı etkin işleyicide çözümle. Herkese açık gönderi için ayrı [gönderi medyası sorgusunu](/bots/community-media/) kullan.

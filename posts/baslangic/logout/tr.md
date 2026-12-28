@@ -1,7 +1,8 @@
 ---
-title: Ödünç telefonda oturumu kapat
-description: Hesabını silmeye almadan kullandığın cihazdan çık.
+title: Ödünç telefonda Velity oturumunu kapat
+description: "Paylaşılan bir telefonda Velity oturumunu kapat, açık kalan hesabı kontrol et ve gerekirse ödünç telefonun oturumunu uzaktan sonlandır."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1090
 related:
   - baslangic/add-account
@@ -14,6 +15,18 @@ related:
 
 Profilde etkin kullanıcı adını doğrula. Ayarlarda oturum bölümüne in, çıkış seçeneğine dokunup onayla. Başka bir profil açılırsa işlem yapmadan önce adına bak.
 
-> **Uygulamada** · Bu cihazdaki mevcut oturumu kapat
+> Bu cihazdaki mevcut oturumu kapat
+
+## Bir cihaz, iki kişi, üç hesap
+
+Bir ekip arkadaşının telefonunu ödünç aldın. Hem kişisel hesabını hem de yönettiğin proje hesabını kontrol ettin. Arkadaşının hesabına geri döndüğünde ekranda onun profili görünür. Yine de senin oturumların [Hesap değiştir](/getting-started/add-account/) listesinde açık kalmış olabilir.
+
+1. Saklamak istediğin yarım işleri tamamla. Hangi profilinin etkin olduğuna bak. O hesaptan çık ve ekranın yüklenmesini bekle.
+2. İkinci hesabına da erişebiliyorsan onu seçip çıkış işlemini tekrarla. Arkadaşının hesabında işlem yapma.
+3. Uygulama giriş ekranına döndüyse orada bırak. Sırf sonucu kontrol etmek için ödünç telefonda yeniden oturum açman gerekmez.
+
+## Sonucu kendi telefonundan doğrula
 
 Telefonu geri verdiysen kendi cihazında **Güvenlik → Açık oturumlar** bölümüne gir. Ödünç telefonu cihaz adı ve son kullanım zamanından bul.
+
+Kullandığın her hesap için [açık oturumları](/privacy/sessions/) incele. Telefonu 16.30’da teslim ettiysen o saatlerdeki etkinlikleri telefonun modeliyle birlikte değerlendir. Cihaz adı belirsizse onaylamadan önce [diğer oturumları kapatmanın](/privacy/lost-phone/) kendi cihazlarını nasıl etkileyeceğine bak.

@@ -1,7 +1,8 @@
 ---
 title: Notların için hedef kitle seç
-description: Kısa güncellemeyi kimlerin göreceğine takipçi listenden karar ver.
+description: "Velity’de 24 saatlik notunun hedef kitlesini seç. Takipçileri incele, ertesi gün de anlaşılacak bir not yaz ve plan değişirse notu kaldır."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1041
 related:
   - baslangic/connections
@@ -14,4 +15,14 @@ related:
 
 Notlar 24 saat görünür. Notu seni takip edenlerle sınırlamak için takipçileri seç. Özellikle yeni istekler kabul ettiysen yazmadan önce takipçi listeni incele.
 
-Bu seçim seni takip edenlere, grup davetleri ise senin takip ettiklerine bakar. Kimse görmesin istiyorsan hiç kimseyi seç ve hassas bilgi paylaşmaktan kaçın.
+## Bu akşam bitecek prova için not
+
+Salı 17.00’de “Bu akşam küçük salonda buluşuyoruz” yazdın. Çarşamba sabahı uygulamayı açan biri provanın henüz başlamadığını düşünebilir. “Salı provası, küçük salon, 19.00” yazmayı dene. Not, sözünü ettiği etkinlik bittikten sonra da görünebilir.
+
+1. [Takipçi listende](/getting-started/connections/) yeni müzisyeni ve eski üyeleri ara. Takipçilerim seçiminde her ikisi de hedef kitleye girebilir. Yalnızca dörtlüye gidecek bilgi için o dört kişinin bulunduğu sohbeti kullan.
+2. Kendi notunu aç, gün ve saat içeren duyuruyu yazıp paylaş. Kendi hesabından tekrar oku. Özel giriş bilgilerini dışarıda bırak.
+3. Salon değişirse güncelleme seçeneğini kullanarak yeni salonu yaz. Prova sonunda bilgi geçerliliğini yitirdiyse notu sil.
+
+## Bir üye notu göremiyorsa
+
+Paylaşımın üzerinden geçen süreye ve kullandığın hesaba bak. Müzisyeni sen takip ediyorsan ama o seni henüz takip etmiyorsa kitleyi genişletmeden [bekleyen istekleri](/getting-started/follow-alerts/) incele.

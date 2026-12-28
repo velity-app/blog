@@ -1,17 +1,30 @@
 ---
-title: Eklerinin süresi dolan taslağı kurtar
-description: Süresi dolan yüklemeyi değiştirirken açıklamayı koru.
+title: "Velity taslağında süresi dolan medya nasıl yenilenir?"
+description: "Yedi günlük süre uyarısında açıklamayı koru, eski yüklemeleri değiştir ve fotoğrafları metinde anlatılan sıraya geri getir."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1024
 related:
   - paylasim/failed-post
   - paylasim/processing
 ---
 
-**Yeni gönderi → Fotoğraf veya video ekle**
+Velity, taslağa yüklenen medyayı **yedi gün** saklar. Süresi dolan ekin küçük resmi hâlâ hangi dosyayı seçtiğini hatırlatabilir. Önizlemenin görünmesi saklama süresini uzatmaz. Metni ve kullanılabilir durumdaki diğer ekleri korumak için mevcut taslakla devam et.
 
-Taslağı açık tut. Kaybetmek istemediğin metni kopyala, süresi dolan eki kaldır ve aslını cihazdan yeniden seç. Yeni önizlemeyi bekle.
+## Elindeki içeriği koru
 
-> **Uygulamada** · Taslak medyasının 7 günlük saklama süresi doldu. Süresi dolan ekleri kaldırıp yeniden seçin.
+Aynı cihaz ve hesapta **Yeni gönderi** ekranını aç. Taslak medyasının süresi dolduysa açıklamayı özel bir yere kopyala. Hangi fotoğraflardan bahsettiğini not et. Yanlışlıkla geri tuşuna basarsan **Düzenlemeye Devam Et** seçeneğini kullan. Vazgeçersen taslak silinir.
 
-Kalan eklerin sırasını kontrol et. Asıl dosya yalnızca buluttaysa tekrar denemeden önce cihaza indir.
+Önizlemeleri kaldırmadan asıl dosyaları bul. Örneğin bir pazar duyurusunda geçen hafta seçtiğin afiş, dün eklediğin harita ve ikisini anlatan bir açıklama olsun. Afişi galeride tam boy aç. Yalnızca buluttaki önizleme geliyorsa [asıl dosyayı indir](/sharing/local-copy/).
+
+## Ekleri tek tek değiştir
+
+1. Süresi dolan afişi taslaktan kaldır. Haritayı bırak. Uyarıda hangi fotoğraf olduğu belirtilmiyorsa yeniden ekleyebileceğin en eski yüklemeyle başla.
+2. **Fotoğraf veya video ekle** seçeneğinden afişi yeniden seç. Üzerindeki tarihi oku. Yeni afişi kullanıyorsan açıklamadaki tarih de değişebilir.
+3. Yeni önizlemeyi bekle. Afiş ikinci sıraya geldiyse “yol tarifi ikinci fotoğrafta” ifadesinin doğru kalması için [afişi sola taşı](/sharing/photo-set/).
+
+## Paylaş hâlâ etkinleşmiyorsa
+
+Birden fazla ekin süresi dolmuş olabilir. Her değişiklikten sonra uyarıyı kontrol et. İşleniyor yazısı yeni yüklemenin hazırlandığını gösterir. [Hatalı ek uyarısı](/sharing/failed-post/) için ayrıca işlem gerekir.
+
+Asıl fotoğraf kayıpsa metindeki göndermeleri düzelt. Pazar örneğinde haritanın tek başına anlamlı olması için saatleri ve adresi açıklamaya yaz. Yayımlamadan önce metni tekrar oku.

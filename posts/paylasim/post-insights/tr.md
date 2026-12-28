@@ -1,7 +1,8 @@
 ---
-title: İki gönderiyi adil karşılaştır
-description: Performansı karşılaştırırken akışta geçen süreyi hesaba kat.
+title: "Velity gönderi istatistiklerini aynı dönemle karşılaştırma"
+description: "Gösterim, benzersiz hesap, beğeni ve yorum sayılarını oku. İki gönderiyi doğru tarih aralığında örnek hesapla karşılaştır."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1364
 related:
   - baslangic/profile-insights
@@ -9,10 +10,23 @@ related:
   - paylasim/reels
 ---
 
-**Gönderi seçenekleri → İstatistikleri gör**
+Kendi gönderini açıp **Gönderi seçenekleri → İstatistikler** yolunu izle. **7**, **30** veya **90 gün** seç. Seçilen süre gösterim ve benzersiz hesap sayılarına uygulanır. Beğeni ve yorumlarda gönderinin güncel toplamı gösterilir. Bu fark özellikle eski gönderilerde önemlidir.
 
-Kendi gönderinin istatistiklerini aç. Gösterilen aralıktaki gösterim ve etkileşimleri kaydet. Benzer yaştaki ikinci gönderiye aynı ölçülerle bak.
+## Erişimi ve tekrarları karşılaştır
 
-> **Uygulamada** · Son 7 günlük gönderi etkileşim ve gösterim performansın
+Bir atölye afişi yedi günde 400 gösterime ve 250 benzersiz hesaba ulaşmış olsun. 400’ü 250’ye böldüğünde **hesap başına yaklaşık 1,6 gösterim** bulursun. Bazı hesaplar afişi bir kez, bazıları birkaç kez görmüş olabilir. Bu ortalamadan kimlerin tekrar baktığını çıkaramazsın.
 
-100 gösterimde 10 ve 400 gösterimde 20 beğeni, yüz gösterim başına 10 ve 5 beğeni eder. Bu oran tekrar içerebilen gösterimleri kullanır.
+Gösterim grafiğindeki bir noktaya dokunarak tarihini ve değerini incele. Grafik en fazla 14 günlük nokta gösterir. Daha uzun aralıklarda yalnızca görünen noktaları toplamak yerine özet sayılara bak.
+
+## İki yeni gönderiyi karşılaştır
+
+Seçili aralıkta yayımlanmış iki gönderiyi aynı süre geçtikten sonra ölç.
+
+1. Eğitim gönderisi 100 gösterimde 10 beğeni almış. Bu **100 gösterim başına 10 beğeni** eder.
+2. Afiş 400 gösterimde 20 beğeni almış. Bu **100 gösterim başına 5 beğeni** eder.
+
+Afiş daha fazla beğeni toplamış. Eğitim gönderisi ise gösterime oranla daha çok beğenilmiş. İki sayı da atölyeye kaç kişinin geldiğini söylemez.
+
+## Yanıltıcı oranlardan kaçın
+
+Bir aylık gönderinin tüm beğenilerini son yedi günün gösterimlerine bölmek dönemleri karıştırır. İki gönderinin de yayın süresini kapsayan bir aralık seç veya incelediğin dönemdeki beğeni değişimini kaydet. Gösterim sıfırsa oranı boş bırak. Hesabın geneli için [profil istatistiklerine](/getting-started/profile-insights/) bak.

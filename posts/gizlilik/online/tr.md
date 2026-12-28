@@ -1,7 +1,8 @@
 ---
-title: Okurken aktiflik bilgisini gizle
-description: Çevrim içi durumu ve okundu bilgisi için ayrı seçimler yap.
+title: Velity’de çevrim içi durumunu gizle
+description: "Velity’de aktifliğini gizle ve görüldü bilgisini ayrı ayarla. Bekleyen bir istekte ve kabul edilmiş sohbette nelerin değiştiğini incele."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1061
 related:
   - gizlilik/read-receipts
@@ -13,6 +14,18 @@ related:
 
 Aktiflik paylaşımını kapat. Okundu durumunu da paylaşmak istemiyorsan hemen altındaki okundu anahtarını incele. Geri döndüğünde iki değeri kontrol et.
 
-> **Uygulamada** · Bu kullanıcı sana mesaj göndermek istiyor. Kabul edene kadar okundu bilgisi veya durumunu göremez.
+> Bu kullanıcı sana mesaj göndermek istiyor. Kabul edene kadar okundu bilgisi veya durumunu göremez.
+
+## Sohbetlerine uygun birleşimi seç
+
+Ders aralarında gelen mesajları okuyor, yanıtlarını akşam yazıyorsun. Çevrim içi olduğun zamanları paylaşmadan belirli bir duyuruyu okuduğunu göstermek isteyebilirsin. Önce karşı tarafın hangi bilgiyi görmesini istediğini belirle.
+
+- **Duyuruyu okudun mu?** Karşılıklı okundu bilgisi işine yarıyorsa Aktifliğimi paylaş seçeneğini kapatıp [Görüldü bilgisini](/privacy/read-receipts/) açık bırak.
+- **Şu anda aktif misin?** Yalnızca aktifliğini paylaşmak istiyorsan aktifliği açıp görüldü bilgisini kapat. Bu durumda sen de başkalarının okundu bilgisini göremezsin.
+- **İkisi de görünmesin.** İki anahtarı kapat. Teyit gereken durumlarda “Salon değişikliğini gördüm, sayıyı akşam bildireceğim” gibi kısa bir yanıt yaz.
+
+## İlk mesajda ne değişiyor?
 
 Bekleyen mesaj isteğinin ayrı görünürlük kuralları vardır. Kabul ettiğinde ek kısıtlama kalkacağı için tercihlerini önceden incele.
+
+Bir arkadaşınla kontrol etmek için daha önce kabul edilmiş bir sohbet seç. [Kararını bekleyen](/messaging/accept-request/) biri zaten bu bilgileri sınırlı görür. Bu örnek, kabulden sonra aynı kişinin ne göreceğini anlamak için yeterli olmaz.

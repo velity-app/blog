@@ -1,7 +1,8 @@
 ---
-title: Search a topic across tags and posts
-description: Find a community even when you only remember a keyword.
+title: "How to search Velity by hashtag, keyword or username"
+description: "Use a plain word to discover tags, switch to matching posts and narrow the results to an account with the @ prefix."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1334
 related:
   - paylasim/search-history
@@ -9,10 +10,18 @@ related:
   - paylasim/new-post
 ---
 
-**Search → Tags**
+The first character changes what Velity looks for. Start with a plain word when you have a topic, a hashtag when you know the label, or an @ sign when you remember the account.
 
-Enter at least two characters, for example `izmir`. Use Tags to look for a topic and Posts to find the word inside a post. People searches accounts.
+## Try three versions of one search
 
-> **In the app** · Enter at least two characters.
+1. **izmir**. Open Search and enter at least two characters. Pause briefly. A keyword can bring back accounts, matching tag suggestions and a small preview of posts. Tap **More posts** to browse beyond the preview.
+2. **#izmir**. Choose a suggested hashtag or type it with the # sign. Velity switches to posts. Use the tag as it appears on a relevant post, especially when an event name joins several words.
+3. **@izmir**. Use this form to look for usernames. Compare the full handle and profile details before assuming a result belongs to the organizer you remember.
 
-Try a shorter distinctive word if a long phrase yields nothing. For a private message, switch to search inside that conversation.
+## Recover a half-remembered event
+
+Imagine you saw a weekend ceramics market in İzmir. Try “ceramics” or the venue name before typing a long description. Open one promising post and inspect its hashtags. If it includes a more specific event label, tap that label to compare other posts about the same market.
+
+## Check where you saw the words
+
+The empty search screen can show popular tags alongside [recent searches](/sharing/search-history/). A suggested tag is not proof that you searched for it. If a friend sent the market address privately, use [search inside the conversation](/messaging/search-a-chat/) instead.

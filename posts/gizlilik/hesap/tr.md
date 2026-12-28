@@ -1,7 +1,8 @@
 ---
-title: Paylaşmadan önce sınırlarını belirle
-description: Gönderilerini kimlerin görebileceğini ve sana kimlerin mesaj gönderebileceğini seç.
+title: Hesabını gizle ve sana kimlerin ulaşabileceğini seç
+description: "Velity hesabını gizle, mesaj, davet ve etiketleme izinlerini belirle. Sonucu üç farklı takip ilişkisi üzerinden kontrol et."
 date: 2026-12-28
+updated: 2026-12-29
 order: 3
 related:
   - baslangic/ilk-adimlar
@@ -30,3 +31,15 @@ Son satıra dikkat et. Bu düzende konuğu takip edersen seni gruba davet edebil
 ## Aktiflik ve görüldü bilgisini ayarla
 
 Aktiflik ve okundu bilgisini ayrı seç. Okundu bilgisini kapattığında sen de başkalarının okundu bilgisini göremezsin. Gizliliği kapatıp yeniden açarak dört seçimi ve iki anahtarı kontrol et.
+
+## Kulüp ayarlarını üç kişi üzerinden sına
+
+Üyelere özel bir kare paylaşmadan önce [iki bağlantı listesine](/getting-started/connections/) de bakarak yukarıdaki seçimlerin kişilere nasıl yansıyacağını incele. Hesabın gizli olduğunu varsayalım.
+
+- **Eda seni takip ediyor, sen Eda’yı takip etmiyorsun.** Kendisi onaylı takipçin ve [notlarının hedef kitlesinde](/privacy/note-audience/). Davet ayarın Eda’yı dışarıda bırakıyor. Etkinlikleri düzenleyecekse onu takip etmek isteyip istemediğini düşün.
+- **Sen Can’ı takip ediyorsun, o seni takip etmiyor.** Etiket ve davet filtrelerinden geçebilir. Gizli gönderilerine erişmesi için takip isteğini kabul etmen gerekir. Etkinlik fotoğrafını göremiyorsa bekleyen isteklere bak.
+- **Deniz’le birbirinizi takip etmiyorsunuz.** Herkes seçeneği açıkken Deniz sana [mesaj isteği](/privacy/requests/) gönderebilir. Sohbeti kabul etmekle takipçiyi onaylamak iki ayrı karardır.
+
+## Kayıtlar kapandığında
+
+Kulüp artık başvuru almıyorsa mesaj isteklerini sınırla ve [biyografideki](/getting-started/bio/) “Katılmak için yaz” çağrısını güncelle. Mevcut konuşmaları ayrıca gözden geçir. Kişisel bilgi paylaşmadan önce onaylı bir üyeden deneme gönderisini bulmasını iste.

@@ -1,7 +1,8 @@
 ---
-title: Read an account restriction
-description: Distinguish a warning from a restriction with an end date.
+title: Read your account status and restriction dates
+description: "Read Velity Account status, compare a warning with a publishing restriction and separate the end date from the appeal deadline."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1171
 related:
   - gizlilik/report-message
@@ -12,6 +13,18 @@ related:
 
 Tap the account status area in Settings. Read the current level and any end date first. Then open the matching dated action to identify its category.
 
-> **In the app** · Your status reflects valid violations in the last 30 days. Active restrictions and account closure take priority.
+> Your status reflects valid violations in the last 30 days. Active restrictions and account closure take priority.
 
-A warning records an issue. A publishing restriction can stop posts and stories. Check the action and its deadline before deciding whether to appeal.
+## Start with what you can do today
+
+A photo fails to publish and you remember seeing a warning last week. Open the current status before assuming the warning explains the failed upload.
+
+- **Good standing.** If a particular upload fails, inspect the [post error](/sharing/failed-post/) and media first.
+- **Warning or at risk.** Read the recorded action and its category. Repeated violations can lead to restrictions. Look for a specific active restriction before concluding posting has stopped.
+- **Restricted.** Posts and stories are temporarily unavailable. Read the end date if shown. **Closed** is a different decision. Inspect the entry and available review options.
+
+## Keep three dates separate
+
+For a decision recorded on 2 May with a restriction ending on 5 May, 2 May identifies the action and starts the 30-day appeal period. 5 May describes the restriction. Use the actual deadline printed beside [Appeal](/privacy/appeal/) to plan a response. A later decision has its own dates.
+
+Expand the status explanation to check the rules. Look at pending appeals on the summary and read each decision’s result separately. An overturned decision no longer counts toward your status.

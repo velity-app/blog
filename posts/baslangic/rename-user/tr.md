@@ -1,7 +1,8 @@
 ---
-title: Kullanıcı adı değişiklik hakkını koru
-description: Kişisel kullanıcı adından proje adına geçişi planla.
+title: 14 günlük sınırı aşmadan kullanıcı adını değiştir
+description: "Velity’de kullanıcı adını 14 günlük değişiklik sınırına göre planla. Yeni yazımı doğrula, eski kullanıcı adının geçtiği bağlantıları güncelle."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1110
 related:
   - baslangic/handle
@@ -11,8 +12,20 @@ related:
 
 **Profil → Profili düzenle → Kullanıcı adı**
 
-Değişecek alanı belirle. İmzan değiştiyse Ad alanını düzenle. Yeni bir @ad için kullanıcı adı alanında uygunluk sonucunu bekleyip kaydet.
+Değişecek alanı belirle. İmzan değiştiyse Ad alanını düzenle. Yeni bir @ad için kullanıcı adı alanındaki yazımı kontrol edip kaydet.
 
-> **Uygulamada** · Kullanıcı adını 14 günde en fazla 2 kez değiştirebilirsin.
+> Kullanıcı adını 14 günde en fazla 2 kez değiştirebilirsin.
+
+## Düzeltme payı bırak
+
+`@eda` hesabını `@eda_reads` adlı bültene dönüştürdüğünü düşün. Pazartesi geçici olarak `@eda_books` adını kaydettin. Çarşamba logo hazır olunca son adı olan `@eda_reads` yazıp kaydettin. İki değişiklik de 14 günün içinde kaldı. Cuma fark ettiğin yazım hatasını düzeltmek için beklemen gerekebilir.
+
+1. Düzenleyicinin dışında iki alternatif hazırla. [Karakter kurallarına](/getting-started/handle/) bak ve ikisini de sesli oku. Baskıya geçmeden önce alt çizginin nerede olacağına karar ver.
+2. Seçtiğin yazımı `@` olmadan gir. Okurlar seni Eda diye biliyorsa [Ad](/getting-started/name/) alanını öyle bırak. Bir kez kaydet ve profilde sonucu oku.
+3. Kaydet pasifse metnin değiştiğinden ve iki ad alanının da geçerli olduğundan emin ol. Kayıt başarısızsa diğer seçeneğe geçmeden önce hatayı oku.
+
+## Eski yazımı nerelerde aramalısın?
 
 Kaydettiğin profilden yeni yazımı kontrol et ve yönettiğin bağlantıları güncelle. Geçici bir yazım da değişiklik hakkı kullanır.
+
+Bültenin alt bilgisinden, internet sitenden ve etkinlik afişlerinden başla. Bir okurdan yeni kullanıcı adını arayıp fotoğrafı ve biyografiyi doğrulamasını iste. Yeni sayıyı göndermeden önce dış bağlantıları yayımlandıkları sayfadan açıp dene.

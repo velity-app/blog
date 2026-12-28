@@ -1,7 +1,8 @@
 ---
 title: Count messages after a reply target
-description: Use an exclusive forward cursor from a known parent.
+description: "Find Velity messages sent after a quoted update. Follow the forward cursor, recognize a full page and distinguish later activity from replies."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1295
 related:
   - bot/recent-messages
@@ -13,6 +14,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+A teammate returns to a busy conversation and quotes yesterday’s handover. They want to know how much activity followed it. That includes unrelated messages in the channel, even when nobody replied directly to the handover.
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
@@ -54,3 +57,13 @@ node newer-page.mjs
 ```
 
 Reply to an older message with `/newer`. The page begins with the earliest newer message. It may include the command. A full page indicates that more results are possible.
+
+## Use the quote as a checkpoint
+
+Assume A is the quoted message and B, C, D, E arrived later. With a temporary limit of 2, the first page gives B and C. Use C’s ID as the next `after` value to read D and E. A is excluded throughout. If the command itself follows E, another page may contain it.
+
+Run `/newer` without quoting anything. The guard returns `Reply to a message first` before making a history request.
+
+## Define what counts as a reply
+
+To count direct responses only, compare each row’s `replyToMessageId` with the original A, even as your pagination cursor advances. Keep the original target and the moving cursor in separate variables. To check the quoted message itself, [resolve its reference](/bots/message-parent/).

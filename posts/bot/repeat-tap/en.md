@@ -1,7 +1,8 @@
 ---
 title: Make a repeated RSVP harmless
-description: Track one response per user and card for a running process.
+description: "Handle duplicate RSVP taps in a Velity bot. Test two attendees on one card and design a durable reservation key for multiple cards."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1165
 related:
   - bot/retry-key
@@ -11,6 +12,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Someone taps Join on a slow connection. Before the confirmation arrives, they tap again. These can be two genuine interactions even when delivery retries are handled correctly. Which event should consume a seat?
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
@@ -61,3 +64,15 @@ node repeat-tap.mjs
 ```
 
 Tap Join twice on one card, then try a fresh card. The first pair shares a key. This bounded memory demo forgets earlier entries after restart or eviction. Use a durable unique constraint for real reservations.
+
+## Walk through three sign-ups
+
+1. Ada taps card A. Its channel, message and user IDs form a new key. She sees `Added for this demo`.
+2. Ada taps A again. The same key produces `Already on the list`. Bora can still join because his user ID differs.
+3. Send another `/rsvp` for the same meetup. Ada can join on B because the message ID changed.
+
+The check and insert run before the first network wait. Moving a slow lookup between them would let two handlers observe the same empty slot.
+
+## Choose the right reservation boundary
+
+The 501st distinct key evicts the oldest. For a real meetup, map every card to a stable event ID. Enforce uniqueness on event and user together in storage. Commit the reservation and seat change together, then send confirmation. If the [reply needs a retry](/bots/retry-key/), read the saved reservation before touching capacity again.

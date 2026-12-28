@@ -1,7 +1,8 @@
 ---
-title: Write a bio that survives the preview
-description: Put the detail visitors need in the first line.
+title: Write a profile bio that works in three lines
+description: "Write a Velity bio that works in three lines, use the 300-character counter and turn a vague introduction into a practical invitation."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1130
 related:
   - baslangic/profile-link
@@ -12,6 +13,18 @@ related:
 
 Start with a concrete line like “Saturday photo walks in İzmir”. Use the rest of the 300-character allowance for meeting details. Keep the booking address in Links.
 
-> **In the app** · Your profile changes have not been saved.
+> Your profile changes have not been saved.
+
+## Rewrite a real invitation
+
+“We love exploring, meeting new people and making memories. Join us!” is friendly but leaves three questions open. What happens, where does it happen and can a beginner come? Try a version that answers those questions in order.
+
+> Saturday photo walks in İzmir. Beginners welcome. A phone camera is enough. Next route and signup below.
+
+Put the registration page in [Links](/getting-started/profile-link/). If you prefer “Message us to join”, check [message requests](/privacy/requests/) first. Someone who just discovered you may fall outside your current audience.
+
+## Check how it wraps
+
+The editor counts up to 300 characters. The profile preview uses three lines, so the first sentence matters on a narrow screen. Extra blank lines can collapse when saved. Put the main idea first and read the result on your phone without expanding it.
 
 If the discard prompt appears, keep editing and save. Read the collapsed profile first. A visitor should understand the activity before expanding the text.

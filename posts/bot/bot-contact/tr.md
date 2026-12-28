@@ -1,7 +1,8 @@
 ---
-title: Botun özel mesaj erişimini anla
-description: Botu başlatmanın neye izin verdiğini ve nasıl durduracağını öğren.
+title: "Velity botunun sana özel mesaj göndermesini açma ve kapatma"
+description: "Bir botun sana hangi durumda yazabileceğini öğren, özel mesaj iznini kapat ve kendi tercihini grup izinlerinden ayırt et."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1575
 related:
   - bot/grup-etiketleri
@@ -10,10 +11,20 @@ related:
   - bot/welcome
 ---
 
-**Mesaj izni → Botu başlat**
+Bir botu başlattığında veya ilk özel mesajını gönderdiğinde bot sen durdurana ya da engelleyene kadar sana yazabilir. Bir yorumda etiketlemen veya grupta etkileşime girmen tek başına bu izni vermez.
 
-Bot profilini açıp mesaj erişimini incele. Başlatmak veya ilk özel mesajı göndermek iletişime izin verir. Yalnızca yorumda etiketlemek bu izni vermez.
+## Başlatmadan önce botu kontrol et
 
-> **Uygulamada** · Başlatırsan veya ilk mesajı gönderirsen bu bot, sen durdurana ya da engelleyene kadar sana yazabilir.
+Gönüllü grubunun vardiya hatırlatmaları için bot kullandığını düşün. Koordinatör grupta botu etiketledi. Özel mesaj izni vermeden önce herkese açık profilini inceleyip kullanıcı adını koordinatörle doğrulayabilirsin.
 
-Özel iletişimi kesmek için botu durdur veya engelle. Grup izinlerini yönetici ayrıca yönetir.
+1. Doğru botla birebir sohbeti ve sohbet ayarlarını aç. **Mesaj izni** bölümünü bul.
+2. Mevcut durumu oku. Mesajlar kapalıysa ve hatırlatma almak istiyorsan **Botu başlat** seçeneğini kullan. İlk özel mesajı göndermek de izin verebilir.
+3. **Bu bot sana mesaj gönderebilir** yazısını doğrula. Sohbete `/` yazarak mevcut komutlara bak. Başlatmak iletişim izni verir. Bot bir hatırlatma komutu sunuyorsa ayrıca o komutu seçmen gerekebilir.
+
+## Gelecek mesajları durdur
+
+**Mesaj izni** bölümüne dönüp **Botu durdur** seçeneğine dokun. Mesaj izninin kapandığını kontrol et. Bot geçici olarak kullanılamıyorsa bile panelde iznin açık olduğu görünebilir. Yanıt beklemeden bu izni geri alabilirsin.
+
+## Grubunda ne değişir?
+
+Özel mesajları durdurmak botun seninle iletişimini etkiler. [Grup izinlerini](/groups/bot-permissions/) yönetici ayrıca düzenler. Botu durdurduktan sonra grupta başka bir kişiye yanıt verdiğini görürsen ayarları yeniden değiştirmeden hangi sohbete baktığını kontrol et.

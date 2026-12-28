@@ -1,17 +1,30 @@
 ---
 title: Send a photo for one opening
-description: Check the viewing mode before sending an image.
+description: "Send a view-once photo in Velity, verify the mode before sending and understand why leaving the viewer can end the recipient’s only opening."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1182
 related:
   - mesajlasma/expired-media
   - paylasim/photo-set
 ---
 
-**Messages → Add attachment → Gallery → View Once**
+A friend asks which of two jackets you chose. A quick photo they can open once works well. A train ticket they need to show twice would be a poor fit. Decide whether the recipient needs to consult the image again before choosing this mode.
 
-Select a photo in a regular chat. Enable View Once in the preview and verify the recipient before sending. Tell them to open it when ready.
+## Check the sending preview
 
-> **In the app** · This view-once media was permanently cleared after being opened.
+1. In a regular direct chat, confirm the recipient. Choose **Add attachment → Gallery** and select the photo.
+2. Enable **View Once** in the preview. Return to the composer and look for the View Once label on the attachment before sending.
+3. Keep the original separately if you need it later. Tell the recipient to open the photo when they have time to look at it.
 
-Once opened the item cannot be replayed. Keep your own original if you need it later. A viewing limit cannot guarantee that nobody makes a copy.
+For a first test, use a photograph of an ordinary object like a mug. Agree with a friend that they will open it, close the viewer and check the card again. This lets both of you understand the behavior before using it for a personal photo.
+
+## What counts as opening?
+
+Velity records the opening before showing the media. If an interruption sends the app into the background, the viewer can close. Returning to the chat may show **Opened** even if you barely saw the image. Avoid switching apps during viewing.
+
+If the card still shows an opening error, check the connection and read its current state. A consumed item cannot be replayed just by reconnecting. See [attachment expiry messages](/messaging/expired-media/) for the other possible explanations.
+
+## When a second look matters
+
+For instructions, send a [regular document](/messaging/document/) or a text summary. A single opening limits replay inside Velity. Share only material you are comfortable showing to the recipient, since the mode cannot guarantee nobody retains a copy.

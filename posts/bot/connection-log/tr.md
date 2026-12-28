@@ -1,7 +1,8 @@
 ---
 title: Bağlantının toparlanmasını izle
-description: Anahtar ve mesaj gövdelerini yazmadan bağlantı değişimlerini izle.
+description: "Node.js ile Velity botunun kopma ve yeniden bağlanma kayıtlarını oku. Bağlantı denemesini toparlanmadan ayır ve giriş hatasını kontrol et."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1425
 related:
   - bot/command-list
@@ -13,6 +14,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Alıcı `Attempt 1` yazıp sessiz kalıyor. Bu satır yeniden deneme kararını kaydeder. Botun tekrar mesaj alıp almadığı henüz belli değildir. Toparlandığını doğrulamak için ayrı bir gözlem kullan.
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Abonelikler girişte uygulanır.
 
@@ -45,3 +48,13 @@ node connection-log.mjs
 ```
 
 Geliştirme bağlantısı kullan. Geçici kesintide ready ile yeniden bağlanma denemelerini karşılaştır. Geçici hataları SDK yeniden denesin. Reddedilen girişte tekrar başlatmadan nedeni incele.
+
+## Kısa kesintinin kayıtlarını oku
+
+`Ready` sonrasında kurulu bağlantıda geçici hata oluşursa `Disconnected`, ardından `Attempt 1` ve `Attempt 2` görebilirsin. SDK denemeler arasındaki beklemeyi değiştirir. Tekrarlanan satırlar sürecin yeniden açıldığını göstermez. İlk hata hazır duruma geçmeden de oluşabilir. Bu durumda kopma satırı olmayabilir.
+
+Örnek `ready` için `once` kullanır. İlk zaman damgasının tekrar yazılmasını beklemek sağlıklı bir sınama olmaz. `bot.isReady()` değerine bak ve yeni deneme iletisini geçici bir [mesaj dinleyicisiyle](/bots/listeners/) doğrula.
+
+## Süreç kapanıyorsa
+
+Dıştaki catch bölümü reddedilen girişte çıkış kodunu 1 yapar. Bu durumu ve hata adını kaydet. Başka alıcı açmadan önce yapılandırmayı denetle. İsteğin tamamını, anahtarı veya mesaj gövdesini günlüğe yazma. İki alıcı asıl sorunu gizleyebilir.

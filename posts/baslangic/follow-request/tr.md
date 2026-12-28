@@ -1,7 +1,8 @@
 ---
 title: Gizli bir profili takip et
-description: Takip isteğinin hangi aşamada onay beklediğini anla.
+description: "Velity’de gizli hesaba takip isteği gönder veya isteğini geri çek. İstek gönderildi durumunu ve onaydan sonra gönderilere erişimi kontrol et."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1160
 related:
   - baslangic/follow-alerts
@@ -14,6 +15,18 @@ related:
 
 Kullanıcı adını doğrula, bir kez takip et ve istek gönderildi durumunu ara. Hesap sahibi karar verene kadar isteği beklemede bırak.
 
-> **Uygulamada** · Gönderileri görmek için takip isteği gönder.
+> Gönderileri görmek için takip isteği gönder.
+
+## Düğmenin durumunu adım adım oku
+
+Bir sınıf arkadaşın çizim defterini gizli `@ada_ciziyor` hesabında paylaşıyor. Hesabı buldun, profil fotoğrafını görüyorsun. Çizimlerin yerinde gizli hesap uyarısı var. Yalnızca profili açmakla takip isteği göndermiş olmazsın.
+
+1. **Takip et** düğmesine dokun. Kişi seni zaten takip ediyorsa **Sen de takip et** yazabilir. İşlemin tamamlanmasını bekle.
+2. **İstek gönderildi** yazıyorsa karar hesap sahibinde. Aynı düğmeye yeniden dokunursan isteğini geri çekersin. Yanlış Ada’yı seçtiysen bu yolu kullan.
+3. **Takip ediliyor** yazdığında Gönderi sekmesini aç. [Takip listende](/getting-started/connections/) kullanıcı adını tekrar kontrol et. Takip ediliyor düğmesine dokunmak takibi bırakma onayını açabilir.
+
+## Profil hâlâ boş görünüyorsa
 
 Gizli profil aramada görünebilir. Kabulden sonra gönderiler için profili yeniden aç. Boş gönderi sekmesi henüz paylaşım yapılmadığı anlamına da gelebilir.
+
+Gönderi yerine Reels veya Repost sekmesine bakıyor olabilirsin. [İki hesap](/getting-started/add-account/) kullanıyorsan isteği hangi hesabından gönderdiğine bak. Kişisel hesabına verilen onay kulüp profiline de erişim sağlamaz.

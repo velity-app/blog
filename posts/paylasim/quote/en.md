@@ -1,7 +1,8 @@
 ---
-title: Quote a post without losing a draft
-description: Keep the source beside your own commentary.
+title: "How to quote a Velity post without losing your draft"
+description: "Add a source to existing text and photos, decline an unrelated quote and recover when the original post becomes unavailable."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1304
 related:
   - paylasim/repost
@@ -10,10 +11,20 @@ related:
   - paylasim/delete-post
 ---
 
-**Repost options → Quote**
+Choose **Quote** when you want readers to see your explanation alongside a source. If you simply want to pass the original along unchanged, [repost it](/sharing/repost/). To ask the author a direct question about a detail, consider [commenting](/sharing/comment-reply/).
 
-Choose Quote on an eligible public post. If the composer already contains work, decide whether the source belongs in that draft. Choose Keep draft as is to decline the merge.
+## Decide whether to combine the two posts
 
-> **In the app** · Quote this post in your existing draft? Your text and attachments will be kept.
+Imagine you are drafting directions to a race. You already attached a photo of the starting line when the organizer posts a new check-in time.
 
-Before publishing, verify the quoted author and attachments. Remove the quote if it points to the wrong discussion.
+1. Open the organizer's post and verify the event date and username. Choose **Repost options → Quote**.
+2. If prompted about an existing draft, choose **Quote this post** to keep your directions and attachments with the new source. If the draft concerns a different event, choose **Keep draft as is**.
+3. Check the compact quote. A short excerpt can omit the time or show only the first photo. Open the source for the full details.
+
+## Write an explanation that stands alone
+
+Try “Check-in now opens at 08:15. The entrance in my photo is opposite the station.” A reader learns what changed and which photo belongs to you. Keep enough visible text in the composer even if the source card is present.
+
+## If you picked the wrong source
+
+Use **Remove quote** in the draft and review your remaining text. If the original becomes unavailable before publication, the composer may block sharing. Remove the inaccessible reference, check the facts again and rewrite any sentence that depends on the missing card.

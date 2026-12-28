@@ -1,17 +1,30 @@
 ---
-title: Resume an interrupted story upload
-description: Avoid a duplicate after a connection drop.
+title: "How to finish a pending Velity story after a connection drop"
+description: "Find the original publication, retry it from the same account and tell an interrupted confirmation from a photo that cannot open."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1164
 related:
   - paylasim/story-camera
   - paylasim/story-sound
 ---
 
-**Add story → Try again**
+A connection drop after you slide to share can happen after the file has already reached Velity. When you see **A story publication is pending**, the app has kept a reference to that upload. Retrying can finish the same publication without selecting the clip again.
 
-Reconnect and reopen the story editor. When a pending publication is shown, retry it there so Velity can finish the same submission.
+## Resume the saved attempt
 
-> **In the app** · A story publication is pending. Retry safely completes the same publication.
+1. Reconnect. Use the same device and account that submitted the story. The pending reference is saved locally for that account.
+2. Open the story editor again. If the pending notice appears, choose **Try again**. Wait for a response before starting a second composition.
+3. Open **Your story**. Move through earlier frames and look for the exact photo, caption or clip you expected.
 
-Check Your story before starting another upload. An error opening the photo itself requires selecting a readable local source instead.
+For example, if the first story is the concert poster and the second is a soundcheck, seeing the poster alone doesn't confirm that the soundcheck arrived. Check the next frame.
+
+## Identify an earlier failure
+
+**Couldn't open this photo** means the editor needs a readable file. Open it in the gallery and [make it available locally](/sharing/local-copy/). Choose it again after it loads.
+
+**Preparing story** means the app is creating the finished image or video. Check that the source still opens and that the device has [space for an export](/sharing/storage/) if preparation repeatedly fails.
+
+## If retry fails again
+
+Keep the source file. Note the account, approximate time and whether the failure happened during preparation, uploading or publishing. Check the active story again before recreating anything. A successful result may have reached the server just before the connection dropped.

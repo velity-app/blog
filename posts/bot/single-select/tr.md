@@ -1,7 +1,8 @@
 ---
 title: Tek seçimli menüyü yönlendir
-description: Kısa seçenek kimliğini uzun mekân tarifine eşleştir.
+description: "Velity botuyla tek seçimli mekân menüsü gönder. Her seçeneği bir yol tarifine bağla ve yanıtsız kalan seçimleri incele."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1125
 related:
   - bot/butonlar
@@ -11,6 +12,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Cumartesi sahilde iki ekip buluşacak. Fotoğrafçılar parkın doğu kapısını, kanocular ikinci iskeleyi arıyor. Herkese yer adı yazdırmak yerine iki hedefi gösterip seçilen yerin tarifini gönder.
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
@@ -67,3 +70,13 @@ node single-select.mjs
 ```
 
 `/venue` gönderip Park seç ve onayla. Doğu kapısı görünmeli. Varsayılan seçim sayısı birdir. Eylem kimliğini seçenek kimliklerinden ayrı tut.
+
+## Pier seçimini karttan yanıta kadar izle
+
+Menüden `select` türünde etkileşim gelir. Hangi satıra dokunursan dokun `custom_id` alanı `venue` olur. `pier` ile `park` ayrımını `values.choice` sağlar. Pier için ikinci koşul `Dock 2` döndürür. Etiketi “İskele” yaparsan bu koşul çalışmaya devam eder.
+
+Üçüncü seçenek olarak `{ id: 'cafe', label: 'Kafe' }` ekle. Karşılık gelen koşulda `Terrace entrance` döndür. Yeni kart gönder. Sohbetteki eski kart kendi seçeneklerini korur.
+
+## Yalnız bir satır yanıt veriyorsa
+
+Çalışan satır etkileşimlerin bota ulaştığını gösterir. Yanıt vermeyen seçeneğin kimliğini koddaki değerle büyük küçük harf dahil karşılaştır. Eski bir kimliği kaldırdıysan hiçbir koşul eşleşmediğinde kullanıcıdan `/venue` komutunu yeniden açmasını iste. İki hedef için [çoklu seçime geç](/bots/multi-select/).

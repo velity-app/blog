@@ -1,17 +1,32 @@
 ---
 title: Retry a failed send without duplicates
-description: Distinguish a queued bubble from one waiting for manual action.
+description: "Retry a failed Velity message from its original bubble, distinguish queued and sent states and avoid duplicate instructions after reconnecting."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1042
 related:
   - mesajlasma/pending
   - mesajlasma/accept-request
 ---
 
-**Messages → Not sent**
+You send “Order two boxes” as your train enters a tunnel. Typing the instruction again when the signal returns could leave the team with four boxes. Check the original bubble before writing a second message.
 
-Restore connectivity and check the original bubble. Give Waiting to send time to clear. If it changes to Not sent, tap that message once to retry.
+## Decide whether to retry
 
-> **In the app** · Message was not sent. Tap to retry.
+- **Waiting to send** means the message is queued. Let the connection recover and wait for the state to change.
+- **Not sent** identifies a failed attempt. The failed bubble offers a retry.
+- **Sent** means the send completed. A missing [read receipt](/privacy/read-receipts/) alone gives you no reason to repeat it.
 
-Look for the sent state before composing another copy. A sent message can still lack a read receipt.
+## Use the original bubble
+
+1. Restore a stable connection. Reopen the correct conversation and check the latest messages for an existing copy.
+2. Tap the failed message once when it says to retry. Velity can reuse the queued message’s original identifier. Typing the same words creates a separate message.
+3. Wait for sending to finish. For audio, let any current upload complete before retrying. Check that only one copy appears in the conversation.
+
+For a time-sensitive instruction, check whether it is still valid before retrying. A lunch order stuck at 11:30 might reach the kitchen after the service closes. Confirm the deadline before sending that order again.
+
+## If the problem persists
+
+Check for a [pending message request](/messaging/pending/), a group [posting restriction](/groups/announcements/) or an unsupported [document format](/messaging/document/). These require different actions from reconnecting.
+
+If two copies have already arrived, [reply to the instruction](/messaging/reply/) with “Two boxes total, please confirm before ordering.” That clarifies the quantity even if a colleague already saw both notifications.

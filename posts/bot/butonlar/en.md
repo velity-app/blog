@@ -1,7 +1,8 @@
 ---
 title: Build an agenda with two buttons
-description: Route a tap by its stable ID even when the visible label changes.
+description: "Send a two-button Velity card with Node.js. Route taps by custom_id, translate labels safely and trace buttons that stop responding."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1035
 related:
   - bot/parametreler
@@ -13,6 +14,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Workshop participants keep asking when to arrive and where to go. A single `/agenda` command can answer both questions on demand. Sending the card and answering a tap are separate events. The second can arrive much later, after the command handler has finished.
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
@@ -62,3 +65,13 @@ node buttons.mjs
 ```
 
 Send `/agenda`, then try each button. Change only the first label and send a new card. The start time should still appear. Each tap is a new update, so avoid attaching an irreversible operation directly to the button.
+
+## Translate a card without breaking old buttons
+
+Send card A with English labels. Change `When?` to `Saat kaçta?` and `Where?` to `Nerede?`. Keep the IDs `time` and `place`. After restarting, request card B. Both time buttons should return `18:30` while the original messages remain active.
+
+Now imagine two workshops, one on Friday and one on Saturday. Both cards use `time`, so both call the same branch. Store the schedule against the original channel and message IDs or assign distinct action IDs such as `fri_time` and `sat_time`. Define what an older card should show when the schedule changes.
+
+## The card appears but a tap does nothing
+
+Check `Intents.Interactions` and restart after changing subscriptions. Compare the exact ID with the handler and send a fresh card. Editing or retracting a card disables its actions. Keep each ID unique within the card and use 1–48 ASCII letters, digits, hyphens or underscores. For sign-ups, [handle a second tap](/bots/repeat-tap/) before adding an attendee.

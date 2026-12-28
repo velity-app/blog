@@ -1,7 +1,8 @@
 ---
 title: Route a single-choice menu
-description: Map a short option ID to a longer venue description.
+description: "Send a single-choice venue menu from a Velity bot. Connect each option to directions and diagnose a selection that gets no reply."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1125
 related:
   - bot/butonlar
@@ -11,6 +12,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Two groups meet at the waterfront on Saturday. Photographers need the east gate of the park. Kayakers need the second dock. Rather than ask everyone to spell a place name, offer the two destinations and send the relevant directions.
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
@@ -67,3 +70,13 @@ node single-select.mjs
 ```
 
 Send `/venue`, pick Park and submit. You should see the east gate. Single choice defaults to one selection. Keep the action ID distinct from the option IDs.
+
+## Follow a Pier selection from the card to the reply
+
+The menu arrives as a `select` interaction. Its `custom_id` is `venue` whichever row you tap. Only `values.choice` distinguishes `pier` from `park`. For Pier the second branch replies `Dock 2`. Changing the label to “Boat landing” leaves that branch intact.
+
+Add a third option `{ id: 'cafe', label: 'Café' }` and a corresponding condition returning `Terrace entrance`. Send a new card. A card already in the chat still contains its original choices.
+
+## One row works and another stays silent
+
+A working row already demonstrates that interactions reach the bot. Compare the failing option’s ID, including case, with the branch in the receiver. Add a fallback asking the person to reopen `/venue` if an old ID has been retired. For two destinations use [multiple choices](/bots/multi-select/).

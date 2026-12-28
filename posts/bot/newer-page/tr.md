@@ -1,7 +1,8 @@
 ---
 title: Yanıt hedefinden sonraki mesajları say
-description: Bilinen üst mesajdan sonraki kayıtlar için ileri imleç kullan.
+description: "Alıntılanan bir Velity mesajından sonra yazılanları bul. İleri sayfalama sınırını izle, dolu sayfayı yorumla ve sonraki mesajları yanıtlardan ayır."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1295
 related:
   - bot/recent-messages
@@ -13,6 +14,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Bir ekip üyesi yoğun bir sohbete dönüp dünkü devir mesajını alıntılıyor. Sonrasında ne kadar hareket olduğunu öğrenmek istiyor. Kimse devir mesajını doğrudan yanıtlamasa bile kanalda araya giren diğer mesajlar bu sayıya dahildir.
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
@@ -54,3 +57,13 @@ node newer-page.mjs
 ```
 
 Eski bir mesaja `/newer` ile yanıt ver. Sayfa sonraki en eski mesajla başlar. Komut da dahil olabilir. Sayfanın dolması daha fazla sonuç olabileceğini gösterir.
+
+## Alıntıyı başlangıç noktası olarak kullan
+
+Alıntıya A diyelim. Ardından B, C, D ve E gelmiş olsun. Geçici olarak sınırı 2 yaparsan ilk sayfada B ve C görünür. D ve E için sonraki `after` değerine C’nin kimliğini ver. A hiçbir sayfaya girmez. Komut E’den sonra geldiyse başka bir sayfada çıkabilir.
+
+Hiçbir şeyi alıntılamadan `/newer` çalıştır. İlk kontrol geçmiş isteği yapmadan `Reply to a message first` döndürür.
+
+## Yanıtın kapsamını belirle
+
+Yalnız doğrudan yanıtları saymak için sayfa sınırı ilerlese bile her satırın `replyToMessageId` alanını ilk A ile karşılaştır. İlk hedefi ve ilerleyen sınırı ayrı değişkenlerde tut. Alıntılanan mesajın kendisini kontrol etmek için [hedefi getir](/bots/message-parent/).

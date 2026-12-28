@@ -1,7 +1,8 @@
 ---
 title: Invite a bot with default access
-description: Start with directed commands before granting extra permissions.
+description: "Add a bot to an existing Velity group, choose the right slash command and test a reply before granting broader message access."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1183
 related:
   - bot/ilk-bot
@@ -10,10 +11,20 @@ related:
   - bot/bot-contact
 ---
 
-**Group info → Add member**
+A club wants a timetable bot. Members should be able to request the next event without forwarding every conversation to the bot. Start with default access and ask the bot maintainer which command is safe to test.
 
-When bots are enabled, search for the bot as an owner or admin in an existing group. Check its username and add it. Type `/` and select one of its registered commands.
+## Add the bot after creating the group
 
-> **In the app** · By default, bots only receive mentions, replies and commands addressed to them.
+1. Check that bots are available on your account. Use an existing group where you are the owner or an admin. A new group needs at least one other person before you can add a bot.
+2. In **Group info → Add member**, search for the exact bot username. Check the account against the name supplied by its maintainer before confirming.
+3. Return to the group. Tell members which bot joined, what it does and which information they should include when addressing it.
 
-Test an addressed command before changing permissions. A bot that ignores ordinary conversation may be working exactly as configured.
+## Try an addressed command
+
+Type **/** in the message field. If the bot offers a schedule command, select it from the list, check the bot’s username and send the text without an attachment. For a bot built with the [first bot example](/bots/first-bot/), use the command registered in that example.
+
+Now compare an ordinary “When do we meet?” message. Default access covers directed commands, mentions and replies. Silence on general conversation can therefore be expected. A reply also depends on what the developer implemented.
+
+## If the command fails
+
+Check membership, posting restrictions and the selected command first. Ask the maintainer whether the bot is running and the command is registered. Review [bot permissions](/groups/bot-permissions/) only when a specific task needs extra access.

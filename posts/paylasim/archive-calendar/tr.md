@@ -1,7 +1,8 @@
 ---
-title: Anılarına tarihe göre göz at
-description: Küçük görsellerden etkinlik gününe geç.
+title: "Velity arşivinde tarihe göre hikâye ve gönderi bulma"
+description: "Takvimde yoğun bir günü bul, o güne ait tüm anıları ızgarada aç ve başka bir ayı aramak için tarih seçimini temizle."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1214
 related:
   - paylasim/archive
@@ -10,10 +11,18 @@ related:
   - paylasim/archive-delete
 ---
 
-**Ayarlar → Arşiv → Takvim**
+Gezi tarihini hatırlıyor ama birbirine benzeyen onlarca fotoğrafı ayıramıyorsan takvimi kullan. İşaretli günlerde birden fazla anı olabilir. Küçük görsel o günü incelemek için bir başlangıçtır.
 
-Takvimi seçip etkinliğin ayına geç. Anı bulunan güne dokunup kayıtları incele. Tarih belirsizse ızgaraya dön.
+## Aydan tek bir hikâyeye git
 
-> **Uygulamada** · Başka bir ayı veya filtreyi seçebilirsin. Yeni paylaşımların otomatik olarak burada saklanır.
+1. **Ayarlar → Arşiv** bölümünde önce **Hikâyeler** veya **Gönderiler** sekmesini seç. Tür değişikliği ay ve durum seçimini sıfırlar. Sekme değiştirirsen bunları yeniden seç.
+2. Durum için **Tümü** seçeneğini kullan. Üstte **Takvim** düğmesine dokunup ayı ve yılı kontrol et. Önceki ve sonraki ay oklarıyla gezi tarihine git.
+3. İşaretli güne bir kez dokun. Velity o tarihin ızgarasına geçer. Kayıtları kaydırıp istediğini aç. Güne basılı tutarsan ilk anının seçenekleri açılabilir.
 
-Günü boş saymadan önce türü ve durumu tümüne getir. Yalnızca hikâye filtresi o güne ait normal gönderiyi gizleyebilir.
+## Aynı günün diğer karelerini bul
+
+12 Nisan’da istasyon tabelası, tren penceresi ve dağ geçidi paylaştığını düşün. Takvimde istasyon görünüyor. Dokunarak o günün ızgarasına geç ve dağ geçidini seç. Fotoğrafı 12’sinde çekip gece yarısından sonra yüklediysen 13’üne de bak.
+
+## Aramayı genişlet
+
+Seçili günü kaldırmak için **Izgara** düğmesine, ay sınırını kaldırmak için **Tüm aylar** seçeneğine dokun. Ayın yanındaki sayıya durum filtrenin gizlediği anılar da dâhil olabilir. Beklediğinden az kayıt görüyorsan **Tümü** seçimini kontrol et. Küçük görsel eksikse [arşiv durumlarını incele](/sharing/archive-state/).

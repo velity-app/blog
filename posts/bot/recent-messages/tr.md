@@ -1,7 +1,8 @@
 ---
 title: Sınırlı geçmiş sayfası oku
-description: Görünen son on mesajı al ve ek içerenleri say.
+description: "Velity geçmişinin son sayfasında ek içeren mesajları say. Kısa sayfalarda toplamı kontrol et ve mesaj sayısıyla dosya sayısını ayır."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1275
 related:
   - bot/older-page
@@ -13,6 +14,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Bir fotoğraf kulübü son konuşmada medyalı mesajların payını görmek istiyor. Dört fotoğraflı tek mesaj bir paylaşım sayılır. Aynı verilerde ekleri tek tek sayarsan başka bir soruyu yanıtlamış olursun.
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
@@ -56,3 +59,13 @@ node recent-messages.mjs
 ```
 
 Test sohbetinde fotoğraf ve ardından `/recent` gönder. Sonuçlar yeniden eskiye gelir ve komutu içerebilir. Varsayılan sayfa 20, üst sınır 50’dir. Grupta tam okuma izni gerekir.
+
+## Küçük bir sayfayı elle hesapla
+
+Dört görünür satır düşün. Birinde iki fotoğraf, birinde belge, komut dahil ikisinde yalnızca metin var. Ek sayıları `[2, 1, 0, 0]`. Süzgeç iki satırı tutar ve `2 with media out of 4` çıkar. Üç dosyayı saymak için `items.reduce((n, m) => n + m.attachments.length, 0)` ile topla.
+
+Paydada `items.length` kullan. On yalnızca istenen üst sınır. Oranı yüzdeye dönüştürmeden önce sayfanın boş olup olmadığını denetle.
+
+## Tekrarlanan komut oranı değiştirebilir
+
+Her yeni komut ve yanıt eski bir fotoğrafı aralığın dışına itebilir. Tutarlı karşılaştırma için iki istekte de aynı [before sınırını](/bots/older-page/) kullan. Tek bir fotoğrafçıyı inceliyorsan sorguda [yazara göre süz](/bots/author-media/).

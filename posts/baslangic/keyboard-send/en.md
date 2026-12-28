@@ -1,7 +1,8 @@
 ---
-title: Bring back the send button
-description: Restore the on-screen control in conversations and comments.
+title: Restore the Send button in chats and comments
+description: "Restore Velity’s Send button in chats and comments. Test multiline drafts and see why an attachment can still show a send control."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1220
 related:
   - baslangic/language
@@ -12,6 +13,17 @@ related:
 
 Turn **Hide send button** off. Reopen a conversation and enter a few letters to see the sending control. Clear your draft after checking.
 
-> **In the app** · Hides the send button for messages and comments, keyboard Send key is used.
+> Hides the send button for messages and comments, keyboard Send key is used.
+
+## Test with a draft that stays on your phone
+
+Suppose you want to send a two-line address, with the building name on top and the room number below. Open an ordinary conversation without a file or a recording. Type “North Building”. Spaces alone may leave the input looking empty.
+
+- **Hide send button off.** Use the keyboard’s line break for “Room 12”. The separate button sends the message. Clear the example without touching that button.
+- **Hide send button on.** The keyboard shows a send action for ordinary text. Leave the key untouched during a test. The setting also changes the comment field under posts.
+
+## Why the button sometimes returns
+
+A chat with an [attachment](/messaging/document/) can show its own send control even when you normally use the keyboard. Voice recording has its own controls too. To compare like with like, start with plain text in both a conversation and a comment.
 
 With the setting on, the keyboard action can submit a comment. Check its label before pressing it if you meant to start a new line.

@@ -1,7 +1,8 @@
 ---
-title: Appeal the right decision
-description: Use the date and category to select the action you want reviewed.
+title: Appeal a decision on your Velity account
+description: "Appeal a Velity account decision within 30 days. Match the action, draft a specific 500-character explanation and track its review."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1181
 related:
   - gizlilik/report-message
@@ -14,6 +15,18 @@ related:
 
 Choose the decision with an available appeal button. Check its deadline. In the note, identify the material and explain the missing context with a concrete detail.
 
-> **In the app** · You can appeal within 30 days of the decision. Overturned decisions do not affect your status.
+> You can appeal within 30 days of the decision. Overturned decisions do not affect your status.
 
-Submit once and look for a pending appeal on that action. A second action on a different date has a separate decision.
+## Identify the disputed action
+
+Imagine two entries in [Account status](/privacy/account-status/), a Tuesday decision about a comment and a Friday action about an event announcement. If the announcement is the problem, start from Friday’s entry even if Tuesday’s appears first. Read the category, action and appeal deadline on the same card.
+
+## Fit the relevant context into 500 characters
+
+“Please check again” gives the reviewer little to locate. If an event reminder was mistaken for a repeated promotion, an explanation might read as follows. Adapt it only if the facts match your own case.
+
+> Friday’s post corrected the venue for Saturday’s free workshop. The first announcement listed Room A. The new one says Room C because the building changed. Please compare the venue and date on the two announcements.
+
+## Check the state after sending
+
+The explanation cannot be empty. If Send stays disabled, check for a blank field or a request still in progress. Once submitted, look for **Appeal under review**. The same card can later show acceptance or denial. For an appeal on something you reported, use [My reports](/privacy/my-reports/) instead.

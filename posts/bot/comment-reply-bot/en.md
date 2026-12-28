@@ -1,7 +1,8 @@
 ---
 title: Reply to a public comment mention
-description: Use the parent post supplied with a mention to answer in its own thread.
+description: "Respond to a public Velity comment mention with the parent post’s media count. Test the reply destination and visibility changes."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1265
 related:
   - bot/community-replies
@@ -11,6 +12,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Someone looking through a photo journal asks how many files are attached. The mention already carries the post that prompted the question. Counting that post’s media avoids accidentally answering about the author’s latest upload.
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. Subscriptions apply at login.
 
@@ -38,3 +41,13 @@ node comment-reply-bot.mjs
 ```
 
 Mention the bot under an accessible public post. Check the attachment count in the reply. Visibility is checked again at send time. A comment mention permits one thread response and grants no private chat access.
+
+## Try two posts by the same author
+
+Start with a public text post and another containing two pictures. Mention the bot in a comment under each. Expect `Media items in this post: 0` and `Media items in this post: 2` in the corresponding threads. Extra comments should not increase the number. It comes from `c.post.media.length`.
+
+If you want to include both the count and a short explanation, compose them before calling `c.send`. The mention provides a single opportunity to respond.
+
+## A mention arrived but the reply failed
+
+Check whether the original post remains accessible and whether another handler already answered. If visibility changed while the bot was processing, stop there. Do not move the response to an unrelated thread. To read existing discussion separately, use the [community replies example](/bots/community-replies/).

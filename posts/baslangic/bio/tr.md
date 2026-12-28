@@ -1,7 +1,8 @@
 ---
-title: Kısa görünümde de anlamlı bir biyografi yaz
-description: Ziyaretçinin aradığı bilgiyi ilk satıra yerleştir.
+title: Üç satırda anlaşılır bir profil biyografisi yaz
+description: "Velity biyografini üç satırlık önizlemeye göre yaz. 300 karakterlik alanı kullanarak belirsiz bir tanıtımı net bir davete dönüştür."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1130
 related:
   - baslangic/profile-link
@@ -12,6 +13,18 @@ related:
 
 “İzmir’de cumartesi fotoğraf yürüyüşleri” gibi açık bir cümleyle başla. 300 karakterlik alanda kalan yeri buluşma ayrıntıları için kullan. Kayıt adresini bağlantılara ekle.
 
-> **Uygulamada** · Profil değişikliklerin henüz kaydedilmedi.
+> Profil değişikliklerin henüz kaydedilmedi.
+
+## Bir daveti adım adım düzenle
+
+“Keşfetmeyi, yeni insanlarla tanışmayı ve anı biriktirmeyi seviyoruz. Bize katıl!” sıcak bir karşılama. Yine de üç soru açık kalıyor. Ne yapılıyor, nerede buluşuluyor ve yeni başlayanlar gelebiliyor mu? Bu sırayla yanıt veren bir metin dene.
+
+> İzmir’de cumartesi fotoğraf yürüyüşleri. Yeni başlayanlar katılabilir. Telefon kamerası yeterli. Sıradaki rota ve kayıt aşağıda.
+
+Kayıt sayfasını [Bağlantılar](/getting-started/profile-link/) alanına ekle. “Katılmak için bize yaz” demeyi tercih ediyorsan önce [mesaj isteklerine](/privacy/requests/) bak. Seni yeni keşfeden biri seçtiğin kitlenin dışında kalabilir.
+
+## Satırların nasıl göründüğünü incele
+
+Düzenleyicideki sayaç 300 karaktere kadar çıkar. Profilin kısa görünümü üç satır kullandığı için dar ekranda ilk cümle önem kazanır. Kaydederken fazla boş satırlar birleşebilir. Ana fikri başa al ve sonucu telefonda metni genişletmeden oku.
 
 Vazgeçme uyarısı çıkarsa düzenlemeye devam edip kaydet. Profilinin kapalı görünümünü oku. Ziyaretçi metni genişletmeden etkinliği anlayabilmeli.

@@ -1,7 +1,8 @@
 ---
-title: Publish a readable text post
-description: Put the useful information before the preview cuts off.
+title: "How to write and publish a text post on Velity"
+description: "Turn a vague announcement into a useful feed post, check the 3,000-character limit and finish a submission if your connection drops."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1004
 related:
   - paylasim/photo-set
@@ -10,8 +11,26 @@ related:
   - paylasim/search-history
 ---
 
-**New post → Share**
+Someone reading on the bus should be able to act on the first sentence. Write the change, who it affects and the effective date before explaining how you reached the decision. Velity accepts a text post without a picture.
 
-Open a new post. Start with the decision, such as “The workshop moved to Room 4”. Add the date and who it affects on the next line. Watch the 3,000-character counter.
+## Draft a notice people can use
 
-A text-only post needs visible text. Remove stray spaces if the form looks empty and verify the published version on your profile.
+Compare “Important update about Saturday, please read” with this version.
+
+> Saturday 9 May’s 14:00 print workshop has moved to Room 4 in the library.
+> Use the east entrance. The original tickets still work.
+> If you need step-free access, meet the host by the lift at 13:50.
+
+The opening settles the location. The second line answers the most likely follow-up. The last one gives a concrete meeting point. Someone reading the announcement two days later can still identify the event, even if they missed the original invitation.
+
+## Check the draft before sharing
+
+1. Open **New post** under the account hosting the event. If an older draft appears, save any text you need before replacing it. Drafts are kept separately for each account on this device.
+2. Paste the notice and check the counter. The limit is **3,000 characters**. Cut repeated directions before abbreviating the building name. For a floor plan, [add a photo](/sharing/photo-set/) and keep the essential directions in the text.
+3. Read just the first sentence. Check for private phone numbers, door codes and addresses before choosing **Share**.
+
+## Did it go through?
+
+If Share stays unavailable, look for a blank or overlong message and any leftover attachment warning. Choose **Keep Editing** if you accidentally back out. Discarding clears the draft.
+
+Open your profile and check the published notice against the schedule. If Velity cannot confirm the result, [retry the existing submission](/sharing/failed-post/) before composing a second announcement. A post awaiting review may already be visible to you.

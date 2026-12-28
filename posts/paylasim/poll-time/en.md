@@ -1,7 +1,8 @@
 ---
-title: Choose a voting window
-description: Plan a deadline around publication time.
+title: "When a Velity feed poll starts and ends"
+description: "Choose a one-hour, 24-hour or seven-day poll and calculate a deadline from the actual publication time, even after a review delay."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1084
 related:
   - paylasim/poll-results
@@ -9,10 +10,22 @@ related:
   - paylasim/feed-poll
 ---
 
-**New post → Add poll**
+Voting starts when the post is published. Saving a draft at noon or submitting it for review does not start the clock. Work back from the time you need a decision and allow time to act on the result.
 
-Choose one hour for an immediate decision, 24 hours for daily feedback or seven days for a wider audience. Confirm the selected duration beside the poll.
+## Which duration fits your decision?
 
-> **In the app** · The poll duration starts when your post is published.
+**1 hour** suits people already watching the feed. At a live workshop, ask which technique to demonstrate after lunch. Check that lunch is long enough for the poll to close.
 
-A 24-hour poll drafted at noon and published at 16:00 runs from 16:00. Wait for publication before announcing the exact deadline.
+**24 hours** gives people on different schedules a chance to respond. Choose this for tomorrow evening's playlist. It is the default in **New post → Add poll**.
+
+**7 days** suits a monthly club selection. Avoid promising a decision before the full week has elapsed. You choose a duration in the editor, not a custom closing date.
+
+## Work through a delayed opening
+
+Suppose the print shop needs a poster color by Friday at 15:00. You draft a 24-hour poll on Thursday at 10:00, submit at 11:30 and see it published at 16:00. In the same time zone with no clock change, voting runs until Friday at 16:00. That's an hour too late.
+
+For that deadline, aim to publish on Wednesday or use a shorter window while the team is available. If the post says **Awaiting review**, postpone announcing the closing time.
+
+## Confirm the window
+
+Check the duration beside the draft choices and tap **Edit poll** to change it before sharing. Once voting starts, describe the deadline with a date and time zone. Wait for [Poll closed](/sharing/poll-results/) before sending the final choice to the printer. If the card is stale, reopen the post with a working connection.

@@ -1,7 +1,8 @@
 ---
-title: Review a story before the final swipe
-description: Catch a misplaced caption without losing the composition.
+title: "How to review a Velity story before you slide to share"
+description: "Check text, framing, photo stickers and sound in the editor, compare edits with Undo and Redo and avoid discarding your work."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1154
 related:
   - paylasim/story-type
@@ -10,10 +11,22 @@ related:
   - paylasim/story-sound
 ---
 
-**Add story → Preview**
+Use the composition in the editor as a live preview. Finish typing and close any open editing panel so you can inspect the whole frame before touching the share slider.
 
-Preview the story. Inspect the top edge, the reply area and any text touching a face. Return to editing and undo a misplaced change. Redo restores it if needed.
+## Check what a viewer can learn at a glance
 
-> **In the app** · Your changes to this story will be lost.
+Imagine announcing a pop-up shop. The main photo shows a doorway, a sticker shows the product and a text layer says “Sunday · 11:00–16:00 · 8 Hill Street”.
 
-Cancel any discard prompt while you still need the work. Slide to share only after checking the final frame.
+1. Read the address aloud. If the building number on the door is covered, move the [photo sticker](/sharing/photo-sticker/) to the opposite side.
+2. Leave space along the top for account details and near the bottom for replies. Check the final digit of the closing time, especially if you changed the font.
+3. Watch a video through once with sound off and once with sound on. Look for a passing face or a private conversation you missed in the first frame.
+
+## Compare two layouts safely
+
+Move the text higher. Use **Undo** to see the original placement, then **Redo** to bring the change back. Do the comparison before making another edit. A new change after Undo replaces the forward history.
+
+If a prompt asks whether to leave the editor, cancel it to continue. **Discard changes** removes the work. Use Undo to reverse the last edit.
+
+## Know when you are publishing
+
+Wait for the base photo and added images to appear. Slide until you see **Release to share**, then release only when ready. Preparation, upload and publication may take time. If confirmation is interrupted, [retry the pending story](/sharing/story-pending/) before starting over.

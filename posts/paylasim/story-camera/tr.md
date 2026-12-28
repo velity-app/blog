@@ -1,7 +1,8 @@
 ---
-title: Fotoğraf yerine kısa video çek
-description: Kayda başlamadan kamerayı seç.
+title: "Velity hikâye kamerasıyla video nasıl çekilir?"
+description: "Kamerayı değiştir, mikrofon izni çıktıktan sonra kaydı başlat ve yanlışlıkla fotoğraf çekmeden 60 saniyeye kadar video kaydet."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1114
 related:
   - paylasim/story-sound
@@ -9,10 +10,22 @@ related:
   - paylasim/story-preview
 ---
 
-**Hikâye ekle → Kamerayı değiştir**
+Video beklerken düzenleyicide fotoğraf açılıyorsa deklanşöre nasıl bastığına bak. Kısa dokunuş fotoğraf çeker. Kamera ve mikrofon hazır olduğunda düğmeye basılı tutarak video kaydını başlatabilirsin.
 
-Hikâye kamerasını açıp kullanacağın lense geç. Hareket boyunca deklanşöre basılı tut ve bitirmek için bırak. Kısa dokunuş fotoğraf çeker.
+## Çekimin provasını yap
 
-> **Uygulamada** · Fotoğraf için dokun · Video için basılı tut
+Bir fırıncının ekmeği kalıptan çıkarışını göstereceğini düşün. **Hikâye ekle** ekranında harekete başlamadan önce **Kamerayı değiştir** seçeneğine dokun. Tezgâhı arka kamerayla çek. Ekmek yer değiştirirken hem eldivenler hem soğutma teli kadraja sığmalı.
 
-Paylaşmadan başlangıç ve bitişi izle. Kamera kullanılamıyorsa galeriden mevcut bir klip seç.
+İki saniyelik bir deneme kaydı yap. İlk denemede telefonun mikrofon izni isteyebilir. İzin penceresi basılı tutma hareketini kesebilir. İzin verdikten sonra düğmeye tekrar basılı tut. Fırıncıya başlamasını söylemeden kayıt göstergesinin göründüğünü doğrula.
+
+## Hareketi baştan sona kaydet
+
+1. Ekmek hâlâ kalıptayken deklanşöre basılı tutup bir an bekle.
+2. Fırıncı kalıbı ters çevirirken parmağını kaldırma. Velity ekranda açık kalsın. Kayıt sırasında başka bir uygulamaya geçmek çekimi kesebilir.
+3. Ekmek tele yerleşince düğmeyi bırak. Hikâye kamerası **60 saniyede** durur. Uzun bir işlemin en önemli anını ayrı çekebilirsin.
+
+## Kamera görüntü vermiyorsa
+
+İzin ekranı çıkarsa cihaz ayarlarından Velity’nin kamera erişimini incele. Kamera başlatılamadıysa **Tekrar dene** veya **Fotoğraf veya video seç** ile mevcut bir klibi kullan.
+
+[Önizlemede](/sharing/story-preview/) ilk ve son saniyeleri dinle. Konuşmanın ilk kelimesi yarım kalmışsa yeni çekimde konuşmaya başlamadan biraz daha bekle.

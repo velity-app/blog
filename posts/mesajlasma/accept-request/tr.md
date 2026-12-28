@@ -1,7 +1,8 @@
 ---
 title: Mesaj isteğini kabul etmeden incele
-description: İsteği kabul etmenin gönderen için ne değiştirdiğini gör.
+description: "Velity mesaj isteğini açıp kabul etmeden önce incele. Okundu ve çevrimiçi bilgilerini kontrol et, yoksayma ile engelleme arasındaki farkı öğren."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1022
 related:
   - gizlilik/online
@@ -10,10 +11,21 @@ related:
   - baslangic/follow-request
 ---
 
-**Mesajlar → Mesaj istekleri**
+Atölye sorumlusundan mesaj bekliyorsun ve aynı adla iki kişi sana yazıyor. Bağlamı görmek için istekleri açabilirsin. Sen kabul edene kadar gönderen bu istek üzerinden çevrimiçi durumunu veya okundu bilgisini göremez.
 
-İstekleri açıp göndereni beklediğin kişiyle karşılaştır. Kabul etmeden önce ilk mesajı oku. İstemediğin iletişimi reddet.
+## İlk mesajı incele
 
-> **Uygulamada** · Bu kullanıcı sana mesaj göndermek istiyor. Kabul edene kadar okundu bilgisi veya durumunu göremez.
+1. **Mesajlar → Mesaj istekleri** bölümünden ilgili isteği aç. Mesajı hangi hesabının aldığını kontrol et.
+2. Kullanıcı adını atölyenin paylaştığı iletişim bilgisiyle karşılaştır. Mesajda katılacağın oturumun ve tarihin geçmesi kontrol edebileceğin somut bir ayrıntı sunar.
+3. Bir dosya isteniyorsa paylaşmadan önce kimin istediğini doğrula. Organizatörden kullanıcı adını teyit ederken isteği yanıtsız bırakabilirsin.
 
-Kabul etmeden aktiflik ve okundu tercihlerini incele. İsteği sen gönderdiysen devam etmek için karşı tarafın kabulünü bekle.
+Örneğin “Atölye malzemelerin bende” mesajı pek çok etkinlikle ilgili olabilir. “Cumartesi günkü desen çalışmasında kullanacağın füzen seti bende” mesajında ise doğrulayabileceğin iki ayrıntı var. Yine de ayrıntılı bir açıklama kimliği tek başına kanıtlamaz.
+
+## Sonraki adımı seç
+
+- Konuşmak istiyorsan **Kabul et** seçeneğini kullan. Gönderen yeni mesajlar yazabilir. Neleri göreceğini belirlemek için kabulden önce [aktiflik görünürlüğünü](/privacy/online/) ve [okundu bilgisini](/privacy/read-receipts/) incele.
+- Tanıtım ilgini çekmiyorsa **Yoksay** seçeneğiyle önceki ekrana dön. İstenmeyen iletişim sürüyorsa ayrıca [hesabı engellemeyi](/privacy/block/) değerlendir.
+
+## Düğmeleri göremiyorsan
+
+**İsteğin bekliyor** ifadesi isteği [senin gönderdiğini](/messaging/pending/) gösterir. Yalnızca alıcı kabul edebilir. Zaten normal şekilde yazabiliyorsan ikinci bir onay aramadan önce sohbet geçmişine bak. Gelecek iletişimler için [kimlerin istek gönderebileceğini](/privacy/requests/) gözden geçir.

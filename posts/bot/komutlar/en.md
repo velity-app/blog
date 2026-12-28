@@ -1,7 +1,8 @@
 ---
 title: Keep existing commands when adding help
-description: Build the help text from the same list the chat menu uses.
+description: "Add /help to a Velity bot without losing /ping. Generate help from one command list and diagnose a missing menu entry or a silent handler."
 date: 2026-12-28
+updated: 2026-12-29
 order: 11
 related:
   - bot/parametreler
@@ -13,6 +14,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+A common deployment problem starts with two working files. The first registers `ping`. The second registers `help`. Running them in succession leaves only the last list on the server. Build a single array at startup and give each module responsibility for handling its own name.
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
@@ -49,3 +52,17 @@ node commands.mjs
 ```
 
 Send `/help` and compare the two lines with the slash menu. Then try `/ping`. Calling setCommands again with only help removes ping. Register up to 50 unique names without a leading slash.
+
+## Add a third command in two places
+
+1. Inside `commands` add `{ name: 'room', description: 'Find the studio' }`. Leave the existing entries intact. Restart the receiver once.
+2. Type `/help`. The extra line should read `/room — Find the studio`. The mapping supplies the slash and joins entries with a newline.
+3. Try `/room`. Nothing in the current handler matches it. Add `if (ctx.name === 'room') return ctx.reply('Studio B')` next to the ping branch and restart. Test all three names.
+
+When translating the menu, change the description. Keeping the name stable lets existing instructions in pinned messages continue to work.
+
+## Menu and response disagree
+
+Compare [the server list](/bots/command-list/) to the local array before changing the handler. An absent entry suggests a failed or later replacement. A registered command that stays silent points to routing or delivery. In a group, explicitly [target your bot](/bots/group-mentions/).
+
+Use a lowercase ASCII letter first, then lowercase ASCII letters, digits or underscores. Limit names to 32 characters and descriptions to one nonempty line of at most 100 code points. Check duplicate names when combining modules. Never send an empty array as a fallback for a configuration error. It clears the menu.

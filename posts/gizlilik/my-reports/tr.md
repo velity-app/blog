@@ -1,7 +1,8 @@
 ---
-title: Gönderdiğin bildirimi takip et
-description: Bildirimi kapattıktan sonra inceleme sonucuna dön.
+title: Velity’de şikâyet sonucunu nerede bulursun?
+description: "Velity şikâyetlerini tarih ve içerik türüne göre bul. İnceleme sonucunu oku ve kendi hesabını etkileyen kararlardan ayırt et."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1161
 related:
   - gizlilik/report-chat
@@ -13,6 +14,18 @@ related:
 
 Hareketlerin altından gönderdiğin şikâyetleri aç. İlgili olayı bulup güncel durumu oku. İncelemede ifadesi henüz karar verilmediğini gösterir.
 
-> **Uygulamada** · Gönderdiğin şikâyetlerin durumunu burada takip edebilirsin.
+> Gönderdiğin şikâyetlerin durumunu burada takip edebilirsin.
+
+## Bildirimi doğru kayıtla eşleştir
+
+Pazartesi [bir mesajı](/privacy/report-message/), salı [bir sohbeti](/privacy/report-chat/) şikâyet ettin. Çarşamba bir incelemenin tamamlandığını söyleyen uyarıyı kapattın. İkisi de çarşamba incelenmiş olabilir. Aramaya şikâyetleri gönderdiğin günlerden başla.
+
+1. Her kaydın türünü ve tarihini karşılaştır. Aynı kişiyle ilgili bir mesaj ve bir sohbet şikâyeti ayrı ayrı sonuçlanabilir.
+2. Önce durumu oku. Sonuçlandı yazısı incelemenin tamamlandığını gösterir. Kararı anlamak için **İhlal tespit edildi** veya **İhlal tespit edilmedi** ifadesine ve altındaki açıklamaya bak.
+3. Listeyi aşağı çekip yenile. Aradığın kayıt ilk ekranda yoksa eski şikâyetler için listeyi kaydır.
+
+## İtiraz et düğmesine dokunmadan önce
+
+Uygun bir şikâyet kaydında doğrudan itiraz seçeneği bulunabilir. Düğmeye dokunmak talebi gönderir. Önce tarihi ve türü doğrula. [Kendi hesabındaki karara itiraz](/privacy/appeal/) için açıklama alanı olan farklı bir form kullanılır.
 
 Liste boşsa şikâyeti hangi profilin gönderdiğine bak. Kendi hesabını etkileyen kararları hesap durumunda bulabilirsin.

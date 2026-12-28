@@ -1,7 +1,8 @@
 ---
 title: Restrict a bot pin to one organizer
-description: Check the sender before using a group moderation grant.
+description: "Limit a Velity bot pin command to one organizer. Test group permissions, confirm the exact target and choose a supported duration."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1405
 related:
   - groups/bot-permissions
@@ -13,6 +14,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+An event organizer wants a one-day marker in a test group. The bot may have permission to pin, but that alone does not decide which participant should be allowed to invoke it. Put the caller check before the moderation request.
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
@@ -53,3 +56,15 @@ node moderator-pin.mjs
 ```
 
 Set ORGANIZER_ID to the approved user ID. Grant pin permission in a test group and run `/mark`. Check that an unrelated member cannot trigger it. Allowed durations are 1, 7 or 30 days. Missing permission can return 403.
+
+## Test three callers and contexts
+
+1. Send `/mark` in a direct chat as the organizer. The group check returns immediately.
+2. Have another group member send `/mark`. The user ID differs, so the handler stays silent.
+3. Send it from the configured account in a group with the pin grant. Inspect the pinned item. It should be the command itself.
+
+Even as a reply to a schedule, `ctx.event` refers to the command. To pin the schedule directly, [select the original message](/messaging/pin-message/) in the app.
+
+## Separate refusal from a missing grant
+
+An unset `ORGANIZER_ID` causes the local comparison to fail. A 403 comes after a request reaches the service. Review [bot permissions](/groups/bot-permissions/) before retrying. The example allows the organizer in any eligible group. Check `ctx.channel.id` too for a single-room deployment.

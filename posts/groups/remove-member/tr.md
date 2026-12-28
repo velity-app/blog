@@ -1,15 +1,32 @@
 ---
 title: Yetkin dahilinde bir üyeyi çıkar
-description: Bir üyede görünen işlemin diğerinde neden olmadığını öğren.
+description: "Velity grubundan bir üyeyi çıkarırken sahip ve yönetici izinlerini karşılaştır, işlem sonrası üyeleri ve yeniden davet kuralını kontrol et."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1083
 related:
   - groups/invite-policy
   - groups/demote
 ---
 
-**Grup bilgisi → Üyeler → Kaldır**
+Fotoğrafçıyı tanıtım grubu yerine bütçe grubuna eklediniz. Hesabı doğrulayıp üyeliği düzeltene kadar bütçe dosyalarını paylaşmaya ara verin. Fotoğrafçı aynı zamanda yöneticiyse çıkarma işlemini grup sahibinin yapması gerekir.
 
-Seçilen kişinin işlemlerini açıp çıkarma onayındaki adı karşılaştır. Yöneticiler normal üyeleri çıkarabilir. Sahip yöneticiler üzerinde de işlem yapabilir.
+## Kim kimi çıkarabilir?
 
-Çıkarılan kişi geri gelirse kimlerin üye ekleyebildiğine bak. Üye çıkarmakla davetleri kısıtlamak farklı sorunları çözer.
+- Normal üye kendisi [gruptan ayrılabilir](/groups/leave-group/).
+- Yönetici normal üyeyi çıkarabilir. Başka bir yöneticiyi çıkaramaz.
+- Sahip hem normal üyeyi hem yöneticiyi çıkarabilir. Yöneticinin katılımcı olarak kalması gerekiyorsa [yalnızca rolünü kaldır](/groups/demote/).
+
+## Hesapla grubu doğrula
+
+1. Bütçe sohbetinden **Grup bilgisi → Üyeler** ekranına git. Fotoğrafçının kullanıcı adını davettekiyle karşılaştır. İki adaş varsa profillerine bak.
+2. Doğru satırdaki diğer işlemler düğmesinden **Kaldır** seçeneğini aç. Onay ekranındaki adı oku. Beklediğin kişi değilse iptal et.
+3. Bir kez onaylayıp değişiklikten sonra üye listesini yeniden aç. Büyük gruplarda ilk ekrana bakarak karar vermeden önce diğer satırların yüklenmesini bekle.
+
+Yanlış kişiyi çıkardıysan doğrudan kendisine ulaşıp geri dönmek isteyip istemediğini sor. Kişinin gizlilik ayarları uygunsa davet yetkisi olan bir görevli onu tekrar ekleyebilir. Tartışmaya devam etmeden önce üyeleri tekrar kontrol et.
+
+## Yanlış davetin ardından
+
+Çıkarma işlemi üyeliği sonlandırır. Daha önce görülmüş veya kopyalanmış bilgiyi geri alamazsın. Paylaşılan dosya bağlantısı başka bir hizmette erişim sağlıyorsa oradaki izinleri de incele.
+
+Birisi aynı kişiyi yeniden davet edebilir. Fotoğrafçıyı doğru gruba ekletmeden önce [davet yetkilerini](/groups/invite-policy/) gözden geçir ve iki gruba [ayırt edici adlar](/groups/group-identity/) ver.

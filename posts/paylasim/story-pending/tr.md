@@ -1,17 +1,30 @@
 ---
-title: Yarım kalan hikâye yüklemesini sürdür
-description: Bağlantı kesintisinden sonra çift hikâyeyi önle.
+title: "Bağlantı kesilince bekleyen Velity hikâyesi nasıl tamamlanır?"
+description: "İlk yayını aynı hesapta bul, yeniden dene ve onayı yarım kalan bir hikâyeyi açılamayan fotoğraftan ayırt et."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1164
 related:
   - paylasim/story-camera
   - paylasim/story-sound
 ---
 
-**Hikâye ekle → Tekrar dene**
+Paylaşma çubuğunu kaydırdıktan sonra bağlantı kesildiğinde dosya Velity’ye ulaşmış olabilir. **Tamamlanmamış bir hikâye yayını var** uyarısı, uygulamanın o yüklemeye ait bilgiyi sakladığını gösterir. Klibi tekrar seçmeden aynı yayını tamamlayabilirsin.
 
-Bağlantıyı düzeltip hikâye düzenleyicisini yeniden aç. Bekleyen yayın görünüyorsa oradan tekrar dene. Böylece Velity aynı gönderimi tamamlayabilir.
+## Kayıtlı denemeye dön
 
-> **Uygulamada** · Tamamlanmamış bir hikâye yayını var. Tekrar deneme aynı yayını güvenle tamamlar.
+1. Bağlantıyı yeniden kur. Hikâyeyi gönderdiğin cihazı ve hesabı kullan. Bekleyen yayının bilgisi cihazda o hesaba ait olarak saklanır.
+2. Hikâye düzenleyicisini tekrar aç. Bekleyen yayın uyarısı görünürse **Tekrar dene** seçeneğini kullan. İkinci bir hikâye hazırlamadan yanıtı bekle.
+3. **Hikâyen** bölümünü aç. Önceki kareleri geçerek beklediğin fotoğrafı, açıklamayı veya videoyu bul.
 
-Yeni yükleme başlatmadan kendi hikâyene bak. Fotoğrafın kendisi açılamıyorsa okunabilir bir yerel kaynak seçmek gerekir.
+Örneğin ilk hikâyen konser afişi, ikincisi ses provasıysa afişi görmen provanın yayımlandığını doğrulamaz. Bir sonraki kareye de bak.
+
+## Daha erken bir aşamadaki hatayı bul
+
+**Fotoğraf açılamadı** uyarısı düzenleyicinin okuyabileceği bir dosyaya ihtiyaç duyduğunu gösterir. Galeriden açıp [cihaza indir](/sharing/local-copy/). Tamamen yüklendikten sonra tekrar seç.
+
+**Hikâye hazırlanıyor** yazarken uygulama son görseli veya videoyu oluşturur. Hazırlık sürekli başarısız oluyorsa kaynağın açıldığını ve cihazda [dışa aktarma için yer](/sharing/storage/) bulunduğunu kontrol et.
+
+## Tekrar deneme de başarısız olursa
+
+Asıl dosyayı sakla. Hesabı, yaklaşık saati ve hatanın hazırlıkta mı, yüklemede mi, paylaşımda mı çıktığını not al. Yeniden oluşturmadan önce aktif hikâyeni kontrol et. Bağlantı kopmadan hemen önce işlem sunucuda tamamlanmış olabilir.

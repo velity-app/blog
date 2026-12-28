@@ -1,17 +1,32 @@
 ---
-title: Repair a failed upload in drafts
-description: Replace the failing attachment without rebuilding the post.
+title: "How to fix a Velity post that returned to drafts"
+description: "Recover a failed attachment, distinguish a missing confirmation from a rejected upload and retry without creating a second post."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1044
 related:
   - paylasim/expired-draft
   - paylasim/processing
 ---
 
-**New post → Add photos or videos**
+A lost connection after pressing **Share** leaves two questions. Did Velity receive the post? Can it use every attachment? The answer on the composer determines whether to retry the original request or change the files.
 
-Return to the composer and identify the marked file. Remove it, play the original locally and select a readable copy. Check the other attachments before adding any back.
+## Read the warning before editing
 
-> **In the app** · Your post is back in drafts. Confirm again to publish it.
+**Result not confirmed.** Reconnect and retry from the same post. Velity keeps the original submission together so this attempt can check and complete it. Don't create a copy from your notes while that outcome is unknown.
 
-Once the warning clears, confirm sharing again. A restored draft waits for your decision, even if the replacement uploaded successfully.
+**Back in drafts.** The post needs your approval again. Look for a highlighted attachment and a message asking you to remove or replace it. A successful replacement upload alone won't publish the draft.
+
+**Processing.** The operation is still running. [Check its progress](/sharing/processing/) before changing anything.
+
+## Repair a three-photo post
+
+Suppose you are posting a recipe with photos of ingredients, dough and the baked loaf. The middle preview has a warning.
+
+1. Keep the caption and the first and last pictures. Open the dough photo from your device and zoom in. If it won't load, retrieve a [local copy](/sharing/local-copy/) from the original source.
+2. Remove the failed preview. Add the readable file and wait until the upload finishes. Inspect the remaining previews for another error.
+3. Move the new picture between the ingredients and the loaf. Compare the caption with the sequence and choose **Share** once the composer allows it.
+
+## If no attachment is highlighted
+
+Check for a [seven-day expiry notice](/sharing/expired-draft/) or an unavailable quoted post. If you still cannot publish, record the exact wording, file type, approximate size and stage that failed. This makes it possible to describe the problem without sharing your private draft.

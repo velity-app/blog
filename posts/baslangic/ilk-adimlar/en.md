@@ -1,7 +1,8 @@
 ---
 title: From sign-up to your first post
-description: Pick a username people can find, verify your email and decide who gets to see your first photo.
+description: "Create a Velity account, verify your email and set up a profile. Walk through a first photo post and check who can see it."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1
 related:
   - gizlilik/hesap
@@ -14,7 +15,7 @@ related:
 
 Install Velity from the [App Store](https://apps.apple.com/app/id6840405539) or [Google Play](https://play.google.com/store/apps/details?id=com.kilicdev.velity). Have access to your email before starting.
 
-1. Choose **Create account**. Enter your address and follow the [verification prompt](/getting-started/email-code/). An image challenge asks for the digits in the picture. The email step uses the code in your inbox.
+1. Choose **Create account**. Enter the digits shown if you see a picture challenge. Type your address and follow the [email verification prompt](/getting-started/email-code/) using the code in your inbox.
 2. Set a password. Use at least eight characters. Pick a unique username, enter your name and confirm your date of birth. You must be at least 13.
 3. Review the terms and privacy policy. Finish registration if you agree.
 
@@ -27,3 +28,15 @@ Open **Profile → Edit profile**. Keep the name friends recognize, for example 
 ## Choose your first post
 
 For a small audience, [review your privacy settings](/privacy/account/) first. Use a [post](/sharing/new-post/) for a timetable people need next week or a [story](/sharing/first-story/) for today’s update. Check the active username before publishing if you have added a second account.
+
+## A first post for a walking club
+
+İpek wants new members to recognize the club, find Saturday’s route and know where to ask questions. She can try the whole flow with a photo of the trail and a short caption before uploading a group portrait.
+
+1. **Make the image useful.** Pick a landmark that distinguishes the park’s two gates. Check the edges of the frame for bystanders and personal details.
+2. **Write the change someone could miss.** “Saturday walk, 09:00. We start at the east gate by the fountain this week. Bring water.” Include the date if readers might find it later.
+3. **Decide where replies belong.** If you invite newcomers to write privately, first check [who can send requests](/privacy/requests/). Otherwise put the answer to the most likely question in the caption.
+
+## Check the result as a reader
+
+Open the post from your profile. Can you identify the gate in the published crop? Ask one intended reader to find the exact handle, open the post and tell you which entrance they would use. If they find the profile but cannot open the post, check for a [pending follow request](/getting-started/follow-alerts/) before publishing a second copy.

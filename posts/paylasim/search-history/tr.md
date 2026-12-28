@@ -1,7 +1,8 @@
 ---
-title: Son aramaları düzenle
-description: Tek bir sorguyu kaldır veya listeyi bilinçli olarak temizle.
+title: "Velity’de son aramalar nasıl silinir?"
+description: "Cihazındaki son beş aramadan birini veya tamamını kaldır, popüler etiketleri geçmişinden ayırt et ve etkin hesabı kontrol et."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1344
 related:
   - paylasim/search-tags
@@ -9,10 +10,20 @@ related:
   - paylasim/new-post
 ---
 
-**Ara → Son aramalar**
+**Ara** ekranını açıp yazı alanını boş bırak. Velity **Son aramalar** bölümünde bu cihazdaki etkin hesap için en fazla beş farklı sorgu gösterir. Önceki aramaların yanında saat simgesi bulunur. Alt bölümde **Popüler etiketler** başlığıyla öneriler de görebilirsin.
 
-Aramayı sorgu alanı boşken aç. Diğerlerini korumak için tek bir terimin yanındaki kaldırma denetimini kullan. Görünen geçmişin tamamı için temizlemeyi seç.
+## Tek bir terimi yeniden aramadan kaldır
 
-> **Uygulamada** · Arama geçmişiniz silinsin mi?
+1. Alanda hâlâ yazı varsa temizle. Böylece listedeki kayıtları değiştirmeden geçmişi görürsün.
+2. Kaldıracağın terimi bul. Satırın yanındaki **×** düğmesine dokun. Kelimenin üzerine dokunursan aramayı yeniden çalıştırırsın.
+3. Diğer terimlerin kaldığını doğrula. Görünen geçmişin tamamını temizlemek için kalan her satırda işlemi tekrarla.
 
-Sonucu görmek için boş arama alanını yeniden aç. Güncel girdiyi silmekle kayıtlı sorguları temizlemek ayrı işlemlerdir.
+Örneğin “seramik”, “tren saatleri” ve “doğum günü pastası” varsa yalnızca “doğum günü pastası” satırını kaldırarak gezi araştırmanı koruyabilirsin. Benzer bir etiket önerilerde görünmeye devam edebilir.
+
+## Terim neden taşınır veya kaybolur?
+
+Aramayı göndermek veya bir sonucu açmak sorguyu geçmişe ekleyebilir. Büyük küçük harf farkıyla aynı kelimeyi aradığında ikinci kopya oluşmadan üst sıraya taşınabilir. Beş farklı aramadan sonra eski terim listeden düşebilir.
+
+## Değişikliğin kapsamını kontrol et
+
+Boş arama ekranına dönüp sonucu doğrula. Başka profil veya cihaz kullanıyorsan onun geçmişine ayrıca bak. Sorguyu kaldırmak [kaydedilen gönderileri](/sharing/saved/), mesajları veya içerikleri silmez. Konuyu tekrar bulmak için [kelime veya etiketle ara](/sharing/search-tags/).

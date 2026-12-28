@@ -1,7 +1,8 @@
 ---
-title: Tell storage pressure from low memory
-description: Choose a fix based on the warning during preparation.
+title: "How to diagnose storage and memory errors in Velity uploads"
+description: "Match the warning to the right fix, free space for an export and use a small local file to isolate a photo or video problem."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1394
 related:
   - paylasim/video-format
@@ -10,10 +11,22 @@ related:
   - baslangic/data-saver
 ---
 
-**New post → Add photos or videos**
+Three different limits can interrupt media preparation. Storage holds files, working memory lets the phone process them and the upload limit determines what Velity can accept. Start with the exact message so you don't remove files unnecessarily.
 
-For storage warnings, check free device space and make room for an exported copy. Keep the original until you have verified the result. For memory warnings, close other apps and try a shorter clip.
+## If the phone needs free storage
 
-> **In the app** · There is not enough storage to prepare this file. Free some space and try again.
+A video editor may need space for the original, an exported copy and temporary work. A phone with 90 MB free can struggle with an 80 MB clip even though the clip appears smaller than the available space.
 
-Test with one small local file. If that works but a large clip fails, try a lower-resolution export before preparing the full post again.
+Check device storage. Move already backed-up files elsewhere or remove downloads you can retrieve. Keep your only original until you verify the result. Cloud storage capacity doesn't tell you how much room is free on the phone.
+
+## If the warning mentions memory
+
+Close demanding background apps and try again with a shorter section. A high-resolution frame can require more working memory than its compressed file size suggests. For a 4K clip, [export a 1080p or 720p copy](/sharing/video-format/) and compare the result.
+
+## If the file exceeds a stated limit
+
+Freeing device space will not shrink the attachment. Trim unnecessary footage or choose a smaller export. Check the limit shown for the destination. A file prepared for a post may still be too large for a story.
+
+## Run a controlled check
+
+Try one small [local photo](/sharing/local-copy/) in the composer without publishing. If it works, try the intended file alone. If even the small photo fails, check access and whether it opens outside Velity before changing more video settings.

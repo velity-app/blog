@@ -1,7 +1,8 @@
 ---
 title: Stop a lazy scan at the first match
-description: Find a recent file without loading every possible page.
+description: "Find the most recent document in Velity with a lazy Node.js history iterator. Bound requests, stop at the first file and interpret a miss."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1305
 related:
   - bot/recent-messages
@@ -12,6 +13,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+A coordinator needs the latest document shared in a chat full of pictures. Fetching an entire conversation to find a single file wastes requests. A newest-first scan can stop the moment it reaches a document.
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
@@ -56,3 +59,13 @@ node history-iterator.mjs
 ```
 
 Run `/scan` after sharing a document. The first hit exits the loop and prevents more requests. Here 120 is the total scan limit across pages. A miss says nothing about older history.
+
+## Estimate requests before running the scan
+
+With 120 available rows and a limit of 120, the SDK requests up to 50, 50 and 20 messages in sequence. A file at position 7 needs one page. A file at 51 needs two. A document at 121 stays outside the scan. The counter records inspected messages, so a document in position 7 reports seven checks even if fifty rows arrived.
+
+Test with a photo more recent than a document. The `kind === 'file'` condition skips the photo.
+
+## An interrupted scan has no final answer
+
+Each page is authorized separately. If access changes after page one or a cursor repeats, let the error surface. Reporting “no file” would conceal an incomplete search. To resume manually, preserve the [last inspected message ID](/bots/older-page/) and the remaining budget.

@@ -1,7 +1,8 @@
 ---
-title: Geçen ay süresi dolan hikâyeyi bul
-description: Eski bir paylaşım için aktif hikâyelerin ötesine bak.
+title: "Velity arşivinde süresi dolan hikâye nasıl bulunur?"
+description: "Hikâyen sonraki ay sona ermiş veya başka bir hesaptan paylaşılmış olsa bile yayın ayı ve durumuyla doğru kaydı bul."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1204
 related:
   - paylasim/archive-calendar
@@ -10,10 +11,22 @@ related:
   - paylasim/share-chat
 ---
 
-**Ayarlar → Arşiv → Hikâyeler**
+Hikâye 24 saat sonra aktif hikâyeler arasından çıkar. Paylaşımı yaptığın profilde **Ayarlar → Arşiv** yolunu izle. Bu arşivi yalnızca sen görebilirsin. Başkasının gönderdiği hikâye sohbetinde görünse bile onun hesabına aittir.
 
-Ayarlardan arşivi aç. Hikâyeleri seç, paylaşım yaptığın aya git ve süresi dolanları filtrele. Eşleşen küçük görseli aç.
+## Yayın tarihine göre ara
 
-> **Uygulamada** · Bu alanı yalnızca sen görebilirsin
+1. **Hikâyeler** sekmesini seç. Tarihten emin değilsen **Tümü** ve **Tüm aylar** ile başla. Küçük görsellerde tanıdık bir yapı veya başlık ara.
+2. Hikâyeyi yayımladığın ayı seçip **Süresi dolmuş** filtresine dokun. Aktif hikâyelerle silinmiş kayıtlar bu listede yer almaz.
+3. Eşleşen küçük görseli aç. Birbirine çok benzeyen birkaç çekim paylaştıysan yazılarını veya videoların son karelerini karşılaştır.
 
-Hikâyenin kaybolduğu tarihi hatırlıyorsan önceki güne de bak. Ayın son günü geç saatte paylaşılan hikâyenin süresi sonraki ay dolabilir.
+Havai fişek hikâyenin 1 Ocak saat 23.30’da kaybolduğunu düşün. Aynı saat diliminde 31 Aralık saat 23.30’da yayımlanmış olabilir. Ocakta bulamadıysan aralığa bak. Günü biliyorsan [arşiv takvimini](/sharing/archive-calendar/) kullan.
+
+## Kayıt eksikse
+
+Durum filtresini kaldır. Erken kaldırdığın bir hikâye **Silinmiş** bölümüne geçmiş olabilir. Aynı gösteriyi akışta video olarak da paylaştıysan **Gönderiler** sekmesine geçip ayı yeniden seç.
+
+Kayıt görünüyor ama fotoğraf açılmıyorsa paylaşmayı denemeden [arşiv durumuna bak](/sharing/archive-state/). Sonradan düzenleyeceğin dosyanın aslını ayrıca sakla.
+
+## Açınca tekrar yayımlanır mı?
+
+Bir anıya bakmak yeni bir 24 saatlik hikâye başlatmaz. [Anıyı paylaşma](/sharing/archive-share/) ayrı bir işlemdir. Arşivden çıkacak içeriği göndermeden önce kontrol edebilirsin.

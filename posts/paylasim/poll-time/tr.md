@@ -1,7 +1,8 @@
 ---
-title: Oylama süresini seç
-description: Bitiş saatini yayına göre planla.
+title: "Velity anketi ne zaman başlar ve biter?"
+description: "Bir saatlik, 24 saatlik veya yedi günlük anket seç. İnceleme uzasa bile bitiş saatini gerçek yayın zamanına göre hesapla."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1084
 related:
   - paylasim/poll-results
@@ -9,10 +10,22 @@ related:
   - paylasim/feed-poll
 ---
 
-**Yeni gönderi → Oylama ekle**
+Oylama gönderi yayımlandığında başlar. Öğlen taslak oluşturman veya gönderiyi incelemeye iletmen süreyi başlatmaz. Kararın ne zaman gerekeceğinden geriye doğru hesapla. Sonucu uygulamak için de zaman bırak.
 
-Anlık karar için bir saat, günlük geri bildirim için 24 saat, geniş kitle için yedi gün seç. Anketin yanında seçilen süreyi doğrula.
+## Hangi süreyi seçmelisin?
 
-> **Uygulamada** · Oylama süresi gönderin yayınlandığında başlar.
+**1 saat** akışı o anda takip edenler için uygundur. Canlı bir atölyede öğle arasından sonra hangi tekniği göstereceğini sorabilirsin. Molanın oylamanın bitmesine yeteceğinden emin ol.
 
-Öğlen hazırlanan 24 saatlik anket 16.00’da yayımlanırsa süre 16.00’da başlar. Kesin bitişi duyurmadan yayını bekle.
+**24 saat** farklı saatlerde çevrimiçi olanlara yanıt fırsatı verir. Yarın akşamın çalma listesini seçmek için kullanabilirsin. **Yeni gönderi → Oylama ekle** ekranında başlangıçta bu süre seçilidir.
+
+**7 gün** aylık kulüp seçimine uygundur. Hafta dolmadan karar vereceğine söz verme. Düzenleyici belirli bir kapanış tarihi yerine süre seçmeni sağlar.
+
+## Geciken bir yayının bitişini hesapla
+
+Matbaa afiş rengini cuma saat 15.00’e kadar istiyor. Perşembe 10.00’da 24 saatlik anket hazırladın, 11.30’da gönderdin ve 16.00’da yayımlandı. Aynı saat diliminde saatler değişmezse oylama cuma 16.00’da biter. Matbaanın süresini bir saat kaçırırsın.
+
+Bu durumda çarşamba yayımlamayı hedefle veya ekip çevrimiçiyken daha kısa bir süre seç. İnceleme sürüyorsa kesin kapanış saatini duyurmak için bekle.
+
+## Seçimi ve kapanışı doğrula
+
+Taslakta seçeneklerin yanındaki süreye bak. Değiştirmek için paylaşmadan önce **Oylamayı düzenle** seçeneğini kullan. Oylama başlayınca son saati tarih ve saat dilimiyle duyur. Matbaaya kararı iletmeden önce [Oylama sona erdi](/sharing/poll-results/) yazısını bekle. Kart güncellenmiyorsa bağlantın varken gönderiyi tekrar aç.

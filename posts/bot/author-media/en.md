@@ -1,7 +1,8 @@
 ---
 title: Find the sender’s own attachments
-description: Combine an author filter with a media requirement.
+description: "Find the invoking user’s Velity messages with attachments. Combine authorId and hasMedia, compare two accounts and interpret a 50-row page."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1325
 related:
   - bot/literal-search
@@ -11,6 +12,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+A class submits project files to a shared conversation. Each student wants to check their own submissions. Taking the sender from the command makes the lookup work without asking anyone to enter an account name.
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
@@ -54,3 +57,13 @@ node author-media.mjs
 ```
 
 Try `/mine` from two accounts after each sends a photo. The author comes from the invoking event. Return only a count because group replies can be read by everyone in the room.
+
+## Verify the intersection of the filters
+
+Ada sends a text explanation and one message with two images. Bora sends a document and a photo in separate messages. In a fresh group with history access, Ada should see 1 and Bora 2. Ada’s explanation fails `hasMedia`. Bora’s uploads fail Ada’s `authorId` check.
+
+Temporarily omit `hasMedia` in a controlled test. Text rows can now appear, including the command itself. Restore the filter before comparing results.
+
+## When a student expects more files
+
+Check whether files were bundled together, whether they were sent in this channel and whether the result hit 50. For a count of attachments, [sum the arrays](/bots/recent-messages/) instead of counting rows. If even the number of submissions is sensitive, avoid announcing it in the group.

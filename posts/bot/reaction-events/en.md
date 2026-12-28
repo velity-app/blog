@@ -1,7 +1,8 @@
 ---
 title: Distinguish reaction adds and removals
-description: Track thumbs-up events without treating every delivery as a new vote.
+description: "Track thumbs-up additions and removals with a Velity bot. Test two users, filter emoji and avoid counting a repeated event twice."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1235
 related:
   - bot/react
@@ -11,6 +12,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Two volunteers acknowledge a packing list with a thumbs-up. One then withdraws it. To show who is still available, your bot needs both directions of the change and the identity of each participant.
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. Subscriptions apply at login.
 
@@ -38,3 +41,13 @@ node reaction-events.mjs
 ```
 
 Add and remove a thumbs-up. Look for both directions. Other emoji should produce no line. For a durable count, record membership by message and user rather than incrementing on every delivery.
+
+## Reconstruct the expected attendance
+
+Have Ada react to message A, then Bora react to A. Remove Ada’s reaction. The console should show `Added`, `Added`, `Removed`. Only Bora remains. A heart on the same message should produce no new line. The comparison uses the exact emoji string, so variants may need their own entries.
+
+Repeat on message B. If your count mixes A and B, inspect the key used for the list. Use `r.message.channel.id` and `r.message.id` to identify the target.
+
+## Make repeated events harmless
+
+For each target, add `r.user.id` to a set on addition and delete it on removal. Repeating either operation leaves the same membership. Starting from an empty set midway through a discussion misses earlier reactions. For the opposite direction, learn to [send a reaction](/bots/react/).

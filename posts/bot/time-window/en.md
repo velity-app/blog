@@ -1,7 +1,8 @@
 ---
 title: Count messages since midnight UTC
-description: Build a half-open window using millisecond timestamps.
+description: "Count Velity messages in a UTC calendar day with inclusive since and exclusive until. Test midnight boundaries and understand the 50+ result."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1335
 related:
   - bot/literal-search
@@ -11,6 +12,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+A daily report adds Monday and Tuesday totals. A message sent at exactly midnight should count once. Sharing the same boundary between both searches prevents a duplicate or a gap.
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
@@ -57,3 +60,13 @@ node time-window.mjs
 ```
 
 Run `/today` and compare the UTC date with your local date. A message at the next midnight belongs to the next window. At fifty results this is a lower bound.
+
+## Place three timestamps on the boundary
+
+For Monday UTC, `00:00:00.000` belongs to Monday. Monday `23:59:59.999` also belongs. Tuesday `00:00:00.000` is excluded and becomes the next `since`. Setting `until` to the last millisecond of Monday would accidentally exclude that millisecond.
+
+The SDK accepts milliseconds. `setUTCHours(0, 0, 0, 0)` returns a timestamp, and adding 86,400,000 selects the following UTC midnight. Passing seconds would target the wrong date.
+
+## Explain differences from a local report
+
+At a UTC+3 offset, 01:30 Tuesday is still 22:30 Monday UTC. Include the reporting zone in the reply. For a local calendar, derive both midnights in the intended zone. To replace `50+` with a total, [iterate over the same interval](/bots/history-iterator/) until exhausted, reporting any cap.

@@ -1,7 +1,8 @@
 ---
 title: Remove local markers when messages disappear
-description: Use channel and message IDs even when no cached text exists.
+description: "Clear a Velity bot’s local message markers on deletion. Test repeated removals, cache misses and the 200-entry memory limit."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1225
 related:
   - bot/message-edit
@@ -11,6 +12,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+A support queue keeps a marker for each recent question. When someone retracts a message, the queue should drop the matching marker even if the original text is unavailable. The channel and message IDs are enough to locate it.
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. Subscriptions apply at login.
 
@@ -46,3 +49,13 @@ node message-delete.mjs
 ```
 
 Send a test message and retract it. The set loses its marker. Deleting an older uncached message is a safe no-op. The example keeps only 200 recent markers.
+
+## Follow two identical questions
+
+Send “Where?” twice in a quiet test chat. The text matches but the IDs differ. Retract the first message. With only these two entries, the first log line should read `1`. Retract the second and expect `0`. Keying by content would have merged the two questions.
+
+The SDK evicts the deleted message from its own cache before calling the listener. The example’s `recent` set belongs to your application. Removing one entry there is a separate step.
+
+## When the count stays unchanged
+
+The 201st distinct message removes the earliest marker across all chats. A later deletion of that old message cannot lower the count again. To diagnose this, inspect the Boolean returned by `recent.delete(key)`. For a support tool, cancel any reminder tied to that same key. Handle [edits](/bots/message-edit/) separately so a corrected question retains its place.

@@ -1,7 +1,8 @@
 ---
 title: Retire a group permanently
-description: Review alternatives before removing every member.
+description: "Check when permanent Velity group closure is appropriate, how it affects pending offers and what to do before the owner confirms."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1123
 related:
   - mesajlasma/hide-chat
@@ -10,10 +11,22 @@ related:
   - gizlilik/group-handover
 ---
 
-**Group info → Close group**
+An exhibition has ended, but artists still need pickup times for their work. Closing the group immediately would cut off that coordination. First decide whether the conversation is finished for every participant.
 
-Check that you are the owner and that the project has ended for everyone. For a read-only noticeboard, restrict posting. To leave personally, transfer ownership.
+## Choose between three outcomes
 
-> **In the app** · Are you sure you want to permanently close this group? All members will be removed.
+- **The exhibition team needs you to send final instructions.** Use [admin-only posting](/groups/announcements/) and publish a dated pickup schedule.
+- **The exhibition will return next year under different management.** [Transfer ownership](/groups/transfer/) and check acceptance before you personally leave. Closing a group clears a pending transfer.
+- **All work is complete.** Agree on where to direct later questions and give members time to collect any information they are authorized to keep.
 
-Only confirm closure if permanent removal is intended. A closed group cannot accept new members.
+## Send a closing notice
+
+> All pieces have been collected. This group closes Friday at 17:00. Please send any later questions to the gallery desk. If something is still missing, reply before Thursday evening.
+
+If you ask for replies, check the posting rule. Give members another contact route when replies are restricted.
+
+## Check the permanent action
+
+1. Under **Group info → Members**, verify the group and your **Owner** role. An admin will see [Leave group](/groups/leave-group/) for their own membership.
+2. Choose **Close group**. The warning concerns the entire group. Cancel if even one active task still depends on this chat.
+3. Confirm only when ready to end group messaging permanently. Do not rely on closure to erase copies people have already saved.

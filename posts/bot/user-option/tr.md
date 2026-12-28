@@ -1,7 +1,8 @@
 ---
 title: Kullanıcı argümanını sorgusuz ayrıştır
-description: USER alanının ne döndürdüğünü ve neyi kanıtlamadığını gör.
+description: "Velity botunda USER parametresini oku, baştaki @ işaretini işle ve yazılan kullanıcı adını komutu gönderen kişinin kimliğinden ayır."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1085
 related:
   - bot/switch
@@ -13,6 +14,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Ada çalışma grubuna katılan Atlas’ı karşılamak istiyor. `/greet @atlas` satırını gönderen Ada, selamlanan kişi Atlas. İki ad aynı iletide geçince kime hangi işlemi uygulayacağını karıştırabilirsin.
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
@@ -60,3 +63,37 @@ node user-option.mjs
 ```
 
 `/greet @atlas` dene. Dönen değerde baştaki @ yoktur. Biçimi doğru bir ad gerçekte bulunmayan bir hesaba ait olabilir. Yetki kararlarında doğrulanmış gönderen kimliğini kullan.
+
+## Selamlamayı kontrol et
+
+`/greet atlas` ve `/greet @atlas` aynı `Welcome, atlas` yanıtını verir. `@Atlas` da dene. Ayrıştırıcı baştaki tek işareti kaldırır, harf büyüklüğünü korur. Ardından 1–128 İngilizce harf, rakam, alt çizgi veya kısa çizgi kabul eder. Hesap açarken farklı sınırlar geçerli olabilir.
+
+`@@atlas` içindeki ikinci işaret ya da `@a.b` içindeki nokta kullanım örneğine götürür. Burada “Kişi bulunamadı” demek yanıltıcı olur. Hiç hesap araması yapılmadı.
+
+## Katılımı gönderen kişiye bağla
+
+İki kişiden aynı adı selamlamasını iste. İstekleri farklı kişiler göndermesine rağmen yanıtlar aynı olur. Yoklama ekliyorsan herkes [düğmeyle kendisi onay versin](/bots/repeat-tap/). Etkileşimdeki kullanıcı kimliğini kaydet. Bir arkadaşın yazdığı ad katılımı doğrulamaz.
+
+## Giriş yapmadan ayrıştırıcıyı sına
+
+Örneğin yanına `check.mjs` dosyasını kaydet. Aynı SDK kurulu dizinde `node check.mjs` çalıştır. Satırlarda sırasıyla ham girdi, beklenen değerler ve hatalı alanlar var. Bir sonuç değişirse hata iletisinde girdiyi görürsün. Çıktı yoksa tüm kontroller geçti.
+
+```js
+import assert from 'node:assert/strict'
+import { CommandOptions } from 'velity'
+
+const cases = [
+  ['@atlas', { person: 'atlas' }, []],
+  ['atlas', { person: 'atlas' }, []],
+  ['@@atlas', {}, ['person']],
+  ['@a.b', {}, ['person']],
+]
+for (const [text, values, errors] of cases) {
+  const parsed = new CommandOptions(
+    [{ name: 'person', description: 'person', type: 'USER', required: true }],
+    String(text),
+  )
+  assert.deepEqual(parsed.toJSON(), values, JSON.stringify(text))
+  assert.deepEqual(parsed.errors, errors, JSON.stringify(text))
+}
+```

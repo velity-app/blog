@@ -1,7 +1,8 @@
 ---
 title: Bot sabitlemesini tek düzenleyiciyle sınırla
-description: Grup yönetim yetkisini kullanmadan göndereni doğrula.
+description: "Velity botunun sabitleme komutunu tek düzenleyiciyle sınırla. Grup iznini, hedef mesajı ve desteklenen süreleri ayrı ayrı dene."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1405
 related:
   - groups/bot-permissions
@@ -13,6 +14,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Bir düzenleyici deneme grubuna bir günlük işaret koymak istiyor. Botun sabitleme yetkisi, hangi katılımcının komutu çalıştırabileceğini belirlemez. Gönderen kontrolünü yönetim isteğinden önce yap.
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
@@ -53,3 +56,15 @@ node moderator-pin.mjs
 ```
 
 ORGANIZER_ID değerini izinli kişinin kimliği yap. Test grubunda sabitleme izni verip `/mark` çalıştır. Başka üyenin tetikleyemediğini kontrol et. Süre 1, 7 veya 30 gündür. Eksik izin 403 döndürebilir.
+
+## Üç farklı durumda komutu dene
+
+1. Düzenleyici olarak özel sohbette `/mark` gönder. Grup kontrolü hemen döner.
+2. Başka bir grup üyesi `/mark` göndersin. Kullanıcı kimliği farklı olduğundan işleyici sessiz kalır.
+3. Sabitleme izni olan grupta ayarlanan hesaptan gönder. Sabitlenen öğeyi incele. Komutun kendisi olmalı.
+
+Programı yanıtlasan bile `ctx.event` komutu gösterir. Programın kendisini sabitlemek için uygulamada [asıl mesajı seç](/messaging/pin-message/).
+
+## Yerel kontrol ile izin hatasını ayır
+
+`ORGANIZER_ID` tanımsızsa yerel karşılaştırma başarısız olur. 403 ise istek hizmete ulaştıktan sonra gelir. Tekrar denemeden [bot izinlerini](/groups/bot-permissions/) incele. Örnek uygun her grupta düzenleyiciye izin verir. Tek grup için `ctx.channel.id` değerini de kontrol et.

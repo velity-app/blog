@@ -1,7 +1,8 @@
 ---
 title: Açık yorum etiketine yanıt ver
-description: Etiketle gelen üst gönderiyi kullanarak aynı dizide yanıt ver.
+description: "Herkese açık Velity yorumunda bot etiketlenince ana gönderinin medya sayısını yanıtla. Yanıtın yerini ve görünürlük değişikliklerini sına."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1265
 related:
   - bot/community-replies
@@ -11,6 +12,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Bir fotoğraf günlüğünü inceleyen kişi kaç dosya eklendiğini soruyor. Etiketleme olayı sorunun ait olduğu gönderiyi zaten taşıyor. Bu gönderinin medyasını saymak yazarın son yüklemesi hakkında yanlışlıkla yanıt vermeyi önler.
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Abonelikler girişte uygulanır.
 
@@ -38,3 +41,13 @@ node comment-reply-bot.mjs
 ```
 
 Erişilebilir açık gönderi altında botu etiketle. Yanıttaki ek sayısını kontrol et. Gönderimde görünürlük tekrar denetlenir. Yorum etiketi dizide bir yanıta izin verir, özel sohbete erişim sağlamaz.
+
+## Aynı yazarın iki gönderisini dene
+
+Herkese açık bir metin gönderisiyle iki fotoğraflı başka bir gönderi kullan. Her birinin altındaki yorumda botu etiketle. İlgili dizilerde `Media items in this post: 0` ve `Media items in this post: 2` bekle. Ek yorumlar sayıyı artırmamalı. Sayı `c.post.media.length` alanından gelir.
+
+Hem sayıyı hem kısa bir açıklamayı vereceksen `c.send` çağrısından önce ikisini birleştir. Etiketleme tek yanıt hakkı tanır.
+
+## Etiket geldi ama yanıt gönderilemedi
+
+İlk gönderinin hâlâ erişilebilir olup olmadığını ve başka bir dinleyicinin yanıt verip vermediğini kontrol et. Bot çalışırken görünürlük değiştiyse burada dur. Yanıtı başka bir konuşmaya taşıma. Mevcut tartışmayı ayrıca okumak için [topluluk yanıtları örneğine](/bots/community-replies/) bak.

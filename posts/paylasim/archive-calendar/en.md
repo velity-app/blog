@@ -1,7 +1,8 @@
 ---
-title: Browse memories by date
-description: Switch from thumbnails to the day of an event.
+title: "How to find Velity posts and stories by date"
+description: "Use Calendar to locate a busy day, open all its memories in Grid and clear the date when you need to search another month."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1214
 related:
   - paylasim/archive
@@ -10,10 +11,18 @@ related:
   - paylasim/archive-delete
 ---
 
-**Settings → Archive → Calendar**
+Calendar is useful when you remember the date of a trip but dozens of photos look alike. Each marked day can represent several memories. The thumbnail is a starting point for browsing that day.
 
-Choose Calendar and move to the month of the event. Select a day containing memories and inspect its entries. Switch back to Grid when the date is uncertain.
+## Go from a month to an individual story
 
-> **In the app** · Try another month or filter. New shares are automatically kept here.
+1. Under **Settings → Archive**, choose **Stories** or **Posts** first. Changing categories resets the month and status, so pick them again after a switch.
+2. Choose **All** for status. Tap **Calendar** at the top and check the month and year. Use the previous and next month arrows to reach your trip.
+3. Tap a marked day once. Velity switches to the grid for that date. Scroll through the entries and open the right one. Holding the day instead can open options for its first memory.
 
-Reset type and status to All before concluding a day is empty. A story-only filter can hide a regular post from that day.
+## Find the second of several updates
+
+Imagine you posted a station sign, a train window and a mountain pass on 12 April. The calendar cell shows the station. Tap it to reach the day's grid and select the mountain pass. If the photo was taken on the 12th but uploaded after midnight, try the 13th too.
+
+## Return to a broader search
+
+Tap **Grid** to clear a selected day, then choose **All months** to browse across months. A month count can include memories excluded by your current status filter. If you see fewer entries than expected, check **All** again. For missing thumbnails, see [what archive states mean](/sharing/archive-state/).

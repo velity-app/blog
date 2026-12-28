@@ -1,7 +1,8 @@
 ---
 title: Compare edits with a cached snapshot
-description: Detect a text change without retaining message contents in logs.
+description: "Compare before and after snapshots on a Velity message edit. Handle partial history and test revisions without logging private text."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1215
 related:
   - bot/message-delete
@@ -13,6 +14,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+An organizer corrects the meeting point from Gate 2 to Gate 3. The bot wants to flag a change without copying the original message into logs. That comparison is reliable only when the receiver actually saw the earlier text.
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. Subscriptions apply at login.
 
@@ -48,3 +51,15 @@ node message-edit.mjs
 ```
 
 Send a message and correct it. Compare the log after restarting the receiver and editing an older message. A partial previous snapshot lacks the original text. Group edits require full read access.
+
+## Reproduce a missing baseline
+
+1. Connect the receiver and send `Gate 2` from a test account. Edit it to `Gate 3` while it is still cached. Look for `Changed text`.
+2. Restart the bot. Before fetching any history, edit the same message to `Gate 4` while editing is still available. A partial snapshot leads to `No baseline`.
+3. Edit again without restarting. The previous update can now supply a baseline.
+
+`Same text` means only that the two content strings match. It does not compare every property of the message.
+
+## Avoid false change alerts
+
+Check `partial` before comparing with an empty string. The SDK retains up to 100 messages per channel, so even a long-running receiver can lose an older baseline. Learn how a [cache hit](/bots/cache-hit/) differs from fetching the current version. Fetching now cannot reconstruct the previous wording.

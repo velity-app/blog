@@ -1,7 +1,8 @@
 ---
 title: Report receiver uptime in seconds
-description: Convert the SDK clock and verify when the client is ready.
+description: "Report a Velity bot’s current ready time in seconds. Compare two samples, check rounding and distinguish connection uptime from process age."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1415
 related:
   - bot/typing-indicator
@@ -11,6 +12,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+A host says the bot process has run since breakfast, but `/uptime` reports only 18 seconds. Both observations can be accurate. The client measures elapsed time from its current ready timestamp, which can change after a connection loss.
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
@@ -49,3 +52,13 @@ node uptime.mjs
 ```
 
 Run `/uptime` twice a few seconds apart. Compare the difference with elapsed seconds. The value comes from this running client in milliseconds. Restart the process to obtain a fresh baseline.
+
+## Check the arithmetic
+
+For a reading of 5,900 milliseconds, division by 1,000 gives 5.9 and `Math.floor` displays `5 s`. A second sample at 12,100 milliseconds shows `12 s`. The displayed difference is seven seconds while the actual gap is 6.2 seconds. Preserve the original milliseconds if you need to compare short intervals.
+
+At 999 milliseconds a ready bot can legitimately show `0 s`. The separate `isReady()` check prevents confusing that result with an absent timestamp.
+
+## Investigate a drop
+
+Compare the two commands with [disconnect and reconnect events](/bots/connection-log/). Record `bot.readyAt` alongside the process start time in a local diagnostic log. A new ready time with the same process start points to a new connection window. A successful reply alone cannot measure the availability of the whole service.

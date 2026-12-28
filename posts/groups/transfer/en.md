@@ -1,7 +1,8 @@
 ---
 title: Offer ownership to a successor
-description: Hand over a group without closing it for everyone.
+description: "Transfer a Velity group to another member, account for the one-day acceptance window and verify ownership before leaving or deleting your account."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1093
 related:
   - gizlilik/delete-account
@@ -10,10 +11,20 @@ related:
   - groups/demote
 ---
 
-**Group info → Members → Make group owner**
+You are handing a student club to next year’s organizer. Decide whether they only need to post updates or should also choose administrators and decide the future of the group. For the former, [appoint an admin](/groups/promote/). For a complete handover, both accounts must act.
 
-As owner, select an existing member. Choose Make group owner, verify the recipient and confirm. Tell the recipient to open the group details.
+## Send an offer to one person
 
-> **In the app** · Pending ownership transfer...
+1. Agree on a time when the successor can open Velity. The offer lasts **one day**. Choose another human member of this group. A bot cannot take ownership. The recipient need not already be an admin.
+2. In **Group info → Members**, check your **Owner** badge and the successor’s @username. [Add them](/groups/add-members/) first if needed.
+3. Open their row menu, choose **Make group owner**, read the recipient’s name and confirm. If the group changed in the meantime and the action fails, reload its details before retrying.
 
-Pending means the transfer still needs acceptance. Wait for the owner marker to move before leaving or requesting account deletion.
+## Understand the pending period
+
+Suppose you offer ownership to Ada at 14:00 on Monday. Ask her to [accept in Group info](/groups/accept-transfer/) before 14:00 on Tuesday. You remain owner while it says **Pending ownership transfer**.
+
+Only one offer can be active. Sending a new offer to Deniz replaces Ada’s. If the intended recipient leaves the group, the offer is cleared. Agree on the recipient again before issuing a replacement.
+
+## Verify the handover
+
+Reopen Members and check that the **Owner** badge has moved. Only then [leave](/groups/leave-group/) or proceed with [account deletion preparations](/privacy/group-handover/). If you still see **Close group**, stop. Closing it ends the group for everyone.

@@ -1,7 +1,8 @@
 ---
-title: Arşivden silmeden önce kontrol et
-description: Filtreleri düzenlerken bir anıyı kalıcı olarak kaldırmaktan kaçın.
+title: "Velity arşivinden bir anı kalıcı olarak nasıl silinir?"
+description: "Filtrelemeyle kalıcı silmeyi ayırt et, benzer hikâyeleri kontrol et ve yalnızca istediğin anının kaldırıldığını doğrula."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1244
 related:
   - paylasim/delete-post
@@ -9,10 +10,22 @@ related:
   - paylasim/archive-calendar
 ---
 
-**Ayarlar → Arşiv → Sil**
+Anı seçeneklerindeki **Sil** işlemi ilgili hikâyeyi veya gönderiyi medyasıyla birlikte kalıcı olarak kaldırabilir. İçerik hâlâ yayındaysa da bu riski dikkate al. Yalnızca daha sade bir görünüm istiyorsan arşiv filtreleriyle başla.
 
-Anıyı açıp tarihini ve türünü doğrula. Silinen kayıtları görünümden çıkarmak için filtreyi değiştir. Arşiv kaydını kaldırmak istiyorsan öğeye basılı tutup silmeyi seç.
+## Amacına uygun işlemi seç
 
-> **Uygulamada** · Bu arşivlenmiş anıyı kalıcı olarak silmek istediğinden emin misin?
+Silinmiş kayıtları görmeden eski hikâyelere bakmak için **Hikâyeler → Süresi dolmuş** seçimini kullan. Tek bir geziye odaklanmak için [tarih seç](/sharing/archive-calendar/). İki işlem de görüntülenen listeyi değiştirir.
 
-Kalıcı silme uyarısını oku. Bu kopyaya ihtiyacın varsa veya yalnızca profilindeki açık gönderiyi kaldırmak istiyorsan iptal et.
+Akıştaki bir duyuruyu kaldırmak istiyorsan [gönderinin silme seçeneklerini](/sharing/delete-post/) incele. Başkasının içeriğini kaydettiysen [kaydı kaldır](/sharing/saved/). Bu işlemler için arşivden kalıcı silme yapman gerekmez.
+
+## Doğru kaydı doğrula
+
+İlk kareleri aynı iki prova videosu düşün. Birinde yanlış başlangıç var. Diğeri performansın tek eksiksiz kaydı.
+
+1. **Ayarlar → Arşiv** bölümünde türü seçip günü bul. Seçenekleri açmadan önce güne dokunarak tüm kayıtları incele.
+2. İki klibi de farkın ortaya çıktığı ana kadar oynat. Tarihe bak. Devam etmeden önce ihtiyacın olan içeriğin ayrı bir kopyasını sakla.
+3. İstemediğin kayıtta **Anı seçenekleri → Sil** yolunu izle. Kalıcı silme uyarısını oku. İki klibi ayırt edemiyorsan iptal et.
+
+## Sonucu kontrol et
+
+Onaydan sonra aynı ayı **Tümü** filtresiyle yenile. Kalan klibi açıp doğrula. Hata görürsen tekrar denemeden önce listeyi yenile. Güncellemeden sonra kutucukların yeri değişebileceği için yalnızca konuma bakarak işlemi tekrarlama.

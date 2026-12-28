@@ -1,7 +1,8 @@
 ---
-title: Keep just conversation alerts
-description: Let messages through during a busy launch without alerts for every like.
+title: Keep chat notifications and silence other alerts
+description: "Keep direct and group message alerts in Velity while pausing likes, follow requests and suggestions. Silence one busy group separately."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1260
 related:
   - baslangic/missing-alerts
@@ -12,8 +13,20 @@ related:
 
 **Settings → Notifications → Messages and Chats**
 
-Leave push and Messages on. Turn off Interactions, Follow Requests and Trending. This keeps the chat category available for direct and group conversations.
+Keep Allow notifications and Messages and Chats on. Turn off Interactions, Follow Requests and Trending and Suggestions. This keeps the chat category available for direct and group conversations.
 
-> **In the app** · Receive notifications for direct and group messages
+> Receive notifications for direct and group messages
+
+## A setup for a launch weekend
+
+A small bookstore is opening. Customers ask questions in comments, volunteers coordinate deliveries in a group, and the driver writes to you directly. Decide which of those you need to see immediately before changing the switches.
+
+1. Keep **Messages and Chats** enabled so both the delivery group and driver can reach you. If the row is unavailable, check **Allow notifications** above it.
+2. Pause **Trending and Suggestions** and [follow alerts](/getting-started/follow-alerts/). Set aside a time to review incoming requests if the store is private.
+3. Turn off [Interactions](/getting-started/interaction-alerts/) only if someone will check comments manually. A customer asking about opening hours in a comment will no longer trigger the alert you may be expecting.
+
+## If you want direct messages only
 
 For a single busy group, mute that conversation separately. Turning off Messages silences the category across chats.
+
+For example, [mute the book club](/messaging/mute/) while leaving deliveries active. Test a direct message with Velity in the background. After the event, restore the categories you paused and review the group you muted separately.

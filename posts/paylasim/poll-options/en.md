@@ -1,7 +1,8 @@
 ---
-title: Fix a poll that won’t publish
-description: Catch duplicate answers hidden by spaces or capitalization.
+title: "Why you can’t save or share a Velity feed poll"
+description: "Fix blank rows, repeated answers and the 60-character limit, then check whether a photo or a missing question is blocking Share."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1074
 related:
   - paylasim/poll-results
@@ -9,8 +10,22 @@ related:
   - paylasim/feed-poll
 ---
 
-**New post → Edit poll**
+First identify which button is unavailable. **Done** checks the question and rows in the poll editor. **Share** also checks the complete post. A poll that looked valid a minute ago can lose its question if you clear the text in the composer.
 
-Review each choice, keeping it within 60 characters. Replace “Park” and “park ” with distinct places like “North park” and “West park”. Remove any unused blank choice.
+## Repair an example that fails validation
 
-Check the question itself for visible text and remove conflicting media. A valid list of answers cannot make an empty question publishable.
+Suppose the question is “Where should the walking tour begin?” The rows read “Park”, “park ” and an empty third option.
+
+1. Delete the empty row using its remove button. An extra field counts even if you never typed into it. The editor keeps at least two rows.
+2. Rename the remaining choices. The comparison ignores capitalization and surrounding spaces, so “Park” and “park ” collide. Try **North gate, city park** and **Clock tower, central square**.
+3. If you need a third option, tap **Add option** and enter **Museum steps**. You can offer up to four.
+
+## What if the label stops accepting text?
+
+A feed choice allows 60 characters. Move repeated context into the question. Replace “Start the Saturday history walk outside the main museum entrance at nine” with “Museum entrance” and put Saturday and 09:00 in the question. Review the last word after pasting long labels.
+
+## Check the final post
+
+Tap Done and read the text above the preview again. It must contain visible characters. A poll and media attachments cannot share this post. To include a route map, [post the map separately](/sharing/photo-set/) or remove the poll.
+
+Choose the [voting duration](/sharing/poll-time/) before sharing. Keep the two locations unambiguous even if someone reads the choices in isolation.

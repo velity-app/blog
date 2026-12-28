@@ -1,15 +1,30 @@
 ---
-title: Uygulamada kaydettiğin gönderiyi bul
-description: Yazarını hatırlamadığın bir kaynağa geri dön.
+title: "Velity’de gönderi kaydetme ve kaydedilenleri bulma"
+description: "Yer imi düğmesini kullan, gönderiyi Hareketlerim bölümünden aç ve işin bittiğinde asıl gönderiyi silmeden kaydını kaldır."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1254
 related:
   - paylasim/likes
   - paylasim/comment-history
 ---
 
-**Ayarlar → Hareketlerim → Kaydedilenler**
+Yer imi sayesinde yazarın adını hatırlamasan bile gönderiye dönebilirsin. Kayıt, işlemi yaptığın Velity hesabına aittir. Geri döndüğünde asıl gönderiye hâlâ erişebiliyor olman gerekir.
 
-Gönderide kaydetmeyi seçip hareketlerindeki kayıtlara git. Küçük görseli bulup asıl gönderiyi aç. İşi biten kaynağı kayıtlardan çıkar.
+## Akışta gezinirken kaynak kaydet
 
-Liste boşsa etkin profili ve beğendiğin gönderileri kontrol et. Bu blogda kaydettiğin yazılar ayrıca tarayıcıda tutulur.
+Kış yürüyüşü için bir malzeme listesi bulduğunu düşün. Gönderinin altındaki **Kaydet** simgesine dokun. Simgenin içinin dolmasını bekle. İşlemin adı artık **Kaydetmeyi kaldır** olur. Tekrar dokunursan gönderiyi listenden çıkarırsın.
+
+Giriş ekranı açılırsa listeyi saklamak istediğin hesapla giriş yap. Gönderiden ayrılmadan önce simgeye tekrar bak. Velity isteği aldıktan sonra yer imi onaylanır.
+
+## Gezi öncesi listeyi aç
+
+1. **Ayarlar → Hareketlerim → Kaydedilenler** yolunu izle.
+2. Gönderi kartlarını kaydır. İlk bölümde en fazla 20 kayıt gelir. Eski kayıtların yüklenmesi için listenin sonuna yaklaştığında biraz bekle.
+3. Malzeme listesini aç. Geçen sezonun listesine güvenmeden önce [yorumlarda](/sharing/comment-thread/) güncelleme olup olmadığına bak. Çantan hazırlandıktan sonra gerek kalmadıysa yer imini kaldır.
+
+## Doğru koleksiyona bak
+
+Kalp simgesi gönderiyi [Beğendiğim gönderiler](/sharing/likes/) bölümüne ekler. Kendi eski paylaşımların [Arşiv](/sharing/archive/) bölümündedir. Bu blogda kaydettiğin rehberler ise tarayıcında tutulur.
+
+Gönderiyi kaydetmek kalıcı bir kopyasını indirmez. Yazar kaldırırsa veya erişim değişirse yer iminden içeriğe ulaşamayabilirsin.

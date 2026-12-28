@@ -1,17 +1,32 @@
 ---
 title: Tabloyu belge olarak gönder
-description: Ortak bütçeye sohbette aranabilecek bir dosya adı ver.
+description: "Velity sohbetinde Excel veya CSV belgesi gönder. 100 MB dosya sınırını kontrol et, biçim hatasını çöz ve alıcının doğru sürümü bulmasını kolaylaştır."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1172
 related:
   - mesajlasma/sohbette-arama
   - mesajlasma/expired-media
 ---
 
-**Mesajlar → Dosya ekle → Belge**
+Aynı sohbette “son.xlsx” adlı üç dosya var. Ekibin ihtiyacı, ulaşım gideri düzeltilmiş haziran bütçesi. Sürümü dosya adına ekle ve değişikliği kısa bir mesajla açıkla.
 
-Tabloyu desteklenen Office dosyası veya CSV olarak dışa aktar. Cihaza `butce-haziran.csv` adıyla kaydet, ek menüsünde belgeyi seç ve dosya adını doğrula.
+## Dışa aktarma biçimini seç
 
-> **Uygulamada** · Bu dosya gönderilemedi. PDF, Office, metin, CSV veya ZIP dosyası seç.
+- **XLSX** formüllere veya birkaç sayfaya ihtiyaç duyan ekip için çalışma kitabı yapısını korur.
+- **CSV** başka bir yere aktarılacak tek tablo için uygundur. Sütun ayrımlarını, ondalık değerleri ve Türkçe karakterleri kontrol etmek için çıktıyı yeniden aç.
+- **PDF** değişmeyecek rapor için uygundur. Göndermeden sayfa sonlarını ve toplamları kontrol et.
 
-Gönderdikten sonra sohbet içinde dosya adını ara. Biçim reddedilirse uzantıyı değiştirmek yerine tablo uygulamasından gerçek CSV dışa aktar.
+## Doğru sürümü gönder
+
+1. Cihaza “butce-haziran-v2.xlsx” adında bir kopya kaydet. Gizli sayfaları kontrol et, bu gruba gitmemesi gereken özel satırları çıkar.
+2. Doğru sohbette **Dosya ekle → Belge** seçeneğine dokun. Telefonun dosya seçicisinde dikkatli ol. Belgeyi seçmek yüklemeyi doğrudan başlatabilir.
+3. Karttaki dosya adına bak. “Haziran için butce-haziran-v2.xlsx dosyasını kullanın. Ulaşım artık dönüşü de kapsıyor.” yaz. Alıcıdan ilgili satırı kontrol etmesini iste.
+
+## Ek gönderilemiyorsa
+
+Mobilde belge başına sınır **100 MB**. Büyük raporları aylara böl veya gereksiz gömülü görselleri çıkar. Biçim uyarısında desteklenen Office, PDF, metin, CSV veya ZIP biçiminde çıktı al. Yalnızca uzantıyı değiştirmek içeriği dönüştürmez.
+
+## Gelecek ay bulmayı kolaylaştır
+
+[Sonraki mesajda yazdığın dosya adını ara](/messaging/search-a-chat/). Dosya adı yalnızca belge kartında geçiyorsa arama sonuçlarında görünmeyebilir. Kısa bir açıklama ikinci ipucunu verir. Örneğin sadece değişikliği hatırlayan biri “dönüşü” diye arayarak açıklamaya ve hemen yanındaki dosyaya ulaşabilir. [Eski ekin süresi dolduysa](/messaging/expired-media/) uygunsa doğruladığın asıl kopyayı tekrar paylaş.

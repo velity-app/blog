@@ -1,7 +1,8 @@
 ---
 title: Prepare a photo for a bot post
-description: Bind an image uploaded for publication to an approved post.
+description: "Upload a photo for a public Velity bot post. Set the post purpose, check the publish switch and preserve attachment IDs for retries."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1505
 related:
   - bot/avatar
@@ -13,6 +14,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+**The enabled example publishes publicly.** A venue preview needs an image prepared for a post. A photo previously sent to a chat may look identical but its upload belongs to a different purpose.
 
 Set up a [test bot](/bots/first-bot/). This script calls the API without starting a receiver.
 
@@ -45,8 +48,22 @@ console.log(result.status)
 
 ## Try it
 
+Check the guard without publishing. Expect `Review the public post first`.
+
 ```sh
-node publish-image.mjs
+PUBLISH=no node publish-image.mjs
 ```
 
 Place a permitted photo at venue.png. The script publishes only with PUBLISH=yes. Keep the original attachment reference and key on retry. A new upload can change the request even when the bytes look identical.
+
+## Review the venue preview before publishing
+
+1. Open `venue.png` from the working directory. Check that the entrance is recognizable and that no personal information appears on signs.
+2. Review `Venue preview` and the operation key. Without `PUBLISH=yes` the guard stops the example before uploading.
+3. Only when ready, run `PUBLISH=yes node publish-image.mjs` in a POSIX shell. Keep the resulting attachment ID, kind, caption, key and returned status together.
+
+A post accepts up to four images or videos. Each must be prepared for publication.
+
+## Why rerunning the script can cause a conflict
+
+Every full run uploads again. If publication times out after the first upload, retry just `publishPost` with the original reference and unchanged data. A new attachment ID can cause a 409 with the existing key. For review and cooldown rules, see [text bulletins](/bots/publish-text/).

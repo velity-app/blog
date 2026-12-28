@@ -1,7 +1,8 @@
 ---
 title: Tek taraflı arama sesini kontrol et
-description: Değişikliğin aramanın hangi tarafında gerektiğini belirle.
+description: "Velity aramasında tek taraflı ses sorununu çözmek için mikrofon uyarısını, ahizeyi, hoparlörü ve bağlantı durumunu sırayla kontrol et."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1262
 related:
   - mesajlasma/voice
@@ -9,10 +10,18 @@ related:
   - mesajlasma/call-permissions
 ---
 
-**Sesli arama → Hoparlör**
+Bora’nın sesini duyuyorsun ama o seni duyamıyor. Kendi hoparlörünün sesini artırman, senin duyduğun sesi değiştirir. Önce kendi mikrofonuna ve Bora’nın ses çıkışına bak. Kısa bir çift yönlü deneme hangi düğmeye ihtiyaç olduğunu gösterir.
 
-Karşıdan ses gelmiyorsa mikrofonlarının kapalı olup olmadığına bak. Sohbetten açmalarını iste. Ardından kendi ahize veya hoparlör seçimini kontrol et.
+## Sesin hangi yönde kesildiğini bul
 
-> **Uygulamada** · Karşı tarafın mikrofonu kapalı
+Aramanın bağlanmasını bekle. Sohbette iki ayrı kelime söylemek için anlaşın. Sen “turuncu”, Bora “mavi” desin. Herkes duyduğu kelimeyi yazsın. Sen “mavi” duyduysan ve Bora hiçbir şey duymadıysa senden giden sese odaklan. Bir ayarı değiştirip aynı denemeyi tekrarla.
 
-Onlar seni duyamıyorsa kendi mikrofonunu aç. Ses çıkışını tekrar değiştirmeden iki yönü de kısa birer cümleyle dene.
+## Mikrofonla ses çıkışını ayrı incele
+
+1. Mikrofon düğmende **Sesi aç** yazıyorsa dokunarak ses göndermeye devam et. Bora’ya kapalı mikrofon işaretinin kaybolup kaybolmadığını sor.
+2. Bora’yı duyamıyor ve **Karşı tarafın mikrofonu kapalı** uyarısını görüyorsan sohbetten mikrofonunu açmasını iste. Senin mikrofon düğmen sadece kendi sesini etkiler.
+3. Dinleyen telefonda **Ahize** ve **Hoparlör** arasında bir kez geçiş yap. Görüşme ses düzeyini ve sesin bağlı bir kulaklığa gidip gitmediğini kontrol et.
+
+## Ne zaman tekrar aramalı?
+
+İki yönde de ses yoksa ve ekranda Bağlanıyor yazıyorsa iki bağlantıyı da kontrol edin. Aramayı bitirip anlaştığınızda kısa bir sesli görüşme deneyin. Uyarı varsa [mikrofon erişimini](/messaging/call-permissions/) incele. Kısa bir [sesli mesaj](/messaging/voice/) kaydı ayrıca denemeye yarar ama canlı görüşmedeki ses iletimini sınamaz.

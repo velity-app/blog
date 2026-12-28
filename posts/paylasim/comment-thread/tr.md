@@ -1,17 +1,30 @@
 ---
-title: Uzun bir yanıt dizisini takip et
-description: Ana yorumu kaybetmeden altındaki yanıtları yükle.
+title: "Velity’de uzun bir yorum dizisi nasıl takip edilir?"
+description: "Tek sorunun altındaki diğer yanıtları yükle, konuşma içindeki etiketleri takip et ve tartışmayı kaybetmeden başka yorumlara dön."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1294
 related:
   - paylasim/comment-history
   - paylasim/comment-reply
 ---
 
-**Yorumlar → Yanıtları gör**
+Popüler bir gönderide onlarca ayrı konuşma olabilir. Önce aradığın sorunun geçtiği ana yorumu bul. Ana listeye daha fazla yorum yüklerken ihtiyacın olan yanıtı gözden kaçırabilirsin.
 
-Ana yorumu bul ve yanıtlarını aç. Devamı için o yorumun altındaki daha fazla yanıt seçeneğini kullan. Daha fazla yorum seçeneği başka konuşmalar getirir.
+## Konuşmaları sırayla aç
 
-> **Uygulamada** · Bu gönderinin yorumları kapalı.
+1. **Yorumlar** bölümünde ilk soruyu yazarından ve metninden bul. Altındaki **Yanıtları gör** seçeneğine dokun.
+2. İsimleri ve etiketleri oku. Bir kişi aynı dizide kalarak başka bir yanıta cevap verebilir. Varsa o bölümdeki **Daha fazla yanıt gör** seçeneğini kullan.
+3. Cevabı bulunca **Yanıtları gizle** ile listeyi kısalt. Bu işlem konuşmayı kapatır ve hiçbir yorumu silmez.
 
-Okuduktan sonra dalı daralt. Yorumlar kapalıysa eski konuşmaya göz atmak yanıtları tekrar açmaz.
+Ana liste kaydırdıkça başka konuşmalar yükleyebilir. **Daha fazla yorum yükle** düğmesini görürsen bu seçenek ana listeyi genişletir. Özellikle ilgilendiğin sorunun kalan yanıtlarını getirmez.
+
+## Yanıtlardaki düzeltmeyi takip et
+
+Müze ücretsiz giriş duyuruyor. Bir ziyaretçi akşam sergisinin dâhil olup olmadığını soruyor. İlk yanıt evet diyor. Müze daha sonra ücretsiz girişin sürekli koleksiyonla sınırlı olduğunu yazıyor. Bilgiyi aktarmadan önce kullanıcı adını, zamanı ve ifadenin tamamını kontrol et.
+
+Ayrıntı gerekirse [müzenin düzeltmesini yanıtla](/sharing/comment-reply/) ve serginin adını belirt. Yeni bir yoruma “Bu da sayılır mı?” yazarsan bağlam kaybolur.
+
+## Ayrıldıktan sonra geri dön
+
+Konuşmaya katıldıysan [Yorumlarım](/sharing/comment-history/) bölümünden kendi yazını bul. Katılmadıysan gönderiyi kaydet. Ana yorumun silinmesi veya yorumların kapanması döndüğünde görebileceğin içeriği değiştirebilir.

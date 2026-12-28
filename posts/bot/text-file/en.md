@@ -1,7 +1,8 @@
 ---
 title: Deliver a generated checklist
-description: Upload UTF-8 text as a file and attach it to a reply.
+description: "Generate a UTF-8 checklist in memory and attach it to a Velity bot message. Check line breaks, document type and non-English characters."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1455
 related:
   - bot/two-files
@@ -11,6 +12,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+A camera crew asks for the same checklist before each shoot. Generating the file from text lets the bot vary the list by assignment without keeping a temporary copy on disk. The recipient should be able to open it outside the chat.
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
@@ -57,3 +60,13 @@ node text-file.mjs
 ```
 
 Send `/checklist` and open the file. Confirm two lines. The MIME type identifies the document separately from its caption. Keep the upload reference for retries of the same message.
+
+## Check bytes, caption and line endings
+
+Replace the second line with `2. Şarj kablosunu götür`. Build the text with `['1. Check camera', '2. Şarj kablosunu götür'].join('\n')`. Before uploading, check that `bytes.toString('utf8')` reproduces the exact lines. A literal backslash followed by n in the document means the separator was escaped twice.
+
+Open the delivered document. The message text `checklist.txt` is a caption. The mobile client can label the document using `text/plain` regardless of that caption.
+
+## Upload succeeded but sending failed
+
+Save the returned file reference with the pending send. Reuse it with the original operation if the result was uncertain. A separate assignment needs a fresh upload. If the crew also needs a venue note, [attach both files together](/bots/two-files/).

@@ -1,7 +1,8 @@
 ---
 title: Ses kaydını kilitle veya iptal et
-description: Parmağını kaldırmadan doğru yönde kaydır.
+description: "Velity’de ses kaydını yukarı kaydırarak kilitle. Göndermeden iptal etmek için sola kaydırma hareketini ve kilitli kaydın silme düğmesini doğru kullan."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1242
 related:
   - mesajlasma/voice
@@ -9,10 +10,22 @@ related:
   - mesajlasma/expired-media
 ---
 
-**Mesajlar → Kaydı kilitle**
+Bir rafın kurulumunu anlatıyorsun ve parçaları göstermek için iki eline de ihtiyacın var. Parmağını kaldırmadan önce mikrofonu kilitle. Normal kayıt sürerken parmağını doğrudan kaldırırsan sesli mesaj sohbete gönderilir.
 
-Mikrofonu basılı tutup kilit denetimleri görünene kadar yukarı kaydır. Parmağını kaldır ve konuşmayı sürdür. Bitince gönder veya çöp düğmesiyle sil.
+## Göndermeden kilitle
 
-> **Uygulamada** · İptal için kaydırın
+1. Doğru sohbette mikrofona basılı tut. Kayıt sayacının başlamasını bekle.
+2. Ekrandan parmağını ayırmadan belirgin biçimde yukarı kaydır. Kilitli kayıt denetimlerinin çıkmasını bekle.
+3. Yalnızca düğmeler değiştikten sonra parmağını bırak. Sayacın ilerlediğini doğrula. Konuşmayı sürdür ve bitince **Gönder** düğmesini kullan.
 
-Kilitlenmemiş kaydı tutarken iptal için sola kaydır. Erken bırakırsan gönderilebileceğinden kısa ve sıradan bir cümleyle dene.
+Parmağını kaldırdıktan sonra sayacın ilerleyip ilerlemediğine bak. Sayaç kaybolup giden mesaj balonu belirdiyse hareket kaydı kilitlememiş demektir. Tekrar başlamadan önce ne gönderildiğini kontrol et.
+
+## Kayıt durumuna göre iptal et
+
+- **Hâlâ basılı tutuyorsan** kayıt iptal edilene kadar sola kaydır. Kısa bir hareket yetmeyebilir. Çapraz kaydırırsan yanlışlıkla kilitleyebilirsin.
+- **Kayıt kilitlendiyse** çöp kutusu düğmesini kullan. Sayacın kapandığını ve yeni bir ses balonu gönderilmediğini kontrol et.
+- **Mesaj gönderildiyse** kayıt düğmeleriyle geri alamazsın. [Geri alma](/messaging/retract/) seçeneğinin bulunup bulunmadığını kontrol et.
+
+## Kısa bir cümleyle dene
+
+Denemeden önce arkadaşına haber ver. “Raf talimatlarını kontrol ediyorum” deyip kaydı kilitle, ardından sil. İkinci kaydı hazır olduğunda gönder. Kilit yalnızca elini serbest bırakır. Mikrofon kayda devam eder. [Beş dakika sonunda otomatik gönderim](/messaging/voice/) hâlâ geçerli olduğundan istemediğin kaydı beklemeden sil.

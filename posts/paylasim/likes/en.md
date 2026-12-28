@@ -1,15 +1,28 @@
 ---
-title: Retrace a post you liked but forgot to save
-description: Use your activity to reopen a post after a feed refresh.
+title: "How to find a Velity post you liked but forgot to save"
+description: "Retrace a post after your feed refreshes, check your comment history and turn a useful like into a bookmark for later."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1264
 related:
   - paylasim/saved
   - paylasim/comment-history
 ---
 
-**Settings → Your activity → Posts I liked**
+If you tapped the heart before the feed refreshed, start with **Settings → Your activity → Posts I liked**. This history follows the current account. A post you only watched or opened may be absent.
 
-Open Posts I liked and locate the post by author or thumbnail. Open it and save it if you need a separate reading list.
+## Look beyond the first screen
 
-If you replied without liking, check Your comments. A removed or restricted original may no longer open from either list.
+1. Check which profile was active when you liked the item. A personal profile and a club profile have separate histories.
+2. Open the liked posts list and let the cards load. Scroll toward the bottom for older pages. If an error appears, restore your connection before treating the list as empty.
+3. Match the author's name, caption and thumbnail. For a video, play enough to confirm it's the version you remember.
+
+Suppose two similar clips show a paper crane. The one you want explains the final wing fold. Check the last seconds of both clips, then use [Save](/sharing/saved/) on the one you plan to follow. You can now find it without looking through unrelated likes.
+
+## If the post isn't there
+
+Did you leave a question instead? Open [Your comments](/sharing/comment-history/) and find the words you wrote. Did you send it to a friend? Check the conversation for the post reference. If you remember a distinctive phrase such as “reverse fold”, try [searching posts](/sharing/search-tags/).
+
+## When a reference stops opening
+
+An author can remove a post or restrict who can access it. Neither a previous like nor a bookmark guarantees that the original remains available. Check another recent post to rule out a general loading problem.

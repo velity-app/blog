@@ -1,7 +1,8 @@
 ---
 title: Mesajların yanında saatleri göster
-description: Peş peşe gelen iki güncellemenin saatlerini karşılaştır.
+description: "Velity’de mesaj saatlerini aç, gece yarısını aşan güncellemeleri tarihleriyle karşılaştır ve gönderim saatini düzenleme ya da okundu bilgisinden ayır."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1142
 related:
   - mesajlasma/double-tap
@@ -10,8 +11,22 @@ related:
   - mesajlasma/sohbette-arama
 ---
 
-**Mesajlar → Sohbet ayarları → Mesaj saatlerini göster**
+Stüdyo sohbetinde 23.55’te “A kapısını kullanın”, 00.05’te ise “B kapısını kullanın” yazıyor. Yalnızca sayılara bakarsan sıralamayı ters anlayabilirsin. Saatleri açıp iki mesajın ait olduğu günlere bak.
 
-Mesaj saatlerini etkinleştirip konuşmayı yeniden aç. İki güncellemeyi bul ve her birinin yanındaki saati tarih ayracıyla birlikte karşılaştır.
+## Bu konuşmada saatleri göster
 
-Gece yarısını geçen konuşmada 00.05’i daha erken sanmadan önce dün ve bugün ayracına bak. Saat gönderim zamanını gösterir, okundu bilgisi ayrıdır.
+1. İnceleyeceğin konuşmayı aç. **Sohbet ayarları** bölümünden **Mesaj saatlerini göster** seçeneğini etkinleştir.
+2. Sohbete dön. Sıradan bir metin mesajının yanında saatin göründüğünü kontrol et. Uygulama bu tercihi cihazda ilgili hesap ve konuşma için saklar.
+3. Saat bir sohbette görünüp diğerinde görünmüyorsa ikinci konuşmanın ayarını ayrıca kontrol et.
+
+## Olayları sıraya koy
+
+[Sohbette “kapı” ara](/messaging/search-a-chat/) ve sonuçları karşılaştır. İlk mesaj **Dün**, ikinci mesaj **Bugün** ayracının altındaysa B kapısı on dakika sonra duyurulmuştur. Alıntılanan soruya da bak. B kapısı teslimatlar için geçerli olabilir, ziyaretçiler hâlâ A’dan giriyor olabilir.
+
+Aynı dakikada iki güncelleme varsa sohbetteki sırayı oku. Ayrım önemliyse [yanıtla](/messaging/reply/) seçeneğiyle “Bugün 09.00’da ziyaretçiler hangi girişi kullanmalı?” diye sor.
+
+Farklı şehirlerden katılım varsa yanıta saat dilimini ekle. “Kapılar 18 Mayıs’ta İstanbul saatiyle 09.00’da açılıyor” cümlesi yarın okuyan biri için de açıktır. Duyurunun yanındaki saat yalnızca duyurunun ne zaman gönderildiğini belirtir.
+
+## Saatin göstermediği bilgiler
+
+Mesaj saati gönderim anını gösterir. [Düzenlendi etiketi](/messaging/edit-message/) sonradan yapılan değişikliği belirtir. İkisi de alıcının düzeltmeyi gördüğünü kanıtlamaz. [Okundu bilgisi ayarlarına](/privacy/read-receipts/) ayrıca bak.

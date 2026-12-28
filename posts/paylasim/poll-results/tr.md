@@ -1,7 +1,8 @@
 ---
-title: Akış anketinde sonuçları gör
-description: Yüzdelerin ve oy onayının ne zaman görüneceğini öğren.
+title: "Velity anket sonuçları ve oy sayıları nasıl okunur?"
+description: "Oyunun kaydedildiğini doğrula, yuvarlanan yüzdeleri hesapla ve devam eden bir anketteki sıralamayı kesin sonuçtan ayır."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1094
 related:
   - paylasim/poll-options
@@ -9,10 +10,20 @@ related:
   - paylasim/feed-poll
 ---
 
-**Oylama**
+Gönderiyi açıp seçeneklerin altındaki satırı oku. Sonuçların oy verdikten sonra görüneceği yazıyorsa boş çubuklardan kimsenin oy vermediği sonucunu çıkaramazsın. Sayılar görünüyorsa kesin sonuç olarak paylaşmadan önce oylamanın hâlâ açık olup olmadığına bak.
 
-Açık akış anketinde birini seçmeden tüm seçenekleri oku. Oy kaydı durumunu bekle, yüzdelerle toplamı karşılaştır.
+## Bir seçenek için oy ver
 
-> **Uygulamada** · Bir seçenek seç. Sonuçlar oy verdikten sonra görünür.
+1. Tarihler dâhil sorunun tamamını oku. “Cuma” seçeneği bu haftayı veya gelecek haftayı anlatıyor olabilir.
+2. Bir seçeneğe dokun. İstenirse giriş yap. Seçim işaretini ve **Oy verildi** yazısını bekle. Dokunduğunda tercihin hemen gönderilir. Ayrı bir önizleme adımı yoktur.
+3. Bağlantı kesilirse tekrar denemeden gönderiyi açıp işareti kontrol et. Akış anketi oyunu kaydettiğinde seçenekler senin için kapanır.
 
-Kapalı anket yeni oy almaz. Birden çok cevabın mümkün olması gereken zamanlama soruları için sohbette çoklu yanıtlı anket oluştur.
+## Üç yüzdenin toplamı neden 99 çıkar?
+
+Altı oyun üç filme eşit dağıldığını düşün. Her filmin iki oyu var. İkinin altıya bölümü üçte birdir. Ekranda **%33** görünür. Üç satırın toplamı %99 eder ama altı oyun da tamamı sayılmıştır.
+
+İlk filme bir oy daha gelirse sayılar 3, 2 ve 2 olur. Bu kez %43, %29 ve %29 görebilirsin. Toplam %101 eder. Yakın sonuçları açıklarken oy sayılarını ve toplamı kullan. Yedi oyun üçünü alan film ilk sıradadır ama salt çoğunluğu elde edememiştir.
+
+## Oylamanın bittiğini doğrula
+
+**Oylama sona erdi** yazısını bekle. Süre yeni dolduysa ve kart açık görünüyorsa gönderiyi yenile. Yeni bir karar için [oylama süresini](/sharing/poll-time/) seçerken eşitlik durumunu çözmeye yetecek zaman bırak.

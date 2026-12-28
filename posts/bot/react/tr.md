@@ -1,7 +1,8 @@
 ---
 title: Komutu tepkiyle onayla
-description: İkinci balon göndermeden komutu işaretle.
+description: "Velity komutunu onay işaretiyle yanıtla. Doğru mesajı hedefle, tepkiyi geri al ve art arda gelen iki komutu birlikte sına."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1245
 related:
   - bot/reaction-events
@@ -11,6 +12,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Yoklama sırasında yirmi ayrı “aldım” mesajı ilk yönergeleri görünmez hâle getirebilir. Her komutun üzerindeki onay işareti kimin yanıt aldığını yerinde gösterir. İşaretin “alındı” mı yoksa “tamamlandı” mı olduğunu baştan belirle.
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
@@ -49,3 +52,13 @@ node react.mjs
 ```
 
 `/seen` gönder. Tepkinin komut üzerinde göründüğünü doğrula. Botun eklediği tepkiyi geri almak için aynı mesajda `ctx.message.unreact("✅")` çağır.
+
+## Hangi mesajın değiştiğini kontrol et
+
+Ada ve Bora peş peşe `/seen` göndersin. İki komutun da kendi onayı olmalı. Başka bir mesaj gelse bile `ctx.message` olayı başlatan komuta bağlıdır. Sohbetin en yeni mesajını sorgulamak Bora’nın komutunu iki kez hedefleyip Ada’yı atlayabilir.
+
+Geri almayı denemek için tepkiden sonra kısa bir bekleme ekleyip `await ctx.message.unreact('✅')` çağır. İki işlemde de aynı mesajı izle. Emojiyi bire bir koru.
+
+## Onay hangi aşamada verilmeli?
+
+İşaret rezervasyonun tamamlandığı anlamına geliyorsa önce kaydın bitmesini bekle. Yalnızca isteğin alındığını anlatıyorsa nihai sonucun nerede görüneceğini açıkla. [Başkalarının tepkilerini dinlemek](/bots/reaction-events/) ayrı bir abonelik gerektirir. Bu aboneliği eklemek giden tepkinin hatasını çözmez.

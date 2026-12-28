@@ -1,15 +1,28 @@
 ---
 title: Prevent accidental double-tap reactions
-description: Make scrolling through older messages less error-prone.
+description: "Turn off the double-tap heart in one Velity chat and remove an accidental reaction without disturbing other people’s reactions."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1152
 related:
   - mesajlasma/appearance
   - mesajlasma/timestamps
 ---
 
-**Messages → Chat settings → Double tap to react**
+You scroll back through a group to find an old address and accidentally send a heart. There are two independent tasks here. Remove your existing reaction, then decide whether to disable the gesture for this conversation.
 
-Disable Double tap to react in the conversation’s settings. Return to that conversation and verify the preference is still off when you reopen Settings.
+## Remove your reaction first
 
-An earlier reaction needs separate attention. Open the message’s reactions and remove your own if you sent one accidentally.
+1. Find the message and tap the reaction area to open **Reactions**. If several people used the heart, inspect the names before acting.
+2. Find your own row with **Remove reaction**. Tap it once. Tapping another participant’s row can open their profile.
+3. Check the message again. If three people sent hearts including you, two hearts can remain. Reopen the list and verify your own entry disappeared.
+
+## Disable the shortcut
+
+Open **Chat settings → Double tap to react** and switch it off. Return to the chat, then reopen settings to confirm. The preference is saved locally for the account and conversation. Repeat on another device if the gesture is still active there.
+
+## Find older messages with fewer taps
+
+For a street address, use [Search in chat](/messaging/search-a-chat/) with the street name. Tap the next match control instead of repeatedly touching bubbles. For instructions you revisit often, ask a group administrator to [pin the message](/messaging/pin-message/).
+
+If a heart caused confusion, [reply to the message](/messaging/reply/) to clarify. Removing a reaction cannot undo a notification somebody already saw.

@@ -1,7 +1,8 @@
 ---
 title: Profil fotoğrafını küçük boyuta göre kadrajla
-description: Konuyu hem profilde hem de küçük sohbet simgesinde görünür tut.
+description: "Velity profil fotoğrafını değiştir. Yüzü ve logoyu daireye göre yerleştir, fotoğraf seçme ve yükleme sorunlarını birbirinden ayır."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1150
 related:
   - paylasim/photo-set
@@ -12,6 +13,15 @@ related:
 
 Fotoğraf denetimine dokunup cihazdan bir resim seç. Yuvarlak kesim için köşelerde boşluk bırakarak yüzü veya logoyu ortala. Kadrajı onaylayıp yüklemeyi bekle.
 
-> **Uygulamada** · Cihaz ayarlarından fotoğraf ve video erişimine izin verip tekrar dene.
+> Cihaz ayarlarından fotoğraf ve video erişimine izin verip tekrar dene.
+
+## Kare görsel hazırlamak için iki örnek
+
+- **Portre.** Omuzlarının da göründüğü bir fotoğrafla başla. Yüzünü ortaya taşı. Saçının üstünde ve çenenin altında boşluk bırak. Orijinal fotoğrafta başın kesildiyse düzenleyicide uzaklaştırmak o kısmı geri getirmez.
+- **Kulüp logosu.** Düz zeminli kare bir kopya dene. 1024 × 1024 piksellik görselin ortasına 640 × 640 piksellik bir amblem koy. Kenarlarda kalan 192 piksel köşelerin daireye sığmasına yardım eder. Bu ölçüler tasarım örneğidir. Yükleme için aynı boyutları kullanman gerekmez.
+
+## Sorunun hangi aşamada çıktığını bul
 
 Sonucu sohbet boyutunda incele. Yazılı logo kayboluyorsa yalnızca amblemi dene. Seçici açılmıyorsa cihaz ayarlarından fotoğraf erişimine bak.
+
+Fotoğrafı seçebiliyor ama kadraj ekranını göremiyorsan önce kare bir kopya hazırla. Yükleme ilerlemesi görünüyorsa bitmesini bekle ve yeniden denemeden önce profili aç. Fotoğraf yükleme işlemi [ad](/getting-started/name/) ve [biyografi](/getting-started/bio/) düzenlemelerinden ayrı yürür. Metin değişikliklerini de kaydet.

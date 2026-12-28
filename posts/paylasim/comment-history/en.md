@@ -1,7 +1,8 @@
 ---
-title: Return to a discussion you joined
-description: Locate a post through your own words.
+title: "How to find your past comments and replies on Velity"
+description: "Locate a conversation by the words you wrote, verify the author and follow a reply back into its original thread."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1284
 related:
   - paylasim/saved
@@ -10,8 +11,20 @@ related:
   - paylasim/comment-thread
 ---
 
-**Settings → Your activity → Your comments**
+You can return to a discussion even if you forgot to save or like the post. **Settings → Your activity → Your comments** collects comments and replies from the profile you're using.
 
-Open Your comments and look for the snippet you remember. Select the matching item and compare the author and post before adding a follow-up.
+## Identify the right history entry
 
-If the post has closed comments, existing text may still be readable while the composer is unavailable. Respect the author’s choice.
+1. Scan the comment text for a phrase you remember writing. Scroll down to load older pages. Give the next set time to appear before concluding that an entry is missing.
+2. Compare the timestamp with the author and excerpt below your words. The excerpt is a preview of the original post and may be shortened.
+3. Tap the entry. Velity opens the post and tries to bring the selected comment into view, including its parent discussion when it is a reply.
+
+## Distinguish similar questions
+
+Suppose you asked “Can I register at the door?” on two concert announcements in the same week. One was published by a venue, the other by the band. Check the username and date on the history card, then confirm the concert city on the full post.
+
+[Expand the replies](/sharing/comment-thread/) under your question. Read later updates before asking again. The host may already have added a deadline.
+
+## What history can’t recover
+
+If you typed a comment and discarded it, there is no submitted comment to find. If you only tapped a heart, check [Posts I liked](/sharing/likes/). An unavailable post or deleted reply can prevent a direct jump. If comments are now closed, use the remaining discussion as a reference without expecting a new reply field.

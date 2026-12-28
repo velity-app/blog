@@ -1,7 +1,8 @@
 ---
-title: Zorunlu güncellemeyi tamamla
-description: Güncelleme ekranı tekrar açıldığında kurulu sürümü nereden kontrol edeceğini öğren.
+title: Zorunlu güncelleme ekranı tekrar açılıyorsa
+description: "iPhone veya Android’de Velity güncelleme ekranından ilerle. Mağazada yalnızca Aç seçeneği varsa sürüm bilgisini kontrol et ve sorunu kaydet."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1100
 related:
   - baslangic/login-code
@@ -14,6 +15,16 @@ related:
 
 Güncelleme düğmesiyle mağazadaki Velity sayfasına git. Kurulum bitince uygulamayı mağazadan aç. Mağaza sayfasıyla kullandığın kısayolun aynı uygulamaya ait olduğunu kontrol et.
 
-> **Uygulamada** · Uygulamayı kullanmaya devam etmek için lütfen Velity'yi en son sürüme güncelleyin.
+> Uygulamayı kullanmaya devam etmek için lütfen Velity'yi en son sürüme güncelleyin.
 
-Mağazada yalnızca Aç görünüyorsa destek için Velity’nin gösterdiği mevcut sürümü ve platformu kaydet. Uygulamaya girebildiğinde sürümü ayarların altında da bulabilirsin.
+## Şimdi Güncelle düğmesine dokununca ne oluyor?
+
+- **Mağaza güncelleme sunuyor.** İndirmeyi başlat. Mağazada Aç seçeneği belirene kadar bekle. Yalnızca mağaza sayfasına gitmek kurulu sürümü değiştirmez.
+- **Hiçbir şey açılmıyor.** Sorunun yaşandığı telefondan aynı uygulamanın [App Store](https://apps.apple.com/app/id6840405539) veya [Google Play](https://play.google.com/store/apps/details?id=com.kilicdev.velity) sayfasına doğrudan git.
+- **Yalnızca Aç seçeneği var.** Oradan uygulamayı başlat. Güncelleme ekranında yeniden deneme seçeneği varsa kullan. Bu adım Velity’nin denetimi tekrarlamasını sağlar. Kurulum mağazada yapılır.
+
+## Tekrarlanan uyarıyı doğru aktar
+
+**Mevcut sürüm** ifadesini ara. Tek başına gösterilen sürüm numarası istenen en düşük sürüme ait olabilir. Ekranda gördüğünü aynen kaydet. Uygulamaya girebildiğinde sürüme Ayarlar bölümünün en altından da bakabilirsin.
+
+Örneğin “Android, 08.15. Google Play’de Aç yazıyor. Dokununca Güncelleme Gerekli ekranına dönüyorum. Tekrar denediğimde de aynı uyarı geliyor.” Gördüğün sürüm bilgilerini ekle. Böylece giriş bilgilerini paylaşmadan kurulum sorunuyla [hesaba giriş sorununu](/getting-started/login-code/) ayırabilirsin.

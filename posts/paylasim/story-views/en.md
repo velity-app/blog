@@ -1,7 +1,8 @@
 ---
-title: Check who saw a particular story
-description: Review the right item in a sequence of updates.
+title: "How to see who viewed each Velity story"
+description: "Open the viewer list for one active story, compare views and likes across frames and understand why archived items behave differently."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1174
 related:
   - paylasim/archive
@@ -10,10 +11,20 @@ related:
   - paylasim/hikaye
 ---
 
-**Your story → Viewers**
+Use the viewer list on the story you care about. If you shared an invitation, a map and a last-minute gate change, opening the first frame tells you who saw the invitation. The gate change has its own list.
 
-Open your own active story. Navigate to the frame you want and open Viewers. Check its picture before drawing conclusions from the list.
+## Open the right frame
 
-> **In the app** · People who view your story will appear here.
+1. Under **Your story**, move through the active items until the photo and caption match the update. If the story advances, return to the previous frame.
+2. Tap the bar with the eye and heart at the bottom. The eye shows views and the heart shows likes. Opening **Viewers** pauses playback on that item.
+3. Scroll down to check more names. Larger lists load in sections. If an error appears, retry before assuming the first screen contains everyone.
 
-A viewer of the opening frame may have left before the next one. Compare individual frames and give new shares time to collect views.
+## Interpret a drop between frames
+
+Say the invitation has 48 views, the map has 31 and the correction has 12. You can report 12 views for the correction. Subtracting 12 from 48 won't tell you exactly which 36 people missed it. The correction may have gone live later and the audiences may differ.
+
+A like and a view are different signals. Neither confirms that somebody understood a change. For essential directions, send a message to the people affected and ask them to confirm.
+
+## Why the list might be missing
+
+You can inspect viewers on your own active story. A newly published frame may have no viewers yet. In the [private archive](/sharing/archive/), an old frame can still show a count while the viewer list is disabled.

@@ -1,7 +1,8 @@
 ---
 title: Tek bir grubu gece boyunca sessize al
-description: Diğer mesajlara dokunmadan bir sohbeti sekiz saatliğine sustur.
+description: "Velity’de tek grubu bir saat, gece boyunca veya süresiz sessize al. Bildirimleri erken aç ve tüm sohbetler sessizse genel ayarları kontrol et."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1112
 related:
   - baslangic/missing-alerts
@@ -10,10 +11,25 @@ related:
   - mesajlasma/hide-chat
 ---
 
-**Mesajlar → Sohbet ayarları → Sessize al**
+Saat 23.00 ve maç tartışması sürüyor. Uyurken aileden gelebilecek özel mesajların bildirimini almak istiyorsun. Diğer konuşmaların tercihlerini korumak için o grubun bildirim ayarını değiştir.
 
-Sessize almayı açıp sekiz saati seç. Daha uzun ara için bir gün veya bir hafta seçebilirsin. Her zaman seçeneği sen değiştirene kadar sessiz bırakır.
+## Yalnızca hareketli sohbeti seç
 
-> **Uygulamada** · Bildirimleri ne kadar süre sessize al?
+1. **Mesajlar** bölümünde maç grubunu basılı tutup **Sessize al** seç. Alternatif olarak grubun **Sohbet ayarları → Sessize al** anahtarını aç.
+2. **8 saat** seç. Saat 23.00’te başlatırsan yaklaşık 07.00’ye kadar sessiz kalır. Süre seçimi uyguladığın andan itibaren işler.
+3. Grubu yeniden basılı tut. **Bildirimleri aç** seçeneği sessize almanın etkin olduğunu gösterir. Süreyi korumak için bu seçeneğe dokunmadan çık.
 
-Erken dönmek için o sohbette sessize almayı kapat. Tüm konuşmalar sessizse genel mesaj bildirim kategorisine bak.
+## Süreyi ihtiyacına göre belirle
+
+- **1 saat** toplantı veya sunum için uygundur.
+- **1 gün** turnuva boyunca işine yarar. Öğlen başlatırsan ertesi güne sarkar.
+- **1 hafta** kısa bir tatili kapsar.
+- **Süresiz** yalnızca kendin açtığında takip edeceğin bir grup için uygundur. Bildirimlere dönmek için o sohbette sessize almayı kapat.
+
+18.00’den gece yarısına kadar sessizlik istiyorsan sekiz saat seçeneği ertesi günün ilk iki saatini de kapsar. Daha uzun süreyi seçip erken dönersen bildirimleri elle açabilirsin.
+
+## Sessizken ne değişir?
+
+Üyeler yazmaya devam edebilir. Bildirimler sessizken okunmamış mesaj sayısı artabilir. [Okundu olarak işaretlemeden](/messaging/mark-read/) önce yazılanlara bak. Görsel hatırlatma için [grubu sabitleyebilirsin](/messaging/pin-chat/).
+
+Bildirimleri açtıktan sonra tüm sohbetler sessizse başka gruplara dokunmadan önce [mesaj bildirimlerini](/getting-started/messages-only/) ve [telefonun bildirim ayarlarını](/getting-started/missing-alerts/) kontrol et.

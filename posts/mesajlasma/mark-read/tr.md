@@ -1,7 +1,8 @@
 ---
 title: Bir sohbetin okunmamış sayısını temizle
-description: Bildirimden takip ettiğin gelişmeleri okundu olarak işaretle.
+description: "Velity’de bir sohbeti okundu olarak işaretle, işlemin hangi mesajları kapsadığını öğren ve okunmamış sayacının neden geri geldiğini kontrol et."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1122
 related:
   - mesajlasma/mute
@@ -9,8 +10,22 @@ related:
   - mesajlasma/pin-chat
 ---
 
-**Mesajlar → Okundu olarak işaretle**
+Kuryenin “Teslim edildi” mesajını bildirimden okudun. Sohbette hâlâ bir okunmamış mesaj görünüyor. Hangi güncellemelerin geldiğinden eminsen bu konuşmadaki okunmamış hatırlatıcısını kaldırabilirsin.
 
-Mesajlarda okunmamış konuşmayı bul, satıra basılı tut ve okundu olarak işaretle. Bunu yalnızca okunmamış hatırlatıcısına ihtiyacın kalmadıysa kullan.
+## Önce kapsamı kontrol et
 
-O satırdaki sayacı kontrol et. Yeni mesajla sayaç geri gelebilir. Gelecek uyarıları durdurmak için sessize almayı kullan.
+**Okundu olarak işaretle** işlemi konuşmanın okunma konumunu uygulamadaki son mesaja kadar ilerletir. O noktaya kadar tüm konuşmayı kapsar. Sayaç beş gösteriyor ama bildirimde yalnızca son cümleyi gördüysen önce sohbeti aç. Önceki iletilerde teslimat talimatı veya yanıt bekleyen bir soru olabilir.
+
+Örneğin ilk bildirimde “Kaçıncı kat?”, sonuncuda “Girişteyim” yazabilir. Konuşmanın tamamını okundu işaretlemek ilk soruyu yanıtlama ihtiyacını hatırlatan tek işareti kaldırabilir.
+
+## Bir sohbetin sayacını temizle
+
+1. **Mesajlar** listesinde kuryenin sohbetini bul. Hesap adına ve son mesajın önizlemesine bak.
+2. Satıra basılı tutup **Okundu olarak işaretle** seç. Seçenek yoksa konuşmada hâlâ okunmamış etkinlik olup olmadığını kontrol et.
+3. Listenin yenilenmesini bekle. Önce o satırdaki sayaca bak, sonra diğer konuşmaları ayrıca kontrol et. Genel sayıya başka bir sohbet dahil olabilir.
+
+## Sayaç neden geri gelebilir?
+
+Teslimat notunu okundu olarak işaretledikten hemen sonra fotoğraf gelirse yeni bir okunmamış öğe oluşabilir. Aynı işlemi tekrarlamadan önce önizlemeyi ve [mesaj saatlerini](/messaging/timestamps/) karşılaştır.
+
+Gelecek bildirimleri durdurmak için [sessize al](/messaging/mute/). Gönderenin ne göreceği önemliyse [okundu bilgisi ayarını](/privacy/read-receipts/) incele. Seçimini yaparken işaretlemenin gerçek bir okuma işlemi olduğunu dikkate al.

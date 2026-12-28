@@ -1,17 +1,28 @@
 ---
 title: Find a conversation missing from search
-description: An empty result can cover only the chats already loaded.
+description: "Find an older Velity conversation by group name, username or last message. Understand loaded-chat results and when to search inside a thread."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1012
 related:
   - paylasim/search-history
   - paylasim/search-tags
 ---
 
-**Messages → Search people or chats**
+A colleague sent a supplier list last month. Searching the inbox for “supplier” finds nothing. The word might be far back in the chat, or the conversation itself may still be outside the loaded list.
 
-Search for the person or group in Messages. If the result mentions loaded chats, load older conversations and try a distinctive part of the name again.
+## Choose a clue the inbox can match
 
-> **In the app** · Load older chats to keep searching.
+Open **Messages → Search people or chats**. Try these searches one at a time.
 
-Open the existing conversation before looking for a sentence inside it. A person result and a message match answer different questions.
+- **@den** finds usernames beginning with “den” among loaded conversations. Use this when several contacts share a display name.
+- **Deniz** can match a name or part of a handle. Without @ you can also search conversation names like “Deniz Photography”.
+- **Delivery** can match the latest message preview. A newer “Thanks” may have replaced that preview, so a missing match says little about older messages.
+
+## Load more conversations
+
+Wait for search to finish. People can appear alongside matching conversations. Prefer the existing conversation row if you need old messages. If the screen mentions **loaded chats**, clear the search, scroll down the inbox to load older rows and repeat with the most distinctive part of the name.
+
+## Check the conversation itself
+
+Once you find the right thread, [search inside it](/messaging/search-a-chat/) for “supplier” or a phrase in the sender’s written explanation. If it was a new contact, check [Message requests](/messaging/accept-request/). If you use two accounts, confirm which profile received the list. [Pin the conversation](/messaging/pin-chat/) for the next delivery.

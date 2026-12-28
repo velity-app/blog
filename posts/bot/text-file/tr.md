@@ -1,7 +1,8 @@
 ---
 title: Oluşturulan kontrol listesini gönder
-description: UTF-8 metni dosya olarak yükleyip yanıta ekle.
+description: "Bellekte UTF-8 kontrol listesi oluşturup Velity bot mesajına ekle. Satır sonlarını, belge türünü ve Türkçe karakterleri kontrol et."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1455
 related:
   - bot/two-files
@@ -11,6 +12,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Bir çekim ekibi her işten önce aynı kontrol listesini istiyor. Dosyayı metinden üretirsen diskte geçici kopya tutmadan her işe göre değiştirebilirsin. Alıcı dosyayı sohbet dışında da açabilmeli.
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
@@ -57,3 +60,13 @@ node text-file.mjs
 ```
 
 `/checklist` gönderip dosyayı aç. İki satırı doğrula. MIME türü belgeyi açıklamasından ayrı tanımlar. Aynı mesajın tekrarları için yükleme referansını sakla.
+
+## Baytları, açıklamayı ve satır sonlarını denetle
+
+İkinci satırı `2. Şarj kablosunu götür` yap. Metni `['1. Check camera', '2. Şarj kablosunu götür'].join('\n')` ile oluştur. Yüklemeden önce `bytes.toString('utf8')` ile aynı iki satırın döndüğünü kontrol et. Belgede ters eğik çizgi ve n harfi görünüyorsa ayırıcıyı iki kez kaçırmışsındır.
+
+Gelen belgeyi aç. Mesajdaki `checklist.txt` açıklamadır. Mobil istemci belgeyi bu açıklamadan bağımsız olarak `text/plain` türüne göre etiketleyebilir.
+
+## Yükleme başarılı ama gönderim başarısızsa
+
+Dönen dosya referansını bekleyen gönderimle sakla. Sonuç belirsizse ilk işlemi aynı referansla tekrarla. Ayrı bir çekim için yeniden yükle. Ekibin bir de mekân notuna ihtiyacı varsa [iki dosyayı birlikte ekle](/bots/two-files/).

@@ -1,17 +1,27 @@
 ---
-title: Videonun uyumlu kopyasını hazırla
-description: Cihazda oynayıp hazırlıkta hata veren klibi incele.
+title: "Velity için uyumlu MP4 video nasıl hazırlanır?"
+description: "H.264 görüntü ve AAC sesle kısa bir deneme videosu oluştur. Gönderiden önce çözünürlüğü, süreyi ve oynatmayı kontrol et."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1384
 related:
   - paylasim/storage
   - paylasim/local-copy
 ---
 
-**Yeni gönderi → Video ekle**
+Telefonun bir videoyu oynatabildiği hâlde yüklemeye hazırlarken zorlanabilir. Asıl dosyayı koru. Kaydın tamamını dönüştürmeden önce kısa bir kopyayla dışa aktarma ayarlarını dene.
 
-Aslını sakla. Kısa deneme kopyasını H.264 görüntü ve AAC ses içeren MP4 olarak dışa aktar. Büyük HDR kaynak işlenemiyorsa 1080p veya 720p dene.
+## Kısa bir uyumluluk denemesi yap
 
-> **Uygulamada** · Dosya cihazında hazırlanamadı. Başka bir kopya dene. Video için H.264 görüntü ve AAC ses içeren bir MP4 kullan.
+1. Kendi kaydını video düzenleyicisinde aç. Görüntüyle sesi birlikte kontrol edebilmek için hem hareket hem konuşma içeren yaklaşık on saniyelik bir bölüm seç.
+2. Dosya biçimi için **MP4**, görüntü için **H.264**, ses için **AAC** seç. Dosyanın uzantısını .mov yerine .mp4 yapmak adını değiştirir. İçindeki görüntü ve ses aynı kalır.
+3. Cihazı zorlayan 4K veya HDR kaynakta standart bir 1080p kopya dene. Sorun sürerse 720p kullan. İlk videonun yönünü ve en boy oranını koru.
+4. Kopyayı cihazda oynat. Renkleri, keskinliği ve sesin hareketle uyumunu incele. Velity’ye ekleyip denemeyi yayımlamadan önizlemeye bak.
 
-Kopyayı sesli oynatıp tekrar seç. Dosya uzantısını yeniden adlandırmak içindeki kodeği değiştirmez.
+## Denemenin sonucunu değerlendir
+
+Kısa kopya çalışıyorsa paylaşacağın bölümü aynı ayarlarla dışa aktar. [Hikâye](/sharing/first-story/) için 60 saniyeyi aşma. On saniyelik örneğin çalışması, tüm kaydın uygulamanın gösterdiği boyut ve süre sınırlarına sığacağını garanti etmez.
+
+## Yeniden dönüştürmek ne zaman işe yaramaz?
+
+Donanım kodlayıcısının eksikliği veya desteklenmeyen işletim sistemi cihazla ilgilidir. Uyarı [depolama veya bellek](/sharing/storage/) hakkındaysa önce onu çöz. Dosya yüklendiyse ve [İşleniyor](/sharing/processing/) yazıyorsa yeniden dönüştürmeden önce mevcut yayını kontrol et.

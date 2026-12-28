@@ -1,7 +1,8 @@
 ---
 title: Dinleyici çalışma süresini saniye olarak göster
-description: SDK saatini dönüştür ve istemcinin hazır olma anını doğrula.
+description: "Velity botunun hazır kaldığı süreyi saniye olarak göster. İki ölçümü karşılaştır, yuvarlamayı dene ve bağlantı süresini süreç yaşından ayır."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1415
 related:
   - bot/typing-indicator
@@ -11,6 +12,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Sunucuda bot süreci sabahtan beri açık görünüyor ama `/uptime` yalnızca 18 saniye gösteriyor. İki gözlem de doğru olabilir. İstemci süreyi bağlantı kesilince değişebilen son hazır olma zamanından ölçer.
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
@@ -49,3 +52,13 @@ node uptime.mjs
 ```
 
 Birkaç saniye arayla iki kez `/uptime` çalıştır. Farkı geçen saniyeyle karşılaştır. Değer çalışan istemciden milisaniye olarak gelir. Yeni başlangıç için süreci yeniden başlat.
+
+## Hesabı doğrula
+
+5.900 milisaniyeyi 1.000’e bölünce 5,9 çıkar. `Math.floor` sonucu `5 s` gösterir. 12.100 milisaniyedeki ikinci ölçüm `12 s` olur. Gerçek fark 6,2 saniyeyken ekrandaki fark yedi saniyedir. Kısa aralıkları karşılaştıracaksan ilk milisaniye değerlerini sakla.
+
+999 milisaniyede hazır bir botun `0 s` göstermesi olağandır. Ayrı `isReady()` kontrolü bu sonucu başlangıç zamanının eksik olduğu durumla karıştırmayı önler.
+
+## Süre geriye giderse
+
+İki komutun zamanını [kopma ve yeniden bağlanma olaylarıyla](/bots/connection-log/) karşılaştır. Yerel tanılama kaydına süreç başlangıcıyla birlikte `bot.readyAt` yaz. Süreç başlangıcı aynıyken hazır olma zamanı değiştiyse yeni bir bağlantı dönemi başlamıştır. Tek başarılı yanıt tüm hizmetin erişilebilirliğini ölçemez.

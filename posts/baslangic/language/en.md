@@ -1,7 +1,8 @@
 ---
-title: Use a different language from your phone
-description: Set Velity to English or Turkish without changing other apps.
+title: Change Velity’s language without changing your phone
+description: "Switch Velity between English and Turkish on the same phone. Find the language menu in either language and understand Device language."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1210
 related:
   - baslangic/keyboard-send
@@ -12,4 +13,16 @@ related:
 
 Select Türkçe or English and read the updated Settings labels. To switch back from Turkish, follow **Ayarlar → Görünüm → Dil**.
 
+## Find your way back without translating the screen
+
+1. If you see **Settings**, open **Appearance → Language**. Select **Türkçe**. The same menu should now read **Ayarlar → Görünüm → Dil**.
+2. If you see **Ayarlar**, open **Görünüm → Dil**. Select **English**. Check that **Bildirimler** changes to **Notifications**.
+3. Leave Settings and return. Open a conversation. The labels should follow your choice. Messages written by other people remain in the language they used.
+
+## What happens when your phone changes language?
+
+With Device language selected, Velity checks the device language again when the app returns to the foreground. Turkish language variants select Turkish. Other languages fall back to English. For example, a French phone can show English controls until you select Turkish explicitly. An explicit selection stays in effect when you change the phone language.
+
 Choose Device language to follow your phone again. The blog in a regular browser remembers its own selection, so use its globe menu separately.
+
+For help with a particular setting, compare another pair of labels, such as [Hide send button](/getting-started/keyboard-send/) and **Gönder butonunu gizle**.

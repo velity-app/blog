@@ -1,7 +1,8 @@
 ---
-title: Choose a public bot username
-description: Avoid publishing a test identity with a confusing handle.
+title: "How to choose a public username for a Velity bot"
+description: "Check username rules, write a clear description, validate profile links and review the public identity before creating a bot."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1585
 related:
   - bot/ilk-bot
@@ -10,10 +11,21 @@ related:
   - bot/publish-image
 ---
 
-**Settings → Bot → Create bot**
+A bot becomes public when you create it, even if its code has never run. Choose a name people can recognize in a group mention and a username they can type without guessing the spelling.
 
-Choose a distinctive name such as `studio_schedule_bot`. Check availability and review the description before creating it. The profile becomes public when created.
+## Check the username and display name separately
 
-> **In the app** · Use 3–30 characters. Letters (a–z), digits and underscores are allowed.
+Suppose your pottery studio wants a schedule bot. Use **Çınar Studio Schedule** as the display name and try `cinar_schedule_bot` for the username. Enter the username without @. Use **3–30 characters** drawn from lowercase a–z, digits and underscores.
 
-Save the key once. Creating a profile does not host the code. Start your receiver separately and verify the username it serves.
+“Çınar Schedule” contains spaces and letters outside that range. `cinar-schedule` contains a hyphen. `support` is reserved even though the characters are valid. If your preferred name is taken, try a distinctive branch name like `cinar_pier_bot`.
+
+## Build a profile people can verify
+
+1. Open **Settings → Bot → Create bot** with Bot API access enabled. Check [available bot slots](/bots/bot-slot/) first.
+2. Write a description within 300 characters. For example, “Lists workshop times for Çınar Pier. Bookings are handled at the studio.” State what people can actually do.
+3. Add up to five distinct HTTPS links. Check the destination and remove duplicate addresses. Never include private access links or credentials.
+4. Choose **Continue**. On the review screen, compare the username, description and links with the identity you intend to announce.
+
+## Verify the bot after creation
+
+Create the bot and store the one-time API key securely. Open its profile and check the public details. Run the [receiver on your own infrastructure](/bots/first-bot/) and test a harmless command before inviting people to use it.

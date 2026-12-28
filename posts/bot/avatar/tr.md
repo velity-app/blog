@@ -1,7 +1,8 @@
 ---
 title: PNG dosyasından bot fotoğrafı ayarla
-description: Test botunun görselini değiştirmeden boyutu yerelde kontrol et.
+description: "Node.js ile Velity botunun profil fotoğrafını PNG dosyasından değiştir. Herkese açık profili güncellemeden önce çalışma dizinini ve 5 MiB sınırını doğrula."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1485
 related:
   - bot/publish-image
@@ -11,6 +12,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Mekân logosu tasarım dosyasında net görünürken sohbet listesinde yazısı okunmayabilir. Herkese açık botta kullanmadan önce ortada tek simge bulunan bir sürüm dene. Geri dönmek istiyorsan eski görseli ayrıca sakla.
 
 [Test botunu](/bots/first-bot/) hazırla. Bu örnek olay dinlemeyi başlatmadan API isteği yapar.
 
@@ -23,6 +26,7 @@ import { Client } from 'velity'
 const token = process.env.VELITY_BOT_TOKEN
 if (!token) throw Error('Missing VELITY_BOT_TOKEN')
 const bot = new Client({ intents: [] })
+if (process.env.UPDATE_AVATAR !== 'yes') throw Error('Review the public change first')
 await bot.login(token, { receive: false })
 const { readFile } = await import('node:fs/promises')
 const png = await readFile('avatar.png')
@@ -33,8 +37,20 @@ await bot.setAvatar(png, 'image/png')
 
 ## Deneme
 
+İncelemeden sonra değişikliği uygulamak için POSIX kabuğunda aşağıdaki komutu çalıştır. `UPDATE_AVATAR=yes` olmadan betik API çağrısından önce durur.
+
 ```sh
-node avatar.mjs
+UPDATE_AVATAR=yes node avatar.mjs
 ```
 
 Çalışma dizinine avatar.png adlı gerçek PNG koy. Bu işlem botun açık profilini değiştirir. Sana ait görsel kullanıp kadrajı kontrol et. Tek başına 5 MiB kontrolü biçimi doğrulamaz.
+
+## Profili değiştirmeden dosyayı denetle
+
+Aynı terminalde `node -p "process.cwd()"` çalıştır. Betik başka bir dizinde olsa bile göreli yollar buradan başlar. Bayt sayısı için `node -p "require('node:fs').statSync('avatar.png').size"` kullan. İki komut da Velity’ye bağlanmaz.
+
+5 MiB tam 5.242.880 bayttır. Boş dosya veya sınırı bir bayt aşan dosya yerel kontrolden geçmez. Görseli açıp PNG olarak dışa aktarıldığını doğrula. JPEG dosyasını yeniden adlandırmak içeriğini değiştirmez.
+
+## Herkese açık sonucu kontrol et
+
+Betiği çalıştırmadan önce [botun kullanıcı adını](/bots/bot-username/) doğrula. Güncellemeden sonra hem profili hem küçük sohbet satırını incele. Kenarlar kesiliyorsa kaynak görselde simgenin çevresine boşluk ekleyip tekrar dışa aktar.

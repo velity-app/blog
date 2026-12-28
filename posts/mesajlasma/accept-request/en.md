@@ -1,7 +1,8 @@
 ---
 title: Review a message request privately
-description: See what accepting a request changes for its sender.
+description: "Review a Velity message request before accepting, check online and read receipt visibility and choose when to dismiss or block a sender."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1022
 related:
   - gizlilik/online
@@ -10,10 +11,21 @@ related:
   - baslangic/follow-request
 ---
 
-**Messages → Message requests**
+You expect a message from a workshop coordinator and two people with the same name contact you. Open their requests to check the context. While the request awaits acceptance, the sender cannot see your online status or read receipts through it.
 
-Open Requests and compare the sender with the person you expected. Review their first message before accepting. Decline unwanted contact.
+## Read the introduction
 
-> **In the app** · This user wants to send you a message. They cannot see your online status or read receipts until you accept.
+1. In **Messages → Message requests**, open the relevant request. Confirm which of your accounts received it.
+2. Compare the username with the contact shared by the workshop. A message mentioning your actual session and date gives you something specific to verify.
+3. If someone requests a file, check who is asking before sharing anything. You can leave the request undecided while you confirm the handle with the organizer.
 
-Check activity and read receipt preferences before accepting. If you sent the request yourself, wait for acceptance before continuing.
+For example, a message saying “I have your workshop materials” could refer to several events. Compare it with “I have the charcoal kit for Saturday’s life drawing session.” Even a specific description is a clue to check, not proof of identity.
+
+## Choose what happens next
+
+- **Accept** if you want to continue. The sender can then send further messages. Review [activity visibility](/privacy/online/) and [read receipts](/privacy/read-receipts/) before accepting if you want to control what they see.
+- **Dismiss** if the introduction is irrelevant. You return to the previous screen. For unwanted ongoing contact, consider [blocking the account](/privacy/block/) separately.
+
+## If the buttons are missing
+
+A message saying **Your request is pending** means you are the [sender](/messaging/pending/). Only the recipient can approve it. If you can already write normally, check the conversation history before looking for a second acceptance prompt. To manage future contacts, review [who can send requests](/privacy/requests/).

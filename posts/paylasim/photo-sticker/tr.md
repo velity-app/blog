@@ -1,15 +1,30 @@
 ---
-title: Hikâye fotoğrafına ayrıntı katmanı ekle
-description: Ana görseli değiştirmeden yakın plan göster.
+title: "Velity hikâyesine fotoğraf çıkartması nasıl eklenir?"
+description: "Geniş kadraja yakın plan ekle, ana görseli koru ve konuyu örten veya yüklenmeyen bir fotoğraf çıkartmasını düzelt."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1144
 related:
   - paylasim/story-type
   - paylasim/story-preview
 ---
 
-**Hikâye ekle → Medya seçenekleri → Fotoğraf çıkartması ekle**
+Geniş planda kaybolan bir ayrıntıyı göstermek için fotoğraf çıkartması kullan. Duvar resmi ekranı doldursa bile alt köşedeki imza okunmayabilir. İmzanın yakından çekilmiş fotoğrafını gökyüzünün üzerine yerleştirebilirsin.
 
-Medya seçeneklerinde fotoğraf çıkartması ekle. Yakın planı seçip boş bir köşeye yerleştir. Arkadaki ana konuyu görünür tut.
+## Ana görseli değiştirmeden ayrıntı ekle
 
-Değiştirme işlemi temel görseli değiştirir. Ekleme görünmüyorsa fotoğraf sayısına bak. Düzenleyici altı fotoğraftan az olduğunda yeni çıkartma sunar.
+1. **Hikâye ekle** ekranında önce duvar resminin tamamını seç. Boyutu anlaşılabilsin diye kenarlar ve sokağın bir kısmı görünecek şekilde [kadrajı ayarla](/sharing/fit-or-fill/).
+2. **Medya seçenekleri → Fotoğraf çıkartması ekle** yolunu izle. Yakın planı seç. Çıkartma için fotoğraf kullanabilirsin. **Fotoğrafı veya videoyu değiştir** ise arkadaki ana görüntüyü değiştirir.
+3. Yeni fotoğraf ortada belirir. Gökyüzüne sürükle ve imza okunana kadar iki parmakla büyüt. Sanatçının adı için yer bırak.
+
+## İki kare arasındaki bağı göster
+
+Duvarı ilk kez gören biri ayrıntının yerini bulabilir mi? “Sağ alt köşeye bak” gibi kısa bir açıklama bağlantıyı kurar. Büyüttüğün fotoğrafla tam o köşeyi kapatmamaya dikkat et.
+
+Ana fotoğrafı sonradan değiştirirsen çıkartmanın konumuna tekrar bak. İlk karede gökyüzü olan yerde ikinci karede bir yüz olabilir.
+
+## Ekleme seçeneği neden kaybolur?
+
+Ana görsele ek olarak en fazla **altı fotoğraf çıkartması** kullanabilirsin. Sınıra geldiğinde yenisini eklemeden önce gereksiz birini kaldır. Yanlış fotoğrafı henüz eklediysen Geri al’ı kullan.
+
+[Paylaşmadan önce](/sharing/story-preview/) tüm fotoğrafların yüklenmesini bekle. Bir tanesi boş kalırsa galeride açıp [cihazdaki okunabilir kopyayı](/sharing/local-copy/) yeniden seç.

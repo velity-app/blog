@@ -1,17 +1,32 @@
 ---
 title: Başarısız mesajı çift göndermeden tekrar dene
-description: Sırada bekleyen mesajla müdahale gerektiren mesajı ayır.
+description: "Velity’de bekleyen, gönderilemeyen ve gönderilmiş mesajları ayırt et. Bağlantı geri geldiğinde aynı balondan deneyerek çift gönderimi önle."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1042
 related:
   - mesajlasma/pending
   - mesajlasma/accept-request
 ---
 
-**Mesajlar → Gönderilemedi**
+Tren tünele girerken “İki kutu sipariş ver” yazıyorsun. Telefon tekrar çekince aynı talimatı yeniden göndermek dört kutu sipariş edilmesine yol açabilir. İkinci mesajı yazmadan önce ilk balona bak.
 
-Bağlantıyı düzelt ve ilk balonu kontrol et. Gönderilmeyi bekliyorsa biraz zaman tanı. Gönderilemedi durumuna geçerse aynı mesaja bir kez dokun.
+## Hangi durumda yeniden denemeli?
 
-> **Uygulamada** · Mesaj gönderilemedi. Tekrar denemek için dokun.
+- **Gönderim bekliyor** mesajın sırada olduğunu belirtir. Bağlantının düzelip durumun değişmesini bekle.
+- **Gönderilemedi** bir girişimin başarısız olduğunu gösterir. Yeniden deneme seçeneği bu balondadır.
+- **Gönderildi** gönderimin tamamlandığını belirtir. [Okundu bilgisinin](/privacy/read-receipts/) bulunmaması tek başına mesajı yinelemek için gerekçe oluşturmaz.
 
-Yeni bir kopya yazmadan önce gönderildi durumunu ara. Gönderilmiş mesajın okundu bilgisi olmayabilir.
+## İlk balonu kullan
+
+1. Kararlı bir bağlantıya dön. Doğru konuşmayı açıp aynı mesajın son iletilerde zaten bulunup bulunmadığına bak.
+2. Tekrar deneme uyarısı veren mesaja bir kez dokun. Velity sıradaki mesajın ilk kimliğini kullanabilir. Aynı kelimeleri baştan yazmak ayrı bir mesaj oluşturur.
+3. Gönderimin bitmesini bekle. Sesli mesaj için devam eden yükleme tamamlandıktan sonra yeniden dene. Sohbette yalnızca bir kopya olduğunu kontrol et.
+
+Zamana bağlı bir talimatı yeniden denemeden önce hâlâ geçerli olup olmadığını kontrol et. Saat 11.30’da takılan öğle yemeği siparişi mutfağa servis kapandıktan sonra ulaşabilir. Siparişi tekrar göndermeden önce son saati teyit et.
+
+## Sorun sürüyorsa
+
+[Bekleyen istek](/messaging/pending/), grupta [yazma kısıtı](/groups/announcements/) veya desteklenmeyen [belge biçimi](/messaging/document/) uyarısı var mı bak. Bunlar bağlantıyı yenilemekle çözülemez.
+
+İki kopya da ulaştıysa [ilk talimatı yanıtlayarak](/messaging/reply/) “Toplam iki kutu, siparişten önce teyit eder misin?” yaz. Arkadaşın iki bildirimi de görmüş olsa bile miktar netleşir.

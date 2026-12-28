@@ -1,7 +1,8 @@
 ---
 title: Bota yalnızca gereken izinleri ver
-description: Okuma, sabitleme ve yönetim izinlerini ayır.
+description: "Velity’de grup botunun okuma, sabitleme, mesaj silme ve üye çıkarma izinlerini ayrı ayrı düzenle. Her botun erişimini sohbet ayarlarından doğrula."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1193
 related:
   - bot/ilk-bot
@@ -10,10 +11,22 @@ related:
   - bot/moderator-pin
 ---
 
-**Grup bilgisi → Bot izinleri**
+Takvim botu komutları doğru yanıtlıyor ama haftalık programı sabitleyemiyor. Yalnızca sabitleme iznini verebilirsin. Geniş okuma izni, botun aldığı mesajları değiştirir ancak eksik sabitleme yetkisini sağlamaz.
 
-Yönetici olarak bot izinlerini incele. Komut sabitleyen takvim botuna üyeleri çıkarma yetkisi vermeden sabitleme izni verebilirsin. Geniş okuma iznini grupla ayrıca değerlendir.
+## Doğru botu bul
 
-> **Uygulamada** · Bot, grup yöneticilerini çıkaramaz veya mesajlarını silemez.
+Grubun **Sohbet ayarları → Bot izinleri** bölümünü aç. Birkaç bot varsa doğru kullanıcı adının satırını genişlet. Kapalı satır etkin izinleri özetler. Liste görünmüyorsa [bu sohbete bot eklendiğini](/groups/add-bot/) kontrol et.
 
-Zararsız bir üye mesajıyla dene ve gereksiz yetkileri kaldır. Kaldırma izinleri açıkken de yönetici korumaları geçerlidir.
+## Her izni belirli bir işle eşleştir
+
+- **Tüm uygun mesajları oku** ile bot, kendisine hitap edilmese de uygun grup mesajlarını alır. Açmadan önce bunu üyelerle konuş.
+- **Mesajları sabitle** izni, [sabitleme komutu](/bots/moderator-pin/) olan bir bot için uygundur.
+- **Mesajları sil** ve **Üyeleri çıkar** birbirinden bağımsız yönetim yetkileridir. Bot grup yöneticilerini çıkaramaz veya onların mesajlarını silemez.
+
+## Grubu etkilemeden dene
+
+1. Bir deneme grubunda sahip veya yönetici olarak sabitlemeyi aç. Güncellemeyi bekle, bot satırını yeniden açıp etkin izin sayısına bak.
+2. Botun desteklediği komutu zararsız bir örnek metinle gönder. Sabitlenen mesaj alanını kontrol et ve deneme sabitlemesini kaldır.
+3. Diğer izinleri kapalı bırak. Bir izin işlemi mümkün kılar ama bota yeni komut öğretmez. Sonuç alamazsan botu yazan kişiyle komutun işleyişini kontrol et.
+
+Düğmelerin kapalı olması yetki eksikliğine, süren bir güncellemeye veya hataya işaret edebilir. Botlar devre dışı kaldığında yeni izin açılamasa bile mevcut izinler geri alınabilir.

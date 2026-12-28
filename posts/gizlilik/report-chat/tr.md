@@ -1,7 +1,8 @@
 ---
 title: Sohbet boyunca tekrarlanan davranışı bildir
-description: Tekrarlanan istenmeyen mesajlar için doğru kapsamı seç.
+description: "Velity’de tekrarlanan istenmeyen mesajları sohbet düzeyinde şikâyet et. Son 30 görünür mesajı kontrol et ve tek mesaj şikâyetiyle karşılaştır."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1151
 related:
   - gizlilik/report-message
@@ -13,6 +14,16 @@ related:
 
 Yakın zamandaki tekrarlar için sohbet ayarlarındaki bildirme seçeneğini kullan. Sırayı kısaca açıkla. Göndermeden önce inceleyene hangi bilgilerin gidebileceğini kontrol et.
 
-> **Uygulamada** · Şikayeti incelerken yöneticiler bu sohbette görebildiğin son 30 mesaja kadar erişebilir.
+> Şikayeti incelerken yöneticiler bu sohbette görebildiğin son 30 mesaja kadar erişebilir.
 
-İlgili mesaj son otuz mesajdan daha eskiyse sohbet aramasıyla bulup doğrudan o mesajı bildir.
+## En son mesajdan geriye doğru bak
+
+Bir satıcı reddetmene rağmen aynı tanıtımı üç kez yolluyor. Teklifler sondan 4., 12. ve 23. sırada. Durmasını istediğin mesaj da tekliflerin arasında. Dört mesaj da son bölümde kaldığı için sohbet şikâyeti olay sırasını gösterebilir.
+
+İlk teklif artık sondan 45. sıradaysa [aramayla bul](/messaging/search-a-chat/). En önemli ifade o teklifteyse [tek mesaj şikâyetini](/privacy/report-message/) değerlendir. Sınır, senin görebildiğin iletileri sayar. Hareketli bir sohbette 30 mesajlık bölüm birkaç dakikada dolabilir.
+
+## Tekrarı kısaca anlat
+
+En yakın nedeni seç. Örneğin “Salı günü ilk teklifi reddettim. Gönderene durmasını söyledikten sonra iki kopya daha geldi” yazabilirsin. Yalnızca konuşmada belirleyebildiğin olayları anlat. Diğer seçeneğinde açıklama zorunludur.
+
+Bir kez gönderip onayı bekle. Sohbet şikâyetinde kişiyi engelleme kutusu bulunmaz. Özel iletişimi durdurmak için sohbetten [engellemeyi](/privacy/block/) ayrıca incele. Kararı [Şikâyetlerim](/privacy/my-reports/) bölümünden takip et.

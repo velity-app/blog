@@ -1,7 +1,8 @@
 ---
 title: Update a status message in place
-description: Reuse the revision returned by each edit.
+description: "Update one Velity bot reply from Queued to Ready. Chain message revisions, handle HTTP 409 and respect the 15-minute edit window."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1395
 related:
   - bot/typing-indicator
@@ -13,6 +14,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+A report passes through a queue and a rendering step before it is ready. Three separate announcements can leave a reader looking at an outdated status. Keep one message ID and change the text as the job advances.
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
@@ -58,3 +61,13 @@ node edit-status.mjs
 ```
 
 Run `/progress`. One bubble should end at Ready. The previous revision seeds the next edit. An HTTP 409 signals stale state. Recheck the latest state before retrying. Bot edits must fit within 15 minutes.
+
+## Trace the revisions
+
+Suppose `Queued` returns ID A at revision 1. Send the edit for `Working` against A and revision 1. If the response carries revision 2, the `Ready` edit must use A and 2. Always take that number from the response. Sending both edits in parallel risks using the same starting version twice.
+
+The example moves quickly. To see the transition in a test chat, insert `await new Promise(r => setTimeout(r, 1500))` just before the final edit.
+
+## Avoid moving a completed job backwards
+
+After a conflict, check whether another worker already marked the report ready. Discard a late `Working` update. Editing preserves attachments, so publish a new file separately if the report itself changes. For very short waits, a [typing indicator](/bots/typing-indicator/) may be enough.

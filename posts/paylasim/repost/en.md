@@ -1,17 +1,28 @@
 ---
-title: Check whether a post can be reposted
-description: Recognize the visibility rule before sharing to your profile.
+title: "How to repost and undo a repost on Velity"
+description: "Check why the repost action is available on some posts and Reels, confirm a repost on your profile and undo it if plans change."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1314
 related:
   - paylasim/quote
   - paylasim/share-chat
 ---
 
-**Repost options → Reposts**
+Reposting passes an eligible public post or Reel along under its original author. Reading access alone is insufficient. Velity checks the post's audience and whether its author is private.
 
-Check whether the source post is public. For an available repost, use the repost controls and verify the result under Reposts on your profile.
+## Why the option can be missing
 
-> **In the app** · Only public posts can be reposted.
+A public bookstore announces an event. A private book club shares a members-only meeting point for the same event. You can read both as a club member, but only the eligible public announcement can be reposted.
 
-Being an approved follower gives you reading access to private posts. It does not make them eligible for public reposting.
+If **Repost options** doesn't offer a repost, check the source account and audience. A public profile can still have a post with a narrower audience. Respect that choice. To keep a reference for yourself, [save the post](/sharing/saved/) while you have access.
+
+## Repost the right announcement
+
+1. Confirm you are signed in under the profile that should carry the announcement. Open the full post to check the date and venue.
+2. Choose **Repost options → Repost**. Use [Quote](/sharing/quote/) instead if you need to add your own instructions.
+3. Let the request finish and open **Reposts** on your profile. Verify the author and event. The icon and count can change immediately and revert if the request fails.
+
+## Undo a repost
+
+If the bookstore cancels, open the reposted announcement and choose **Undo repost** from the same menu. Check your profile again. This removes your repost without deleting the bookstore's original. If you also sent it into a chat, send the cancellation there so readers have current information.

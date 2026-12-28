@@ -1,7 +1,8 @@
 ---
 title: Grubu kapatmadan ayrıl
-description: Sahip için farklı olan çıkış işlemini tanı.
+description: "Velity grubunu başkalarına kapatmadan gruptan ayrıl. Bekleyen sahiplik devrini kontrol et ve kısa molalarda sessize alma seçeneğini değerlendir."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1113
 related:
   - mesajlasma/hide-chat
@@ -10,10 +11,22 @@ related:
   - groups/transfer
 ---
 
-**Grup bilgisi → Gruptan ayrıl**
+Tiyatro ekibi yeni oyuna sensiz hazırlanıyor. Oyuncuların prova sohbetine hâlâ ihtiyacı var. Atacağın adım **Grup bilgisi → Üyeler** listesindeki adına ve yanındaki role bağlı.
 
-Üye olarak grup ayrıntılarında ayrılmayı seç. Onayın kendi üyeliğinle ilgili olduğunu kontrol et. Kısa bir ara için iptal edip sessize al.
+## Amacına uygun çıkışı seç
 
-> **Uygulamada** · Bu gruptan ayrılmak istediğinizden emin misiniz?
+- **Kısa bir ara mı veriyorsun?** [Sohbeti bir haftalığına sessize al](/messaging/mute/). Üyeliğin sürer, döndüğünde yazılanlara bakabilirsin.
+- **Yönetici misin?** Kesinleşmeyen prova tarihlerini aktar. Ekip başka bir yöneticiye ihtiyaç duyuyorsa ayrılmadan önce sahibinden [yeni birini atamasını](/groups/promote/) iste.
+- **Sahip misin?** [Sahipliği devret](/groups/transfer/). Alıcının kabul edip sahip etiketini almasını bekle. Teklif beklerken sorumluluk hâlâ sende.
 
-Grubu kapat görüyorsan hâlâ sahibisin. Ayrılmayı denemeden devri tamamla ve rolüne bak.
+Kısa bir not görevlerin aksamasını önleyebilir. “Bugün prova grubundan ayrılıyorum. Güncel anahtar listesi Elif’te. Program değişikliklerini ona iletin.” Üyeler yazamıyorsa önce Elif’le özelden anlaşıp görevi aldığını doğrula.
+
+## Katılımcı olarak ayrıl
+
+1. Doğru grubu aç. Özellikle geçen yılın kadrosu benzer bir ad kullandıysa başlığı diğer sohbetlerinle karşılaştır.
+2. **Grup bilgisi → Gruptan ayrıl** seçeneğine dokun. Soru sana gruptan ayrılmak isteyip istemediğini sormalı. Kalıcı kapatmadan söz ediyorsa iptal et.
+3. Onayla ve sohbet listesinin güncellenmesini bekle. Diğer üyeler aynı grupta prova planını sürdürebilir.
+
+## Dönmek istersen
+
+[Üye ekleyebilen](/groups/add-members/) biriyle yeniden davet için anlaş. Gruptaki boş yer sayısı ve kişisel davet ayarların hâlâ geçerli. Sana bir sahiplik teklifi gönderilmişse ayrılınca teklif silinir. Geri dönmek eski teklifi canlandırmaz.

@@ -1,7 +1,8 @@
 ---
 title: Eski bir soruyu bağlamıyla yanıtla
-description: Kısa yanıtın hangi soruya ait olduğunu göster.
+description: "Velity’de eski bir mesajı yanıtla, göndermeden önce alıntıdaki soruyu kontrol et ve hareketli bir sohbette ilk mesaja geri dön."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1052
 related:
   - paylasim/comment-reply
@@ -10,8 +11,20 @@ related:
   - bot/message-parent
 ---
 
-**Mesajlar → Mesaj seçenekleri → Yanıtla**
+Sen yokken iki mesaj geliyor. Mira provanın ne zaman başlayacağını, Ali salonun ne zaman kapanacağını soruyor. Tek başına “Cuma 18.00” iki soruya da yanıt olabilir. Yanıtını Mira’nın mesajına bağla ve o saatte ne olacağını yaz.
 
-Soruyu basılı tutup yanıtla seçeneğini seç. Özellikle iki kişi farklı tarihler sorduysa yazmadan önce üstteki alıntıyı kontrol et.
+## Soruyu seç
 
-“Cuma 18.00” yanıtını gönder ve soruya dönmek için alıntıya dokun. Asıl mesaj kullanılamıyorsa devamında konuyu da belirt.
+1. Sohbet ilerlediyse “prova” sözcüğünü [sohbette ara](/messaging/search-a-chat/). Gönderen kişiyi ve tarihi doğrula. Geçen haftaki prova aynı adla duyurulmuş olabilir.
+2. Mira’nın mesajını basılı tutup **Yanıtla** seçeneğine dokun. Yazı alanının üzerindeki önizlemeyi oku. Ali’nin sorusu görünüyorsa önizlemeyi kapatıp tekrar seç.
+3. “Cuma provası 18.00’de B Stüdyosu’nda başlıyor. On dakika erken gelin.” yazıp bir kez gönder.
+
+## Alıntıdan ilk mesaja dön
+
+Gönderdiğin yanıttaki alıntıya dokun. Arada yeni yanıtlar gelse de Velity ilgili mesaja dönebilir. Eski mesajların yüklenmesini bekle ve planı iletmeden önce yakındaki düzeltmeleri oku.
+
+Fotoğraf, anket veya belgede önizleme içerik türünü ya da dosya adını gösterebilir. [Ekin süresi dolsa](/messaging/expired-media/) bile yanıtın anlaşılması için konuyu metne ekle.
+
+## Yanlış anlaşılmayı gider
+
+Yazım hatasını süresi içinde [metni düzenleyerek](/messaging/edit-message/) düzelt. Alıntı yanlış soruya aitse doğru mesaja bağlı yeni bir yanıt gönder. Gerekirse “Prova 18.00’de başlıyor. Salon 21.00’de kapanıyor.” diye iki saati birden yaz.

@@ -1,7 +1,8 @@
 ---
 title: Ondalıklı mesafeleri dönüştür
-description: Hatalı ondalığı sessizce kabul etmeden kilometreyi mile çevir.
+description: "Velity botunda kilometreyi mile çevir. Node.js SDK’sının NUMBER seçeneğinde ondalık nokta, virgül, sıfır ve yuvarlama davranışını dene."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1065
 related:
   - bot/seat-count
@@ -11,6 +12,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Bir yürüyüş kulübü rotalarını kilometreyle yayımlıyor ve isteyenlere mil karşılığını gösteriyor. Biri `2,5` yazınca kullanım örneği görüyor. Virgülü binlik ayırıcı sanıp silersen kısa bir parkuru 25 kilometreye dönüştürürsün.
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
@@ -54,3 +57,37 @@ node decimal.mjs
 ```
 
 `/miles 2.5` ile 1.55 mi al. `2,5` ve negatif sayı dene. Ayrıştırıcı nokta bekler, işleyici ise negatif mesafeyi engeller.
+
+## Yuvarlamadan önce dönüşümü doğrula
+
+Referans olarak `/miles 1.609344` kullan. Tam bir mil `1.00 mi` görünür. `/miles .5` için ara sonuç yaklaşık 0,310686 olur ve `0.31 mi` gösterilir. Sıfır da geçerli bir mesafedir. `if (!km)` koşulu sıfırı yanlışlıkla reddeder.
+
+Etapları toplarken kilometreleri önce topla, sonucu bir kez yuvarla. 0,01 km’lik iki etap ayrı ayrı 0,01 mil görünür. Oysa toplam 0,02 km tek seferde çevrilince 0,01 mile yuvarlanır.
+
+## Virgül desteğini açıkça tanımla
+
+`NUMBER` kullanırken `2,5` için okunacak sayı oluşmaz. İki ayırıcıyı da desteklemen gerekiyorsa [metin seçeneği](/bots/arguments/) al. Tek ondalık ayırıcılı, binlik gruplamasız bir biçim tanımla. Virgülü değiştirmeden önce biçimi doğrula. `1,200.5` gibi karışık girdileri reddet. `toFixed` metin döndürdüğü için hesaplamalarda asıl sayıyı sakla.
+
+## Giriş yapmadan ayrıştırıcıyı sına
+
+Örneğin yanına `check.mjs` dosyasını kaydet. Aynı SDK kurulu dizinde `node check.mjs` çalıştır. Satırlarda sırasıyla ham girdi, beklenen değerler ve hatalı alanlar var. Bir sonuç değişirse hata iletisinde girdiyi görürsün. Çıktı yoksa tüm kontroller geçti.
+
+```js
+import assert from 'node:assert/strict'
+import { CommandOptions } from 'velity'
+
+const cases = [
+  ['.5', { km: 0.5 }, []],
+  ['2,5', {}, ['km']],
+  ['-2', { km: -2 }, []],
+  ['1e2', {}, ['km']],
+]
+for (const [text, values, errors] of cases) {
+  const parsed = new CommandOptions(
+    [{ name: 'km', description: 'km', type: 'NUMBER', required: true }],
+    String(text),
+  )
+  assert.deepEqual(parsed.toJSON(), values, JSON.stringify(text))
+  assert.deepEqual(parsed.errors, errors, JSON.stringify(text))
+}
+```

@@ -1,7 +1,8 @@
 ---
-title: Hesap silme başladığında ne değişir?
-description: Anında gerçekleşen değişiklikleri ve yedi günlük kurtarma süresini incele.
+title: Velity hesabını sildiğinde ne olur?
+description: "Velity hesabını silmeden önce gruplar, yerel mesajlar ve cihazlarda nelerin değişeceğini öğren. Yedi günlük kurtarma süresini kontrol et."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1201
 related:
   - groups/transfer
@@ -13,6 +14,18 @@ related:
 
 Ara vermek için çıkış yapabilirsin. Silme için önce grup sahipliklerini ve gönderilmemiş taslakları incele. Kimliğini doğrula ve başlatmadan önce son onayı oku.
 
-> **Uygulamada** · Diğer cihazlardaki oturumların kapanır. Bu cihaz yalnızca hesabını geri almak için açık kalır. Gönderilmemiş yerel mesajların temizlenir.
+> Diğer cihazlardaki oturumların kapanır. Bu cihaz yalnızca hesabını geri almak için açık kalır. Gönderilmemiş yerel mesajların temizlenir.
+
+## Son onaydan önce karar ver
+
+Yaz dönemi bitince bir topluluk hesabını kapatmayı düşünüyorsun. Yeni düzenleyiciye yalnızca grup gerekiyorsa önce [sahipliği devret](/privacy/group-handover/). Amacın ortak bir telefondan ayrılmaksa [o oturumu kapat](/getting-started/logout/). Silme işlemi tüm cihazlardaki hesabı etkiler.
+
+1. Etkin kullanıcı adını kontrol et. Sahibi olduğun grupların yüklenmesini bekle. Etki denetimi başarısızsa yeniden dene. Yükleme hatası listenin boş olduğunu göstermez.
+2. Saklamak istediğin gönderilmemiş mesajları gözden geçir. Profilini hâlâ kullanabiliyorken gerekli devirleri tamamla.
+3. Hesabın için sunulan doğrulama yöntemlerine bak. Parola alanı, bağlı Google hesabı veya iOS’ta bağlı Apple hesabı görünebilir. [Kurtarma ekranı](/privacy/cancel-deletion/) Velity parolanı sorar. Yalnızca sosyal giriş kullanıyorsan onaylamadan önce [parola oluşturmayı](/privacy/first-password/) incele.
+
+## Onaydan sonra ne olur?
 
 Hesabın hemen gizlenir. Cihazdaki kurtarma son tarihini kaydet. Kalıcı silme yedi gün sonra başlar, iptali son ana bırakma.
+
+Örneğin pazartesi saat 16.00’da yaptığın bir talep, ertesi pazartesi gece yarısına kadar süre vermez. Ekranda gösterilen kesin zamanı esas al. Fikrini değiştirirsen hemen iptal edip profilin açıldığını doğrula. Kurtarma sonunda hâlâ sahibi olduğun gruplar kapanır.

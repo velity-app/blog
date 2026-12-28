@@ -1,17 +1,28 @@
 ---
-title: Read a Reel without skipping ahead
-description: Pause playback to read a longer caption.
+title: "How to pause, replay and read a Velity Reel"
+description: "Read a long caption without advancing to another clip, return to a specific step with the progress bar and manage sound separately."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1354
 related:
   - baslangic/profile-insights
   - paylasim/post-insights
 ---
 
-**Reels → Show or hide video controls**
+For a recipe or demonstration, the useful detail can be a single movement halfway through a video. Pause the current Reel before expanding the caption. A vertical swipe can move you to another clip.
 
-Show the video controls, pause and expand the caption. Collapse it before resuming. Use the sound control separately if you want silent playback.
+## Follow a step at your own pace
 
-> **In the app** · Swipe up to explore
+1. Tap once on the playing video, away from the reaction buttons. Look for the play symbol to confirm it is paused.
+2. If the description is shortened, tap **Read more**. Read the full instructions, then choose **Show less** to uncover the picture.
+3. Drag along the progress bar near the bottom to go back a few seconds. Resume with Play and watch the action again.
 
-Swipe upward when ready for another video. At the end, refresh for new clips or return to the creator’s Reels tab.
+For example, a cook folds dough at 00:18 while the caption says “turn the bowl a quarter turn”. Seek to 00:15. Watching the hand position before the fold can explain more than pausing at the finished shape.
+
+## Control sound separately
+
+Use **Mute** for silent playback. Use **Unmute** to hear instructions. If the video stops after you disconnect headphones or another app takes audio focus, check the play symbol before assuming the stream failed.
+
+## Keep a useful clip
+
+[Save the post](/sharing/saved/) if you will need the exact step later. Swipe up for another video when finished. If the list ends, refresh for new clips. For a question about timing, [leave a comment](/sharing/comment-reply/) with the timestamp so the creator knows which step you mean.

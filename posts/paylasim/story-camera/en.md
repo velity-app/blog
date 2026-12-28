@@ -1,7 +1,8 @@
 ---
-title: Capture a clip instead of a still
-description: Choose the camera before starting the recording.
+title: "How to record a video with the Velity story camera"
+description: "Switch lenses, handle the microphone prompt and capture up to 60 seconds without accidentally taking a still photo."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1114
 related:
   - paylasim/story-sound
@@ -9,10 +10,22 @@ related:
   - paylasim/story-preview
 ---
 
-**Add story → Switch camera**
+If the editor opens with a photo when you wanted a clip, check how you touched the shutter. A quick tap takes a still. A continuous press starts video once the camera and microphone are ready.
 
-Open the story camera and flip to the lens you want. Hold the shutter through the action and release to finish. A short tap captures a photo.
+## Rehearse the shot
 
-> **In the app** · Tap for a photo · Hold for video
+Suppose you want to show a baker turning out a loaf. Open **Add story** and choose **Switch camera** before the movement starts. Use the rear camera for the table. Check that the oven gloves and cooling rack both fit when the loaf moves.
 
-Watch the beginning and end before sharing. If the camera is unavailable, open the gallery option to select an existing clip.
+Make a two-second test recording. On the first attempt your phone may ask for microphone access. A permission dialog can interrupt the gesture. After allowing access, press and hold again. Confirm the recording indicator appears before asking the baker to begin.
+
+## Capture the full action
+
+1. Hold the shutter for a moment while the loaf is still in the tin.
+2. Keep holding while the baker turns the tin over. Keep Velity in the foreground. Leaving the camera during recording can interrupt the capture.
+3. Let the loaf settle, then release to finish. The story camera stops at **60 seconds**. For a longer process, record the decisive moment separately.
+
+## If the camera stays blank
+
+If you see the access screen, open device settings and review camera access for Velity. If the camera failed to start, use **Try again** or **Choose photo or video** to select an existing clip.
+
+[Preview the result](/sharing/story-preview/) and listen to the start and finish. If the first sound is a cut-off word, leave a little more lead time on the next take.

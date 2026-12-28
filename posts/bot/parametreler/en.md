@@ -1,7 +1,8 @@
 ---
 title: Accept a multiword title
-description: Read a final STRING option and reject blank text before formatting it.
+description: "Read multiword titles in a Velity slash command. Test quotes, spaces and empty input with CommandOptions before connecting your Node.js bot."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1025
 related:
   - bot/komutlar
@@ -13,6 +14,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Imagine a workshop coordinator typing `/title Intro to street photography`. Splitting on a space and taking the first word would put just “Intro” on the agenda. A final `STRING` option consumes the remaining words, so the coordinator can type the title naturally.
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
@@ -61,3 +64,38 @@ node arguments.mjs
 ```
 
 Try `/title evening photo walk`. The last string consumes the remaining words. Test the guard with an empty argument if your client allows submission. A required value may also be blocked by the composer.
+
+## What survives parsing?
+
+- `/title City   walk` produces `Agenda · City walk`. The tokenizer joins separate words with one space.
+- `/title "Hall  A" today` keeps both spaces inside the quotes. Quotes group the words and disappear from the result.
+- `/title "   "` may contain a string of spaces. Trimming it gives an empty title, so the handler returns the usage hint.
+
+The order of checks matters. A missing required field sets a parser error. Whitespace can reach the string getter, and the optional chain lets you handle either case without calling `trim` on a missing value.
+
+## Keep the full title intact
+
+The 120-unit preview is a choice in this script. JavaScript `slice` counts UTF-16 units and may cut an emoji. For a published agenda, ask for a shorter title or divide the text with `Intl.Segmenter` using grapheme granularity. If you add a room name, put the room first and [quote multiword rooms](/bots/quoted-options/). Keep the free-form title last.
+
+## Check the parser without signing in
+
+Save this as `check.mjs` beside the example. Run `node check.mjs` with the same SDK installed. Each row gives the raw arguments, expected values and invalid fields. An assertion failure identifies the input that changed. A silent exit means all cases passed.
+
+```js
+import assert from 'node:assert/strict'
+import { CommandOptions } from 'velity'
+
+const cases = [
+  ['evening   photo walk', { text: 'evening photo walk' }, []],
+  ['""', {}, ['text']],
+  ['"Hall  A" today', { text: 'Hall  A today' }, []],
+]
+for (const [text, values, errors] of cases) {
+  const parsed = new CommandOptions(
+    [{ name: 'text', description: 'text', type: 'STRING', required: true }],
+    String(text),
+  )
+  assert.deepEqual(parsed.toJSON(), values, JSON.stringify(text))
+  assert.deepEqual(parsed.errors, errors, JSON.stringify(text))
+}
+```

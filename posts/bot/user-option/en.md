@@ -1,7 +1,8 @@
 ---
 title: Parse a user argument without a lookup
-description: Show what a USER field returns and what it cannot prove.
+description: "Read a USER argument in a Velity bot, handle an optional @ and distinguish a typed handle from the person who sent the command."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1085
 related:
   - bot/switch
@@ -13,6 +14,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Ada wants to welcome Atlas to a study group. In `/greet @atlas` the sender is Ada and the greeting is addressed to Atlas. Mixing those roles up is easy when both fit on the same line.
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
@@ -60,3 +63,37 @@ node user-option.mjs
 ```
 
 Try `/greet @atlas`. The returned value omits the leading @. A syntactically valid name can still describe a nonexistent account. Use the authenticated sender ID for access decisions.
+
+## Inspect the greeting
+
+`/greet atlas` and `/greet @atlas` both return `Welcome, atlas`. Try `@Atlas` too. The parser removes one leading sign and preserves capitalization. It accepts 1–128 ASCII letters, digits, underscores or hyphens after that sign. These are parser rules. Account registration can impose different limits.
+
+A second sign in `@@atlas` or the dot in `@a.b` leads to the usage hint. Returning an example is more helpful here than saying the person was not found. No account search ran.
+
+## Keep attendance tied to the sender
+
+Have two people greet the same handle. The replies match even though the requests came from different people. If you add sign-ups, let each participant [confirm with a button](/bots/repeat-tap/) and record the ID on that interaction. A name typed by a friend cannot confirm attendance.
+
+## Check the parser without signing in
+
+Save this as `check.mjs` beside the example. Run `node check.mjs` with the same SDK installed. Each row gives the raw arguments, expected values and invalid fields. An assertion failure identifies the input that changed. A silent exit means all cases passed.
+
+```js
+import assert from 'node:assert/strict'
+import { CommandOptions } from 'velity'
+
+const cases = [
+  ['@atlas', { person: 'atlas' }, []],
+  ['atlas', { person: 'atlas' }, []],
+  ['@@atlas', {}, ['person']],
+  ['@a.b', {}, ['person']],
+]
+for (const [text, values, errors] of cases) {
+  const parsed = new CommandOptions(
+    [{ name: 'person', description: 'person', type: 'USER', required: true }],
+    String(text),
+  )
+  assert.deepEqual(parsed.toJSON(), values, JSON.stringify(text))
+  assert.deepEqual(parsed.errors, errors, JSON.stringify(text))
+}
+```

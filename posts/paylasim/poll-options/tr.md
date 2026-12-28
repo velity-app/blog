@@ -1,7 +1,8 @@
 ---
-title: Yayımlanamayan anketi düzelt
-description: Boşluk ve büyük harflerin gizlediği tekrarları bul.
+title: "Velity akış anketini neden kaydedemiyorum?"
+description: "Boş satırları, tekrarlanan yanıtları ve 60 karakter sınırını kontrol et. Eksik soru ya da medya eki paylaşımı engelliyorsa düzelt."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1074
 related:
   - paylasim/poll-results
@@ -9,8 +10,22 @@ related:
   - paylasim/feed-poll
 ---
 
-**Yeni gönderi → Oylamayı düzenle**
+Önce hangi düğmenin çalışmadığına bak. **Tamam** oylama ekranındaki soru ve yanıtları kontrol eder. **Paylaş** tüm gönderiyi değerlendirir. Taslağa döndüğünde metni silersen bir dakika önce kaydettiğin anketin sorusu da kaybolabilir.
 
-Her seçeneği 60 karakter içinde tut. “Park” ve “park ” yerine “Kuzey parkı” ve “Batı parkı” gibi farklı yerler yaz. Kullanılmayan boş seçeneği sil.
+## Kaydedilemeyen örnek bir anketi düzelt
 
-Soruda görünür metin olduğunu kontrol et ve çakışan medyayı kaldır. Geçerli cevap listesi tek başına boş bir soruyu yayımlanabilir yapmaz.
+“Yürüyüş turu nerede başlasın?” diye sordun. Satırlarda “Park”, “park ” ve boş bir üçüncü seçenek var.
+
+1. Boş satırı yanındaki kaldırma düğmesiyle sil. Hiç yazı yazmadığın bir alan da yanıtlara dâhildir. Düzenleyicide en az iki satır kalır.
+2. Yanıtları yeniden adlandır. Uygulama baştaki ve sondaki boşlukları ve büyük küçük harf farkını yok sayar. Bu nedenle “Park” ile “park ” çakışır. **Kent parkı kuzey kapısı** ve **Meydandaki saat kulesi** seçeneklerini dene.
+3. Üçüncü bir yer gerekiyorsa **Seçenek ekle** düğmesine dokunup **Müze merdivenleri** yaz. En fazla dört seçenek sunabilirsin.
+
+## Satıra daha fazla yazamıyorsan
+
+Akışta her seçenek 60 karakter alır. Tekrarlanan bilgiyi soruya taşı. “Cumartesi günü saat dokuzdaki tarih yürüyüşüne müzenin ana girişinde başlayalım” yerine “Müze girişi” yaz. Cumartesi ve 09.00 bilgilerini soruya ekle. Uzun bir yanıt yapıştırdıysan son kelimeyi kontrol et.
+
+## Gönderinin tamamını gözden geçir
+
+Tamam’a dokunup önizlemenin üstündeki metni tekrar oku. Görünür karakter içermesi gerekir. Oylama ile medya aynı gönderide yer alamaz. Rota haritası gerekiyorsa [ayrı bir gönderi paylaş](/sharing/photo-set/) veya oylamayı kaldır.
+
+Paylaşmadan önce [oylama süresini](/sharing/poll-time/) seç. Yalnızca seçenekleri okuyan biri bile iki buluşma yerini ayırt edebilmeli.

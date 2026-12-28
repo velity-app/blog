@@ -1,7 +1,8 @@
 ---
 title: Choose an audience for notes
-description: Use the follower list to decide who should see a short update.
+description: "Pick an audience for a 24-hour Velity note. Check the follower list, write an update that ages well and remove it when plans change."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1041
 related:
   - baslangic/connections
@@ -14,4 +15,14 @@ related:
 
 Notes stay up for 24 hours. Choose Followers to limit the note to people following your account. Review your follower list before writing the note, especially after accepting new requests.
 
-This picker uses Followers, while group invitations use People I follow. If you want no audience, choose Nobody before posting anything sensitive.
+## A note for a rehearsal that ends tonight
+
+At 17:00 on Tuesday you post “Meet in the small room tonight”. A reader opening the app on Wednesday morning might think the rehearsal is still ahead. Try “Tuesday rehearsal, small room, 19:00” instead. A note can outlive the event it describes.
+
+1. Check [Followers](/getting-started/connections/) for a new musician and for past members. With Followers selected, both can be in the audience. For a message meant only for the quartet, use a conversation with those four people.
+2. Open your note, enter the dated update and share. Read it once from your own account. Leave private access details out.
+3. If the room changes, use Update and include the replacement room. After the rehearsal, choose Delete note if the information has gone stale.
+
+## If a member cannot see it
+
+Check the time since publication and the account you used. If you follow the musician but they have not followed back, check for a [pending request](/getting-started/follow-alerts/) before widening the audience.

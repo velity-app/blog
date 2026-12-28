@@ -1,7 +1,8 @@
 ---
 title: İki form alanını karşılaştır
-description: Başlangıç ve bitiş duraklarının farklı olduğunu kontrol et.
+description: "Velity bot formunda kalkış ve varış alanlarını karşılaştır. Rotayı kabul etmeden önce boşluk, harf büyüklüğü ve Türkçe İ ile deneme yap."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1155
 related:
   - bot/form
@@ -11,6 +12,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Yolcu aynı durağı bir alana `Park`, diğerine `park` yazıyor. Yanıtlar tek başlarına geçerli görünüyor. Sorun ancak iki alan da geldikten sonra karşılaştırınca ortaya çıkıyor.
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
@@ -70,3 +73,13 @@ node two-fields.mjs
 ```
 
 Park ve park değerlerini kenarlarda boşlukla gir. Karşılaştırma harf büyüklüğünü ve uç boşlukları yok sayar. Sonra iki farklı durak seç. Yanıtlar bota gittiği için gizli bilgi isteme.
+
+## Ekrandaki adla karşılaştırma değerini ayır
+
+Bilette göstermek için özgün yazımı sakla. Eşitlik kontrolü için her yanıttan ayrı bir değer üret. `North Pier` ve `north pier` burada eşleşir. Kelimelerin arasındaki fazladan boşluk `trim()` sonrasında kalır. Bu yüzden `North  Pier` farklı sayılır. Tekrarlanan boşluklar önemsizse karşılaştırmadan önce `.replace(/\s+/gu, ' ')` uygula.
+
+Form yanıtları `from` ve `to` ile okur. Start ve End etiketlerini çevirebilirsin. Alan kimliklerini değiştirirsen iki okuma satırını da güncelle.
+
+## Türkçe bir rotada İzmir’i dene
+
+`İzmir` ile `izmir` yazımlarını karşılaştır. Varsayılan küçük harf dönüşümünde fazladan bir birleşen nokta kalabilir. Yalnızca Türkçe adlardan oluşan bir listede iki değere de `toLocaleLowerCase('tr')` uygula. Sabit bir ağda aynı adlı iki istasyonu da ayırabilmek için [durak kimlikleri kullan](/bots/single-select/).

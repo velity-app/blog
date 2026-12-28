@@ -1,7 +1,8 @@
 ---
 title: Convert decimal distances
-description: Turn kilometres into miles without silently accepting a malformed decimal.
+description: "Convert kilometres to miles in a Velity bot. Test decimal points, comma input, zero and rounding with the Node.js SDK’s NUMBER option."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1065
 related:
   - bot/seat-count
@@ -11,6 +12,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+A walking club publishes its routes in kilometres and wants a miles preview. Someone enters `2,5` and sees a usage hint. The distinction matters because treating the comma as a thousands separator would turn a short walk into 25 kilometres.
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
@@ -54,3 +57,37 @@ node decimal.mjs
 ```
 
 Send `/miles 2.5` for 1.55 mi. Try `2,5` and a negative number. The parser expects a dot and the handler enforces a nonnegative distance.
+
+## Verify the conversion before rounding
+
+Use `/miles 1.609344` as a reference. Exactly one mile displays as `1.00 mi`. With `/miles .5` the intermediate result is about 0.310686, displayed as `0.31 mi`. Zero is a valid distance. A guard like `if (!km)` would wrongly reject it.
+
+When adding several legs, sum the original kilometres and round once. Two 0.01 km legs would each display as 0.01 mi. Their combined length of 0.02 km rounds to 0.01 mi, half the sum of the displayed figures.
+
+## Support a comma deliberately
+
+With `NUMBER` the getter has no usable number for `2,5`. If both separators must work, accept a [text option](/bots/arguments/), define a format with one decimal separator and no grouping, and validate before replacing a comma. Reject ambiguous mixed input such as `1,200.5`. Keep the numeric value for calculations because `toFixed` returns text.
+
+## Check the parser without signing in
+
+Save this as `check.mjs` beside the example. Run `node check.mjs` with the same SDK installed. Each row gives the raw arguments, expected values and invalid fields. An assertion failure identifies the input that changed. A silent exit means all cases passed.
+
+```js
+import assert from 'node:assert/strict'
+import { CommandOptions } from 'velity'
+
+const cases = [
+  ['.5', { km: 0.5 }, []],
+  ['2,5', {}, ['km']],
+  ['-2', { km: -2 }, []],
+  ['1e2', {}, ['km']],
+]
+for (const [text, values, errors] of cases) {
+  const parsed = new CommandOptions(
+    [{ name: 'km', description: 'km', type: 'NUMBER', required: true }],
+    String(text),
+  )
+  assert.deepEqual(parsed.toJSON(), values, JSON.stringify(text))
+  assert.deepEqual(parsed.errors, errors, JSON.stringify(text))
+}
+```

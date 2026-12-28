@@ -1,7 +1,8 @@
 ---
 title: Keep a meeting point above the chat
-description: Match the pin duration to a day trip, a week or a longer project.
+description: "Pin a Velity message for 1, 7 or 30 days, replace an outdated meeting point and check who can manage the group’s pinned message."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1092
 related:
   - mesajlasma/edit-message
@@ -10,10 +11,20 @@ related:
   - groups/announcements
 ---
 
-**Messages → Message actions → Pin message**
+Your hiking group has shared three trailheads this week. Pin a complete announcement containing the final choice so people opening the chat on Saturday do not have to reconstruct the plan from three maps.
 
-Hold the message with the final address. Choose Pin and select 1, 7 or 30 days. In a group, ask the owner or an admin if the action is missing.
+## Prepare a useful pin
 
-> **In the app** · How long should this stay pinned?
+> Saturday 18 May · Meet at 07:45 beside the north parking gate. Start walking at 08:00. Use the north entrance even if your map suggests the south gate.
 
-Check the pinned area in the conversation. Pin conversation in Chat settings changes the position of the whole thread in your list.
+Add a [location card](/messaging/meeting-place/) nearby. Each conversation has one current message pin. Pinning another message replaces the previous one, so include all essential details in the selected item.
+
+## Choose a duration
+
+1. Hold the announcement and choose **Pin message**. In a group, ask the owner or an admin if the action is missing.
+2. Pick **1 day** for today’s trip, **7 days** for a plan posted on Monday for Saturday, or **30 days** for a month of recurring sessions. A one-day pin set on Monday will disappear before Saturday.
+3. Tap the pinned area above the chat to jump back to the original. Check the date and entrance.
+
+## Replace a stale plan
+
+If the gate changes, publish and pin a dated correction. Check which message is pinned before choosing **Unpin message**, since it clears the conversation’s current pin. To move the entire thread up in your own inbox, use [Pin conversation](/messaging/pin-chat/).

@@ -1,7 +1,8 @@
 ---
-title: Gönderiyi belirli bir sohbete ilet
-description: Profilinde yayımlamadan bir konuşma seç.
+title: "Velity gönderisini bir veya birden fazla sohbete iletme"
+description: "On konuşmaya kadar seçim yap, grup ve kullanıcı adını doğrula, gönderim kısmen başarısız olursa yalnızca eksik hedefleri tekrar dene."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1324
 related:
   - paylasim/quote
@@ -10,10 +11,21 @@ related:
   - paylasim/archive
 ---
 
-**Gönderiyi paylaş → Velity'de Paylaş**
+Bir gönderiyi belirli kişilere ulaştırmak için **Sohbete gönder** seçeneğini kullan. Aynı ekranda birkaç mevcut konuşma seçebilirsin. Gönderi seçtiğin sohbetlere gider ve profilinde yeniden paylaşım oluşmaz.
 
-Gönderide paylaşımı açıp uygulama içi sohbeti seç. Giriş yaptığın hesabı doğrula, hedefi ara ve grup mu özel sohbet mi olduğuna bak.
+## Doğru konuşmayı seç
 
-> **Uygulamada** · Sohbetlerde paylaşmak için giriş yapın
+1. Etkin hesabını kontrol et. Gönderiyi açıp gönder simgesine dokun. **Gönderiyi paylaş** ekranında konuşma adıyla veya karşı tarafın kullanıcı adıyla ara.
+2. Seçmek için satıra dokun. Örneğin “Deniz” aramasında hem iş arkadaşın hem “Deniz Projesi” grubu çıkabilir. Seçmeden önce kullanıcı adına ve profil fotoğrafına bak.
+3. Diğer hedefleri ekle. En fazla **on** konuşma seçebilirsin. İşaretli satırları gözden geçirmek için aramayı temizle. Seçimden çıkarmak istediğin satıra tekrar dokun.
+4. **Gönder** düğmesine dokun. İlgili konuşmayı açıp gönderi bağlantısını kontrol et.
 
-Seçili konuşmadaki kartı kontrol et. Paylaşılan bağlantının açılması alıcının kaynak gönderiye erişebilmesine bağlıdır.
+## Hedef neden görünmüyor?
+
+Listede mesaj gönderebildiğin mevcut konuşmalar yer alır. Sistem botları ve harici botlarla birebir sohbetler bu listede gösterilmez. Aradığın konuşma yoksa yazımı, hesabını ve oraya normal mesaj gönderebildiğini kontrol et. **Diğer Seçenekler** uygulama dışı paylaşımı açar.
+
+## Kısmi başarısızlığı düzelt
+
+Gönderi gezi grubuna ve arkadaşına ulaştı ama üçüncü sohbete gitmedi. Velity ayrı sonuçlar aldığında başarısız hedefler işaretli kalır. Tekrar denemeden seçime bak. Sonuç gelmeden bağlantı kesildiyse önce konuşmaları tek tek incele.
+
+Alıcıların asıl gönderiye erişmesi gerekir. Açılmıyorsa [hedef kitleyi kontrol et](/privacy/account/).

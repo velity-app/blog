@@ -1,7 +1,8 @@
 ---
 title: Geçmişte nesne tekrarını kontrol et
-description: Getirilen mesajı bellekteki referansıyla karşılaştır.
+description: "Velity Node.js mesaj önbelleğinde nesne kimliğini sına. get ve fetch farkını gör, sürüm bilgisini sakla ve eski veriye dayanarak karar verme."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1365
 related:
   - bot/message-delete
@@ -13,6 +14,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Bot bir mesaj nesnesini saklıyor. Geçmişi tekrar okuduğunda “eski” kopyada da düzeltilen metni görüyor. İki JavaScript değişkeni önbellekteki aynı nesneyi gösterebilir. Bu durum sürüm karşılaştırmasını etkiler.
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
@@ -55,3 +58,13 @@ node cache-hit.mjs
 ```
 
 Geçmiş izniyle `/cache` çalıştır. Getirdikten hemen sonra true bekle. Kanal başına 100 mesaj tutulabilir. Bellekteki nesne erişimin sürdüğünü veya sunucuda yeni sürüm olmadığını kanıtlamaz.
+
+## Yenilemeden önce bir değer sakla
+
+`item.revision` başlangıçta 2 olsun. `const previous = item.revision` ile sayıyı sakla. Yazar mesajı düzenledikten sonra `await ctx.channel.messages.fetch(item.id)` ile aynı kimliği getir. Nesne hâlâ önbellekteyken sunucu 3. sürümü döndürürse `item.revision` da artık 3 olabilir. `previous` içindeki sayı 2 kalır.
+
+`const previous = item` yalnızca aynı nesneye başka bir başvuru tutardı. Olaylarla gelen değişikliklerde [düzenleme kayıtlarını karşılaştır](/bots/message-edit/).
+
+## İçeriği olmayan yerel nesne
+
+`get(id)` sunucuya bağlanmadan kısmi bir başvuru oluşturabilir. Boş içeriği yorumlamadan önce `partial` alanına bak. Güncel görünürlük önemliyse `fetch(id)` kullan. Eski nesneye ulaşabiliyor olsan bile reddedilen isteği dikkate al.

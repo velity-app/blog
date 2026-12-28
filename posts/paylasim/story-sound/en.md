@@ -1,7 +1,8 @@
 ---
-title: Hide the music sticker or remove audio
-description: Choose whether the track stays audible in a clean layout.
+title: "How to hide the music sticker or remove music from a Velity story"
+description: "Keep a track playing behind a photo, change its on-screen label or remove the track and check the original video sound separately."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1194
 related:
   - paylasim/story-camera
@@ -9,10 +10,20 @@ related:
   - paylasim/story-preview
 ---
 
-**Add story → Music → Appearance**
+In the story editor, **Hidden** controls the appearance of the music sticker. **Remove Music** takes out the added track. Decide what someone should hear before changing what they see.
 
-If music is available, open the selected track’s appearance options. Choose Hidden for a photo without a sticker. Preview with your volume at a comfortable level.
+## Keep the music and clear the picture
 
-> **In the app** · Plays in the background without an on-screen sticker
+Imagine sharing a poster with the venue and time across the bottom. A large music card covers the address. Open **Music** and inspect the selected track's **Appearance** options.
 
-Use Remove Music to drop the added track. Check the video’s original sound separately before sharing.
+1. Try **Compact** if you want the track visible with a smaller label. **Card** and **Vinyl** give it more visual presence.
+2. Choose **Hidden** to leave the poster unobstructed. The track continues playing. A control in the editor lets you return to the music settings.
+3. In **Audio Range**, preview the start. Use the one-second forward and back controls to adjust where the selection begins.
+
+## Keep recorded speech clear
+
+For a spoken invitation, play the clip with the added track. If the address is hard to understand, choose **Remove Music**. Check the video's own mute control, then listen again. Removing the added layer won't remove a conversation already captured by the microphone.
+
+## If a track won’t preview
+
+Check whether the app reports a temporary loading problem or unavailable audio. Retry once if prompted. If access is unavailable, choose a different track or publish without music. [Review the complete story](/sharing/story-preview/) with sound off as well. The poster should still communicate the event details.

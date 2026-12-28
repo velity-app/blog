@@ -1,7 +1,8 @@
 ---
-title: Keep a reference open while you work
-description: Read a long recipe without waking the screen between steps.
+title: Keep the screen awake while reading a post
+description: "Keep the Velity screen awake while reading instructions. Test the switch with a static post and restore your usual timeout after use."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1230
 related:
   - baslangic/language
@@ -12,8 +13,24 @@ related:
 
 **Settings → Appearance → Keep screen awake**
 
-Enable the switch, return to the recipe and leave Velity in the foreground. Try waiting longer than your usual screen timeout.
+When both hands are busy, waking the screen to read each line of a recipe can interrupt your work. Enable the switch and leave the recipe open in Velity.
 
-> **In the app** · Prevents the display from sleeping while Velity is open
+> Prevents the display from sleeping while Velity is open
+
+## Test without touching the screen
+
+A bread recipe asks you to knead for three minutes. Your phone normally sleeps after 30 seconds. With the switch on, you should be able to leave the ingredient list visible while you work.
+
+1. Open a text or photo post. A playing video can keep the display active for another reason, which makes it a poor test.
+2. Leave the page untouched for a minute if your usual timeout is 30 seconds. Scrolling or tapping halfway through restarts the idle period.
+3. Switch the setting off and repeat with the same post. Check that the usual sleep behavior returns.
+
+## Both tests leave the display on
+
+Check the device timeout first. With a five-minute timeout, both one-minute tests would leave the screen on. Measure how long it takes the screen to sleep with the switch off. Enable it on the same page and wait past that interval. This keeps the switch as the only difference between tests.
+
+## If it works on the recipe but not elsewhere
+
+An external recipe opened through a [profile link](/getting-started/profile-link/) may be in your browser. Return to the actual post in Velity before testing again. This preference is stored on the device. If you move from a phone to a tablet, check the tablet’s Appearance settings separately.
 
 Turn the setting back off when finished to save battery. Lock the phone yourself before setting it down with private messages open.

@@ -1,7 +1,8 @@
 ---
 title: Düzenlemeyi önceki kayıtla karşılaştır
-description: Mesajları günlüğe yazmadan metin değişimini algıla.
+description: "Velity mesajı düzenlendiğinde önceki ve sonraki hâli karşılaştır. Eksik geçmişi ayırt et ve mesaj metnini kaydetmeden değişikliği sına."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1215
 related:
   - bot/message-delete
@@ -13,6 +14,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Düzenleyici buluşma yerini 2. kapıdan 3. kapıya düzeltiyor. Bot ilk mesajı günlüğe kopyalamadan değişikliği işaretlemek istiyor. Karşılaştırma ancak alıcı önceki metni gördüyse güvenilir.
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Abonelikler girişte uygulanır.
 
@@ -48,3 +51,15 @@ node message-edit.mjs
 ```
 
 Bir mesaj gönderip düzelt. Dinleyiciyi yeniden başlatıp eski mesajı düzenlediğinde günlüğü karşılaştır. Kısmi önceki kayıtta eski metin bulunmaz. Grup düzenlemeleri tam okuma ister.
+
+## Önceki metnin eksik olduğu durumu oluştur
+
+1. Alıcıya bağlanıp deneme hesabından `Gate 2` gönder. Önbellekteyken `Gate 3` olarak düzenle. `Changed text` satırını ara.
+2. Botu yeniden başlat. Geçmişi çekmeden, düzenleme süresi dolmadan aynı mesajı `Gate 4` yap. Kısmi kayıt `No baseline` sonucunu verir.
+3. Yeniden başlatmadan tekrar düzenle. Önceki güncelleme artık karşılaştırma için metin sağlayabilir.
+
+`Same text` yalnızca iki içerik metninin eşitliğini gösterir. Mesajın bütün özelliklerini karşılaştırmaz.
+
+## Hatalı değişiklik uyarılarını önle
+
+Boş metinle karşılaştırmadan önce `partial` alanına bak. SDK kanal başına en fazla 100 mesaj tuttuğundan uzun süredir çalışan bir alıcı da eski metni kaybedebilir. [Önbellekten okuma](/bots/cache-hit/) ile güncel sürümü isteme arasındaki farkı incele. Şimdi yapılan bir sorgu eski ifadeyi geri getiremez.

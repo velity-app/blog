@@ -1,7 +1,8 @@
 ---
 title: İki atölye tercihi al
-description: En az ve en çok seçim sayılarını açıkça belirle.
+description: "Velity menüsünde tam iki ilgi alanı seçtir. values.choices dizisini oku, sınırları dene ve aynı ikiliyi farklı sıralarda da doğru say."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1135
 related:
   - bot/butonlar
@@ -11,6 +12,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Bir atölyede üç dal var ve herkes iki oturuma katılabiliyor. Bot tek yanıt okursa katılımcı iki konu seçmesine rağmen programın yalnızca yarısını kaydedebilir.
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
@@ -68,3 +71,13 @@ node multi-select.mjs
 ```
 
 `/topics` içinde iki konu seç. Yanıtın iki kimliği de içerdiğini doğrula. Üçüncü seçim sınır dışıdır. Sonraki menün tek seçenekli olsa da choices dizisini kullanabilirsin.
+
+## Üç ikiliyi de dene
+
+Önce art ile code, ardından art ile design, son olarak code ile design seç. Her yanıtta iki adı da kontrol et. `join(' + ')` diziyi okunur hâle getirir. Sonradan sayım yapacaksan dizinin kendisini sakla.
+
+Bir veya iki oturuma izin vermek için yalnızca `minValues` değerini 1 yap. Tek seçimde dizi bir öğe taşır. Yeni konu eklesen bile iki oturum sınırı sürdükçe `maxValues` 2 kalsın. Menü en fazla on seçenek alır.
+
+## Aynı birleşimi tek grupta say
+
+Popülerlik raporunda anahtarı `[...c.values.choices].sort().join('+')` ile üret. Art ve code hangi sırayla gelirse gelsin özgün dizi değişmeden `art+code` elde edilir. Böylece aynı ikililer gruplanır. Bir kişinin iki kez oy vermesini önlemek için ayrıca [kişi bazında kayıt tut](/bots/repeat-tap/). Yeni seçimin eski ikilinin yerini alıp almayacağını belirle.

@@ -1,7 +1,8 @@
 ---
-title: Gruba ekleme engelini çöz
-description: Tekrar davet etmeden önce takibin yönünü kontrol et.
+title: Gizlilik ayarları gruba eklemeyi nasıl etkiler?
+description: "Velity’de gizlilik nedeniyle gruba ekleme başarısızsa kimin kimi takip ettiğine, üye ekleme yetkisine ve kısmen tamamlanan işlemlere bak."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1021
 related:
   - groups/invite-policy
@@ -12,6 +13,16 @@ related:
 
 Bu seçimi gruba eklenecek kişi yapar. Takip ettiklerini seçmişse düzenleyiciyi takip edip etmediğine bakmasını iste. Düzenleyicinin onu takip etmesi yetmez.
 
-> **Uygulamada** · Seçilen kişilerden bazıları gizlilik tercihleri nedeniyle bu gruba eklenemiyor.
+> Seçilen kişilerden bazıları gizlilik tercihleri nedeniyle bu gruba eklenemiyor.
 
-Onay verirlerse zaten takip ettikleri ve gruba üye ekleme yetkisi olan biri ekleyebilir. Hiç kimse tercihini dikkate al.
+## İki düzenleyiciyle örnek davet
+
+Leyla bir kurs grubuna katılmak istiyor. Eğitmen Barış’ı takip ediyor. Asistan Melis ise Leyla’yı takip ediyor. Melis, Leyla’nın gönderilerini görebilmesine rağmen gizlilik uyarısı alıyor.
+
+1. **Leyla** kendi gizlilik ayarını açar. Takip ettiklerim seçiliyse kendi [Takip listesine](/getting-started/connections/) bakar. Barış bu listededir. Melis yalnızca Takipçi sekmesindedir.
+2. **Barış** [gruptaki davet ayarına](/groups/invite-policy/) bakar. Yalnızca yöneticiler üye ekleyebiliyorsa grupta gerekli role sahip olması gerekir.
+3. Leyla’nın onayıyla uygun bir düzenleyici [onu ekler](/groups/add-members/). Leyla gruba davet istemiyorsa Hiç kimse seçimi kalsın. Sorunu anlamak için davetleri herkese açmak gerekmez.
+
+## Uyarıda isim yazmıyorsa
+
+Birden fazla kişiyi seçtiysen güncel üye listesini eklemek istediğin isimlerle karşılaştır. Üç kişiden ikisi katıldıysa yalnızca eksik kalan kişiyle özelden konuş. Tekrar denemeden [grupta yer olup olmadığını](/groups/member-limit/) kontrol et. Tek uyarı nedeniyle herkesten ayar değiştirmesini isteme.

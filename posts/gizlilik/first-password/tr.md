@@ -1,7 +1,8 @@
 ---
 title: Sosyal girişten sonra ilk parolayı belirle
-description: Hesabının henüz parolası yoksa e-posta doğrulamasını kullan.
+description: "Sosyal girişten sonra ilk Velity parolanı oluştur. Kayıtlı adresi ve e-postadaki kodun biçimini doğrula, yeni parola alanlarını doldur."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1111
 related:
   - baslangic/social-signup
@@ -9,10 +10,16 @@ related:
   - gizlilik/change-password
 ---
 
-**Ayarlar → Güvenlik → Parolayı değiştir**
+## Velity parolan zaten var mı?
 
-Parola ekranında maskelenmiş alıcıya bak. Kod iste, beş rakamı gir ve iki yeni parola alanını doldur.
+**Ayarlar → Güvenlik → Parolayı değiştir** yolunu aç. [Google veya Apple](/getting-started/social-signup/) üzerinden oluşturulan bazı hesaplarda parola zaten vardır. İlk alan **Mevcut parola** ise [parola değiştirmeye](/privacy/change-password/) veya unutulan parola seçeneğine geç. Henüz parolan olmadığı yazıyorsa buradan devam et.
 
-> **Uygulamada** · Hesabında henüz bir parola tanımlı değil. Kayıtlı e-posta adresine 5 haneli doğrulama kodu göndererek güvenli bir parola belirleyebilirsin.
+## Kodu ekrandaki alanlarla eşleştir
 
-Ekran unuttuğun mevcut parolayı soruyorsa oradaki kurtarma seçeneğini kullan. Sağlayıcı parolanı ayrı tut.
+1. Alıcı gösteriliyorsa adresi oku. Form e-posta soruyorsa kayıtlı adresini yaz. Örneğin `studio@example.org` stüdyo adresin, `studio@example.com` kişisel adresin olabilir. Kodu istemeden önce alan adını kontrol et.
+2. Bu istek için gelen sıfırlama iletisini aç. Beş kutuya beş rakam girilir. Açıklamada beş hane yazsa bile tek metin alanı 43 karakterlik kodun tamamını isteyebilir. Harflerin büyüklüğünü ve işaretleri koru.
+3. En az sekiz karakterli yeni parolanı iki kez aynı şekilde gir. Sağlayıcı hesabından ayrı bir parola seç. Gönderip onayı bekle.
+
+## E-posta gecikirse
+
+60 saniyelik yeniden gönderme sayacı çalışırken istenmeyen postaları ve açık olan posta kutusunu kontrol et. Yeniden kod istersen o isteğin iletisini kullan. Parola güncellemesi diğer cihazlardaki oturumları kapatır. [Açık oturumları](/privacy/sessions/) incele ve yalnızca kullandığın cihazlarda tekrar giriş yap.

@@ -1,17 +1,28 @@
 ---
 title: Navigate from a location card
-description: Check a shared pin against a building entrance.
+description: "Open a Velity location in Google Maps, return to the original pin after exploring nearby places and verify the destination before routing."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1222
 related:
   - mesajlasma/meeting-place
   - mesajlasma/gps
 ---
 
-**View Location → Get Directions**
+A friend sends the west entrance of a university. You tap a nearby café to see where it is, then ask for directions. The map can now use the café as the destination. Restore the original point before planning the route.
 
-Tap the location card and zoom in. Switch between standard and satellite views to identify the right side of a large venue. Check the street name.
+## Read the shared point
 
-> **In the app** · Map preview unavailable
+1. Tap the location card in the conversation. In **View Location**, compare the place name and address with the sender’s written instructions. Coordinates may appear if no address is available.
+2. Zoom in and compare the standard map with the satellite view. Locate nearby roads, parking areas or the gate mentioned in the message.
+3. If you pan the map or select another place, use the recenter control to restore the shared coordinates. Verify the pin is back by the west entrance.
 
-Choose directions when ready. If the preview fails, use the available map action and confirm the destination before starting a route.
+## Choose between the map and a route
+
+**Open in Google Maps** opens the selected location to inspect it. **Get Directions** passes the current map coordinates as the destination. Compare the final point with the expected entrance in the map app. A route ending near the center of campus may leave you on the wrong side of a fence.
+
+For example, if the map suggests a short approach from the east but the west gate is the only visitor entrance, ask the sender for the nearest intersection. Compare that intersection with the last turn of the proposed route.
+
+## If the preview is unavailable
+
+Try the available map action and check the destination again. If the sender shared [their current point](/messaging/gps/) while moving, ask for the [actual meeting place](/messaging/meeting-place/). [Reply to the card](/messaging/reply/) with “West gate on College Street or the main car park?” so the sender knows which pin you mean.

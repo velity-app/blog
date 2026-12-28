@@ -1,7 +1,8 @@
 ---
-title: Reveal results on a feed poll
-description: Know when to expect percentages and a vote confirmation.
+title: "How to read Velity poll results and vote totals"
+description: "Recognize a recorded vote, interpret rounded percentages and tell a live lead from a final result in a Velity feed poll."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1094
 related:
   - paylasim/poll-options
@@ -9,10 +10,20 @@ related:
   - paylasim/feed-poll
 ---
 
-**Poll**
+Open the post and read the line below the choices. If it says results appear after voting, empty bars are not evidence of zero votes. When counts are already visible, check whether you can still vote before treating them as final.
 
-Read every choice on an open feed poll before selecting one. Wait for the recorded vote state and compare the percentages with the total.
+## Cast one vote
 
-> **In the app** · Choose one option. Results appear after voting.
+1. Read the full question, including dates. A vote for “Friday” might mean this week or the next.
+2. Tap one option. Sign in if prompted. Wait for the selection marker and **Vote recorded**. A tap submits your choice immediately. There is no separate preview step.
+3. If the connection fails, reopen the post and check the marker before trying again. Once the feed poll has recorded your choice, the options are disabled for you.
 
-A closed poll no longer takes new votes. For a scheduling question where several answers must be possible, create a multiple-answer poll in chat.
+## Why three percentages can add up to 99
+
+Imagine six votes split equally between three films. Each film has two votes. Two divided by six is one third, displayed as **33%**. The three rounded labels add to 99%, but all six votes are counted.
+
+With one more vote for the first film, the counts become 3, 2 and 2. You may now see 43%, 29% and 29%, totaling 101%. Use the counts and total to report close results. Three votes out of seven put the first film ahead without giving it a majority.
+
+## Check that voting has ended
+
+Wait for **Poll closed**. If the deadline has just passed and the card still looks open, reload the post. For a new decision, [choose a voting window](/sharing/poll-time/) that leaves time to handle a tie.

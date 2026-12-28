@@ -1,7 +1,8 @@
 ---
-title: Check a device you don’t recognize
-description: Use the current-device marker and last activity to decide which session to close.
+title: Review active sessions and sign out other devices
+description: "Review Velity active sessions, match a device label to its last use, remove one old login or sign out everywhere except your current phone."
 date: 2026-12-28
+updated: 2026-12-29
 order: 6
 related:
   - baslangic/add-account
@@ -21,3 +22,15 @@ Open **Settings → Security → Active sessions** on a phone you control. Locat
 ## Sign out everywhere else
 
 Use **Revoke other sessions** when you cannot identify the lost phone. This keeps your current session and signs out your other devices. If you suspect someone knows your password, [change it](/privacy/change-password/) before signing back in elsewhere.
+
+## Two phones with the same name
+
+You moved to a new phone on Friday and kept your tablet for drawing. The old phone and the new one show the same model. You want to retire one session without interrupting the tablet. Read each row as a pair of clues.
+
+- **Phone, This device.** This is the session you are using. The Remove button is absent on this row. Use [Log out](/getting-started/logout/) if you actually want to leave this device.
+- **Tablet, Saturday afternoon.** You remember opening Velity there after lunch. Leave it connected if the details fit.
+- **Second phone, Friday morning.** You last used the old phone before the transfer. If you are confident about the match, remove just this session.
+
+## Verify what remains
+
+Last use is a clue about activity. The time alone cannot identify who held the phone. If you cannot reconcile the times, use the [lost phone procedure](/privacy/lost-phone/). For [multiple accounts](/getting-started/add-account/), repeat the review on each affected profile. Removing a session from one profile tells you nothing about the other one.

@@ -1,7 +1,8 @@
 ---
 title: Yanıt veren ilk botunu kur
-description: Node.js SDK’sını kur ve deneme sohbetinde yanıt süresini ölç.
+description: "Node.js ile Velity botu kur, /ping komutunu kaydet, anahtarı ekrana yazdırmadan kontrol et ve yanıt süresinin neyi ölçtüğünü öğren."
 date: 2026-12-28
+updated: 2026-12-29
 order: 4
 related:
   - groups/add-bot
@@ -13,6 +14,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+İlk denemede üç soruyu ayrı ayrı yanıtlayacağız. Node paketi yükleyebiliyor mu? Bot komutu kaydedebiliyor mu? Açtığın sohbete yanıt gönderebiliyor mu? Terminali ve özel sohbeti yan yana aç. Bot güncellemeleri kendisi istediği için bu örneği bilgisayarında çalıştırabilirsin. Dışarıdan erişilebilen bir webhook kurman gerekmez.
 
 ## Test botunu hazırla
 
@@ -61,3 +64,17 @@ node first-bot.mjs
 ```
 
 Özel sohbette botu başlat. İki kez `/ping` gönder. Her komut, **önceki** gönderimin süresiyle bir pong üretmeli. İlk yanıtta ölçüm yoktur. Komut görünmüyorsa ağ geçidi erişimini ve tek dinleyici çalıştığını doğrula. Ctrl+C ile durdur.
+
+## Arka arkaya üç ölçümü yorumla
+
+1. Saat 14.00’te ilk `/ping` komutu `pong` döndürsün. Gönderim 82 ms sürmüş olsun. Kod 82 değerini ancak ilk yanıt gittikten sonra saklayabilir.
+2. On saniye bekleyip yeniden gönder. Bu defa `pong · 82 ms` görürsün. Beklediğin on saniye ölçüme girmez. İkinci gönderim 96 ms sürerse üçüncü yanıtta 96 yazar.
+3. Betiği yeniden başlat. `last` yalnızca çalışan süreçte tutulduğu için ilk yanıt yine sade gelir.
+
+Sayaç, API’den yanıt beklenen süre dâhil `ctx.reply` çağrısını ölçer. Telefondan bota kadar geçen süre ve yanıtın telefonda görüntülenmesi ölçümün dışında kalır. Bu örnekte tüm sohbetler aynı ölçümü paylaşır. Sohbetleri karşılaştıracaksan ölçümleri sohbet kimliğine göre sakla ve eski kayıtları sil.
+
+## Nerede takıldığını bul
+
+Betiğin bulunduğu dizinde `node -v` ve `npm ls velity` çalıştır. Ardından aynı ortamda `node -p "Boolean(process.env.VELITY_BOT_TOKEN)"` komutunu dene. `true` yalnızca değerin dolu olduğunu gösterir. Anahtar reddedilirse [yenilemeden önce](/bots/rotate-key/) hangi bota ait olduğunu denetle.
+
+Süreç çalışmaya devam ediyorsa [kayıtlı komutlara bak](/bots/command-list/). Listede `ping` varsa aynı botla sohbet başlat ve terminalde hata olup olmadığını kontrol et. Gönderim hatasının dinleyiciye ulaşması için yanıttaki `await` veya `return` ifadesini koru.

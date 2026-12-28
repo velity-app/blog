@@ -1,7 +1,8 @@
 ---
 title: Observe connection recovery
-description: Log lifecycle transitions without printing tokens or message bodies.
+description: "Read Velity bot disconnect and reconnect logs in Node.js. Distinguish a retry attempt from recovery and check whether login actually failed."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1425
 related:
   - bot/command-list
@@ -13,6 +14,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+A receiver prints `Attempt 1` and then goes quiet. That line records the decision to retry. It leaves open whether the bot has resumed receiving messages. Use a separate observation to confirm recovery.
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. Subscriptions apply at login.
 
@@ -45,3 +48,13 @@ node connection-log.mjs
 ```
 
 Use a development connection. Compare ready with reconnect attempts during a temporary outage. Let the SDK retry transient failures. A rejected login needs investigation before restarting.
+
+## Read a short outage trace
+
+After `Ready`, a transient failure on an established connection can yield `Disconnected` followed by `Attempt 1` and `Attempt 2`. The SDK varies the delay between attempts. Repeated lines do not imply separate process launches. An initial failure can occur before the first ready state, so there may be no disconnect line.
+
+This example registers `ready` with `once`. Waiting for another copy of the initial timestamp is a poor recovery test. Check `bot.isReady()` and use a temporary [message listener](/bots/listeners/) to confirm a fresh test delivery.
+
+## When the process exits
+
+The outer catch sets exit code 1 on rejection. Capture that status and the error name, then check configuration before starting another receiver. Avoid logging the full request, token or message body. Two receivers can obscure the original symptom.

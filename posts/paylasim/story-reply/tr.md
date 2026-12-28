@@ -1,17 +1,28 @@
 ---
-title: Hikâyeye sohbetten yanıt ver
-description: Hikâyenin süresi dolduktan sonra da anlaşılacak bir konuşma başlat.
+title: "Velity hikâyesine sohbetten nasıl yanıt verilir?"
+description: "Doğru hikâye karesinden mesaj gönder, sohbeti kontrol et ve hikâyenin süresi dolduktan sonra da anlaşılacak bir soru yaz."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1184
 related:
   - paylasim/hikaye
   - paylasim/story-views
 ---
 
-**Hikâyeler → Hikâyeye mesaj gönder…**
+Hikâye yanıtı izlediğin kareyle ilişkilidir. Hikâye sohbetten açılamaz hâle gelse bile paylaşan kişinin konuyu hatırlayabileceği kadar ayrıntı ver.
 
-Hikâye görünürken yanıt alanına mesaj yaz. Örneğin “Gün batımı hangi parkurdaydı?” diyerek konuyu belirt. Gönder ve sohbeti kontrol et.
+## Soruyu doğru ana bağla
 
-> **Uygulamada** · Bu hikâye süresi dolmuş, silinmiş veya erişime kapatılmış olabilir.
+1. Kişinin hikâyesini aç. İlk klipte tren, ikincisinde yürüyüş yolu varsa yanıt vermek için parkurun görünmesini bekle. Oynatma başka birine geçmiş olabilir. Üstteki kullanıcı adını kontrol et.
+2. **Hikâyeye mesaj gönder…** alanına dokun. Yazarken hikâye duraklar. “Gün batımı yürüyüşüne istasyondan mı, parkurun kuzey girişinden mi başladın?” gibi açık bir soru yaz.
+3. Bir kez gönder ve **Mesaj gönderildi** yazısını kontrol et. Sohbeti açıp mesajı ve hikâye bağlantısını birlikte incele.
 
-Sohbetteki hikâye bağlantısı süre dolması, silme veya erişim değişiminden sonra açılmayabilir. Açıklayıcı soru o zaman da anlaşılır.
+## Hata görürsen ne yapmalısın?
+
+Boş veya yalnızca boşluklardan oluşan bir yanıt gönderemezsin. Önceki yanıtın gönderimi sürüyorsa bekle. Deneme başarısız olur ve yeni bir mesaj yazmaya başlamazsan metnin tekrar görünebilir. Soruyu yinelemeden önce sohbeti kontrol et.
+
+## Hikâyenin süresi dolunca konuşma anlaşılır kalsın
+
+Hikâye 24 saat sonra sona erebilir, silinebilir veya erişime kapanabilir. Bağlantının açılmaması tek başına sebebi göstermez. “Burası neresi?” yerine “Gün batımı videondaki parkurun kuzey girişine hangi istasyon yakın?” diye sorarsan yarın da anlaşılır.
+
+Karşı taraf birkaç yer adı yazarsa ihtiyacın olan durağın geçtiği [mesaja yanıt ver](/messaging/reply/). Böylece sonraki tariflerin hangi konuma ait olduğu belli olur.

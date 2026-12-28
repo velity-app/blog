@@ -1,7 +1,8 @@
 ---
-title: Yalnızca sohbet uyarılarını açık tut
-description: Yoğun bir lansmanda her beğeni için uyarı almadan mesajlardan haberdar ol.
+title: Sadece mesaj ve grup bildirimlerini açık tut
+description: "Velity’de özel mesaj ve grup uyarılarını korurken beğeni, takip isteği ve önerileri kapat. Hareketli tek grubu ayrıca sessize al."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1260
 related:
   - baslangic/missing-alerts
@@ -14,6 +15,18 @@ related:
 
 Genel bildirimleri ve mesajları açık bırak. Etkileşim, takip isteği ve trend bildirimlerini kapat. Böylece bire bir ve grup sohbetlerinin kategorisi açık kalır.
 
-> **Uygulamada** · Yeni direkt ve grup mesajlarında bildirim al
+> Yeni direkt ve grup mesajlarında bildirim al
+
+## Açılış hafta sonu için örnek ayar
+
+Küçük bir kitapçı açıyorsun. Müşteriler yorumlarda soru soruyor, gönüllüler grupta teslimatları düzenliyor ve sürücü sana özelden yazıyor. Ayarları değiştirmeden önce hangilerini anında görmen gerektiğini belirle.
+
+1. Hem teslimat grubu hem de sürücü için **Mesajlar ve Sohbetler** açık kalsın. Satır pasifse üstteki **Bildirimlere izin ver** ayarına bak.
+2. **Gündem ve Öneriler** ile [takip uyarılarını](/getting-started/follow-alerts/) kapat. Mağaza hesabı gizliyse gelen istekleri incelemek için zaman ayır.
+3. [Etkileşimleri](/getting-started/interaction-alerts/) yalnızca yorumlara elle bakacak biri varsa kapat. Bir müşteri açılış saatini yorumda sorarsa beklediğin uyarı artık gelmeyebilir.
+
+## Yalnızca özel mesajları istiyorsan
 
 Tek bir grup çok hareketliyse o sohbeti ayrıca sessize al. Mesajları kapatmak tüm sohbetlerin kategorisini etkiler.
+
+Örneğin teslimat sohbetini açık tutarken [kitap kulübünü sessize al](/messaging/mute/). Velity arka plandayken özel mesajla dene. Etkinlik bitince kapattığın kategorileri aç ve sessize aldığın grubu ayrıca kontrol et.

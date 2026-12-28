@@ -1,7 +1,8 @@
 ---
 title: Mesajlarda belirli bir ifade ara
-description: Düzenli ifade kurmadan yer adı ara.
+description: "Node.js ile Velity mesajlarında belirli bir ifadeyi ara. Noktalama farklarını dene, bilinen eşleşmeyi doğrula ve sayfa sonucunu doğru aktar."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1315
 related:
   - bot/time-window
@@ -11,6 +12,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Vapur ekibi devir notlarında North Pier geçen yerleri arıyor. Düzenli ifadelere alışkın biri araya başka kelimeler girebilsin diye `North.*Pier` deneyebilir. Geçmiş araması bu işaretleri metin olarak okur.
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
@@ -53,3 +56,15 @@ node literal-search.mjs
 ```
 
 “Meet at North Pier” gönderip `/pier` çalıştır. Sonuç yalnızca mevcut sayfayı sayar. `North.*Pier` sorgusu noktalama işaretlerini de arar. Grup aramalarını onaylanmış amaçlarla sınırla.
+
+## Üç deneme mesajı oluştur
+
+1. `Meet at North Pier` gönder. Aranan ifade uzun bir cümlenin içinde yer alır.
+2. `North Ferry Pier` gönder. Aradaki kelime ifadeyi böler.
+3. `North.*Pier` gönder. İki noktalama işareti de mesajın parçasıdır.
+
+Başka kayıt olmayan sohbette örnek ilk satırı saymalı. Sorguyu `North.*Pier` yapıp tekrar dene. Şimdi üçüncü satır eşleşir. Sayı bir kalırken eşleşen kimlik değişebilir.
+
+## Aynı notu iki kez sayma
+
+İki yer adı da geçerliyse ayrı ayrı ara ve saymadan önce mesaj kimliklerini tek kümede birleştir. Bir not iki adı da içerebilir. İki sorguda aynı [zaman aralığını](/bots/time-window/) kullan. Kesin toplam gerekiyorsa dolu sayfadan sonra devam et.

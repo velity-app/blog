@@ -1,7 +1,8 @@
 ---
 title: Run a single-choice vote
-description: Pick one venue from several options in the group chat.
+description: "Create a single-choice Velity chat poll with two to ten options, check voting permissions and set a clear rule for choosing the winner."
 date: 2026-12-28
+updated: 2026-12-29
 order: 9
 related:
   - paylasim/feed-poll
@@ -10,8 +11,22 @@ related:
   - mesajlasma/pin-message
 ---
 
-**Messages → Add attachment → Poll**
+“Where should we go?” often produces a tie between a place people love and a place they can actually reach. Fix the date, time and budget first. Ask for one choice among places that meet those conditions.
 
-Write a question with a date and enter at least two nonblank choices. Leave multiple answers off. For example, ask “Where on Friday?” with Pier and Park.
+## Build a question people can answer
 
-Send the poll and check the card. If sending is disabled, look for an empty question or an option containing only spaces.
+> Which venue should we book for dinner on 12 May at 19:00? Choose one. Voting ends Tuesday at noon.
+
+Use clear labels like “Pier Café · outside” and “Park Hall · indoors”. Add “I can’t attend” only if you want to record absences separately. Explain what you will do in a tie, such as choosing the place with accessible seating.
+
+## Send a single-choice poll
+
+1. Open the intended group, then **Add attachment → Poll**. The chat editor accepts a question up to 250 characters long.
+2. Enter 2 to 10 choices of up to 100 characters each. If sending is disabled, check the question and count rows containing actual text. Empty rows are ignored.
+3. Leave **Allow multiple answers** off. Send and check the card. To collect every workable time, use an [availability poll](/groups/availability/) instead.
+
+## Make the vote count
+
+Members need permission to send in the group to vote. Check [posting restrictions](/groups/announcements/) if their choices fail to stick. Once there are votes, **View votes** reveals who chose each option. Avoid collecting confidential responses.
+
+Writing “Tuesday at noon” in the question does not start a timer. Return as the author to [end the poll](/groups/end-poll/) at that time.

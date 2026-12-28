@@ -1,7 +1,8 @@
 ---
 title: Gruba varsayılan erişimle bot ekle
-description: Ek yetki vermeden önce doğrudan komutlarla başla.
+description: "Mevcut Velity grubuna bot ekle, eğik çizgiyle doğru komutu seç ve botun mesaj okuma iznini genişletmeden önce yanıtını dene."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1183
 related:
   - bot/ilk-bot
@@ -10,10 +11,20 @@ related:
   - bot/bot-contact
 ---
 
-**Grup bilgisi → Üye ekle**
+Kulüp, üyelerin sıradaki etkinliği sorgulayabileceği bir takvim botu istiyor. Bunun için bütün yazışmaları bota göndermen gerekmez. Varsayılan erişimle başla. Botu hazırlayan kişiden denemeye uygun bir komut öğren.
 
-Botlar açıksa mevcut grupta sahip veya yönetici olarak botu ara. Kullanıcı adını doğrulayıp ekle. `/` yaz ve kayıtlı komutlarından birini seç.
+## Botu grubu kurduktan sonra ekle
 
-> **Uygulamada** · Botlar normalde yalnızca etiketleri, yanıtları ve kendilerine verilen komutları alır.
+1. Hesabında botların kullanılabildiğini kontrol et. Sahibi veya yöneticisi olduğun mevcut bir grubu aç. Yeni grup kuruyorsan bot eklemeden önce en az bir başka kişi seçmelisin.
+2. **Grup bilgisi → Üye ekle** bölümünde botun tam kullanıcı adını ara. Onaylamadan önce hesabı botu hazırlayan kişinin verdiği adla karşılaştır.
+3. Gruba dönüp hangi botun katıldığını, işlevini ve bota seslenirken hangi bilgilerin gerekli olduğunu anlat.
 
-İzinleri değiştirmeden doğrudan komut dene. Normal konuşmayı görmezden gelen bot tam da ayarlandığı gibi çalışıyor olabilir.
+## Bota yönlendirilen bir komut dene
+
+Mesaj alanına **/** yaz. Botun program komutu varsa listeden seç, kullanıcı adını kontrol et ve dosya eklemeden metni gönder. [İlk bot örneğiyle](/bots/first-bot/) kurulan bir bot için örnekte kayıtlı komutu kullan.
+
+Ardından normal bir “Ne zaman buluşuyoruz?” mesajıyla karşılaştır. Varsayılan erişim bota yöneltilen komutları, etiketleri ve yanıtları kapsar. Genel sohbette sessiz kalması bu yüzden olağandır. Hangi mesaja cevap vereceğini geliştiricinin yazdığı kod da belirler.
+
+## Komut çalışmazsa
+
+Önce üyeliğe, yazma kuralına ve seçtiğin komuta bak. Botu yöneten kişiden botun çalıştığını ve komutun kayıtlı olduğunu doğrulamasını iste. [Bot izinlerini](/groups/bot-permissions/) yalnızca belirli bir iş için ek erişim gerektiğinde değiştir.

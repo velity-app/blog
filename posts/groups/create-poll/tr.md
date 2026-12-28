@@ -1,7 +1,8 @@
 ---
 title: Tek seçimli oylama yap
-description: Grup sohbetinde birkaç mekân arasından birini seç.
+description: "Velity sohbetinde iki ila on seçenekli, tek cevaplı anket oluştur. Oy izinlerini kontrol et ve beraberlik halinde ne yapılacağını önceden açıkla."
 date: 2026-12-28
+updated: 2026-12-29
 order: 9
 related:
   - paylasim/feed-poll
@@ -10,8 +11,22 @@ related:
   - mesajlasma/pin-message
 ---
 
-**Mesajlar → Dosya ekle → Anket**
+“Nereye gidelim?” sorusunda çoğu zaman herkesin sevdiği yerle herkesin ulaşabildiği yer yarışır. Önce günü, saati ve bütçeyi netleştir. Bu koşulları sağlayan mekânlar arasından tek tercih iste.
 
-Tarihli bir soru ve boş olmayan en az iki seçenek yaz. Çoklu yanıtı kapalı tut. Örneğin “Cuma nerede?” sorusuna İskele ve Park ekle.
+## Yanıtlanabilir bir soru yaz
 
-Anketi gönderip kartı kontrol et. Gönderim kapalıysa boş soru veya yalnızca boşluk içeren seçeneğe bak.
+> 12 Mayıs 19.00’daki akşam yemeği için hangi mekânı ayırtalım? Tek seçim yapın. Oylamayı salı öğlen kapatacağım.
+
+“İskele Kafe · açık hava” ve “Park Salonu · kapalı alan” gibi açık adlar kullan. Katılamayacakları ayrıca saymak istiyorsan “Gelemiyorum” seçeneği ekle. Oylar eşit çıkarsa örneğin erişilebilir oturma düzeni olan yeri seçeceğini belirt.
+
+## Tek seçimli anketi gönder
+
+1. Hedef grubu açıp **Dosya ekle → Anket** yolunu izle. Sohbet düzenleyicisi 250 karaktere kadar soru kabul eder.
+2. Her biri en fazla 100 karakter olan 2 ila 10 seçenek gir. Gönderemiyorsan soruyu kontrol et ve metin içeren satırları say. Boş satırlar dikkate alınmaz.
+3. **Birden fazla cevaba izin ver** kapalı kalsın. Gönderip kartı kontrol et. Tüm uygun saatleri öğrenmek için [uygunluk anketi](/groups/availability/) kullan.
+
+## Oylamanın işlemesini sağla
+
+Üyelerin oy verebilmesi için grupta mesaj gönderme izni gerekir. Seçimler kayboluyorsa [yazma kuralına](/groups/announcements/) bak. Oy geldikten sonra **Oyları Gör** seçeneği kimin neyi seçtiğini gösterir. Gizli kalması gereken yanıtları böyle toplama.
+
+Soruya “salı öğlen” yazman geri sayım başlatmaz. O saatte anketi gönderen hesapla dönüp [oylamayı kapat](/groups/end-poll/).

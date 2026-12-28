@@ -1,7 +1,8 @@
 ---
-title: Hesap kısıtlamasını yorumla
-description: Uyarı ile bitiş tarihi olan kısıtlamayı ayırt et.
+title: Hesap durumunu ve kısıtlama tarihlerini incele
+description: "Velity’de hesap durumunu oku, uyarı ile paylaşım kısıtlamasını karşılaştır. Kısıtlamanın bitişini son itiraz tarihinden ayır."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1171
 related:
   - gizlilik/report-message
@@ -12,6 +13,18 @@ related:
 
 Ayarlarda hesap durumuna dokun. Önce güncel düzeyi ve varsa bitiş tarihini oku. Ardından tarihi eşleşen işlemde kategoriyi incele.
 
-> **Uygulamada** · Son 30 gündeki geçerli ihlaller dikkate alınır. Aktif kısıtlama ve hesap kapatma kararları önceliklidir.
+> Son 30 gündeki geçerli ihlaller dikkate alınır. Aktif kısıtlama ve hesap kapatma kararları önceliklidir.
 
-Uyarı bir ihlal kaydını belirtir. Yayın kısıtlaması gönderi ve hikâyeleri durdurabilir. İtiraz kararından önce işlemi ve süresini kontrol et.
+## Önce bugün hangi işlemleri yapabileceğine bak
+
+Bir fotoğraf yayımlanmadı ve geçen hafta bir uyarı gördüğünü hatırlıyorsun. Yükleme hatasını uyarıya bağlamadan önce güncel hesap durumunu aç.
+
+- **Çok iyi.** Belirli bir yükleme başarısızsa önce [gönderi hatasını](/sharing/failed-post/) ve medyayı incele.
+- **Uyarı var veya Risk altında.** Kaydedilen işlemi ve kategorisini oku. Tekrarlanan ihlaller kısıtlamaya yol açabilir. Paylaşımların durduğunu düşünmeden önce etkin kısıtlama olup olmadığına bak.
+- **Kısıtlı.** Gönderi ve hikâyeler geçici olarak paylaşılamaz. Görünüyorsa bitiş tarihini oku. **Hesap kapatıldı** ayrı bir karardır. İlgili kaydı ve inceleme seçeneklerini aç.
+
+## Üç tarihi birbirinden ayır
+
+2 Mayıs’ta kayda geçen ve 5 Mayıs’ta bitecek bir kısıtlamada 2 Mayıs hem işlem tarihidir hem de 30 günlük itiraz süresinin başlangıcıdır. 5 Mayıs ise kısıtlamanın bitişidir. Yanıtını planlarken [İtiraz et](/privacy/appeal/) düğmesi yanında gösterilen son tarihi kullan. Daha sonraki kararın tarihleri ayrıdır.
+
+Kuralları görmek için durum açıklamasını genişlet. Üst bölümde bekleyen itirazlara, her kararda kendi sonucuna bak. Kaldırılan bir karar artık hesap durumuna yansımaz.

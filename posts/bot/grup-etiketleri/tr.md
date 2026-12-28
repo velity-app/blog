@@ -1,7 +1,8 @@
 ---
 title: Grup etiketine yerinde yanıt ver
-description: Üye botu etiketlediğinde salon sorgusu öner.
+description: "Velity grubunda bot etiketlerine yanıt ver, /room@username ile doğru botu seç ve tüm sohbeti okuma izni vermeden eksik yanıtları incele."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1045
 related:
   - groups/bot-permissions
@@ -13,6 +14,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Kalabalık bir konferans grubunda onlarca iletide “salon” sözcüğü geçebilir. Yardım isteyenler botu doğrudan çağırsın. İlk dinleyici botu etiketleyene komutu hatırlatır. İkincisi `/room` komutunu çalıştırana yol tarifini gönderir.
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
@@ -54,3 +57,17 @@ node group-mentions.mjs
 ```
 
 Yöneticiden botu eklemesini iste. Adıyla etiketle ve önerilen komutu dene. Aynı komutu kullanan birkaç bot varsa `/room@username` ile hedefle. Grupta etiketlenmek tek başına özel mesaj izni vermez.
+
+## Aynı grupta üç ileti dene
+
+Botun kullanıcı adı `atlas` olsun. Denemede kendi botunun adını kullan.
+
+1. Etiketlemeden “Hangi salon?” yaz. İki koşul da yanıt üretmemeli.
+2. Normal bir soruda `@atlas` etiketini kullan. Grup kontrolü geçince yanıt `/room` komutunu önerir. Kod ileti içinde anahtar kelime aramaz.
+3. `/room@atlas` gönder. İşleyici komut adı olarak `room` alır, `Studio B · second floor` yanıtını verir. `ctx.name` değerini `room@atlas` ile karşılaştırırsan komutu kaçırırsın.
+
+Aynı komutu sunan ikinci bir botla son denemeyi tekrarla. Hedefi belirtince yanıtı hangi botun vereceği kesinleşir.
+
+## Yalnızca bir yol çalışıyorsa
+
+Etiket çalışıyorsa ek izin istemeden önce [komut kaydını incele](/bots/command-list/). Komut çalışıyorsa kullanıcı adını ve girişteki `Intents.Mentions` değerini kontrol et. Hiç yanıt yoksa [grup üyeliğine](/groups/add-bot/) ve çalışan dinleyiciye bak. Bu akış için tüm sohbeti okuma yetkisi gerekmez. Yol tarifini grupta bırak. Özel yanıt isteyen kişi botla kendi sohbetini başlatmalı.

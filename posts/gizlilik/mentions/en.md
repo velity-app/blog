@@ -1,7 +1,8 @@
 ---
 title: Control who can mention you
-description: Separate the ability to mention you from the alert that follows.
+description: "Set Velity mention permissions for collaborators, check the follow direction and decide when to change Interactions notifications instead."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1031
 related:
   - baslangic/interaction-alerts
@@ -14,4 +15,16 @@ related:
 
 Choose Everyone, People I follow or Nobody. To keep mentions within your circle, select the middle option and verify it on the privacy screen.
 
+## Credit a photographer without opening mentions to everyone
+
+A photographer wants to credit you on a series of portraits. She follows your personal profile, but uses a separate studio profile to publish. Before changing privacy settings, ask which username will publish the credit and which of your profiles she plans to mention.
+
+- **People I follow.** Search your [Following list](/getting-started/connections/) for the studio username. Following the photographer’s personal profile alone leaves the studio outside this choice.
+- **Everyone.** Choose this only if you also welcome mentions from unrelated accounts, for example during an open exhibition.
+- **Nobody.** Choose this to pause mentions. For a credit that needs no tag, agree on the text of a plain name in the caption.
+
+## The mention is visible but the phone stayed quiet
+
 If the goal is simply fewer alerts, leave mentions available and review Interactions under Notifications. That switch also covers likes and comments.
+
+Check [Interactions](/getting-started/interaction-alerts/) and [system notification permissions](/getting-started/missing-alerts/). If a public credit matters, inspect the published post and make sure the mention opens the intended profile, especially after a recent [username change](/getting-started/rename-user/).

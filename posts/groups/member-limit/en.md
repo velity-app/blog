@@ -1,17 +1,28 @@
 ---
 title: Plan invitations near the group limit
-description: Calculate how many people still fit before selecting a batch.
+description: "Calculate open places under Velity’s 1,000-member group limit and handle a full picker or two organizers adding people at once."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1033
 related:
   - groups/add-members
   - groups/invite-policy
 ---
 
-**Group info → Members**
+A workshop has 997 members and four people waiting. Adding everyone would mean 1,001 people. Before choosing the first three names, check whether any of the four has already joined through a different organizer.
 
-Check the displayed member count. A group of 997 has room for three more. At creation, your own membership takes one slot, leaving at most 999 selections.
+## Count the seats you actually have
 
-> **In the app** · A group can have up to 1000 people. Remove a member before adding someone new.
+- **New group.** You occupy one place. You can select up to 999 others. If the creation button shows 24 selections, the group will start with 25 people.
+- **Existing group.** Read the total under **Group info → Members**. Use 1,000 minus that number. Scrolling through the first visible names is unreliable because longer lists load in parts.
+- **Duplicate on the list.** If one of the four is already among the 997, only three new accounts need places. Current members are filtered out of the picker.
 
-If confirmation becomes unavailable, reduce the selection and refresh the member count. Another admin may have filled the remaining slots.
+For a group with 993 members and nine requests, count the two organizers who still need to join first. Seven places remain in total. Reserving two for the organizers leaves five places for guests and two guests waiting.
+
+## When selections stop working
+
+At capacity, unselected rows become unavailable. Deselect one person to replace them with another. Check the final selection before leaving the picker. If only one particular account is missing while places remain, investigate [invitation preferences](/privacy/group-invites/).
+
+## Two admins used the last places
+
+At 998 members, selecting two people does not reserve two places. If another admin adds one first, your batch may stop after a partial success. Check [who actually joined](/groups/add-members/), agree on one organizer for the rest, and plan a [second group](/groups/create-group/) if the entire waiting list needs access.

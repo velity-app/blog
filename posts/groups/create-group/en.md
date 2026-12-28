@@ -1,17 +1,28 @@
 ---
 title: Start a group for a small team
-description: Set the name, initial membership and posting rules before the first message.
+description: "Create a Velity group with a clear name, the right initial members and separate rules for sending messages and adding people."
 date: 2026-12-28
+updated: 2026-12-29
 order: 7
 related:
   - groups/group-identity
   - groups/add-members
 ---
 
-**Messages → Create group**
+For a weekend workshop, start with the people who hold the keys, not the whole guest list. The two organizers can agree on what guests should see before anyone shares a roster. Velity lets you set both access rules during creation.
 
-Open Create group. Give the project a recognizable name, add at least one person and check the selected count. Decide whether everyone can post and invite others.
+## Set up the first conversation
 
-> **In the app** · Select at least 1 person to continue
+1. In **Messages → Create group**, enter a name like **Workshop · May 18 · Setup**. The name can contain up to 60 characters. Put longer instructions in the description, which holds 500.
+2. Select at least one other person. The initial list uses accounts you follow. Search for Deniz by username if needed. Check the selected names before leaving the picker.
+3. Read the number beside **Create group** as your selections. One selection means two people in the new chat, including you.
 
-Create the group and verify the members before sending files. A blank name or an empty selection keeps creation disabled.
+## Decide who can do what
+
+For a working group, turn on **Only admins can add members** and leave **Only admins can post** off. Deniz can reply about equipment but cannot bring guests in. For [announcements](/groups/announcements/), turn both on. If Deniz will also publish updates, [assign the admin role](/groups/promote/) after creation.
+
+## Check the result before inviting guests
+
+If creation stays disabled, remove blank spaces from the name and check the selection again. A bot cannot serve as the first person. [Add it later](/groups/add-bot/). If you see a discard prompt, stay in the form to keep your choices.
+
+After creation the chat opens. Check **Group info → Members**, then send “Deniz, can you confirm two tables for Saturday?” If Deniz cannot reply, revisit posting permissions before sharing files.

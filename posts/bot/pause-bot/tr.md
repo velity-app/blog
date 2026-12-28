@@ -1,17 +1,30 @@
 ---
-title: Bakım sırasında botu duraklat
-description: Bekleyen olaylara ve eski anahtara ne olacağını öğren.
+title: "Velity botu ne zaman duraklatılır ve nasıl yeniden başlatılır?"
+description: "Dinleyiciyi yeniden başlatma ile botu duraklatmayı karşılaştır, silinecek olayları hesaba kat ve yeni API anahtarıyla hizmeti aç."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1565
 related:
   - bot/bot-slot
   - bot/rotate-key
 ---
 
-**Ayarlar → Bot → Botu duraklat**
+**Botu duraklat** bekleyen olayları siler. Devam etmek için yeni API anahtarı gerekir. Botun mevcut erişimini sonlandırmak istediğinde ve bu kaybı kabul edebildiğinde kullan. Sıradan bir yazılım güncellemesinde önce dinleyiciyi kontrollü biçimde yeniden başlatmayı değerlendir.
 
-Rutin yeniden başlatmada süreci düzgün kapat. Yönetim panelindeki duraklatma bekleyen olayları siler. Botu doğrula ve yalnızca bu kayıp kabul edilebilirse onayla.
+## Olağan yeniden başlatmayı planla
 
-> **Uygulamada** · Yeni API anahtarı gerekiyor
+Bir kulüp botunun etkinlik kayıtlarını aldığını düşün. [Node.js dinleyicisi](/bots/first-bot/) kapanırken `stop()` çağırır. İstemci bekleyen sorguyu keser ve o anda işlediği olayı tamamlar. Sürecin çıkmasını bekle, güncellemeyi yükle ve geçerli anahtarla tek dinleyici başlat.
 
-Devam etmek için anahtarı yenileyip dinleyici ayarını güncelle. Silinen olayları beklemek yerine yeni olayla dene.
+Kesintiyi kısa tut. Teslim denemelerinin ömrü en fazla 15 dakikadır. Onaylanmamış bir olay tekrar gelebilir. İkinci rezervasyon oluşturmadan önce kendi kayıtlarını kontrol et.
+
+## Bilinçli olarak duraklat
+
+1. **Ayarlar → Bot** bölümünde doğru kullanıcı adını seç. Kendi sisteminde tamamlanmamış işlemleri incele. Hangi talepleri elle karşılaştırman gerekeceğini not al.
+2. **Erişim ve güvenlik** altında **Botu duraklat** seçeneğini kullan. Onaylamadan önce bekleyen olayların silineceği uyarısını oku.
+3. **Yeni API anahtarı gerekiyor** yazısını doğrula. Geçersiz anahtarla bağlanmaya çalışan dinleyicileri durdur.
+
+## Botu yeniden çalıştır
+
+[Anahtarı yenile](/bots/rotate-key/), hizmet ayarlarını güncelle ve yeni bir dinleyici başlat. Veri değiştirmeyen yeni bir komut gönderip tek yanıt geldiğini doğrula. Kayıt listesini gönderilmiş onaylarla karşılaştır. Eksik talep varsa mevcut rezervasyon olmadığını doğruladıktan sonra kişiden tekrar göndermesini iste.
+
+Yalnızca kişisel hesabına mesaj gelmesini durdurmak istiyorsan [Mesaj izni](/bots/bot-contact/) bölümünü kullan.

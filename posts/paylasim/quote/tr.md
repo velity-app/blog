@@ -1,7 +1,8 @@
 ---
-title: Taslağını kaybetmeden gönderi alıntıla
-description: Kendi yorumunun yanında kaynağı da göster.
+title: "Velity’de taslağını kaybetmeden gönderi alıntılama"
+description: "Mevcut metin ve fotoğraflarına kaynak ekle, ilgisiz bir alıntıyı reddet ve asıl gönderi erişime kapanırsa taslağını düzelt."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1304
 related:
   - paylasim/repost
@@ -10,10 +11,20 @@ related:
   - paylasim/delete-post
 ---
 
-**Yeniden paylaşma seçenekleri → Alıntıla**
+Okurun açıklamanla kaynağı birlikte görmesini istiyorsan **Alıntıla** seçeneğini kullan. Asıl paylaşımı değiştirmeden iletmek için [yeniden paylaşabilirsin](/sharing/repost/). Yazara belirli bir ayrıntıyı sormak için [yorum yazmayı](/sharing/comment-reply/) düşün.
 
-Uygun bir açık gönderide alıntılamayı seç. Düzenleyicide çalışma varsa kaynağın bu taslağa ait olup olmadığına karar ver. Birleştirmemek için taslağı olduğu gibi koru.
+## İki gönderiyi birleştirmeye karar ver
 
-> **Uygulamada** · Bu gönderiyi mevcut taslağında alıntılamak ister misin? Metin ve eklerin korunur.
+Bir yarışın yol tarifini hazırlıyorsun. Başlangıç çizgisinin fotoğrafını eklemişken düzenleyici yeni kayıt saatini duyuruyor.
 
-Yayımlamadan alıntılanan yazarı ve ekleri doğrula. Yanlış tartışmaya işaret ediyorsa alıntıyı kaldır.
+1. Düzenleyicinin gönderisini açıp etkinlik tarihini ve kullanıcı adını doğrula. **Yeniden paylaşma seçenekleri → Alıntıla** yolunu izle.
+2. Mevcut taslağın sorulursa tarifini ve eklerini yeni kaynakla birlikte tutmak için **Bu gönderiyi alıntıla** seçeneğini kullan. Taslak başka bir etkinliğe aitse **Taslağı olduğu gibi aç** seçeneğini seç.
+3. Küçük alıntı kartını kontrol et. Kısaltılmış metinde saat görünmeyebilir veya yalnızca ilk fotoğraf yer alabilir. Ayrıntılar için kaynağı aç.
+
+## Tek başına anlaşılabilen bir açıklama yaz
+
+“Kayıtlar artık 08.15’te açılıyor. Fotoğrafımdaki giriş istasyonun karşısında.” Böylece okur neyin değiştiğini ve hangi fotoğrafın sana ait olduğunu öğrenir. Kaynak kartı varken de gönderi alanında görünür metin bırak.
+
+## Yanlış kaynağı seçtiysen
+
+Taslakta **Alıntıyı kaldır** seçeneğini kullanıp kalan yazıyı gözden geçir. Kaynağa yayımdan önce erişilemezse paylaşım engellenebilir. Erişilemeyen alıntıyı kaldır, bilgileri tekrar doğrula ve eksik karta bağlı cümleleri yeniden yaz.

@@ -1,7 +1,8 @@
 ---
 title: Show times beside messages
-description: Compare two updates sent close together.
+description: "Show Velity message times, compare updates across midnight and distinguish the time a message was sent from editing and read indicators."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1142
 related:
   - mesajlasma/double-tap
@@ -10,8 +11,22 @@ related:
   - mesajlasma/sohbette-arama
 ---
 
-**Messages → Chat settings → Show message times**
+A studio chat contains “Use door A” at 23:55 and “Use door B” at 00:05. Reading only the numbers can put the messages in the wrong order. Turn on times, then check the day above each message.
 
-Enable message times and reopen the conversation. Find both updates and compare the time beside each one along with its date divider.
+## Show the clock for this conversation
 
-For a discussion crossing midnight, check Yesterday and Today before assuming 00:05 came first. Time labels tell you when a message was sent, separately from read status.
+1. Open the chat you want to review. Go to **Chat settings** and enable **Show message times**.
+2. Return to the conversation. Look beside an ordinary text message and check that a time appears. This preference is stored for that conversation and account on the device.
+3. If the time is visible in one chat but missing in another, check the second conversation’s setting separately.
+
+## Reconstruct the order of events
+
+[Search for “door”](/messaging/search-a-chat/) and compare both results. If the first says **Yesterday** and the second says **Today**, door B was announced ten minutes later. Look for a quoted question, too. Door B could apply to deliveries while visitors still use A.
+
+When two updates share a displayed minute, read their order in the thread. If the distinction matters, [reply](/messaging/reply/) and ask “Which entrance should visitors use at 09:00 today?”
+
+For a cross-city event, put the time zone in your reply. “Doors open at 09:00 Istanbul time on May 18” remains clear to someone reading it tomorrow. The timestamp beside your announcement only dates the announcement itself.
+
+## What the time cannot tell you
+
+A message clock reflects when it was sent. The [edited label](/messaging/edit-message/) indicates a later change. Neither proves the recipient saw the revision. Check [read receipt settings](/privacy/read-receipts/) separately.

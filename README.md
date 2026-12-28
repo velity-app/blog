@@ -60,6 +60,12 @@ important: false
 - Use `description` to override the first paragraph on article cards. Use folder IDs for `related` and canonical paths for links in the article.
 - Remove `draft: true` to publish on the next build. Future dates do not delay publication. Drafts committed to this public repository are visible on GitHub.
 
+## Review a guide
+
+Start with a task a reader can reproduce. Give the exact screen or command, a worked example, the expected result and a second case where the outcome changes. Link to the next decision in the text. Write a distinct search description in each language. Keep the publication date when revising an existing guide and set the same `updated` date in both files.
+
+Keep executable snippets identical across translations. The [quoted arguments example](posts/bot/quoted-options/en.md) includes a separate `check.mjs` that runs against the installed SDK without a bot key. For examples that change public content, explain the effect before the command and require an explicit switch such as `PUBLISH=yes`.
+
 ## Languages and links
 
 Add `tr.md` alongside `en.md` with the same publication date, order and heading hierarchy. Translated headings use the English section IDs in document order. For example, [English](posts/bot/ilk-bot/en.md) and [Turkish](posts/bot/ilk-bot/tr.md) both use [the same installation link](https://blog.velity.app/bots/first-bot/#install-the-package).

@@ -1,7 +1,8 @@
 ---
-title: Arşiv kaydında neden görsel yok?
-description: Anıyı yeniden açmaya çalışmadan durumunu oku.
+title: "Velity arşivindeki fotoğraf veya video neden açılmıyor?"
+description: "Paylaşılmış, süresi dolmuş ve silinmiş kayıtları ayırt et. Görselin neden yüklenmediğini adım adım kontrol et."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1224
 related:
   - paylasim/archive-delete
@@ -9,10 +10,20 @@ related:
   - paylasim/archive-calendar
 ---
 
-**Ayarlar → Arşiv → Silinmiş**
+Arşiv kaydı daha önce bir paylaşım yaptığını gösterir. Fotoğrafı açabilmek için ilgili dosyanın da erişilebilir olması gerekir. Yedek aramadan önce anının türünü, durumunu ve önizlemedeki açıklamayı incele.
 
-Kaydın silinmiş mi yoksa süresi dolmuş mu olduğuna bak. Silinen kayıtlar medya kaldırıldıktan sonra zaman çizelgesinde kalabilir. Eski kayıtlarda oynatılabilir dosya da olmayabilir.
+## Önce duruma bak
 
-> **Uygulamada** · Bu içerik silindiği için medyası arşivden kaldırıldı.
+**Paylaşılmış** içeriğin hâlâ yayında işaretlendiğini gösterir. Yalnızca metin içeren gönderide fotoğraf olmayabilir. Video hatırlıyorsan önce tarihi ve paylaşım yaptığın hesabı kontrol et.
 
-Yalnızca yayından düşenleri bulmak için süresi dolan hikâyelere geç. Arşiv dosyası yoksa cihazındaki asıl kopyaya bak.
+**Süresi dolmuş** izleme süresi biten hikâyeler için kullanılır. Hikâye aktif listeden çıktığı hâlde özel arşivinde oynatılabilir. [Hikâyeler bölümünü](/sharing/archive/) açıp doğru kaydı dene.
+
+**Silinmiş** içerik kaldırılmıştır. Tarihini veya çöp kutusu simgeli bir kaydı görmeye devam edebilirsin. Velity medyanın arşivden kaldırıldığını söylüyorsa ayı değiştirmek dosyayı geri getirmez.
+
+## Benzer iki kaydı karşılaştır
+
+Sabah fırından bir video paylaştın, akşam ikinci çekimi paylaşıp sildin. **Hikâyeler → Tümü** seçeneğiyle o tarihi bul. İki kaydın da durumuna bak. Sabahki süresi dolmuş hikâye oynatılabilirken akşam sildiğin çekimin yalnızca tarihi kalmış olabilir. Oynatma sorununu çözmek için kayıtları silme.
+
+## Sonraki adımı belirle
+
+Birkaç yeni önizleme birden açılmıyorsa bağlantıyı kontrol edip yenile. Yalnızca eski bir kayıtta medyanın artık mevcut olmadığı yazıyorsa asıl dosyayı cihazının galerisinde veya yedeğinde ara. [Arşiv kaydını paylaşmak](/sharing/archive-share/) eksik dosyayı oluşturmaz.

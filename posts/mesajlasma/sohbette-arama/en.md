@@ -1,7 +1,8 @@
 ---
 title: Find a file or message in a busy chat
-description: Use a filename, a link fragment or a few words to return to the original conversation.
+description: "Search a Velity chat for a message, poll question or link, move between matches and tell a missing result from an expired attachment."
 date: 2026-12-28
+updated: 2026-12-29
 order: 2
 related:
   - mesajlasma/document
@@ -10,16 +11,24 @@ related:
   - mesajlasma/edit-message
 ---
 
+You need the revised June budget. Someone posted a spreadsheet, a correction and a new link over several weeks. Finding the first occurrence of “budget” gets you into the right discussion. A second, narrower search helps you choose the file to use.
+
 ## Open search
 
-Open the conversation, then **Chat settings → Search in chat**. Suppose you need the revised budget but cannot remember the date. Try `budget` first. This searches inside the current thread. The search box in Messages helps you [locate the conversation](/messaging/older-chats/) itself.
+First [find the team conversation](/messaging/older-chats/) in **Messages**. Open it, then choose **Chat settings → Search in chat**. This search stays within that conversation. Enter a short, distinctive word and wait for the match counter. The field accepts up to 100 characters.
 
 ## Move between results
 
-1. Wait for the match counter. With several results, use **Previous match** and **Next match** to move through them.
-2. Read the messages around each match. A later correction may have replaced the original attachment.
-3. Narrow the query to `june.csv` for a filename or a distinctive segment of a link. Keep the query within 100 characters.
+1. Try “budget”. If you see “1 / 6 matches”, use **Next match** and **Previous match** to compare the results. Wait for additional messages to load when moving far back.
+2. Try “june.csv” if the sender included the [document name](/messaging/document/) in a text message or “/plans/june” for part of a shared address. Try a shorter piece if the full filename includes a version number you cannot remember.
+3. Read the messages before and after a hit. Compare the [times](/messaging/timestamps/) of “approved” and “replace this copy”. A later reply might refer to an earlier attachment.
+
+## What to type for other message types
+
+- **Poll** · Try a choice such as “Pier Café” if you forgot the exact question.
+- **Location** · Use the place name from the card. The street may appear only in the address.
+- **Note reply** · Search the words of the answer. The question may appear only in the note preview.
 
 ## If nothing matches
 
-Check the chat and spelling. A server compatibility warning means the search could not run. A match can lead to an old message whose [attachment has expired](/messaging/expired-media/). In that case you may need a fresh copy.
+Check whether the file was shared in a direct chat rather than the team room. A document card can be missing from filename searches. Try the sender’s written explanation. Searching will not inspect spreadsheet cells. A server compatibility warning means the search could not run. A visible result with [expired media](/messaging/expired-media/) means the message was found but the file may need to be sent again.

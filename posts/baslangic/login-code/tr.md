@@ -1,7 +1,8 @@
 ---
-title: İki adımlı girişi tamamla
-description: Yeni giriş kodu istemeden önce maskelenmiş adresten doğru hesapta olduğunu kontrol et.
+title: Giriş koduyla iki aşamalı doğrulamayı tamamla
+description: "Velity’de iki aşamalı doğrulamayı beş haneli giriş koduyla tamamla. Gizlenmiş adresi kontrol et, kodu yeniden iste veya doğru hesaba dön."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1060
 related:
   - baslangic/email-code
@@ -14,6 +15,16 @@ related:
 
 Görünen harfleri ve alan adını posta kutunla karşılaştır. Eşleşiyorsa giriş iletisindeki beş rakamı yazıp girişi tamamla. Parola sıfırlama postası da açıksa giriş iletisini seç.
 
-> **Uygulamada** · Giriş kodu yanlış veya süresi dolmuş. Kodu kontrol et veya yeniden kod iste.
+> Giriş kodu yanlış veya süresi dolmuş. Kodu kontrol et veya yeniden kod iste.
 
-Adres yabancı geliyorsa farklı bir hesap seç. Parolayla girişte kodun süresi dolduysa yeniden gönder düğmesini kullanabilirsin.
+## Sıfırlama ve giriş iletileri birlikte geldiyse
+
+Saat 14.00’te parolanı sıfırladın, 14.03’te giriş yapıyorsun. Uygulama beş rakam istediğinde ekranda hâlâ sıfırlama iletisi açık olabilir. Gelen kutusuna dönüp yeni giriş için gönderilen iletiyi bul. İki kod aynı uzunlukta olabileceğinden iletileri konusuna ve alıcı adresine göre ayır.
+
+1. Alan adını karşılaştır. `@example.org` ile biten kulüp adresini `@example.com` ile biten kişisel adresinle karıştırabilirsin.
+2. Baştaki sıfır dahil beş kutuyu da doldur. **Girişi Tamamla** düğmesine bir kez dokun ve sonucu bekle.
+3. Hesabı yanlış seçtiysen **Farklı bir hesapla dene** seçeneğine dön. Parolanı yeniden girmeden önce e-postanı veya kullanıcı adını kontrol et.
+
+## Yeniden gönderme düğmesi neden kapalı?
+
+Parolayla girişte **Giriş kodunu yeniden gönder** düğmesinin açılması için 30 saniye bekle. Yeni istekle önceki giriş alanı temizlenir. [Apple veya Google ile girişte](/getting-started/social-signup/) bu düğme görünmeyebilir. Hiç giriş denemesi yapmadıysan kodu paylaşma ve kendi cihazından [açık oturumlarına](/privacy/sessions/) bak.

@@ -1,7 +1,8 @@
 ---
 title: İkinci mesaj neden bekliyor?
-description: Bekleyen istekle bağlantı sorununu ayırt et.
+description: "Velity’de bekleyen mesaj isteğini gönderim hatasından ayır. İlk mesajına gerekli bilgileri ekle ve ne zaman alıcının onayını beklemen gerektiğini öğren."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1032
 related:
   - gizlilik/read-receipts
@@ -10,10 +11,24 @@ related:
   - mesajlasma/accept-request
 ---
 
-**Mesajlar**
+Bir tasarımcıya “Merhaba” yazdın. Projeyi ikinci mesajda açıklayacaktın ama sohbette **İsteğin bekliyor** yazıyor. Telefonun internete bağlı olsa bile devam edebilmen için alıcının isteğini kabul etmesi gerekiyor.
 
-Konuşmadaki durumu oku. Beklemede ifadesi alıcının henüz kabul etmediğini gösterir. İstekler kapalıysa gizlilik tercihi şu anda bu iletişimi engeller.
+## Durum metnini oku
 
-> **Uygulamada** · İsteğin bekliyor. Kabul edildiğinde devam edebilirsin.
+- **İsteğin bekliyor.** Diğer hesabın [isteği incelemesini](/messaging/accept-request/) bekle. Okundu bilgisinin görünmemesi, kişinin isteğe bakıp bakmadığını göstermez.
+- **Bu hesap şu anda mesaj kabul etmiyor.** [İletişim tercihleri](/privacy/requests/) yeni isteği engelleyebilir. Kişinin seçimine saygı göster.
+- Mesaj balonunda **Gönderim bekliyor** veya **Gönderilemedi** yazıyorsa sorun teslim aşamasındadır. Bağlantını kontrol et. Yalnızca başarısız mesaj için [tekrar deneme adımlarını](/messaging/retry-send/) izle.
 
-Tekrar deneme, gönderilemeyen mesaj içindir. Tanıtım mesajını tekrarlamak alıcının yerine isteği onaylamaz.
+## İlk mesajı tek başına anlaşılır yaz
+
+Bir sonraki tanışmada kim olduğunu, nasıl tanıştığınızı ve alıcının ek açmadan yanıtlayabileceği tek bir soruyu ilk mesajına sığdır.
+
+> Merhaba Selin, ben dünkü afiş atölyesinden Ali. Haziran sergisini konuşmuştuk. Gelecek hafta davetiye tasarımı için görüşmeye uygun musun?
+
+Hesabı doğrulayıp karşı tarafın konuşmayı sürdürmek istediğinden emin olana kadar özel adresleri ve müşteri dosyalarını paylaşma.
+
+Kayıp eşya için “Saat 10.00’daki dersten sonra yeşil bir defter buldum. Senin olabilir mi?” gibi bir giriş durumu anlatır. Alıcı kabul ettikten sonra defteri ayırt edecek diğer özellikleri özelden doğrulayabilir.
+
+## Kabulden sonra
+
+Aynı konuşmaya dön. Mesaj alanı açıldığında eksik bilgiyi ekle. İkinci hesap açmak veya başkasından tanıtımını tekrar tekrar iletmesini istemek ilk isteğin onaylanmasını sağlamaz.

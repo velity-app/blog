@@ -1,7 +1,8 @@
 ---
 title: Build a working ping bot
-description: Install the Node.js SDK and measure reply time in a test chat.
+description: "Build a Velity bot with Node.js, register /ping, check the token without printing it and learn what your bot’s response time actually measures."
 date: 2026-12-28
+updated: 2026-12-29
 order: 4
 related:
   - groups/add-bot
@@ -13,6 +14,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+A useful first test separates three questions. Can Node load the SDK? Can the bot register a command? Can it send a reply in this conversation? Keep a direct chat and a terminal open side by side. You can run the receiver locally because it requests updates over an outbound connection. You don’t need a public webhook for this example.
 
 ## Create a test bot
 
@@ -61,3 +64,17 @@ node first-bot.mjs
 ```
 
 Start the bot in a direct conversation. Send `/ping` twice. Each invocation should produce one pong with the elapsed time of the **previous** send. The first reply has no sample. A missing command? Verify gateway access and that only one receiver is running. Stop with Ctrl+C.
+
+## Read three consecutive measurements
+
+1. At 14:00, the first `/ping` returns `pong`. Assume the send promise takes 82 ms to settle. The handler stores 82 only after the reply has left.
+2. Wait ten seconds and send the command again. Expect `pong · 82 ms`. Your ten-second pause falls outside the timed section. If this send takes 96 ms, the third reply shows 96.
+3. Restart the script. The next reply is plain again because `last` lives in this process.
+
+This clock covers the call to `ctx.reply`, including time spent waiting for the API. It misses the trip from the phone to the handler and the time for the phone to display the response. All chats using this process share the sample. To compare chats, track measurements by chat ID with an expiry.
+
+## Find the first step that failed
+
+Run `node -v` and `npm ls velity` in the script directory. Check the launch environment with `node -p "Boolean(process.env.VELITY_BOT_TOKEN)"`. A result of `true` confirms presence only. For a rejected key, check which bot issued it before [rotating it](/bots/rotate-key/).
+
+If the process stays open, [inspect the registered commands](/bots/command-list/). If `ping` exists, start a conversation with that exact bot and watch for a handler failure. Keep the return or `await` on the reply so a failed send reaches the receiver.

@@ -1,7 +1,8 @@
 ---
 title: Answer a precise keyword
-description: Handle whitespace without matching unrelated phrases.
+description: "Match an exact keyword in a direct Velity message with Node.js. Test case, punctuation and group boundaries without accidental replies."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1205
 related:
   - bot/listeners
@@ -13,6 +14,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+A studio publishes opening times through the word `hours`. A sentence such as “I worked six hours” also contains that word. A substring check would interrupt the sender with an unrelated timetable.
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. Subscriptions apply at login.
 
@@ -41,3 +44,15 @@ node keyword.mjs
 ```
 
 Send “ HOURS ” and “What are your hours?” in a direct chat. Only the first matches. Ordinary group messages require broad read permission even with Messages enabled.
+
+## Build a small acceptance test
+
+- Direct chat, ` HOURS `. Outer spaces disappear and lowercasing produces `hours`. Expect the weekday schedule.
+- Direct chat, `hours?`. The question mark survives. Expect silence.
+- Group, `hours`. Even if the bot can read the message, the group guard excludes it.
+
+To support a question mark deliberately, compare against `new Set(['hours', 'hours?'])` with `.has(key)` after normalizing the input. Keep the set outside the listener.
+
+## A bilingual shortcut
+
+Map `hours` and `saatler` to separate replies. Include the city or time zone if visitors are remote. A weekday range alone says nothing about holiday changes. For group use, prefer an [explicit mention](/bots/group-mentions/) so a discussion about opening hours can continue uninterrupted.

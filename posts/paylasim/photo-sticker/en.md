@@ -1,15 +1,30 @@
 ---
-title: Layer a detail over a story photo
-description: Show a close-up without replacing the main image.
+title: "How to add a photo sticker to a Velity story"
+description: "Show a close-up over a wider photo, keep the original intact and fix a sticker that hides the main subject or fails to load."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1144
 related:
   - paylasim/story-type
   - paylasim/story-preview
 ---
 
-**Add story → Media options → Add photo sticker**
+Use a photo sticker to show something that would disappear in a wider shot. A street mural might fill the screen, yet the signature in its bottom corner could be impossible to read. Put a second photo of that signature over the sky.
 
-Open media options and add a photo sticker. Choose the close-up and place it in an empty corner. Leave the original subject visible behind it.
+## Add the detail without replacing the base
 
-Replace changes the base image. If adding is no longer available, check the number of photos. The editor offers another sticker while there are fewer than six photos.
+1. Open **Add story** and select the full mural first. [Adjust the framing](/sharing/fit-or-fill/) so the edges and the street around it establish scale.
+2. Open **Media options → Add photo sticker**. Choose the close-up. The sticker picker accepts a still photo. **Replace photo or video** changes the underlying scene.
+3. The new image starts near the center. Drag it toward the sky and resize it with two fingers until the signature is legible. Leave enough space for the artist's name in text.
+
+## Make the connection obvious
+
+Check whether someone seeing the wall for the first time could locate the detail. A caption such as “Look at the lower right corner” makes the pairing clear. Avoid covering that very corner with the enlargement.
+
+If you replace the base later, check the overlay positions again. A patch of sky in one shot may be a face in another.
+
+## Why the add option disappears
+
+The editor supports up to **six photo stickers** in addition to the base. At that limit, remove an unnecessary sticker before adding another. If you just added the wrong picture, use Undo.
+
+Wait for every visible image to load before [sharing](/sharing/story-preview/). When one remains blank, try opening that close-up in the gallery and selecting a readable [local copy](/sharing/local-copy/).

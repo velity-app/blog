@@ -1,7 +1,8 @@
 ---
 title: List pinned items without scanning the chat
-description: Read the dedicated pinned page and handle the empty state.
+description: "Read pinned Velity messages without walking ordinary chat history. Test pin and unpin changes, missing access and pin replacement."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1355
 related:
   - bot/moderator-pin
@@ -12,6 +13,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+A group keeps the current meeting link pinned. Hundreds of later messages can push it far outside the recent conversation. A pinned query finds the relevant subset without guessing how far back to look.
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
@@ -54,4 +57,14 @@ await bot.login(token)
 node pins.mjs
 ```
 
-Pin a test message and send `/pins`. Unpin it and compare. For more pages, use `iterate({ pinned: true, limit: 100 })`. Reading pins in a group requires history access.
+Pin a test message and send `/pins`. Unpin it and compare. Reading pins in a group requires history access.
+
+## Test a pin that predates the latest page
+
+In a test group, pin a visible schedule older than the newest twenty messages. Run `/pins`. Expect `Pinned on first page: 1`. Send a few ordinary messages and run it again. The count should hold. Unpin the schedule and expect `No visible pins` even though the original message remains in history.
+
+Filtering a [recent page](/bots/recent-messages/) locally would miss the schedule from the start.
+
+## Reading and changing pins
+
+Although `fetchPinned()` returns an array, a conversation has one current pin. [Pin a correction](/messaging/pin-message/) while the schedule is pinned. The count stays at one. Compare the message ID to verify the replacement. A rejected request is a separate outcome from an empty list. To make the bot [pin a triggering message](/bots/moderator-pin/), check the moderation grant separately.

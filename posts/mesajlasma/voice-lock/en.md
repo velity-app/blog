@@ -1,7 +1,8 @@
 ---
 title: Lock or discard a voice recording
-description: Use the right gesture before lifting your finger.
+description: "Lock a Velity voice recording with an upward swipe, cancel before sending and distinguish locked controls from the slide-left gesture."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1242
 related:
   - mesajlasma/voice
@@ -9,10 +10,22 @@ related:
   - mesajlasma/expired-media
 ---
 
-**Messages → Lock recording**
+You are describing how to assemble a shelf and need both hands to point out the parts. Lock the microphone before lifting your finger. Simply letting go while a normal recording is running sends it to the conversation.
 
-Hold the mic and slide upward until the locked controls appear. Release your finger and continue speaking. Use Send to finish or the trash button to discard.
+## Lock without sending
 
-> **In the app** · Slide to cancel
+1. Press and hold the microphone in the correct conversation. Wait until the recording timer starts.
+2. While still touching the screen, slide upward in a deliberate vertical motion. Look for the locked recording controls.
+3. Release only after the controls change. Check that the timer keeps running. Continue speaking and use **Send** when you are finished.
 
-While still holding an unlocked recording, slide left to cancel. Practice with a short neutral phrase since releasing early can send it.
+A useful check is to watch the timer change after you lift your finger. If the timer vanishes and an outgoing bubble appears, the gesture did not lock the recording. Check what went out before starting again.
+
+## Cancel in the right state
+
+- **Still holding.** Slide left until the recording is canceled. A short sideways nudge may be insufficient. Avoid a diagonal movement that could lock the recording instead.
+- **Already locked.** Use the trash control. Check that the timer disappears and no new audio bubble was sent.
+- **Already sent.** The recording controls cannot recall the message. Check whether [retraction](/messaging/retract/) is available.
+
+## Practice with a short phrase
+
+Ask a friend before testing. Say “Checking the shelf instructions,” lock the recording, then discard it. Try a second recording and send only when ready. Locking frees your hand while the microphone continues recording. The [five-minute automatic send](/messaging/voice/) still applies, so discard an unwanted recording promptly.

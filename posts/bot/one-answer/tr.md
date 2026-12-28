@@ -1,7 +1,8 @@
 ---
 title: Teslimi durdurmadan tek yanıt bekle
-description: Soruyu başlatan kişiyle sınırlı kanal toplayıcısı kullan.
+description: "Velity botunda olay akışını durdurmadan tek özel yanıt al. Göndereni süz, 30 saniyelik süreyi dene ve çakışan soruları önle."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1375
 related:
   - bot/collector-timeout
@@ -11,6 +12,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Atölye asistanı hangi oturumu seçtiğini soruyor. İlk yanıtını onaylayıp sonraki “teşekkürler” mesajını atlamalı. Sırayla çalışan komut işleyicisinde yeni mesajı beklemek, o mesajın toplayıcıya ulaşmasını engelleyebilir.
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
@@ -58,3 +61,13 @@ node one-answer.mjs
 ```
 
 Özel sohbette `/ask` dene ve 30 saniye içinde cevap gönder. Sıralı teslim sürsün diye komut işleyicisinden çık. İçeride sonraki olayı beklemek süre aşımına yol açabilir.
+
+## İlk otuz saniyeyi izle
+
+Özel sohbette `/ask` gönder. Soruyu gördükten beş saniye sonra `Cumartesi`, sekiz saniye sonra `Pazar` yaz. İlk eşleşme `Received` yanıtını alır. `max: 1` nedeniyle ikinci yanıta kadar toplayıcının işi bitmiştir. Yeni denemede 30 saniye hiç yanıt vermezsen sessizce sona ermeli.
+
+Kanal konuşmayı, `m.author?.id` katılımcıyı seçer. Aynı kişinin fotoğrafı da bu koşulu geçer. Metin gerekiyorsa `Boolean(m.content.trim())` koşulunu da ekle.
+
+## İki soru aynı yanıtı alırsa
+
+`/ask` iki kez gönderilirse iki etkin toplayıcı kalabilir. Güncel toplayıcıyı kanal ve kullanıcıya göre sakla, yenisini kurmadan önce `stop()` çağır. Süre dolduğunda bildirim vermek için komutun beklediği işin dışında [bitiş nedenini incele](/bots/collector-timeout/).

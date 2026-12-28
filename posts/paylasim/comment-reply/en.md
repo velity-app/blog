@@ -1,7 +1,8 @@
 ---
-title: Reply to the right comment
-description: Keep a conversation nested under the person you mean.
+title: "How to reply to a specific comment on Velity"
+description: "Choose the right reply target, correct a mistaken mention and find your response under the original discussion."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1274
 related:
   - mesajlasma/reply
@@ -10,10 +11,22 @@ related:
   - paylasim/comment-thread
 ---
 
-**Comments → Reply**
+Two people can ask almost identical questions under one post. Use **Reply** on the comment you mean. Typing a username into a blank comment can mention a person, but the Reply action also connects the response to their message.
 
-Open comments, choose Reply on the exact comment and verify the displayed username. Write your reply and send while that name is still shown.
+## Choose the target before writing
 
-> **In the app** · Your comment has not been sent.
+Suppose Ada asks “Does the class include materials?” and Bora replies “Do we bring our own scissors?” The answer “Yes” would leave both people guessing.
 
-Expand the thread to check placement. If you see a discard prompt before sending, choose Keep writing to return to the draft.
+1. Open **Comments** and [expand Ada's replies](/sharing/comment-thread/).
+2. Tap **Reply** on Bora's question. Check the username above the keyboard and the mention added to the text.
+3. Write “Please bring your own scissors. We supply the paper and glue.” Send while Bora is still shown as the recipient.
+
+The response can appear under Ada's original question because both messages belong to that discussion. The mention tells readers whose follow-up you answered.
+
+## Correct the recipient
+
+If the wrong name appears, close the reply banner and choose Reply on the correct comment. Read the beginning of your draft again. Changing targets can replace a leading mention. If you back out accidentally, choose **Keep writing** when warned that the comment hasn't been sent.
+
+## Where is Send?
+
+When [Hide send button](/getting-started/keyboard-send/) is enabled, use the keyboard's Send key. If the post says comments are turned off, the composer is unavailable. After sending, reopen the thread to confirm the reply before submitting another copy.

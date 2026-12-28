@@ -1,7 +1,8 @@
 ---
-title: What to do while a video processes
-description: Tell a missing estimate from an actual publishing failure.
+title: "Why your Velity video still says Processing"
+description: "Recognize the difference between an upload, a processing estimate and a pending publication before retrying a video post."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1034
 related:
   - paylasim/expired-draft
@@ -10,10 +11,22 @@ related:
   - paylasim/local-copy
 ---
 
-**New post → Processing**
+The progress indicator can finish before the post appears. Velity first needs the file, then prepares it for playback. The same **Processing** notice can appear while you are still writing and after you have submitted a post.
 
-Check whether the composer says Uploading, Processing or Failed. During processing, give the existing job time to finish even if the estimate is unavailable.
+## Read the status in context
 
-> **In the app** · An estimate is not available yet.
+1. **Uploading.** Your device is sending the file. Keep the connection stable. If a large clip fails at this point, check that [the original plays locally](/sharing/local-copy/) from beginning to end.
+2. **Processing.** Look for a time range or a message saying that no estimate is available yet. An estimate is a prediction. Passing its upper bound does not mean the operation failed.
+3. **Awaiting review.** This concerns the publication decision. Converting the video again will not resolve a review.
 
-Check your profile before starting a second copy. If the post returns to drafts, inspect the attachment warning and confirm publication again.
+## Should you tap Share again?
+
+Imagine submitting a 40-second rehearsal. You see an estimate of 20–40 seconds, then a longer-than-expected notice. The recording length tells you nothing about how long processing must take. Return to the composer and let it refresh the status.
+
+If **Stop publishing** appears, you already have a publication in progress. Use it only when you want to interrupt that publication, for example after noticing a private conversation at the end. Wait for the response and check your profile before assuming it stopped.
+
+## Confirm the outcome
+
+A video prepared before submission can still be sitting in an editable draft. Finish the caption and choose **Share** when ready. If the app instead says the post returned to drafts, [check for failed attachments](/sharing/failed-post/) before confirming again.
+
+Once published, open the video and play the final seconds with sound. A valid cover frame alone won't tell you whether you uploaded the complete cut.

@@ -1,7 +1,8 @@
 ---
 title: Wait for one answer without blocking delivery
-description: Use a channel collector scoped to the person who started the prompt.
+description: "Collect one direct reply in a Velity bot without blocking event delivery. Filter by sender, test the 30-second limit and avoid overlapping prompts."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1375
 related:
   - bot/collector-timeout
@@ -11,6 +12,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+A workshop assistant asks which session you prefer. It should acknowledge the first answer and ignore a later “thanks”. Waiting for another message inside a sequential command handler can prevent that very message from reaching the collector.
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
@@ -58,3 +61,13 @@ node one-answer.mjs
 ```
 
 Try `/ask` in a direct chat, then send one reply within 30 seconds. Return from the command handler so sequential delivery can continue. Awaiting the next event inside it can stall until timeout.
+
+## Follow the first thirty seconds
+
+At second zero send `/ask` in a direct conversation. Wait for the prompt, then send `Saturday` at second five and `Sunday` at second eight. The first matching message gets `Received`. With `max: 1` the collector has finished by the second answer. A new test with no answer for 30 seconds should finish silently.
+
+The channel selects the conversation and `m.author?.id` checks the participant. A photo from the same person also passes that filter. Require `Boolean(m.content.trim())` as well if you need text.
+
+## Two prompts share one answer
+
+Sending `/ask` twice can leave two active collectors. Store the current collector per channel and user, and call `stop()` before replacing it. For an explicit expiry notice, [inspect the end reason](/bots/collector-timeout/) outside the command’s awaited work.

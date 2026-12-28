@@ -1,17 +1,30 @@
 ---
-title: Recover a draft with expired media
-description: Keep the written caption while replacing an expired upload.
+title: "How to replace expired media in a Velity draft"
+description: "A seven-day expiry warning can block an otherwise complete post. Save the caption, replace old uploads and restore the photo order."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1024
 related:
   - paylasim/failed-post
   - paylasim/processing
 ---
 
-**New post → Add photos or videos**
+Velity gives uploaded draft media a **seven-day** retention period. When an attachment expires, a thumbnail may still remind you what you chose. It cannot extend the upload's lifetime. Start with the existing draft so you can keep the wording and any usable attachments.
 
-Keep the draft open. Copy any irreplaceable text, remove the expired attachment and select its original from your device again. Wait for the replacement preview.
+## Preserve the parts you still have
 
-> **In the app** · Draft media expired after 7 days. Remove expired attachments and select them again.
+Open **New post** on the same device and account. If you see the draft media expiry warning, copy the caption somewhere private. Note which pictures it references. If you accidentally press Back, select **Keep Editing**. Choosing to discard removes the draft.
 
-Review the order of remaining media. If the original exists only in cloud storage, download a local copy before trying again.
+Find the source files before removing previews. For example, a market announcement might contain a poster selected last week, a map added yesterday and a caption listing both. Open the poster full size in your gallery. If only a cloud preview loads, [download the original](/sharing/local-copy/).
+
+## Replace one attachment at a time
+
+1. Remove the expired poster from the draft. Leave the map in place. If the warning doesn't identify a picture, start with the oldest upload you can replace.
+2. Tap **Add photos or videos** and select the poster again. Check the date printed on it. Choosing an updated poster can also mean rewriting the caption.
+3. Wait for the new preview. If the poster is now second, [move it to the left](/sharing/photo-set/) so the map still matches “directions in photo 2”.
+
+## If Share remains disabled
+
+More than one attachment may have expired. Check the warning again after each replacement. A processing notice means the new upload is still being prepared. A [failed attachment](/sharing/failed-post/) needs separate attention.
+
+If the original is gone, remove references to the missing picture. In the example, write out the market hours and address so the map can stand alone. Read the revised post once before confirming publication.

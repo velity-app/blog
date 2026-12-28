@@ -1,17 +1,30 @@
 ---
-title: Follow a long reply thread
-description: Load replies under one comment without losing its parent.
+title: "How to read a long comment thread on Velity"
+description: "Load more replies under one question, follow mentions within the thread and return to other comments without losing the discussion."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1294
 related:
   - paylasim/comment-history
   - paylasim/comment-reply
 ---
 
-**Comments → View replies**
+A popular post may contain dozens of independent conversations. Start with the top-level comment that introduced your question. Loading more comments in the main list can take you past the answer you need.
 
-Locate the parent comment and expand its replies. Use View more replies under that parent to continue. Load more comments brings in other conversations.
+## Open one conversation at a time
 
-> **In the app** · Comments are turned off for this post.
+1. Under **Comments**, locate the original question by author and wording. Tap **View replies** beneath it.
+2. Read the names and mentions. Someone can answer another reply while remaining in the same thread. Use **View more replies** in that section when available.
+3. Once you've found the answer, use **Hide replies** to shorten the list. This collapses the conversation without deleting anything.
 
-Collapse the branch after reading. If comments are closed, browsing an older conversation does not reopen replies.
+The main list can load additional conversations as you scroll. If you see **Load more comments**, it extends that list. It does not specifically request the rest of the replies to your question.
+
+## Follow a correction through the replies
+
+A museum announces free entry. Someone asks whether the offer includes the evening exhibition. An early reply says yes. A later response from the museum limits the offer to the permanent collection. Check the username, timing and exact wording before sharing either answer.
+
+If you need clarification, [reply to the museum's correction](/sharing/comment-reply/) and name the exhibition. A new comment saying “Does this count?” loses that context.
+
+## Return after leaving
+
+If you participated, use [Your comments](/sharing/comment-history/) to find your contribution. Otherwise save the post. A deleted parent or closed comments can change what is available when you return.

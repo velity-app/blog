@@ -1,7 +1,8 @@
 ---
 title: Set a bot avatar from a PNG
-description: Check the avatar size locally before replacing a test bot’s image.
+description: "Change a Velity bot avatar from a PNG in Node.js. Verify the working directory and 5 MiB limit before updating the public profile."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1485
 related:
   - bot/publish-image
@@ -11,6 +12,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+A small venue logo looks clear in a design file but loses its name in a chat list. Before applying it to a public bot, try a version with a single centered symbol. Keep the old image separately if you plan to restore it.
 
 Set up a [test bot](/bots/first-bot/). This script calls the API without starting a receiver.
 
@@ -23,6 +26,7 @@ import { Client } from 'velity'
 const token = process.env.VELITY_BOT_TOKEN
 if (!token) throw Error('Missing VELITY_BOT_TOKEN')
 const bot = new Client({ intents: [] })
+if (process.env.UPDATE_AVATAR !== 'yes') throw Error('Review the public change first')
 await bot.login(token, { receive: false })
 const { readFile } = await import('node:fs/promises')
 const png = await readFile('avatar.png')
@@ -33,8 +37,20 @@ await bot.setAvatar(png, 'image/png')
 
 ## Try it
 
+After review, run the following in a POSIX shell to apply the change. Without `UPDATE_AVATAR=yes` the script stops before calling the API.
+
 ```sh
-node avatar.mjs
+UPDATE_AVATAR=yes node avatar.mjs
 ```
 
 Place a real PNG called avatar.png in the working directory. This changes the bot’s public profile. Use an image you own and check the resulting crop. The 5 MiB check alone cannot validate the format.
+
+## Check the file without updating the profile
+
+Run `node -p "process.cwd()"` in the same terminal. Relative paths start there even if the script lives elsewhere. Then use `node -p "require('node:fs').statSync('avatar.png').size"` to see the byte count. Neither command contacts Velity.
+
+5 MiB equals 5,242,880 bytes. An empty file or one byte over the limit fails the local guard. Open the image in a viewer and confirm it was exported as PNG. Renaming a JPEG leaves its contents unchanged.
+
+## Verify the public result
+
+Confirm the [bot username](/bots/bot-username/) before running the script. Inspect both the profile and a small chat row after the update. If the outer edge is clipped, add space around the symbol in the source image and export again.

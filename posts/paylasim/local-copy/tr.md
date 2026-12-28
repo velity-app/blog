@@ -1,7 +1,8 @@
 ---
-title: Buluttaki okunamayan fotoğrafı düzelt
-description: Asıl dosyanın gerçekten cihazında olup olmadığına bak.
+title: "Velity’nin okuyamadığı bulut fotoğrafı nasıl düzeltilir?"
+description: "Tam dosyanın telefonda açıldığını doğrula, fotoğraf iznini kontrol et ve açıklamanı kaybetmeden okunamayan eki değiştir."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1374
 related:
   - paylasim/storage
@@ -9,10 +10,20 @@ related:
   - paylasim/processing
 ---
 
-**Yeni gönderi → Fotoğraf veya video ekle**
+Galeride küçük bir önizleme görünürken asıl fotoğraf bulutta duruyor olabilir. Velity **Dosya okunamadı** diyorsa önce telefonun o dosyayı uygulamaya verebildiğini kontrol et.
 
-Fotoğrafı cihaz galerisinde açıp tam çözünürlüklü kopyanın inmesini bekle. Yerelde açıldığını doğrula ve ek seçiciyi yeniden açarak o kopyayı seç.
+## Asıl dosyayı Velity dışında dene
 
-> **Uygulamada** · Dosya okunamadı. Dosyayı cihazına indirip yeniden seç.
+1. Taslağı koru. Ekleri değiştirmeden önce önemli açıklamayı kopyala. Telefonunun galerisinde tam olarak o fotoğrafı aç ve görüntünün tamamının yüklenmesini bekle.
+2. Gerekirse galeri veya bulut uygulamasının indirme seçeneğini kullan. Videoda sonlara yakın bir bölümü oynat. Yalnızca küçük resme veya ilk saniyelere bakmak yanıltabilir.
+3. **Yeni gönderi → Fotoğraf veya video ekle** yoluyla seçiciyi yeniden aç. Cihazdaki sürümü seç. İki kopya aynı görünüyorsa tarihi ve çözünürlüğü karşılaştır.
 
-Seçici hiçbir fotoğrafı görmüyorsa Velity’nin fotoğraf iznine bak. Eksik dosya ve galeri izni farklı çözümler gerektirir.
+## Yeni bir fotoğrafla eskisini karşılaştır
+
+Az önce çektiğin fotoğraf düzenleyicide açılıyor ama geçen yılın tatil fotoğrafı hata veriyor. Eski dosyanın indirilip indirilmediğini ve Velity’nin erişimine izin verdiğin fotoğraflar arasında bulunup bulunmadığını kontrol et. [Fotoğraf dizisine](/sharing/photo-set/) eklemeden önce tek başına dene.
+
+Her fotoğrafta erişim uyarısı alıyorsan cihaz ayarlarında uygulamanın fotoğraf ve video izinlerine bak. Kullanacağın dosyalara erişim verip seçiciyi yeniden aç.
+
+## Sonraki uyarıya göre ilerle
+
+Dosya açıldığı hâlde hazırlık başarısızsa [boş alanı](/sharing/storage/) veya [video uyumluluğunu](/sharing/video-format/) kontrol et. Taslakta yedi günlük süre uyarısı varsa yerel dosya çalışsa bile [süresi dolan yüklemeyi yenile](/sharing/expired-draft/).

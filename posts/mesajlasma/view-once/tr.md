@@ -1,17 +1,30 @@
 ---
 title: Tek görüntülemelik fotoğraf gönder
-description: Resmi göndermeden önce görüntüleme biçimini kontrol et.
+description: "Velity’de tek görüntülemelik fotoğraf gönder, gönderimden önce modu kontrol et ve görüntüleyiciden ayrılınca içeriğin neden tekrar açılamadığını öğren."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1182
 related:
   - mesajlasma/expired-media
   - paylasim/photo-set
 ---
 
-**Mesajlar → Dosya ekle → Galeri → Tek Görünümlük**
+Bir arkadaşın hangi ceketi seçtiğini soruyor. Bir kere bakabileceği kısa bir fotoğraf yeterli olabilir. İki defa göstermesi gereken tren bileti için aynı seçim sorun yaratır. Modu seçmeden önce alıcının görüntüye yeniden bakması gerekip gerekmediğini düşün.
 
-Normal bir sohbette fotoğraf seç. Önizlemede tek görüntülemeyi açıp göndermeden alıcıyı doğrula. Hazır olduğunda açmasını söyle.
+## Gönderim önizlemesini kontrol et
 
-> **Uygulamada** · Tek seferlik görüntüleme tamamlandığı için bu içerik kalıcı olarak silindi.
+1. Normal bir özel sohbette alıcıyı doğrula. **Dosya ekle → Galeri** yoluyla fotoğrafı seç.
+2. Önizlemede **Tek Görünümlük** seçeneğini aç. Mesaj alanına dönünce göndermeden önce ekte tek görüntüleme etiketine bak.
+3. Sonradan gerekecekse aslını ayrıca sakla. Alıcıya fotoğrafı inceleyecek zamanı olduğunda açmasını söyle.
 
-Açılan içerik tekrar izlenemez. Daha sonra gerekecekse aslını sakla. Görüntüleme sınırı kimsenin kopya almayacağını garanti etmez.
+İlk deneme için bir kupa gibi sıradan bir nesnenin fotoğrafını kullan. Arkadaşınla fotoğrafı açıp görüntüleyiciyi kapattıktan sonra kartı tekrar kontrol etmek üzere anlaş. Böylece kişisel bir fotoğraf paylaşmadan önce ikiniz de davranışı öğrenirsiniz.
+
+## Görüntüleme ne zaman sayılır?
+
+Velity görüntüyü göstermeden önce açılışı kaydeder. Bir kesinti uygulamayı arka plana alırsa görüntüleyici kapanabilir. Görsele kısacık bakmış olsan bile sohbete döndüğünde **Açıldı** yazabilir. Görüntüleme sırasında uygulamalar arasında geçiş yapmaktan kaçın.
+
+Kartta açılış hatası görüyorsan bağlantıya ve kartın son durumuna bak. Açılmış bir içerik tekrar bağlanarak oynatılamaz. Diğer olasılıklar için [eklerin süre uyarılarını](/messaging/expired-media/) incele.
+
+## İkinci kez bakmak gerekiyorsa
+
+Talimatlar için [normal belge](/messaging/document/) ya da metin özeti gönder. Tek görüntüleme Velity içindeki tekrarı sınırlar. Birinin kopya almayacağı garanti edilemeyeceğinden yalnızca alıcıya göstermekte sakınca görmediğin içerikleri paylaş.

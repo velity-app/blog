@@ -1,7 +1,8 @@
 ---
 title: Görünen yanıt hedefini getir
-description: Alıntılı ve alıntısız komutları işle.
+description: "Velity yanıtının bağlı olduğu mesajı getir. Alıntısız komutu, başarılı sorguyu ve erişilemeyen hedefi birbirinden ayır."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1345
 related:
   - bot/newer-page
@@ -13,6 +14,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Birisi programı yanıtlayarak “Hâlâ geçerli mi?” diye soruyor. Sohbetteki son mesaj bir fotoğraf veya ilgisiz bir soru olabilir. Programı bulmak için doğrudan yanıt bağlantısını izle.
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
@@ -39,8 +42,8 @@ bot.once('ready', () =>
 bot.on('command', async (ctx) => {
   if (ctx.name !== 'parent') return
   if (!ctx.message.replyToMessageId) return ctx.reply('No quote')
-  const parent = await ctx.message.fetchReference()
-  return ctx.reply(parent ? 'Parent available' : 'Parent unavailable')
+  await ctx.message.fetchReference()
+  return ctx.reply('Parent available')
 })
 
 await bot.login(token)
@@ -53,3 +56,13 @@ node message-parent.mjs
 ```
 
 `/parent` komutunu tek başına ve yanıt olarak gönder. Eksik hedef ile reddedilmiş istek farklıdır. Reddedileni hata politikanla işle. Eski mesajı yeni kitleye kopyalama.
+
+## Yanıt zincirini adım adım izle
+
+A mesajında programı paylaş. B ile A’ya düzeltme yaz. Şimdi B’yi yanıtlayarak `/parent` gönder. Tartışma A ile başlamış olsa da komut B’yi gösterir. Bağlantıyı bir kez izlemek yalnızca doğrudan yanıtlanan mesajı getirir.
+
+`/parent` komutunu normal mesaj olarak dene. İlk kontrol ağ isteği yapmadan `No quote` döndürür. Hedef kimliği varsa `fetchReference()` mevcut kanalda tam o kimliği sorgular.
+
+## Erişilemeyen hedefi sorgu hatası olarak ele al
+
+Sorgu eşleşen satır getirmezse SDK `Message unavailable` hatası verir. İzin sorunu da isteği başarısız kılabilir. İkisi de yazarın mesajı sildiğini kanıtlamaz. Bu durumlara “alıntı yok” deme. Yalnızca düzeltmeden sonraki hareketi arıyorsan metni göstermeden [kimliği sınır olarak kullan](/bots/newer-page/).

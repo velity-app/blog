@@ -1,7 +1,8 @@
 ---
 title: Grup sahipliğini bir üyeye teklif et
-description: Grubu herkese kapatmadan devret.
+description: "Velity grup sahipliğini başka bir üyeye teklif et, bir günlük kabul süresini takip et ve ayrılmadan önce devrin tamamlandığını doğrula."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1093
 related:
   - gizlilik/delete-account
@@ -10,10 +11,20 @@ related:
   - groups/demote
 ---
 
-**Grup bilgisi → Üyeler → Grup sahibi yap**
+Öğrenci kulübünü gelecek yılın sorumlusuna bırakıyorsun. Yalnızca duyuruları mı yayımlayacak, yoksa yöneticileri de seçip grubun geleceğine karar mı verecek? İlk durumda [yöneticilik ver](/groups/promote/). Tam devirde iki hesabın da işlem yapması gerekir.
 
-Sahip olarak mevcut bir üyeyi seç. Grup sahibi yap seçeneğinde alıcıyı doğrula ve onayla. Alıcıdan grup bilgilerini açmasını iste.
+## Tek kişiye teklif gönder
 
-> **Uygulamada** · Sahiplik devri bekleniyor...
+1. Yeni sorumlunun Velity’yi açabileceği bir saat belirleyin. Teklif **bir gün** geçerli. Grubun diğer üyelerinden birini seç. Botlar sahipliği alamaz. Alıcının önceden yönetici olması gerekmez.
+2. **Grup bilgisi → Üyeler** ekranında kendi **Sahip** etiketini ve alıcının kullanıcı adını doğrula. Gerekirse [önce gruba ekle](/groups/add-members/).
+3. Alıcının satırından **Grup sahibi yap** seçeneğini aç. Adını okuyup onayla. Bu sırada grup değiştiyse ve işlem başarısız olduysa yeniden denemeden önce bilgileri tekrar yükle.
 
-Beklemede ifadesi devrin hâlâ kabul gerektirdiğini gösterir. Ayrılmadan veya hesap silmeden önce sahip işaretinin taşınmasını bekle.
+## Bekleme süresini yönet
+
+Pazartesi 14.00’te Ada’ya teklif gönderdiğini düşün. Salı 14.00’ten önce [grup bilgisinden kabul etmesini](/groups/accept-transfer/) iste. **Sahiplik devri bekleniyor** yazdığı sürece sahip sensin.
+
+Aynı anda tek teklif etkin olabilir. Deniz’e yeni teklif gönderirsen Ada’nın teklifi geçersiz olur. Alıcı gruptan ayrılırsa teklif silinir. Yeni tekliften önce kimin devralacağını kesinleştirin.
+
+## Devri doğrula
+
+Üyeleri yeniden aç ve **Sahip** etiketinin taşındığını kontrol et. Ancak bundan sonra [gruptan ayrıl](/groups/leave-group/) veya [hesap silme hazırlığına](/privacy/group-handover/) devam et. Hâlâ **Grubu kapat** görüyorsan dur. Kapatmak grubu herkes için sonlandırır.

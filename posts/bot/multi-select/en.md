@@ -1,7 +1,8 @@
 ---
 title: Collect two workshop interests
-description: Set explicit minimum and maximum selection counts.
+description: "Require exactly two interests in a Velity menu. Read values.choices, test selection limits and count equivalent pairs consistently."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1135
 related:
   - bot/butonlar
@@ -11,6 +12,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+A workshop has room for two sessions per attendee. Three tracks are available. If the bot reads just one answer it may reserve only half the schedule, even though the participant selected two topics.
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
@@ -68,3 +71,13 @@ node multi-select.mjs
 ```
 
 Choose two topics in `/topics`. Verify the response contains both IDs. A third selection should be outside the allowed range. Use the choices array even if your next menu permits only one.
+
+## Test all three pairs
+
+Submit art with code, art with design, then code with design. Check the two names in each reply. `join(' + ')` makes the array readable. Keep the array itself for any later counting.
+
+To allow one or two tracks, lower only `minValues` to 1. A single selection now gives one item. If you add options later, keep `maxValues` at 2 while the schedule still has two slots. The menu accepts up to ten choices.
+
+## Count the same combination once
+
+For a popularity report, derive a key with `[...c.values.choices].sort().join('+')`. Both orders of code and art yield `art+code` without mutating the interaction. This groups equivalent pairs. To stop one person voting twice, also [track submissions per person](/bots/repeat-tap/). Decide whether a new choice replaces the previous pair.

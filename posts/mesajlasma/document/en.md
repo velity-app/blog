@@ -1,17 +1,32 @@
 ---
 title: Send a spreadsheet as a document
-description: Give a shared budget a filename people can search for.
+description: "Send an Excel or CSV document in Velity, check the 100 MB file limit, troubleshoot unsupported formats and help recipients find the right version."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1172
 related:
   - mesajlasma/sohbette-arama
   - mesajlasma/expired-media
 ---
 
-**Messages → Add attachment → Document**
+Three files in the same conversation are called “final.xlsx”. Your team needs the June budget with the corrected transport cost. Make the revision visible in the filename and explain the change in a short accompanying message.
 
-Export the sheet as a supported Office file or CSV. Save it locally as `budget-june.csv`, choose Document in the attachment menu and confirm the filename.
+## Choose the export format
 
-> **In the app** · Could not send this file. Choose a PDF, Office, text, CSV or ZIP file.
+- **XLSX** keeps the workbook structure when colleagues need formulas or several sheets.
+- **CSV** suits a single table that will be imported elsewhere. Reopen the export to check column boundaries, decimal values and names with accents.
+- **PDF** is useful for a fixed report. Check page breaks and totals before sending.
 
-After sending, search for the filename in that chat. If the format fails, export a real CSV from the spreadsheet app instead of renaming the extension.
+## Send the correct version
+
+1. Save a local copy as “budget-june-v2.xlsx”. Review hidden sheets and remove any private rows that do not belong in this chat.
+2. Open the intended conversation and choose **Add attachment → Document**. Select the file carefully in the phone’s picker. Choosing a document can start the upload immediately.
+3. Check the filename on the card. Send “Use budget-june-v2.xlsx for June. Transport now includes the return trip.” Ask the recipient to verify that line.
+
+## If the attachment fails
+
+The mobile document limit is **100 MB**. Split oversized reports by month or remove unnecessary embedded images. For a format warning, export a supported Office, PDF, text, CSV or ZIP file. Renaming an extension alone cannot convert the contents.
+
+## Make it easy to find next month
+
+[Search for the filename](/messaging/search-a-chat/) you wrote in the follow-up. A document card by itself may not appear in a filename search. A short written note provides a second clue. For example, someone who remembers only the change can search “return trip” and find the adjacent file. If an [old attachment expired](/messaging/expired-media/), share the verified original again when appropriate.

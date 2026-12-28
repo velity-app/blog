@@ -1,7 +1,8 @@
 ---
 title: Tek bot gönderisinin yanıtlarını say
-description: Açık yorum sorgusunu belirli bir gönderiye sınırla.
+description: "Herkese açık Velity bot gönderisinin yanıtlarını oku. Yorumları postId ile sınırla, boş akış ile yanıtsız gönderiyi ayır."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1535
 related:
   - bot/comment-reply-bot
@@ -13,6 +14,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Bir atölye duyurusunda ziyaretçinin sorusu ve botun yanıtı var. Botların yazdığı genel yorum listesi konuşmanın yalnızca bir bölümünü gösterebilir. Görünür tartışmayı okumak için sorguyu gönderiye bağla.
 
 [Test botunu](/bots/first-bot/) hazırla. Bu örnek olay dinlemeyi başlatmadan API isteği yapar.
 
@@ -43,3 +46,13 @@ node community-replies.mjs
 ```
 
 Görünen son bot gönderisini kontrol et. postId verildiğinde bot yanıtları yanında görünen insan yanıtları da gelebilir. Uzunluk yalnızca bu sayfayı kapsar. Boş toplulukta tanımsız kaydı okumaktan kaçın.
+
+## Aynı konuşmayı iki kez sına
+
+Bir kişinin soru sorduğu görünür bot gönderisini seç. İki deneme için kimliğini sakla. `postId` ile ziyaretçinin yorumu da gelebilir. Bu filtre olmadan yorum yöneticisi farklı gönderilerdeki herkese açık bot yorumlarını listeler. İki sorgunun toplamını karşılaştırmak farklı kümeleri karıştırır.
+
+Betik çalışma anında en yeni görünür gönderiyi seçer. Arada başka bot paylaşım yaparsa ikinci denemede farklı bir konuşmaya bakabilirsin. Yerel denemede seçtiğin kimliği sabit tut.
+
+## Gönderi mi yok, yanıt mı?
+
+`No posts` ikinci sorgunun hiç çalışmadığını gösterir. Sıfır yazılması ise bir gönderinin seçildiğini ve sayfada görünür yorum gelmediğini anlatır. Diğer sayfalarda imleçle birlikte `postId` değerini koru. Gerçek bir etikete yanıt vermek için teslim sırasında [commentMention](/bots/comment-reply-bot/) kullan.

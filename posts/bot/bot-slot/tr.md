@@ -1,17 +1,30 @@
 ---
-title: Bot kontenjanını bilinçli boşalt
-description: Silme ile kontenjanın açılması arasındaki gecikmeyi öğren.
+title: "Velity’de bot silindikten sonra kontenjan ne zaman açılır?"
+description: "Bot sayacını oku, hizmetin kapalı olmasıyla dolu kontenjanı ayırt et ve yeni bir bot oluşturmadan önce silme işlemini doğrula."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1595
 related:
   - bot/pause-bot
   - bot/rotate-key
 ---
 
-**Ayarlar → Bot → Botu sil**
+Botun yeri silme işlemi bittiğinde açılır. Onay verdiğin anda anahtar çalışmayı bırakır. Bu nedenle eski bot çevrimdışıyken sayaç hâlâ kontenjanın dolu olduğunu gösterebilir.
 
-Kullanım sayısını ve tam kullanıcı adını kontrol et. Silme kalıcıdır ve anahtarı anında geçersiz kılar. Geçici kesinti için dinleyiciyi durdurmayı düşün.
+## Bir şey silmeden önce sayaca bak
 
-> **Uygulamada** · Siliniyor. İşlem bitince bir bot yeri açılacak.
+Botun sahibi olan hesapta **Ayarlar → Bot** bölümünü aç. Kullanılan sayı ile görünen sınırı karşılaştır. Örneğin “3 / 3” tüm yerlerin dolu olduğunu gösterir. “2 / 3” görmene rağmen oluşturma kapalıysa hizmetin kapalı olduğuna dair bir uyarı veya devam eden işlem olup olmadığına bak.
 
-Silme başladıysa tamamlanmasını bekle ve kontenjan sayacına tekrar bak. Silmeyi tekrarlamak yeri daha erken açmaz.
+Duraklatılmış botun profili kalır ve kontenjan kullanır. Kısa kesinti için [dinleyiciyi yeniden başlat veya botu duraklat](/bots/pause-bot/). Kayıp anahtar için [anahtarı yenile](/bots/rotate-key/). İki durumda da kimliği silmen gerekmez.
+
+## Doğru botu kullanımdan kaldır
+
+`studio_test_bot` ve `studio_events_bot` adında iki botun olduğunu düşün. Kulübün grup sohbetlerinde hangi kullanıcı adının geçtiğini doğrula. Hangi hizmetin deneme botunu kullandığını kontrol edip o dinleyiciyi durdur. Kendi ayarlarını ve gerekli kayıtları koru.
+
+1. Kullanmadığın botu seçip **Botu sil** seçeneğini aç.
+2. Kalıcı silme uyarısındaki kullanıcı adını notlarınla karşılaştır. Eşleşmiyorsa iptal et.
+3. Yalnızca botu kalıcı olarak kaldırmak istiyorsan onayla. İşlem geri alınamaz.
+
+## Yer açılmasını bekle
+
+Listeyi yenilenirken açık bırak veya yönetim ekranını sonra yeniden aç. **Siliniyor** işlemin sürdüğünü gösterir. [Başka bir bot oluşturmadan](/bots/bot-username/) önce eski satırın kaybolduğunu ve sayacın düştüğünü doğrula. İlk işlemi hızlandırmak için ikinci bir bot silme.

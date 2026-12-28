@@ -1,7 +1,8 @@
 ---
 title: Gönderenin kendi eklerini bul
-description: Yazar filtresi ile medya şartını birleştir.
+description: "Velity komutunu gönderen kişinin ekli mesajlarını bul. authorId ve hasMedia filtrelerini birleştir, iki hesabı karşılaştır ve 50 satırlık sonucu yorumla."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1325
 related:
   - bot/literal-search
@@ -11,6 +12,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Bir sınıf projelerini ortak sohbete gönderiyor. Her öğrenci kendi teslimlerini kontrol etmek istiyor. Kimliği komutun göndereninden almak kullanıcı adı yazdırmadan aramayı doğru kişiye bağlar.
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
@@ -54,3 +57,13 @@ node author-media.mjs
 ```
 
 İki hesap da fotoğraf gönderince ikisinden de `/mine` dene. Yazar komut olayından alınır. Grup yanıtını herkes okuyabildiği için yalnızca sayı döndür.
+
+## İki filtrenin kesişimini doğrula
+
+Ada bir açıklama metni ve iki görseli tek mesajda gönderir. Bora belgeyle fotoğrafı ayrı mesajlarda paylaşır. Geçmiş erişimi açık yeni grupta Ada 1, Bora 2 görmeli. Ada’nın açıklaması `hasMedia` koşulunu sağlamaz. Bora’nın yüklemeleri Ada’nın `authorId` filtresinden geçmez.
+
+Kontrollü denemede `hasMedia` satırını geçici olarak çıkar. Komutun kendisi dahil metin satırları artık görünebilir. Sonuçları karşılaştırmadan önce filtreyi geri koy.
+
+## Öğrenci daha fazla dosya bekliyorsa
+
+Dosyaların birlikte gönderilip gönderilmediğini, kanalı ve sonucun 50’ye ulaşıp ulaşmadığını kontrol et. Ek sayısını istiyorsan satırları saymak yerine [dizi uzunluklarını topla](/bots/recent-messages/). Teslim sayısı bile özel bir bilgiyse sonucu grupta duyurma.

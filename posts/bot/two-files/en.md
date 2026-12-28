@@ -1,7 +1,8 @@
 ---
 title: Send two different files together
-description: Build a dense attachment list with independent references.
+description: "Send two distinct attachments in one Velity message. Keep upload order predictable and handle partial failures without sending an incomplete kit."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1465
 related:
   - bot/text-file
@@ -11,6 +12,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+A guest needs a room assignment and an opening time. Sending two messages creates an awkward failure mode where the room reaches the guest and the time does not. Prepare both documents before calling send.
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
@@ -58,3 +61,13 @@ node two-files.mjs
 ```
 
 Run `/kit` and count the two documents. Each attachment can bind to one message. Supply up to ten distinct references with no holes. A fresh independent send needs fresh uploads.
+
+## Inspect what the array contains
+
+The first upload produces the reference for `Studio B`. The second adds `Doors at 18:00`. At the send call, `media.length` should be 2 and `new Set(media.map(m => m.id)).size` should also be 2. A repeated reference increases the first count only. Open both attachments and compare their contents.
+
+Avoid `forEach(async ...)` for this loop. It can reach the send call before the uploads have completed. The sequential loop also keeps the request order easy to inspect.
+
+## Simulate a missing second upload
+
+In a local test, make the second upload reject. The send function should never run. Distinguish this from a lost response after sending both files. For that case keep both references and the [original operation key](/bots/retry-key/) together.

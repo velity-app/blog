@@ -1,7 +1,8 @@
 ---
 title: Keep a conversation within reach
-description: Bring a project chat to the top of your own inbox.
+description: "Pin a Velity conversation to your inbox, manage the ten-chat limit and unpin a finished project without removing the conversation."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1102
 related:
   - mesajlasma/pin-message
@@ -10,8 +11,22 @@ related:
   - mesajlasma/mute
 ---
 
-**Messages → Chat settings → Pin conversation**
+The print shop sends one proof a week while your project group sends a hundred messages a day. Pin the shop conversation so you can reach it without remembering the last message or scrolling through the busiest threads.
 
-Enable Pin conversation in chat settings or hold the conversation in Messages and select the pin action. Return to the list and locate it among your pinned chats.
+## Pin from either screen
 
-After the project ends, hold the same row and unpin. The messages stay in the conversation and individual message pins are independent.
+1. In **Messages**, [locate the conversation](/messaging/older-chats/). Check the username if the shop has separate accounts for quotes and deliveries.
+2. Hold the row and choose **Pin conversation**. If you already have the chat open, enable **Chat settings → Pin conversation** instead.
+3. Return to Messages and clear any search filter. Look for the thread among pinned conversations. Hold it again to check that **Unpin chat** is available.
+
+## What if the next pin fails?
+
+An account can pin up to **ten conversations**. If you already have ten, unpin an older project first. Wait for the list to refresh before adding a replacement. A muted chat can still occupy a pinned place. Muting only changes notifications.
+
+For example, keep six permanent contacts and three active projects pinned. That leaves one place for a temporary supplier. At delivery, release that last place so a new supplier can use it next week.
+
+## Keep the proof easy to find
+
+Pinning the conversation changes its position in your inbox. To keep an approval note visible inside the chat, [pin the message](/messaging/pin-message/) separately. If the group is noisy but still important, combine an inbox pin with a [timed mute](/messaging/mute/).
+
+When the job ends, choose **Unpin chat**. The thread remains available without taking up a priority slot.

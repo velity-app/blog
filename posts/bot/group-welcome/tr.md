@@ -1,7 +1,8 @@
 ---
 title: Gruba katılım olayında bir kez selamla
-description: Botun kendi üyelik olayına bağlı teslimi kullan.
+description: "Velity botunu gruba eklendiğinde tanıt. Tek bir groupAdded dinleyicisi seç, çift karşılamanın ve eksik izinlerin nedenini bul."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1185
 related:
   - bot/welcome
@@ -13,6 +14,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Bir asistanı üç atölye grubuna eklediğini düşün. Her grubun bot geldiğinde kısa bir tanıtıma ihtiyacı var. Sonradan katılan her yeni üye için aynı duyuru konuşmayı bölmemeli.
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Abonelikler girişte uygulanır.
 
@@ -42,3 +45,13 @@ node group-welcome.mjs
 ```
 
 Yöneticiden botu test grubuna eklemesini iste. Başka bir insanın eklenmesi karşılamayı tetiklememeli. Aynı iş için tek katılım dinleyicisi kaydet.
+
+## Gereken bilgiyi taşıyan olayı seç
+
+`groupAdded` olayı `c.send` için gereken bağlamı sağlar. Aynı katılım `group_added` ve `group_join` olaylarına da kanal nesnesi verir. Her ada ayrı karşılama bağlarsan tek davette üç duyuru çıkabilir. Yanıt için bağlam alan dinleyiciyi seç. [Üyelik takibi](/bots/group-exit/) için kanal nesnesini kullanabilirsin.
+
+Bir deneme grubuna önce botu, sonra bir arkadaşını ekle. Ardından botu ikinci gruba ekle. Grup başına tek tanıtım bekle. Süreç genelinde `once` kullanırsan ikinci grubu kaçırırsın.
+
+## Bot katıldı ama mesaj görünmedi
+
+[Grup izinlerini](/groups/bot-permissions/) değiştirmeden önce katılım dinleyicisinin çalışıp çalışmadığını kontrol et. Çalıştıysa gönderim hatasını incele. Bu tanıtım için gruptaki olağan konuşmaları okumaya gerek yok. Yalnızca kurulu botun desteklediği işlevleri tanıt.

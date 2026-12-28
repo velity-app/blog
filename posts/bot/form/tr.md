@@ -1,7 +1,8 @@
 ---
 title: Formdan gelen süreyi doğrula
-description: Bilimsel gösterimi kabul etmeden tam dakika al.
+description: "Velity bot formunda dakika alanını doğrula. Önizlemeden önce üslü gösterimi, baştaki sıfırı ve 1–120 dışındaki değerleri ayıkla."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1145
 related:
   - bot/two-fields
@@ -11,6 +12,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Bir eğitmen çalışma molası için süre önizlemesi istiyor. Katılımcılar farklı klavyelerden dakika giriyor. JavaScript `1e2` değerini 100 olarak okuyabilir ama formda beklenen yazım tam sayı.
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
@@ -68,3 +71,13 @@ node form.mjs
 ```
 
 `/timer` aç. 0, 30, 121 ve 1e2 dene. Yalnızca 30 geçerli önizleme üretmeli. Sayı gibi görünse bile form yanıtları metindir. Örnek zamanlayıcı başlatmaz.
+
+## Dönüştürmeden önce yazımı kontrol et
+
+`trim()` uçlardaki boşlukları temizler. İlk rakam 1 ile 9 arasında olmalı. Ardından en fazla iki rakam gelebilir. Desenin başı ve sonu önemli. Sondaki işaret olmasa `30min` geçerli bir başlangıca sahip olduğu için ilk kontrolden geçebilirdi. Üst sınır ancak bu aşamadan sonra `Number(v)` ile denetlenir.
+
+Boşluklu ` 5 `, `05` ve `5.0` değerlerini karşılaştır. İlki `5 min` olur. Diğer ikisi `Use 1–120` döndürür. Sayısal sınırı tek başına sınamak için `120` ve `121` dene.
+
+## Önizlemeyi hatırlatmaya dönüştürmeden önce
+
+Onayda hatırlatmanın ne zaman gönderileceğini açıkça yaz. Otuz dakika `30 * 60 * 1000` milisaniyedir. Yeniden başlatmadan sonra da çalışması gerekiyorsa hedef zamanı kaydet. İş planlamadan önce [yinelenen gönderimleri denetle](/bots/repeat-tap/). Önizleme tek başına iş oluşturmaz.

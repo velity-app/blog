@@ -1,15 +1,28 @@
 ---
 title: Change or withdraw a chat vote
-description: Understand the difference between tapping a new option and tapping twice.
+description: "Move or withdraw your vote in a Velity chat poll, check multiple answers and diagnose a choice that disappears after tapping."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1153
 related:
   - groups/availability
   - groups/vote-count
 ---
 
-**Poll → View votes**
+You signed up for the morning shift, then learned you can only come in the afternoon. The correct tap depends on whether the poll accepts more than one answer. Look for the multiple-answer indicator before changing anything.
 
-On an open single-choice poll, tap a different row to move your vote. Tap your selected row again to withdraw. Check the highlight after each change.
+## On a single-choice poll
 
-With multiple answers each row toggles independently. A closed badge means updates have stopped for all rows.
+1. Find the original poll and check which row is highlighted. If **Morning** is selected, tap **Afternoon** once.
+2. Wait for the card to update. Morning should clear, Afternoon should become selected and your contribution to the total should remain one.
+3. If you cannot attend at all, tap your selected row again to withdraw. If the poll includes “Unavailable”, choosing it explicitly tells the organizer you answered.
+
+## On a multiple-answer poll
+
+Each row works independently. If Morning is selected and you tap Afternoon, **both** stay selected. Tap Morning once to clear it. In an [availability survey](/groups/availability/) you may want to leave both marked if either shift works.
+
+Use [View votes](/groups/vote-count/) to check the named lists once there is at least one vote. If you removed the only vote, the list control can disappear.
+
+## If the highlight changes back
+
+Repeated taps can undo your own change. Reopen the chat after reconnecting and inspect the selection before trying again. A [closed poll](/groups/end-poll/) no longer accepts changes. If only admins can post, a regular member’s vote may also fail. Tell the organizer which shift you can cover directly.

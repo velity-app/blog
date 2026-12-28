@@ -1,7 +1,8 @@
 ---
 title: Bir grubu kalıcı olarak kapat
-description: Tüm üyeleri çıkarmadan önce seçenekleri gözden geçir.
+description: "Velity grubunu kalıcı olarak kapatmadan önce bekleyen devirleri, açık işleri ve sohbetin devam etmesini sağlayacak alternatifleri kontrol et."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1123
 related:
   - mesajlasma/hide-chat
@@ -10,10 +11,22 @@ related:
   - gizlilik/group-handover
 ---
 
-**Grup bilgisi → Grubu kapat**
+Sergi bitti ama sanatçıların eserlerini teslim alacakları saatleri henüz bildirmedin. Grubu şimdi kapatırsan teslimatı aynı sohbetten koordine edemezsin. Önce konuşmanın herkes için tamamlandığından emin ol.
 
-Sahip olduğunu ve projenin herkes için bittiğini kontrol et. Salt okunur duyuru alanı için yazmayı kısıtla. Kendin ayrılacaksan sahipliği devret.
+## Üç olasılığı değerlendir
 
-> **Uygulamada** · Bu grubu kalıcı olarak kapatmak istediğinizden emin misiniz? Tüm üyeler çıkarılacak ve mesajlaşma sonlandırılacaktır.
+- **Ekip son talimatları bekliyor.** [Yalnızca yöneticilerin yazmasını sağla](/groups/announcements/) ve tarihli teslim programını paylaş.
+- **Gelecek yıl başka biri sergiyi yönetecek.** [Sahipliği devret](/groups/transfer/) ve ayrılmadan önce kabul edildiğini kontrol et. Grubu kapatmak bekleyen devir teklifini siler.
+- **Bütün işler tamamlandı.** Sonradan gelecek soruları nereye yönlendireceğinizi belirleyin. Üyelere saklama yetkileri olan bilgileri almaları için zaman bırak.
 
-Yalnızca kalıcı kapatma istiyorsan onayla. Kapanmış gruba yeni üye eklenemez.
+## Kapanışı önceden duyur
+
+> Tüm eserler teslim edildi. Grubu cuma 17.00’de kapatıyoruz. Sonraki sorularınızı galeri danışmasına iletin. Eksik kalan bir teslimat varsa lütfen perşembe akşamına kadar yazın.
+
+Yanıt bekliyorsan yazma kuralına bak. Yazışma sınırlıysa üyelerin ulaşabileceği başka bir yol belirt.
+
+## Kalıcı işlemi doğrula
+
+1. **Grup bilgisi → Üyeler** bölümünde grubu ve **Sahip** rolünü doğrula. Yönetici kendi üyeliğini ilgilendiren [Gruptan ayrıl](/groups/leave-group/) seçeneğini görür.
+2. **Grubu kapat** seçeneğine dokun. Uyarı grubun tamamını ilgilendirir. Bu sohbete bağlı tek bir iş bile kaldıysa iptal et.
+3. Yalnızca grup yazışmalarını kalıcı olarak sonlandırmaya hazırsan onayla. Kapatmanın önceden kaydedilmiş kopyaları sileceğini varsayma.

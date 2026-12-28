@@ -1,7 +1,8 @@
 ---
 title: Clear typing when work finishes
-description: Show activity during an asynchronous preview and stop on failure.
+description: "Show a typing indicator while a Velity bot prepares a reply. Trace success, lookup failures and cleanup when a send fails."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1255
 related:
   - bot/edit-status
@@ -11,6 +12,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+A timetable preview takes a second to prepare. Without feedback a passenger may ask twice. The indicator buys a little time, but the bot also needs a way to clear it when there is no answer to send.
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
@@ -56,3 +59,13 @@ node typing-indicator.mjs
 ```
 
 Run `/preview`. The delay stands in for a slow lookup. Sending clears typing on success. If the lookup fails, stop typing and propagate the error so delivery is not silently acknowledged.
+
+## Trace the two exit paths
+
+On success, `typing()` completes first. The simulated lookup runs for 1,000 milliseconds, then `ctx.send` posts `Preview ready`. The send is awaited inside the try block so a rejected promise reaches the catch handler. Returning an unawaited promise here would let that rejection escape the local cleanup.
+
+To exercise failure safely, use a local mock for the channel and replace the delay with `throw Error('lookup unavailable')`. Expect one start, one stop and no send. Restore the delay before connecting.
+
+## When work takes longer
+
+Typing belongs to the channel. Overlapping jobs can clear one another’s indicator. Track outstanding work per channel if requests overlap. For a longer operation where the reader needs a persistent progress message, [edit one status reply](/bots/edit-status/) as stages finish.

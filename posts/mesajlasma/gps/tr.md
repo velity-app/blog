@@ -1,17 +1,28 @@
 ---
 title: Bulunduğun konumu paylaş
-description: Açık havada buluşmadan önce doğruluk tahminini kontrol et.
+description: "Velity’de bulunduğun GPS noktasını paylaş, metre cinsinden doğruluk değerini yorumla ve buluşma konumunu göndermeden önce iğneyi kontrol et."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1202
 related:
   - mesajlasma/meeting-place
   - mesajlasma/directions
 ---
 
-**Mesajlar → Dosya ekle → Konum → Mevcut Konumumu Paylaş**
+Aralarında 40 metre bulunan iki kapılı bir stadyumun önündesin. Telefon ±60 m doğruluk gösteriyor. İğneyi takip eden arkadaşın iki kapıdan birine gidebilir. Göndermeden önce tahmini kontrol edip gözle görülebilecek bir işaret tarif et.
 
-Konum erişimine izin ver ve GPS sonucunu bekle. Metre cinsinden doğruluğu girişler arasındaki mesafeyle karşılaştır. Alan iki kapıyı da kapsıyorsa yenile.
+## Güncel konum al
 
-> **Uygulamada** · Uygulama ayarlarından konum izni verin veya tekrar deneyin. Henüz konum seçilmedi.
+1. Buluşacağın kişinin sohbetini aç. Özellikle grupta alıcıları kontrol et. **Dosya ekle → Konum** seçeneğine dokun.
+2. Bulunduğun noktayı paylaşmak istiyorsan konum erişimine izin ver. Harita ve adres yüklenince GPS konumunun yanındaki doğruluk değerine bak.
+3. Yakındaki yerleri incelediysen veya haritayı kaydırdıysan **GPS’e Dön** ile kendi noktanı yeniden seç. İğnenin beklediğin sokakta olduğunu kontrol et.
 
-Paylaşmadan iğneyi kontrol et. Doğruluk düşükse kısa bir tarif ekle. İzin reddedildiyse henüz konum seçilmemiştir.
+## İğne yeterince hassas mı?
+
+**Konumu yenile** seçeneğini dene. Tahmin ±8 m olursa iğneyi stadyumun şekliyle yeniden karşılaştır. Doğruluk değeri bir tahmindir. **Mevcut Konumumu Paylaş** düğmesini kullan ve “Doğu kapısı, mavi bilet gişesinin yanı” yaz. Kart tek bir nokta gönderir. Diğer kapıya geçersen yeni bilgi ver.
+
+Arkadaşın farklı bir sokaktan geliyorsa o yönden görülebilen ikinci bir işaret ekle. Karşılıklı yürüdüğünüzde “Solumda” demek yerine “Tramvay durağının karşısında, 3 ve 4 numaralı kapıların arasında” demek karışıklığı azaltır.
+
+## Henüz konum seçilmediyse
+
+İzin uyarısı uygulamanın konumunu alamadığını gösterir. Velity’nin konum erişimine bak. Konum alınamıyorsa cihazın konum servislerini kontrol edip yeniden dene. Başka yerde buluşacaksan [hedefi seç](/messaging/meeting-place/) ve arkadaşından [rotayı doğrulamasını](/messaging/directions/) iste.

@@ -1,7 +1,8 @@
 ---
 title: Finish a Google or Apple sign-up
-description: Understand why a profile form can appear after choosing an account.
+description: "Sign up for Velity with Apple or Google. Recognize a new profile form, check the selected account and fix an unavailable sign-up button."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1050
 related:
   - gizlilik/first-password
@@ -14,6 +15,16 @@ related:
 
 Use the provider button available on your device. If Velity asks you to complete registration, check the selected identity before picking a handle and entering your birth date.
 
-> **In the app** · Customize your Velity profile and set a password to secure your account.
+> Customize your Velity profile and set a password to secure your account.
+
+## Three screens you might see after approval
+
+- **Your feed.** Open Profile and read the username. A phone with work and personal Google accounts can send you to a familiar-looking profile under the wrong identity.
+- **Two-Step Verification.** Read the masked email address. Continue with the [login code](/getting-started/login-code/) for that address if it is yours. You can return to choose a different account.
+- **Complete your registration.** Stop here if you expected your old posts. Review the email shown, if available. For example, an artist who registered with a personal Google account should check that identity before making a new profile with a studio address.
+
+## Complete a genuinely new profile
 
 Set a separate Velity password and review the terms. Expecting an existing profile? Go back and verify which Google or Apple identity you selected before completing a new profile.
+
+Use at least eight characters for the new password. If the button stays dim, check the [username result](/getting-started/handle/), the name for unsupported symbols and the [confirmed birthday](/getting-started/birthday/). Read the agreement and mark it only if you accept. Save the provider choice alongside your new handle so you can find it on another device.

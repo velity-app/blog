@@ -1,7 +1,8 @@
 ---
-title: Understand a bot’s direct messaging access
-description: Check what starting a bot permits and how to stop it.
+title: "How to start or stop direct messages from a Velity bot"
+description: "Check what grants a bot permission to contact you, turn off direct messages and distinguish your choice from group permissions."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1575
 related:
   - bot/grup-etiketleri
@@ -10,10 +11,20 @@ related:
   - bot/welcome
 ---
 
-**Message access → Start bot**
+Starting a bot or sending it your first direct message allows it to contact you until you stop or block it. A mention in a comment or an interaction in a group doesn't grant this direct messaging permission.
 
-Open the bot’s profile and inspect message access. Starting it or sending the first direct message allows contact. A comment mention alone does not grant that access.
+## Check the bot before starting
 
-> **In the app** · Starting or sending the first message allows this bot to contact you until you stop or block it.
+Suppose a volunteer group uses a bot for shift reminders. A coordinator mentions the bot in the group. You can read its public profile and check the username with the coordinator before opting into direct messages.
 
-Stop the bot or block it to withdraw direct contact. A group administrator manages its group permissions separately.
+1. Open the intended bot's direct conversation and its chat settings. Look for **Message access**.
+2. Read the current status. If messages are disabled and you want direct reminders, choose **Start bot**. A first direct message can also grant access.
+3. Verify **This bot can send you messages**. Type `/` in the chat to inspect available commands. Starting the bot grants permission. You may still have to choose a reminder command if the bot offers one.
+
+## Stop future messages
+
+Return to **Message access** and tap **Stop bot**. Check that messages are disabled. If the bot is temporarily unavailable, the panel may still show an active permission. You can withdraw that permission without waiting for a reply.
+
+## What this changes for your group
+
+Stopping direct messages affects your contact with the bot. A group administrator manages [group permissions](/groups/bot-permissions/) separately. If you still see a bot reply to somebody else in the group after stopping it, check which conversation you are viewing before changing your settings again.

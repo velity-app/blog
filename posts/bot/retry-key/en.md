@@ -1,7 +1,8 @@
 ---
 title: Keep a stable reply key on redelivery
-description: Derive an operation key from the update and the intended effect.
+description: "Reuse a Velity bot send key when the same update returns. Separate delivery retries from two real commands and protect external ticket creation."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1445
 related:
   - bot/repeat-tap
@@ -13,6 +14,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+A support ticket acknowledgement reaches the chat just before the receiver stops. The same update may return when processing resumes. The bot needs to recognize that original operation while still accepting a second ticket from the same person.
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
@@ -55,3 +58,13 @@ node retry-key.mjs
 ```
 
 Send `/ticket` twice. Independent commands have different update IDs. A replay of one delivery must reuse its original key and payload. For external effects persist a separate unique record in your database.
+
+## Compare three inputs locally
+
+Run only the key-building lines in a scratch file with `ctx.updateId` replaced by a test value. Try `A`, `A` and `B`. The first two runs use `ticket:A` and produce the same key. The third uses `ticket:B`. A timestamp or random suffix would break that repeatability. A user ID alone would merge distinct tickets.
+
+If the same update also sends a separate receipt, give that operation a different prefix. Keep the original payload stable on every retry.
+
+## Protect the ticket itself
+
+The send key covers the acknowledgement. Store the update ID with the ticket under a unique constraint and reuse the stored ticket number after a restart. For two separate taps on one sign-up card, use a [reservation key](/bots/repeat-tap/) because those taps carry distinct updates.

@@ -1,7 +1,8 @@
 ---
 title: Toplayıcının neden durduğunu incele
-description: Zaman aşımı ile sayı sınırına ulaşmayı ayır.
+description: "Velity mesaj toplayıcısında süre sonu ile hedefe ulaşmayı ayır. Sıfır, bir ve iki yanıtla dene ve eksik veriyi nasıl işleyeceğini belirle."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1385
 related:
   - bot/one-answer
@@ -11,6 +12,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Yürüyüş grubu başlangıç ve varış yerlerini iki ayrı mesajda istiyor. Süre dolmadan gelen tek yanıt işe yarar ama onunla rota hesaplamaya kalkarsan bir uç eksik kalır. Hem bitiş nedenine hem yanıt sayısına bak.
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
@@ -56,3 +59,15 @@ node collector-timeout.mjs
 ```
 
 Özelde `/sample` gönder. İlkinde 15 saniye yanıt verme. Sonrakinde iki mesaj gönder. Konsolda time ve limit sonuçlarını karşılaştır. Süreç yeniden başlayınca bellekteki toplayıcılar kaybolur.
+
+## Konsolda üç denemeyi karşılaştır
+
+- 15 saniye hiçbir şey gönderme. `time 0` bekle.
+- `İskele` gönderip bekle. `time 1` bekle. İlk mesaj sonuç listesinde kalır.
+- `İskele` ve `Park` sözcüklerini hemen ayrı mesajlarda gönder. Süre dolmadan `limit 2` bekle.
+
+İki satırlı tek mesaj yine bir mesaj sayılır. Toplayıcı `ctx.send` öncesinde başladığından sorunun ulaşması için geçen zaman yanıt süresini kısaltır.
+
+## Eksik alanla devam et
+
+`time 1` durumunda eksik durağı bildir ve [tek yanıt daha al](/bots/one-answer/). İki durağın farklı olduğunu doğrula. İnsanlar tüm rotayı tek seferde yapıştırıyorsa [iki alanlı form](/bots/two-fields/) durakların sınırını belirginleştirir ve zamanlamaya bağımlılığı kaldırır.

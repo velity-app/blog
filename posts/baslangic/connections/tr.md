@@ -1,7 +1,8 @@
 ---
-title: Kimin kimi takip ettiğini kontrol et
-description: Seni takip edenlerle takip ettiğin kişileri ayırt et.
+title: Takipçi ve Takip listeleri arasındaki fark
+description: "Velity’de Takipçi ve Takip listelerini karşılaştır. Kullanıcı adını ara, notlarını kimin görebileceğini ve seni kimin gruba ekleyebileceğini belirle."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1170
 related:
   - baslangic/follow-request
@@ -14,6 +15,18 @@ related:
 
 Profilindeki iki listede de aynı kullanıcı adını ara. Takipçiler seni takip edenleri, takip ettiklerin ise senin seçtiğin kişileri gösterir.
 
-> **Uygulamada** · Takipçileri ve takip edilenleri görmek için bu hesabı takip etmelisin.
+> Takipçileri ve takip edilenleri görmek için bu hesabı takip etmelisin.
 
-Arkadaşın yalnızca takipçilerdeyse takip ettiklerinle sınırlı bir gizlilik seçeneği onu dışarıda bırakabilir. Erişimi herkese açmadan önce bunu kontrol et.
+## İki listeyi tek örnekle karşılaştır
+
+Kendi profilinde `@arda` ifadesini ara ve sonuçların gelmesini bekle. Kullanıcı adlarının tamamını karşılaştır. @ ile arama hem `@arda_cizim` hem de `@arda_kaya` hesabını getirebilir. Adla arama, görünen adında Arda geçenleri de bulabilir. Sekmeyi değiştirip aynı yazımla tekrar kontrol et.
+
+[Notlarını](/privacy/note-audience/) takipçilerine açtığını ve [grup davetlerini](/privacy/group-invites/) takip ettiklerinle sınırladığını varsayalım. Bu iki ayarda Arda’nın hangi listede yer aldığı şu sonuçları doğurur.
+
+- **Yalnızca Takipçi.** Arda notlarının hedef kitlesindedir. Grup daveti filtresinin dışında kalır.
+- **Yalnızca Takip.** Arda grup daveti filtresinden geçer, notlarının hedef kitlesi dışında kalır.
+- **İkisi de.** Birbirinizi takip ediyorsunuz. İki ayardaki koşulları da karşılıyorsunuz.
+
+## Liste açılmıyorsa
+
+Gizli bir profil kendi bağlantı listelerine erişimi sınırlayabilir. Kendi profiline dön ve önceki aramadan kalan metni temizle. [Bekleyen istek](/getting-started/follow-request/) henüz onaylanmış takip sayılmaz. Bu ilişkiye güvenmeden önce profildeki düğmeye bak.

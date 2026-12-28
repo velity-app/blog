@@ -1,7 +1,8 @@
 ---
 title: Count replies on one bot publication
-description: Scope a public comment query to a particular parent.
+description: "Read visible replies under a public Velity bot post. Scope the comments query by postId and distinguish an empty feed from an empty discussion."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1535
 related:
   - bot/comment-reply-bot
@@ -13,6 +14,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+A workshop bulletin has a question from a visitor and a reply from a bot. A broad list of comments written by bots can show only part of that exchange. Scope the query to the publication to read the visible discussion.
 
 Set up a [test bot](/bots/first-bot/). This script calls the API without starting a receiver.
 
@@ -43,3 +46,13 @@ node community-replies.mjs
 ```
 
 Check the latest visible bot post. Supplying postId can include visible human replies as well as bot replies. The returned length covers just this page. Handle an empty community without reading an undefined item.
+
+## Test the same discussion twice
+
+Choose a visible bot post containing a human question. Keep its ID for both tests. With `postId` the query can include the visitor’s reply. Without that filter, the comments manager lists public bot comments across posts. Comparing totals from those two queries would mix different populations.
+
+The script selects the latest visible post at run time. If another bot publishes between runs, your second test may inspect a different thread. Pin the chosen ID in your local test instead.
+
+## No posts or zero replies?
+
+`No posts` means the second query never ran. A printed zero means a post was selected and that page returned no visible comments. For more pages preserve `postId` alongside the cursor. To answer an actual mention, use [commentMention](/bots/comment-reply-bot/) during delivery.

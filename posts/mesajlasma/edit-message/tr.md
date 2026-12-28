@@ -1,7 +1,8 @@
 ---
 title: Süre dolmadan mesajı düzelt
-description: Yanlış buluşma saatini aynı mesajda düzelt.
+description: "Velity’de gönderdiğin metni 15 dakika içinde düzenle. Düzenleme işaretini kontrol et ve süre dolduğunda ya da kart düzenlenemediğinde düzeltme gönder."
 date: 2026-12-28
+updated: 2026-12-29
 order: 8
 related:
   - mesajlasma/retract
@@ -10,10 +11,20 @@ related:
   - mesajlasma/sohbette-arama
 ---
 
-**Mesajlar → Mesaj seçenekleri → Düzenle**
+14.05’te gönderdiğin buluşma mesajında 16.00 yerine 16.30 yazıyor. İlk balonu 14.20’den önce düzelt. **15 dakikalık süre** mesajı gönderdiğinde başlar. Sonradan okumak veya düzenleme alanını açmak süreyi yeniden başlatmaz.
 
-Gönderdikten sonraki 15 dakika içinde kendi metnine basılı tut. Düzenleye dokun, saati değiştir ve onayla. Düzeltilen metindeki düzenleme işaretine bak.
+## İlk metni değiştir
 
-> **Uygulamada** · Mesajın 15 dakikalık düzenleme süresi doldu.
+1. Sohbette kendi gönderdiğin metni basılı tutup **Düzenle** seç. İlk metnin yazı alanına geldiğini kontrol et. Yanıt önizlemesi ayrı bir mesaj oluşturur.
+2. Talimatı “Bugün saat 16.00’da kuzey kapısında buluşuyoruz.” şeklinde güncelle. Süre dolmadan onayla.
+3. Güncellemeyi bekle. İlk balonda **düzenlendi** işaretine ve doğru saate bak. Daha önce başka bir mesaj yazıyorduysan taslağın yazı alanına geri gelebilir. Göndermeden önce oku.
 
-Anket, konum, belge kartı, not yanıtı ve tek görüntülemelik içerikte bu işlem yoktur. Süre kapandıysa düzeltmeyi asıl mesaja yanıt olarak yaz.
+Saat 14.12’de yaptığın ikinci düzeltmenin son saati de 14.20’dir. Süre dolmadan hemen önce düzenlemeyi açıp kaydedemezsen gruba hangi metnin ulaştığını kontrol et. Düzenleme ekranını açmış olmak sana ek süre kazandırmaz.
+
+## Düzenleme seçeneği neden yok?
+
+Yalnızca kendine ait uygun metinleri düzenleyebilirsin. Başkasının mesajında, ankette, konumda, belge kartında, not yanıtında ve [tek görüntülemelik medyada](/messaging/view-once/) bu seçenek yoktur. Daha önce geri aldığın mesajı düzenleyerek geri getiremezsin.
+
+## Süre dolarsa
+
+[Eski mesajı yanıtlayıp](/messaging/reply/) “Düzeltme · 16.00’da buluşuyoruz, yarım saat önce.” yaz. Birileri eski duyuruya göre hareket etmiş olabilecekse de bunu yapabilirsin. Değişiklik kısa süre görünür sonra kaybolursa ikinci bir düzeltme göndermeden önce tekrar bağlanıp güncel metni kontrol et.

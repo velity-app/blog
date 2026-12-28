@@ -1,7 +1,8 @@
 ---
 title: Leave without closing a group
-description: Recognize the owner’s different exit action.
+description: "Leave a Velity group without closing it for everyone, handle a pending ownership transfer and choose a temporary mute if you plan to return."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1113
 related:
   - mesajlasma/hide-chat
@@ -10,10 +11,22 @@ related:
   - groups/transfer
 ---
 
-**Group info → Leave group**
+The theater company is starting a new show without you. The cast still needs its rehearsal chat. Your next step depends on the role shown beside your name in **Group info → Members**.
 
-As a member, open group details and choose Leave group. Check that the dialog concerns your own membership. For a short break, cancel and mute instead.
+## Choose the right exit
 
-> **In the app** · Are you sure you want to leave this group?
+- **Only taking a break?** [Mute the conversation](/messaging/mute/) for a week. You keep your place and can catch up later.
+- **Admin?** Pass on unconfirmed rehearsal dates first. If the group needs another admin, ask the owner to [appoint one](/groups/promote/) before you leave.
+- **Owner?** Arrange a [transfer](/groups/transfer/). Wait until the recipient accepts and the owner badge moves. A pending offer leaves you in charge.
 
-If you see Close group, you still own it. Complete a transfer and check your role before attempting to leave.
+A short note can prevent missed work. “I’m leaving the rehearsal chat today. Elif has the current key list. Please send schedule changes to her.” If members cannot reply, confirm the handoff with Elif privately first.
+
+## Leave as a participant
+
+1. Open the intended group. Compare the title with your other chats, especially if last year’s cast used a similar name.
+2. In **Group info** choose **Leave group**. Read the question. It should ask if you want to leave. Cancel immediately if it asks about closing the group permanently.
+3. Confirm and wait for the conversation list to update. Other members can continue rehearsals in the same group.
+
+## If you need to come back
+
+Arrange a new invitation with someone allowed to [add members](/groups/add-members/). Group capacity and your personal invitation settings still matter. If an ownership offer was addressed to you, leaving clears it. Rejoining alone will not restore the old offer.

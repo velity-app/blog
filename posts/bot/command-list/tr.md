@@ -1,7 +1,8 @@
 ---
 title: Dinleyici açmadan komutları incele
-description: Yayındaki menüyü amaçladığın komut adlarıyla karşılaştır.
+description: "İkinci bir alıcı başlatmadan Velity botunun kayıtlı komutlarını incele. Dağıtım öncesinde ve sonrasında sıralı adları karşılaştır."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1115
 related:
   - bot/komutlar
@@ -11,6 +12,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+Yeni sürüm `/help` komutuna yanıt veriyor ama eskiden çalışan bir kısayol kayboldu. Olay dinleyicisini değiştirmeden önce botun hangi komutları kaydettiğini kontrol et. Ana süreç istekleri yanıtlarken bu listeyi alabilirsin.
 
 [Test botunu](/bots/first-bot/) hazırla. Bu örnek olay dinlemeyi başlatmadan API isteği yapar.
 
@@ -36,3 +39,13 @@ node command-list.mjs
 ```
 
 Yardım örneğinden sonra deneme botunda çalıştır. Sıralı olarak help ve ping bekle. Alım kapalı olduğu için doğrulama ilk istekte olur. Listeyi okumak tanımları korur.
+
+## Sayı kadar adları da karşılaştır
+
+İlk çalıştırmada `['help', 'ping']` ve `Count 2` gördüğünü düşün. Sürüme `venue` eklendi, ikinci sonuç `['help', 'venue']` oldu. Yalnız sayıya baksan sorun görünmezdi. Eksik ad `setCommands` çağrısına verilen listeyi incelemen gerektiğini gösterir. Çağrı bütün listeyi değiştirir.
+
+Üç tanımı da aynı [kayıt adımına](/bots/commands/) koy. Alıcıyı yeniden başlatıp kaydın bitmesini bekle. Listeyi tekrar aldığında sırasıyla `help`, `ping` ve `venue` görmelisin.
+
+## Kayıtlı komut neden sessiz?
+
+Yeni bir komut gönder. Çalışan alıcının komutlara abone olduğunu ve adı bire bir eşleştirdiğini doğrula. Liste almak yalnızca okuma erişimini doğrular. Okuma hatasını başarılı ama boş bir sonuçtan ayır. Geçici bir okuma sorunu yüzünden tanımları yeniden yazma.

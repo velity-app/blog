@@ -1,7 +1,8 @@
 ---
-title: Tanımadığın bir cihazı kontrol et
-description: Hangi oturumu kapatacağına cihaz işareti ve son etkinliğe göre karar ver.
+title: Açık oturumları incele ve diğer cihazlardan çık
+description: "Velity açık oturumlarında cihaz adlarını son kullanımla eşleştir. Tek cihazdan veya elindeki telefon dışındaki tüm cihazlardan çıkış yap."
 date: 2026-12-28
+updated: 2026-12-29
 order: 6
 related:
   - baslangic/add-account
@@ -21,3 +22,15 @@ Elindeki telefonda **Ayarlar → Güvenlik → Açık oturumlar** bölümüne gi
 ## Diğer cihazlardan çıkış yap
 
 Kaybolan telefonu ayıramıyorsan **Diğer oturumları kapat** seçeneğini kullan. Mevcut oturumun açık kalır, diğer cihazlardan çıkış yapılır. Birinin parolanı bildiğini düşünüyorsan başka cihazda yeniden giriş yapmadan [parolanı değiştir](/privacy/change-password/).
+
+## Aynı adı taşıyan iki telefon
+
+Cuma günü yeni telefona geçtin, çizim yapmak için tabletini de kullanmaya devam ediyorsun. Eski ve yeni telefonunun model adı aynı görünüyor. Tabletin oturumunu etkilemeden tek bir oturumu bitirmek istiyorsun. Her satırdaki iki ipucuna birlikte bak.
+
+- **Telefon, Bu cihaz.** Şu anda kullandığın oturum. Bu satırda kaldırma düğmesi bulunmaz. Amacın elindeki cihazdan ayrılmaksa [çıkış yap](/getting-started/logout/).
+- **Tablet, cumartesi öğleden sonra.** Yemekten sonra Velity’yi orada açtığını hatırlıyorsun. Ayrıntılar uyuyorsa bağlantı açık kalabilir.
+- **İkinci telefon, cuma sabahı.** Eski telefonu son kez aktarımdan önce kullanmıştın. Eşleşmeden eminsen yalnızca bu oturumu kaldır.
+
+## Kalan oturumları doğrula
+
+Son kullanım zamanı bir etkinlik ipucudur. Telefonun kimin elinde olduğunu tek başına göstermez. Saatleri açıklayamıyorsan [kayıp telefon adımlarını](/privacy/lost-phone/) izle. [Birden fazla hesap](/getting-started/add-account/) kullanıyorsan incelemeyi etkilenen her profilde tekrarla. Bir profilin oturumunu kaldırmak diğer hesabın durumu hakkında bilgi vermez.

@@ -1,7 +1,8 @@
 ---
 title: Why an old attachment won’t open
-description: Distinguish expiration from deletion and a temporary loading failure.
+description: "Read Velity’s expired media messages, distinguish the 15-day retention limit from deletion or a view-once opening and decide when to retry."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1192
 related:
   - mesajlasma/sohbette-arama
@@ -10,10 +11,23 @@ related:
   - paylasim/photo-set
 ---
 
-**Messages → Media expired**
+You can still see a message about an invoice, yet tapping the document no longer opens it. Read the text on the card before retrying. A conversation can retain the context after an attachment becomes unavailable.
 
-Read the placeholder. A 15-day expiry, an opened view-once item and removal by the sender are different states. Retrying a download cannot restore expired bytes.
+## Identify the state
 
-> **In the app** · The 15-day retention period has ended
+- **Retention period ended.** Older chat attachments can expire after 15 days. Reconnecting cannot bring the original file back.
+- **Opened.** A [view-once item](/messaging/view-once/) can become unavailable immediately after opening, even if it was sent today.
+- **Deleted by the sender.** The sender removed the media. Check whether they posted a replacement.
+- **Removed under community rules.** This indicates a moderation decision. Retrying the download will not restore it.
 
-For an expired working document, ask the owner for a fresh copy if appropriate. For a temporary load error, restore connectivity and try the existing card.
+## Distinguish a loading problem
+
+If the card shows a temporary load error with no removal reason, restore connectivity and try the existing attachment once. Compare it with a recent file in the same chat. If both fail, investigate the connection before asking anyone to upload again.
+
+## Request the correct replacement
+
+[Search the conversation](/messaging/search-a-chat/) for words from the invoice discussion, check later revisions and [reply to the original message](/messaging/reply/). Include enough information for the sender to identify the right copy.
+
+> Could you resend invoice-may-v2.pdf from May 10? The attachment has expired. I need the version with the corrected delivery address.
+
+If you are allowed to retain a [working document](/messaging/document/), keep the current version in the project’s storage. A pinned message does not extend file retention.

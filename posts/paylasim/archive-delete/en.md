@@ -1,7 +1,8 @@
 ---
-title: Check an archive deletion before confirming
-description: Avoid permanently removing a memory while cleaning up filters.
+title: "How to permanently delete a Velity archive memory"
+description: "Distinguish filtering from permanent deletion, check duplicate-looking stories and confirm that only the intended memory was removed."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1244
 related:
   - paylasim/delete-post
@@ -9,10 +10,22 @@ related:
   - paylasim/archive-calendar
 ---
 
-**Settings → Archive → Delete**
+**Delete** in Memory options can permanently remove the underlying story or post and its media. Treat it as destructive even if the item is still published. If you only want a cleaner view, start with the archive filters.
 
-Open the memory and verify its date and type. To hide deleted entries from the current view, change filters. To remove the archive record itself, hold the item and choose Delete.
+## Choose the action that fits
 
-> **In the app** · Are you sure you want to permanently delete this archived memory?
+To browse past stories without deleted records, select **Stories → Expired**. To concentrate on one trip, [choose a date](/sharing/archive-calendar/). Both changes affect what you see.
 
-Read the permanent deletion prompt. Cancel if you need that copy or only wanted to remove a public post from your profile.
+If you want to remove a feed announcement, review [the post's own deletion controls](/sharing/delete-post/). If you saved somebody else's work, [remove the bookmark](/sharing/saved/). Neither task requires permanently deleting an archive memory.
+
+## Verify the exact item
+
+Imagine two rehearsal clips with identical opening frames. One has a false start and the other is the only recording of a complete performance.
+
+1. Open **Settings → Archive**. Choose the category and find the day. Tap the day to inspect its entries before opening options.
+2. Play each clip through the point where they differ. Check the date. Keep an independent copy of anything you need before going further.
+3. Open **Memory options → Delete** on the unwanted item. Read the permanent deletion prompt. If you cannot distinguish the two clips, cancel.
+
+## Check the result
+
+After confirming, refresh the same month with status set to **All**. Open the remaining recording to verify it. If a deletion error appears, refresh before trying again. An item can move in the grid after an update, so never repeat the action based on its position alone.

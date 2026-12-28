@@ -1,7 +1,8 @@
 ---
 title: Why a second message has to wait
-description: Tell a pending request from a connection problem.
+description: "Tell a pending Velity message request from a failed send, write a useful first introduction and know when the recipient must act."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1032
 related:
   - gizlilik/read-receipts
@@ -10,10 +11,24 @@ related:
   - mesajlasma/accept-request
 ---
 
-**Messages**
+You sent “Hi” to a designer and planned to describe your project in a second message. The conversation now says **Your request is pending**. The recipient has to accept before you can continue, even if your phone is online.
 
-Read the status inside the conversation. Pending means the recipient still needs to accept. If requests are closed, their privacy settings currently prevent this contact.
+## Read the exact status
 
-> **In the app** · Your request is pending. Continue when it is accepted.
+- **Your request is pending.** Wait for the other account to [review the request](/messaging/accept-request/). A missing read receipt cannot tell you whether the person looked at it.
+- **This account is not accepting messages right now.** Their [contact preferences](/privacy/requests/) can prevent a new request. Respect that setting.
+- **Waiting to send** or **Not sent** on a bubble refers to delivery. Check the connection and follow the [retry steps](/messaging/retry-send/) only for a failed message.
 
-Retry belongs to a message marked Not sent. Repeating an introduction cannot approve a request on behalf of the recipient.
+## Make the first message self-contained
+
+For your next introduction, include who you are, the shared context and one question the recipient can answer without seeing an attachment.
+
+> Hi Selin, I’m Ali from yesterday’s poster workshop. We discussed a June exhibition. Are you available to talk about designing the invitation next week?
+
+Leave private addresses and client files out until you have confirmed the account and the recipient wants to continue.
+
+For a lost item, an opening such as “I found a green notebook after the 10:00 class. Did you leave one behind?” lets the recipient recognize the situation. They can confirm identifying details privately after accepting.
+
+## After acceptance
+
+Return to the same conversation. Once sending is available, add the missing context. Avoid opening a second account or asking someone to keep resending your introduction. Neither can approve the original request.

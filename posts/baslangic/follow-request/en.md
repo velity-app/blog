@@ -1,7 +1,8 @@
 ---
 title: Follow a private profile
-description: Know when a follow request is waiting for approval.
+description: "Send or cancel a follow request on Velity. See what Requested means on a private profile and check access after approval."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1160
 related:
   - baslangic/follow-alerts
@@ -14,6 +15,18 @@ related:
 
 Verify the @handle, tap Follow once and look for Requested. Leave the request pending while the account owner decides.
 
-> **In the app** · Send a follow request to see their posts.
+> Send a follow request to see their posts.
+
+## Follow the button through each state
+
+A classmate shares a private sketchbook as `@ada_ciziyor`. You find the account, see the profile photo and get a private account notice where the sketches would be. Opening the profile has not yet sent a request.
+
+1. Tap **Follow**. If the person already follows you the invitation may say **Follow back**. Wait for the request to finish.
+2. **Requested** means the owner still needs to decide. Tapping it again withdraws your request. Use this if you accidentally picked the wrong Ada.
+3. Once you see **Following**, open the Posts tab. Use your [Following list](/getting-started/connections/) to double-check the exact handle. Tapping Following can start an unfollow confirmation.
+
+## The profile still looks empty
 
 A private profile may still appear in search. Reopen it after acceptance to see its posts. An empty posts tab can also mean nothing has been published.
+
+Check whether you are looking at Reels or Reposts instead of Posts. If you use [two accounts](/getting-started/add-account/), confirm which one requested access. Approval for your personal account does not grant your club profile access too.

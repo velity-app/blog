@@ -1,7 +1,8 @@
 ---
 title: Yardım eklerken mevcut komutları koru
-description: Yardım metnini sohbet menüsünün kullandığı listeden oluştur.
+description: "Velity botunda /ping komutunu koruyarak /help ekle. Yardım metnini komut listesinden üret ve menüde görünüp yanıt vermeyen komutları düzelt."
 date: 2026-12-28
+updated: 2026-12-29
 order: 11
 related:
   - bot/parametreler
@@ -13,6 +14,8 @@ tags:
   - JavaScript
   - SDK
 ---
+
+İki dosya tek başına sorunsuz çalışabilir. Birincisi `ping`, ikincisi `help` komutunu kaydediyorsa peş peşe çalıştırınca sunucuda yalnızca son liste kalır. Başlangıçta tek bir dizi oluştur. Modüller kendi komutlarına gelen istekleri işlesin.
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
@@ -49,3 +52,17 @@ node commands.mjs
 ```
 
 Önce `/help` ile iki satırı eğik çizgi menüsüyle karşılaştır. Ardından `/ping` dene. setCommands çağrısına yalnızca help verirsen ping silinir. Başında eğik çizgi olmayan en fazla 50 farklı ad kaydet.
+
+## Üçüncü komut için iki yeri değiştir
+
+1. `commands` dizisine `{ name: 'room', description: 'Find the studio' }` ekle. Diğer satırları koruyarak dinleyiciyi yeniden başlat.
+2. `/help` yaz. Son satırda `/room — Find the studio` çıkmalı. Eğik çizgiyi ve satır sonlarını diziden metin üreten kod ekliyor.
+3. `/room` komutunu dene. Henüz onu karşılayan bir koşul yok. Ping satırının yanına `if (ctx.name === 'room') return ctx.reply('Studio B')` ekleyip yeniden başlat. Üç komutu da sına.
+
+Menüyü Türkçeleştirirken açıklamayı “Stüdyoyu bul” yapabilirsin. Komut adı aynı kalırsa daha önce sabitlenmiş iletilerdeki tarifler çalışmaya devam eder.
+
+## Menü ile yanıt uyuşmuyorsa
+
+Önce [sunucudaki listeyi](/bots/command-list/) yerel diziyle karşılaştır. Eksik bir satır, kaydın başarısız olmasından veya listenin sonradan değişmesinden kaynaklanabilir. Kayıtlı komut yanıtsızsa yönlendirmeyi ve olay teslimini incele. Grupta [botu açıkça seç](/bots/group-mentions/).
+
+Adı küçük İngilizce harfle başlat. Devamında küçük İngilizce harf, rakam veya alt çizgi kullan. Ad en fazla 32 karakter olabilir. Açıklamayı tek satırda ve 100 Unicode kod noktası içinde tut. Modülleri birleştirirken aynı adı iki kez kaydetme. Yapılandırma okunamadığında boş dizi gönderirsen menüyü temizlersin.

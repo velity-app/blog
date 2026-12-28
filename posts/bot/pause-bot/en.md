@@ -1,17 +1,30 @@
 ---
-title: Pause a bot during maintenance
-description: Understand what happens to pending events and the old key.
+title: "When to pause a Velity bot and how to resume it"
+description: "Choose between restarting a receiver and pausing a bot, account for discarded events and restore service with a fresh API key."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1565
 related:
   - bot/bot-slot
   - bot/rotate-key
 ---
 
-**Settings → Bot → Pause bot**
+**Pause bot** discards pending events and requires a new API key to resume. Use it when you intend to end the bot's current access and accept that loss. For a routine software update, first consider a controlled receiver restart.
 
-For a routine restart, stop the process cleanly. The management panel’s Pause action discards pending events. Verify the bot and confirm only when that loss is acceptable.
+## Plan a routine restart
 
-> **In the app** · New API key required
+Suppose a club bot handles event registrations. The [Node.js receiver](/bots/first-bot/) calls `stop()` on shutdown. That interrupts a waiting poll and lets a running handler finish. Allow the process to exit, deploy the update and start one receiver with the existing valid key.
 
-To resume, rotate the key and update the receiver configuration. Test a new event rather than waiting for discarded events to return.
+Keep the interruption short. Delivery attempts have a limited lifetime of at most 15 minutes. An unacknowledged event may be delivered again, so check your own registration records before counting a second booking.
+
+## Pause deliberately
+
+1. Open **Settings → Bot** and select the correct username. Review any unfinished work in your own system. Record which requests you may need to reconcile manually.
+2. Under **Access and security**, choose **Pause bot**. Read the warning about losing queued events before confirming.
+3. Verify **New API key required**. Stop any receiver still attempting to connect with the invalid key.
+
+## Bring the bot back
+
+[Rotate the key](/bots/rotate-key/), update the deployment and start a fresh receiver. Send a new read-only command and check that one reply arrives. Compare the registration list with confirmations already sent. If a request is missing, ask the affected person to resubmit only after ruling out an existing booking.
+
+To stop a bot messaging just your personal account, use [Message access](/bots/bot-contact/) instead.

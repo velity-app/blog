@@ -1,7 +1,8 @@
 ---
-title: Remove a post from the feed
-description: Check the difference between deleting a post and removing a bookmark.
+title: "How to delete your own Velity post from the feed"
+description: "Check the author, identify a saved post or repost and verify what remains in your profile and private archive after deletion."
 date: 2026-12-28
+updated: 2026-12-29
 order: 1054
 related:
   - paylasim/archive-delete
@@ -10,10 +11,24 @@ related:
   - paylasim/quote
 ---
 
-**Post options → Delete**
+Before deleting a post, identify what you want to disappear. A workshop flyer can appear as your own announcement, someone else's original saved for reference and a repost on your profile. Each has a different control.
 
-Open your own published post from Profile. Use post options and check the removal prompt. For somebody else’s saved item, choose Remove from saved instead.
+## Find the right copy
 
-> **In the app** · This post will be removed from your profile and the feed.
+Open the item from **Profile** and read the username above the text. If there is a quoted post inside the card, check the outer author too. Your commentary and the quoted source are separate posts.
 
-After confirming deletion, check your profile. An entry in the private archive can remain as a record even when its media is unavailable.
+For someone else's flyer in [Saved](/sharing/saved/), remove the bookmark. To stop passing along a flyer you reposted, [undo the repost](/sharing/repost/). Neither action deletes the author's original announcement.
+
+## Delete the outdated announcement
+
+Imagine you published two flyers for the same class. The first says **Tuesday at 18:00**. The replacement says **Wednesday at 19:00**. The cover photos are identical.
+
+1. Open the Tuesday post. Read the full caption and compare the printed time with the new flyer. Keep any wording or original file you still need outside Velity.
+2. Open **Post options → Delete**. Read the prompt about removal from your profile and the feed. Cancel if the author or date is uncertain.
+3. Confirm once. Return to your profile and open the remaining announcement. Check that Wednesday's details are intact.
+
+## Why an archive entry may remain
+
+Your [private archive](/sharing/archive-state/) can retain a record of a deleted item, even when the picture is unavailable. Its presence alone doesn't establish that followers can still see the post. Don't rely on that record to recover the file.
+
+If people already received the incorrect time in chat, send the correction there too. Removing the feed entry cannot update a screenshot or a copied schedule.
