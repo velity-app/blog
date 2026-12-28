@@ -1,37 +1,63 @@
 ---
-title: Validate command arguments
-description: Read a phrase with /echo and handle missing input.
+title: Accept a multiword title
+description: Read a final STRING option and reject blank text before formatting it.
 date: 2026-12-28
-order: 8
-tags: [JavaScript, Node.js, SDK]
+order: 1025
+related:
+  - bot/komutlar
+  - bot/butonlar
+  - bot/ilk-bot
+  - bot/quoted-options
+tags:
+  - Node.js
+  - JavaScript
+  - SDK
 ---
 
-For `/echo hello world`, both words should appear in the reply. A final `STRING` option takes the remaining words together.
+Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
 ## Define a text option
 
-Stop the previous process. Save this standalone example as `echo.mjs` in the same directory. The test bot's menu will now contain only `/echo`.
+`arguments.mjs`
 
 ```js
-import { Client, intents } from "velity"
-
-const bot = new Client({ intents: [intents.Commands] })
-bot.once("ready", () => bot.setCommands([{
-  name: "echo", description: "Repeat a phrase",
-  options: [{ name: "text", type: "STRING", required: true, description: "Phrase" }]
-}]))
-bot.on("command", ctx => {
-  if (ctx.name !== "echo") return
-  const text = ctx.options.getString("text")
-  if (!ctx.options.valid || !text?.trim()) return ctx.reply("/echo hello")
-  return ctx.reply(text)
+import { Client, Intents } from 'velity'
+const token = process.env.VELITY_BOT_TOKEN
+if (!token) throw Error('Missing VELITY_BOT_TOKEN')
+const bot = new Client({ intents: [Intents.Commands] })
+process.once('SIGINT', () => bot.stop())
+process.once('SIGTERM', () => bot.stop())
+bot.once('ready', () =>
+  bot.setCommands([
+    {
+      name: 'title',
+      description: 'Accept a multiword title',
+      options: [
+        {
+          name: 'text',
+          description: 'text',
+          type: 'STRING',
+          required: true,
+        },
+      ],
+    },
+  ]),
+)
+bot.on('command', async (ctx) => {
+  if (ctx.name !== 'title') return
+  const title = ctx.options.getString('text')?.trim()
+  if (!ctx.options.valid || !title)
+    return ctx.reply('Try /title Evening walk')
+  return ctx.reply('Agenda · ' + title.slice(0, 120))
 })
-process.once("SIGINT", () => bot.stop())
-await bot.login(process.env.VELITY_BOT_TOKEN)
+
+await bot.login(token)
 ```
 
 ## Try an empty value
 
-Run `node echo.mjs`. Send `/echo hello world` and look for `hello world` in the reply. If a request arrives without text, the bot shows a usage example.
+```sh
+node arguments.mjs
+```
 
-Keep the option definition and the argument to `getString` in sync. A mismatched name returns `undefined`.
+Try `/title evening photo walk`. The last string consumes the remaining words. Test the guard with an empty argument if your client allows submission. A required value may also be blocked by the composer.

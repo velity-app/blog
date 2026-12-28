@@ -1,27 +1,29 @@
 ---
-title: Your first steps on Velity
-description: Set up your account, choose a username and get ready to share your first photo.
+title: From sign-up to your first post
+description: Pick a username people can find, verify your email and decide who gets to see your first photo.
 date: 2026-12-28
 order: 1
-tags: [sign up, profile, username, account]
-related: [gizlilik/hesap, paylasim/hikaye]
+related:
+  - gizlilik/hesap
+  - paylasim/hikaye
+  - baslangic/handle
+  - baslangic/email-code
 ---
-
-Download Velity from the [App Store](https://apps.apple.com/app/id6840405539) or [Google Play](https://play.google.com/store/apps/details?id=com.kilicdev.velity). If you already have an account, select **Log in**. Otherwise, have your email address handy.
 
 ## Create an account
 
-1. Tap **Create account** on the welcome screen.
-2. Enter your email. When prompted, enter the verification code from your inbox. Check the address and your spam folder if it hasn't arrived.
-3. Choose a display name and a username. Usernames can contain 3–30 lowercase Latin letters, digits and underscores.
-4. Set a password. Read the terms of use and privacy policy, then finish signing up if you agree.
+Install Velity from the [App Store](https://apps.apple.com/app/id6840405539) or [Google Play](https://play.google.com/store/apps/details?id=com.kilicdev.velity). Have access to your email before starting.
 
-For example, your profile can show **Deniz Yılmaz** while friends find you by `deniz_yilmaz`. If it's taken, try adding a number.
+1. Choose **Create account**. Enter your address and follow the [verification prompt](/getting-started/email-code/). An image challenge asks for the digits in the picture. The email step uses the code in your inbox.
+2. Set a password. Use at least eight characters. Pick a unique username, enter your name and confirm your date of birth. You must be at least 13.
+3. Review the terms and privacy policy. Finish registration if you agree.
+
+Already registered? Use **Log in** with your email or username. [Reset your password](/getting-started/reset-password/) if needed.
 
 ## Edit your profile
 
-Tap **Edit profile**. Add a short bio about your interests. Under **Links**, enter a title and address for your portfolio or personal site. Save your changes and check how the link appears on your profile.
+Open **Profile → Edit profile**. Keep the name friends recognize, for example **İpek Işık**, and use a handle they can type, such as `ipek_isik`. Add a short bio and paste a full address into **Links**. Save, reopen your profile and check the link destination.
 
 ## Choose your first post
 
-To share a photo with followers only, check your [private account settings](/privacy/account/#make-your-account-private). To share a moment for 24 hours, [create a story](/sharing/first-story/). You can adjust the framing and add text before posting.
+For a small audience, [review your privacy settings](/privacy/account/) first. Use a [post](/sharing/new-post/) for a timetable people need next week or a [story](/sharing/first-story/) for today’s update. Check the active username before publishing if you have added a second account.

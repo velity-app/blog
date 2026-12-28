@@ -1,27 +1,29 @@
 ---
-title: Velity’ye ilk adım
-description: Hesabını oluştur, profilini düzenle ve ilk paylaşımın için hazırlan.
+title: Kayıttan ilk paylaşıma
+description: Kullanıcı adını seç, e-postanı doğrula ve ilk fotoğrafını kimlerin göreceğine karar ver.
 date: 2026-12-28
 order: 1
-related: [gizlilik/hesap, paylasim/hikaye]
-tags: [kayıt, profil, kullanıcı adı, hesap]
+related:
+  - gizlilik/hesap
+  - paylasim/hikaye
+  - baslangic/handle
+  - baslangic/email-code
 ---
-
-Velity’yi [App Store](https://apps.apple.com/app/id6840405539) veya [Google Play](https://play.google.com/store/apps/details?id=com.kilicdev.velity) üzerinden indir. Hesabın varsa **Giriş yap** ile devam edebilirsin. İlk kez katılıyorsan e-posta adresini hazır bulundur.
 
 ## Hesabını oluştur
 
-1. Karşılama ekranında **Hesap oluştur** seçeneğine dokun.
-2. E-posta adresini gir. Uygulama doğrulama istediğinde gelen kutundaki kodu yaz. Kod gelmediyse adresi ve gereksiz posta klasörünü kontrol et.
-3. Adını ve kullanıcı adını belirle. Kullanıcı adında 3–30 karakter kullanabilirsin. Küçük Latin harfleri, rakamlar ve alt çizgi kabul edilir.
-4. Parolanı belirle. Kullanım koşullarını ve gizlilik politikasını incele. Kabul ediyorsan kaydı tamamla.
+Velity’yi [App Store](https://apps.apple.com/app/id6840405539) veya [Google Play](https://play.google.com/store/apps/details?id=com.kilicdev.velity) üzerinden indir. Başlamadan önce e-postana erişebildiğinden emin ol.
 
-Örneğin profilinde **Deniz Yılmaz** adı görünebilir. Arkadaşlarına vereceğin kullanıcı adı ise `deniz_yilmaz` olabilir. Ad daha önce alınmışsa sonuna bir sayı eklemeyi deneyebilirsin.
+1. **Hesap oluştur** seçeneğine dokun. Adresini girip [doğrulama adımını](/getting-started/email-code/) izle. Görsel soruda resimdeki rakamlar, e-posta adımında gelen kutundaki kod gerekir.
+2. En az sekiz karakterlik bir parola belirle. Benzersiz bir kullanıcı adı seç, adını gir ve doğum tarihini doğrula. En az 13 yaşında olmalısın.
+3. Koşulları ve gizlilik politikasını oku. Kabul ediyorsan kaydı tamamla.
+
+Hesabın varsa e-postan veya kullanıcı adınla **Giriş yap**. Gerekirse [parolanı sıfırla](/getting-started/reset-password/).
 
 ## Profilini düzenle
 
-Profilindeki **Profili düzenle** düğmesine dokun. Biyografine birkaç kelimeyle ilgi alanlarını yaz. Bir portfolyon veya kişisel siten varsa **Bağlantılar** alanına adresini ve bağlantı başlığını ekle. Değişiklikleri kaydedip profiline döndüğünde başlığın anlaşılır olduğundan emin ol.
+**Profil → Profili düzenle** bölümünü aç. Ad alanında arkadaşlarının tanıdığı **İpek Işık** adını koruyup kullanıcı adında `ipek_isik` gibi kolay yazılan bir seçenek kullanabilirsin. Kısa bir biyografi yazıp bağlantı alanına tam adresi yapıştır. Kaydet, profilini tekrar aç ve bağlantının hedefini kontrol et.
 
 ## İlk paylaşımını seç
 
-Bir fotoğrafı yalnızca takipçilerinle paylaşmak istiyorsan önce [gizli hesap ayarını](/privacy/account/#make-your-account-private) kontrol et. Bir anı 24 saatliğine paylaşmak içinse [ilk hikâyeni oluştur](/sharing/first-story/). Fotoğrafı yayımlamadan önce kadrajını ve üzerindeki metni düzenleyebilirsin.
+Küçük bir kitleye sesleniyorsan önce [gizlilik ayarlarına](/privacy/account/) bak. Gelecek hafta da gerekecek bir program için [gönderiyi](/sharing/new-post/), bugünkü gelişme için [hikâyeyi](/sharing/first-story/) seç. İkinci hesap eklediysen yayımlamadan önce etkin kullanıcı adını kontrol et.

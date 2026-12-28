@@ -1,26 +1,25 @@
 ---
-title: Sohbette mesaj arama
-description: Eski bir mesajı, bağlantıyı veya belgeyi konuşmayı geriye kaydırmadan bul.
+title: Sohbette dosya veya mesaj bul
+description: Dosya adı, bağlantı parçası veya birkaç kelimeyle eski konuşmaya dön.
 date: 2026-12-28
 order: 2
-related: [gizlilik/hesap]
-tags: [sohbet, grup, dosya, arama]
+related:
+  - mesajlasma/document
+  - mesajlasma/expired-media
+  - mesajlasma/timestamps
+  - mesajlasma/edit-message
 ---
-
-Bir arkadaşın geçen hafta buluşacağınız yerin bağlantısını gönderdi. Günü hatırlamıyorsun ama mekânın adını biliyorsun. Sohbet aramasıyla o adı içeren mesajlara doğrudan gidebilirsin.
 
 ## Aramayı aç
 
-1. Mesajın geçtiği konuşmayı aç.
-2. Sohbet menüsünden **Sohbette ara** seçeneğini seç. Grup konuşmalarında bu seçeneğe grup bilgilerinden de ulaşabilirsin.
-3. Arama alanına hatırladığın bir kelimeyi yaz. Bir belge arıyorsan dosya adının ayırt edici bir bölümünü dene.
+Konuşmayı açıp **Sohbet ayarları → Sohbette ara** yolunu izle. Düzeltilmiş bütçeyi aradığını ama tarihi hatırlamadığını düşün. Önce `bütçe` yaz. Bu arama seçili sohbetin içinde çalışır. Mesaj listesindeki arama ise [konuşmayı bulmana](/messaging/older-chats/) yardım eder.
 
 ## Sonuçlar arasında gezin
 
-Sayaç bulunduğun eşleşmeyi ve toplam sonuç sayısını gösterir. Örneğin **2 / 5**, beş sonuçtan ikincisine baktığın anlamına gelir. **Önceki sonuç** ve **Sonraki sonuç** düğmeleriyle ilerle. Doğru mesajı bulduğunda çevresindeki konuşmayı da okuyabilirsin.
+1. Eşleşme sayacını bekle. Birden fazla sonuç varsa önceki ve sonraki eşleşme düğmeleriyle gez.
+2. Her sonucun çevresindeki mesajları oku. İlk ekin ardından düzeltilmiş bir sürüm gönderilmiş olabilir.
+3. Dosya için `haziran.csv`, bağlantı için adresin ayırt edici bir parçasını dene. Sorguyu 100 karakter içinde tut.
 
 ## Aradığını bulamazsan
 
-- Bir bağlantı için adresin tamamı yerine alan adını dene.
-- Belge adında boşluk veya alt çizgi olup olmadığından emin değilsen tek kelimeyle ara.
-- Doğru sohbette olduğunu kontrol et. Bu arama yalnızca açık konuşmayı kapsar.
+Doğru sohbette olduğunu ve yazımı kontrol et. Sunucu uyumluluk uyarısı aramanın çalışamadığını belirtir. Sonuç, [ekinin süresi dolmuş](/messaging/expired-media/) eski bir mesaja götürebilir. Bu durumda yeni kopya gerekebilir.

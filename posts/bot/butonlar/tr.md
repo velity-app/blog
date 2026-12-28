@@ -1,41 +1,64 @@
 ---
-title: Mesaja etkileşimli düğme ekle
-description: Bir buluşma kartı gönder ve düğmeye dokunan kişiye konumu göster.
+title: İki düğmeli program kartı oluştur
+description: Görünen etiket değişse de dokunuşu sabit kimliğiyle yönlendir.
 date: 2026-12-28
-order: 9
-tags: [JavaScript, Node.js, SDK]
+order: 1035
+related:
+  - bot/parametreler
+  - bot/komutlar
+  - bot/single-select
+  - bot/multi-select
+tags:
+  - Node.js
+  - JavaScript
+  - SDK
 ---
 
-/trip komutu bir kart oluşturacak. Buluşma noktası ise kullanıcı düğmeye dokunduğunda ayrı bir mesaj olarak gelecek.
+[Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
 ## İki olayı dinle
 
-Önceki süreci kapat ve `trip.mjs` dosyasına bu örneği kaydet. Komutlar için `Commands`, düğme için `Interactions` aboneliği gerekiyor.
+`buttons.mjs`
 
 ```js
-import { Client, intents } from "velity"
-
-const bot = new Client({ intents: [intents.Commands, intents.Interactions] })
-bot.once("ready", () => bot.setCommands([
-  { name: "trip", description: "Plan a trip" }
-]))
-bot.on("command", ctx => {
-  if (ctx.name !== "trip") return
-  return ctx.reply("Kadıköy", {
-    components: [{ type: "button", custom_id: "meet", label: "📍" }]
+import { Client, Intents } from 'velity'
+const token = process.env.VELITY_BOT_TOKEN
+if (!token) throw Error('Missing VELITY_BOT_TOKEN')
+const bot = new Client({
+  intents: [Intents.Commands, Intents.Interactions],
+})
+process.once('SIGINT', () => bot.stop())
+process.once('SIGTERM', () => bot.stop())
+bot.once('ready', () =>
+  bot.setCommands([
+    {
+      name: 'agenda',
+      description: 'Build an agenda with two buttons',
+      options: [],
+    },
+  ]),
+)
+bot.on('command', async (ctx) => {
+  if (ctx.name !== 'agenda') return
+  return ctx.reply('Workshop', {
+    components: [
+      { type: 'button', custom_id: 'time', label: 'When?' },
+      { type: 'button', custom_id: 'place', label: 'Where?' },
+    ],
   })
 })
-bot.on("interaction", ctx => {
-  if (ctx.type === "button" && ctx.custom_id === "meet") {
-    return ctx.reply("📍 Kadıköy İskelesi")
-  }
+bot.on('interaction', (ctx) => {
+  if (ctx.type !== 'button') return
+  if (ctx.custom_id === 'time') return ctx.reply('18:30')
+  if (ctx.custom_id === 'place') return ctx.reply('Studio B')
 })
-process.once("SIGINT", () => bot.stop())
-await bot.login(process.env.VELITY_BOT_TOKEN)
+await bot.login(token)
 ```
 
 ## Düğmeyi kontrol et
 
-`node trip.mjs` çalıştır. Sohbette `/trip` gönderip konum simgesine dokun. Yanıtta **Kadıköy İskelesi** görünmeli. Etiketi değiştirsen bile düğmenin kimliği `meet` olarak kalabilir.
+```sh
+node buttons.mjs
+```
 
-Her dokunuş yeni bir etkileşim oluşturur. Bir kayıt işlemi eklersen aynı kişinin ikinci dokunuşunda ikinci bir kayıt açılmadığını da sınamalısın.
+`/agenda` gönderip iki düğmeyi dene. Yalnızca ilk etiketi değiştirip yeni kart gönder. Başlangıç saati yine görünmeli. Her dokunuş yeni olaydır, geri alınamaz işlemi doğrudan düğmeye bağlama.

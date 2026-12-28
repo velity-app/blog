@@ -1,0 +1,58 @@
+- title:
+    en: Your account and profile
+    tr: Hesabın ve profilin
+  sections:
+    - title:
+        en: Signing up
+        tr: Kayıt
+      posts:
+        - ilk-adimlar
+        - email-code
+        - handle
+        - birthday
+        - existing-user
+        - social-signup
+    - title:
+        en: Getting back in
+        tr: Hesaba dönüş
+      posts:
+        - login-code
+        - reset-password
+        - add-account
+        - logout
+        - update
+    - title:
+        en: Profile details
+        tr: Profil ayrıntıları
+      posts:
+        - rename-user
+        - name
+        - bio
+        - profile-link
+        - photo
+    - title:
+        en: Connections and reach
+        tr: Bağlantılar ve erişim
+      posts:
+        - follow-request
+        - connections
+        - remove-follower
+        - profile-insights
+        - badges
+    - title:
+        en: Display and data
+        tr: Ekran ve veri
+      posts:
+        - language
+        - keyboard-send
+        - awake
+        - data-saver
+    - title:
+        en: Notification controls
+        tr: Bildirim denetimleri
+      posts:
+        - missing-alerts
+        - messages-only
+        - follow-alerts
+        - interaction-alerts
+        - app-sounds

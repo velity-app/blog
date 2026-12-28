@@ -1,26 +1,25 @@
 ---
-title: Find a message in a chat
-description: Locate an old message, link or document without scrolling back through a conversation.
+title: Find a file or message in a busy chat
+description: Use a filename, a link fragment or a few words to return to the original conversation.
 date: 2026-12-28
 order: 2
-tags: [chat, group, files, search]
-related: [gizlilik/hesap]
+related:
+  - mesajlasma/document
+  - mesajlasma/expired-media
+  - mesajlasma/timestamps
+  - mesajlasma/edit-message
 ---
-
-A friend sent a link to a meeting spot last week. You can't remember the day, but you know the name of the place. Use that name to jump to the message.
 
 ## Open search
 
-1. Open the conversation where the message was sent.
-2. Select **Search in chat** in the chat menu. For groups you can also open search from group information.
-3. Type a word you remember. For documents, try a distinctive part of the filename.
+Open the conversation, then **Chat settings → Search in chat**. Suppose you need the revised budget but cannot remember the date. Try `budget` first. This searches inside the current thread. The search box in Messages helps you [locate the conversation](/messaging/older-chats/) itself.
 
 ## Move between results
 
-The counter shows your position and the total number of matches. **2 / 5** means you're viewing the second of five results. Use **Previous result** and **Next result** to move through them. Read the surrounding messages to check the context.
+1. Wait for the match counter. With several results, use **Previous match** and **Next match** to move through them.
+2. Read the messages around each match. A later correction may have replaced the original attachment.
+3. Narrow the query to `june.csv` for a filename or a distinctive segment of a link. Keep the query within 100 characters.
 
 ## If nothing matches
 
-- For links, try just the domain name.
-- If a filename may contain spaces or underscores, search for a single word.
-- Check that you're in the right chat. Search only covers the open conversation.
+Check the chat and spelling. A server compatibility warning means the search could not run. A match can lead to an old message whose [attachment has expired](/messaging/expired-media/). In that case you may need a fresh copy.

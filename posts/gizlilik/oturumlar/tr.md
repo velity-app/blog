@@ -1,23 +1,23 @@
 ---
-title: Açık oturumlarını kontrol et
-description: Hesabının açık olduğu cihazları incele ve kullanmadığın oturumları kapat.
+title: Tanımadığın bir cihazı kontrol et
+description: Hangi oturumu kapatacağına cihaz işareti ve son etkinliğe göre karar ver.
 date: 2026-12-28
-order: 5
-tags: [güvenlik, cihaz, çıkış]
+order: 6
+related:
+  - baslangic/add-account
+  - baslangic/logout
 ---
-
-Telefonunu değiştirdin ve eski cihazında çıkış yapıp yapmadığını hatırlamıyorsun. Yeni telefonundan oturumlarını gözden geçirebilirsin.
 
 ## Cihazlarını incele
 
-**Ayarlar → Güvenlik → Açık oturumlar** yolunu izle. **Bu cihaz** etiketi, o anda kullandığın oturumu gösterir. Listedeki diğer oturumları kontrol et.
+Elindeki telefonda **Ayarlar → Güvenlik → Açık oturumlar** bölümüne gir. Önce **Bu cihaz** işaretini bul. Diğer cihaz adlarını ve son etkinlik zamanlarını kendi girişlerinle karşılaştır. Aynı model iki telefon benzer isimle görünebilir.
 
 ## Tek bir oturumu kapat
 
-Kapatmak istediğin oturumu seç. Onay penceresinde seçimini doğrula. Liste yenilendiğinde kapattığın oturumun artık görünmediğini kontrol et.
+1. Eski telefon veya tableti bulup satırındaki kaldırma düğmesine dokun.
+2. Onaydaki cihaz adını oku. Emin değilsen iptal et.
+3. Onaylayıp listeyi tekrar aç. Diğer cihazlarının kaldığını kontrol et.
 
 ## Diğer cihazlardan çıkış yap
 
-Yalnızca elindeki cihazda oturumun açık kalsın istiyorsan **Diğer oturumları kapat** seçeneğini kullan. Onay verdiğinde hesabına diğer cihazlardan yeniden giriş yapman gerekir.
-
-Paylaşımlarını kimlerin görebildiğini de değiştirmek istersen [gizlilik ayarlarını incele](/privacy/account/).
+Kaybolan telefonu ayıramıyorsan **Diğer oturumları kapat** seçeneğini kullan. Mevcut oturumun açık kalır, diğer cihazlardan çıkış yapılır. Birinin parolanı bildiğini düşünüyorsan başka cihazda yeniden giriş yapmadan [parolanı değiştir](/privacy/change-password/).

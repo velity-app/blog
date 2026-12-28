@@ -88,7 +88,7 @@ svg {
   outline-offset: 4px;
 }
 .wrap {
-  max-width: 1176px;
+  max-width: 1256px;
   padding: 0 28px;
   margin-inline: auto;
 }
@@ -173,7 +173,7 @@ footer a:hover {
   display: none;
 }
 .hero {
-  min-height: clamp(310px, 25vw, 354px);
+  min-height: clamp(330px, 29vw, 394px);
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -185,15 +185,39 @@ footer a:hover {
 .hero::before {
   content: '';
   position: absolute;
-  inset: 12% 4% 12% 56%;
+  inset: 8% 3% 8% 55%;
   background:
     url('/assets/journal.webp') center / contain no-repeat,
-    radial-gradient(circle closest-side at 68% 50%, #f9731638, transparent);
+    radial-gradient(34% 44% at 65% 55%, #ff9a2959, transparent),
+    radial-gradient(37% 47% at 38% 48%, #0ea5e945, transparent);
   z-index: -1;
   pointer-events: none;
 }
-.hero h1 span {
-  color: var(--link);
+.edition {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #c5d1e3;
+  font-size: 13px;
+  font-weight: 550;
+  margin-bottom: 12px;
+}
+.edition svg {
+  color: #ffbc57;
+  width: 16px;
+}
+.edition span {
+  width: 3px;
+  height: 3px;
+  background: currentColor;
+  border-radius: 50%;
+}
+@supports (background-clip: text) {
+  .hero h1 {
+    background: linear-gradient(103deg, #36b6f7, #edf8ff 46%, #fff7e6 58%, #ffb133);
+    background-clip: text;
+    color: transparent;
+  }
 }
 h1,
 h2 {
@@ -201,14 +225,16 @@ h2 {
   line-height: 1.22;
 }
 .hero h1 {
-  font-size: clamp(46px, 4.4vw, 70px);
+  font-size: clamp(44px, 4.7vw, 70px);
   font-weight: 765;
   letter-spacing: -0.045em;
   word-spacing: 0.06em;
+  text-wrap: balance;
 }
 .hero p {
-  margin: 12px 0 26px;
-  max-width: 55%;
+  margin: 10px 0 26px;
+  min-height: 1lh;
+  max-width: 54%;
   font-size: clamp(15px, 1.2vw, 17px);
   letter-spacing: -0.025em;
   color: #b0bed2;
@@ -277,7 +303,7 @@ footer {
   margin: 22px 0 28px;
 }
 .topics {
-  gap: 8px;
+  gap: 4px;
   flex-wrap: wrap;
 }
 .topics a,
@@ -289,7 +315,7 @@ footer {
   border-radius: 30px;
 }
 .topics a {
-  padding: 10px 15px;
+  padding: 10px 13px;
 }
 .topics a:hover:not([aria-current]),
 .sort:hover {
@@ -317,7 +343,7 @@ footer {
   left: auto;
   right: 12px;
 }
-select {
+.sort select {
   appearance: none;
   padding: 9px 35px 9px 39px;
   border-radius: inherit;
@@ -421,6 +447,7 @@ select {
   margin-right: 7px;
 }
 .card h2 {
+  text-wrap: balance;
   font-size: 21px;
   font-weight: 705;
   letter-spacing: -0.034em;
@@ -502,6 +529,7 @@ footer svg {
 .post h1 {
   font-size: clamp(34px, 4vw, 50px);
   margin: 18px 0 14px;
+  text-wrap: balance;
   letter-spacing: -0.04em;
 }
 .lead {
@@ -541,6 +569,15 @@ aside > a {
   display: flex;
   gap: 4px;
   margin-top: 24px;
+}
+.symbol-cover {
+  height: clamp(132px, 18vw, 216px);
+  object-fit: contain;
+  background: #02091b;
+}
+.prose > p:first-child > strong:only-child {
+  color: var(--link);
+  font-size: 0.94em;
 }
 .prose {
   line-height: 1.85;
@@ -666,7 +703,7 @@ pre code {
   .sort {
     border: 0;
   }
-  select {
+  .sort select {
     width: 40px;
     height: 40px;
     padding: 0;
@@ -728,13 +765,14 @@ pre code {
     padding-block: 32px 22px;
   }
   .hero::before {
-    inset: 8% 1% 37% 61%;
+    inset: 9% 0 38% 61%;
   }
   .hero h1 {
-    font-size: clamp(23px, 7.3vw, 44px);
+    font-size: clamp(21px, 6.9vw, 44px);
     line-height: clamp(34px, 10.4vw, 54px);
     max-width: 62%;
   }
+  .edition { font-size: 12px; margin-bottom: 6px; gap: 6px; }
   .hero h1:has(span) {
     font-size: clamp(28px, 8.5vw, 44px);
   }
@@ -1122,12 +1160,41 @@ aside .outline {
   border-radius: 15px;
   background: #0c1629;
 }
-aside .outline-body {
-  max-height: 44vh;
+.outline:not(.mobile-toc) .outline-body {
+  max-height: 46vh;
   overflow: auto;
   scrollbar-width: thin;
   padding-inline: 10px;
 }
+.track .outline-body {
+  border-top: 1px solid var(--line);
+}
+.jump { display: none; }
+.js .jump {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  background: #0c172a;
+  border-bottom: 1px solid var(--line);
+  color: var(--link);
+  padding: 0 8px;
+  gap: 8px;
+  font-size: 13px;
+}
+.jump svg { width: 16px; pointer-events: none; }
+.jump select {
+  width: 100%;
+  min-width: 0;
+  padding: 12px 28px;
+  margin-inline: -24px;
+  appearance: none;
+  font-weight: 550;
+}
+.jump select:focus-visible { outline-offset: -2px; }
+.outline-body { scroll-padding-top: 48px; }
+.outline-body strong { padding-top: 4px; }
 aside .outline summary {
   padding-inline: 14px;
   background: #0e1b32;
@@ -1271,8 +1338,9 @@ pre button:hover {
     gap: 2px;
   }
   .pager a {
-    min-width: 32px;
+    min-width: min(9.5vw, 38px);
   }
+  .step-label a { white-space: normal; }
   .step-label span {
     display: none;
   }
@@ -1352,7 +1420,7 @@ pre button:hover {
 pre button:disabled {
   visibility: hidden;
 }
-.sort option {
+select option {
   background: #0b132b;
   color: var(--ink);
 }

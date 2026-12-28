@@ -1,34 +1,56 @@
 ---
-title: Grup sohbetinde etiketlere yanıt ver
-description: Bot etiketlendiğinde komut öner ve aynı grupta yanıtı sına.
+title: Grup etiketine yerinde yanıt ver
+description: Üye botu etiketlediğinde salon sorgusu öner.
 date: 2026-12-28
-order: 10
-tags: [JavaScript, Node.js, SDK]
+order: 1045
+related:
+  - groups/bot-permissions
+  - groups/add-bot
+  - bot/moderator-pin
+  - bot/bot-contact
+tags:
+  - Node.js
+  - JavaScript
+  - SDK
 ---
 
-Grup sahibi veya yöneticisi test botunu gruba ekleyebilir. Bir kullanıcı botu etiketlediğinde ona kullanabileceği bir komut gösterelim.
+[Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
 ## Etiketleri dinle
 
-Çalışan örneği durdur. Aşağıdaki kodu `mentions.mjs` olarak kaydet. Dinleyicileri girişten önce tanımla.
+`group-mentions.mjs`
 
 ```js
-import { Client, intents } from "velity"
-
-const bot = new Client({ intents: [intents.Commands, intents.Mentions] })
-bot.once("ready", () => bot.setCommands([
-  { name: "ping", description: "Check availability" }
-]))
-bot.on("mention", message => message.reply("/ping"))
-bot.on("command", ctx => {
-  if (ctx.name === "ping") return ctx.reply("pong")
+import { Client, Intents } from 'velity'
+const token = process.env.VELITY_BOT_TOKEN
+if (!token) throw Error('Missing VELITY_BOT_TOKEN')
+const bot = new Client({ intents: [Intents.Mentions, Intents.Commands] })
+process.once('SIGINT', () => bot.stop())
+process.once('SIGTERM', () => bot.stop())
+bot.once('ready', () =>
+  bot.setCommands([
+    {
+      name: 'room',
+      description: 'Answer a group mention in context',
+      options: [],
+    },
+  ]),
+)
+bot.on('command', async (ctx) => {
+  if (ctx.name !== 'room') return
+  return ctx.reply('Studio B · second floor')
 })
-process.once("SIGINT", () => bot.stop())
-await bot.login(process.env.VELITY_BOT_TOKEN)
+bot.on('mention', (m) => {
+  if (m.channel.kind === 'group')
+    return m.reply('Find the workshop with /room')
+})
+await bot.login(token)
 ```
 
 ## Grup içinde dene
 
-`node mentions.mjs` çalıştır. Grupta botun kullanıcı adını etiketle. Botun önerdiği `/ping` komutunu gönder ve `pong` yanıtını kontrol et. Birden fazla bot aynı komutu sunuyorsa kendi botunu seç.
+```sh
+node group-mentions.mjs
+```
 
-Etiket aboneliği tüm grup mesajlarına erişim vermez. Kullanıcıya özelden yazmak için de grup etkileşimi yeterli değildir.
+Yöneticiden botu eklemesini iste. Adıyla etiketle ve önerilen komutu dene. Aynı komutu kullanan birkaç bot varsa `/room@username` ile hedefle. Grupta etiketlenmek tek başına özel mesaj izni vermez.

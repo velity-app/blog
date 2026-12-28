@@ -43,6 +43,7 @@ for (const lang of languages) {
         path,
         n,
         total,
+        count: group.length,
         title,
         description,
         prev: n > 1 ? url(n - 1) : null,

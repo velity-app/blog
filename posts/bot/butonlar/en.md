@@ -1,41 +1,64 @@
 ---
-title: Add a button to a message
-description: Send a meetup card and reveal the location when someone taps the button.
+title: Build an agenda with two buttons
+description: Route a tap by its stable ID even when the visible label changes.
 date: 2026-12-28
-order: 9
-tags: [JavaScript, Node.js, SDK]
+order: 1035
+related:
+  - bot/parametreler
+  - bot/komutlar
+  - bot/single-select
+  - bot/multi-select
+tags:
+  - Node.js
+  - JavaScript
+  - SDK
 ---
 
-The /trip command creates a card. A second message shows the meeting point once someone taps the button.
+Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
 ## Listen for both events
 
-Stop the previous process and save this as `trip.mjs`. Subscribe to `Commands` for the command and `Interactions` for the tap.
+`buttons.mjs`
 
 ```js
-import { Client, intents } from "velity"
-
-const bot = new Client({ intents: [intents.Commands, intents.Interactions] })
-bot.once("ready", () => bot.setCommands([
-  { name: "trip", description: "Plan a trip" }
-]))
-bot.on("command", ctx => {
-  if (ctx.name !== "trip") return
-  return ctx.reply("Kadıköy", {
-    components: [{ type: "button", custom_id: "meet", label: "📍" }]
+import { Client, Intents } from 'velity'
+const token = process.env.VELITY_BOT_TOKEN
+if (!token) throw Error('Missing VELITY_BOT_TOKEN')
+const bot = new Client({
+  intents: [Intents.Commands, Intents.Interactions],
+})
+process.once('SIGINT', () => bot.stop())
+process.once('SIGTERM', () => bot.stop())
+bot.once('ready', () =>
+  bot.setCommands([
+    {
+      name: 'agenda',
+      description: 'Build an agenda with two buttons',
+      options: [],
+    },
+  ]),
+)
+bot.on('command', async (ctx) => {
+  if (ctx.name !== 'agenda') return
+  return ctx.reply('Workshop', {
+    components: [
+      { type: 'button', custom_id: 'time', label: 'When?' },
+      { type: 'button', custom_id: 'place', label: 'Where?' },
+    ],
   })
 })
-bot.on("interaction", ctx => {
-  if (ctx.type === "button" && ctx.custom_id === "meet") {
-    return ctx.reply("📍 Kadıköy İskelesi")
-  }
+bot.on('interaction', (ctx) => {
+  if (ctx.type !== 'button') return
+  if (ctx.custom_id === 'time') return ctx.reply('18:30')
+  if (ctx.custom_id === 'place') return ctx.reply('Studio B')
 })
-process.once("SIGINT", () => bot.stop())
-await bot.login(process.env.VELITY_BOT_TOKEN)
+await bot.login(token)
 ```
 
 ## Check the button
 
-Run `node trip.mjs`, send `/trip` and tap the pin. The reply should include **Kadıköy İskelesi**. You can change the label while keeping the identifier `meet`.
+```sh
+node buttons.mjs
+```
 
-Each tap creates a new interaction. If you add a booking action, test that tapping twice doesn't create two bookings.
+Send `/agenda`, then try each button. Change only the first label and send a new card. The start time should still appear. Each tap is a new update, so avoid attaching an irreversible operation directly to the button.

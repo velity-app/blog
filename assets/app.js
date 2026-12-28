@@ -83,6 +83,16 @@ function mount() {
   // on rapid clicks so a half-closed outline never jumps to its full height.
   for (const panel of all('.outline')) {
     const body = panel.querySelector('.outline-body')
+    const jump = panel.querySelector('.jump select')
+    if (jump)
+      jump.onchange = () => {
+        const step = body.querySelector('[data-step="' + jump.value + '"]')
+        if (!step) return
+        jump.value = ''
+        const top = step.previousElementSibling.getBoundingClientRect().top
+        body.scrollTop += top - body.getBoundingClientRect().top - jump.offsetHeight
+        step.focus({ preventScroll: true })
+      }
     let animation
     panel.querySelector('summary').addEventListener('click', (event) => {
       if (!motion.matches || !body.animate) return
@@ -249,13 +259,23 @@ function mount() {
       const body = outline.querySelector('.outline-body')
       const height = body.clientHeight
       const offset = current.getBoundingClientRect().top - body.getBoundingClientRect().top
-      if (offset > height - 40 || offset < 0) body.scrollTop += offset - height / 2
+      const inset = body.querySelector('.jump')?.offsetHeight ?? 0
+      if (offset + current.offsetHeight > height || offset < inset)
+        body.scrollTop += offset - height / 2
     }
     outline?.addEventListener('toggle', () => {
       const animation = outline.querySelector('.outline-body').getAnimations()[0]
       if (animation) animation.finished.then(revealStep, () => {})
       else revealStep()
     })
+    if (outline) {
+      const narrow = matchMedia('(max-width: 920px)')
+      listen(narrow, 'change', () => {
+        for (const effect of outline.querySelector('.outline-body').getAnimations()) effect.finish()
+        outline.open = !narrow.matches
+      })
+      listen(window, 'resize', revealStep)
+    }
     revealStep()
     $('.step-label a')?.addEventListener('click', () => (outline.open = true))
     // Finish collapsing before the browser calculates the fragment scroll position.
@@ -282,7 +302,7 @@ function mount() {
     position()
   }
   const input = $('input[type=search]'),
-    sort = $('select'),
+    sort = $('.sort select'),
     library = $('.library')
   const params = new URLSearchParams(location.search)
   if (params.has('kayitli')) {
@@ -344,7 +364,11 @@ function mount() {
     const query = input.value.trim()
     if (query) params.set('q', query)
     else params.delete('q')
-    if (sort.value === 'new') params.delete('s')
+    const relevance = sort.querySelector('[value=match]')
+    if (query && relevance.hidden && sort.value === 'new' && !params.has('s')) sort.value = 'match'
+    if (!query && sort.value === 'match') sort.value = 'new'
+    relevance.hidden = !query
+    if (sort.value === 'match' || (!query && sort.value === 'new')) params.delete('s')
     else params.set('s', sort.value)
     if (reset) params.delete('p')
     const active = query || savedOnly || sort.value !== 'new'
@@ -376,13 +400,22 @@ function mount() {
     document.documentElement.classList.remove('filtering')
     if (!index || location.pathname + location.search !== request) return
     const saved = read('blog-saved')
-    const words = normalize(query).split(/\s+/)
+    const phrase = normalize(query)
+    const words = phrase.split(/\s+/)
     const list = index.filter(
       (p) =>
         (!savedOnly || saved.has(p.id)) &&
         (!topic || topic === p.topic) &&
         words.every((w) => p.search.includes(w)),
     )
+    // Prefer a specific title match to an incidental mention in a long example.
+    if (phrase && sort.value === 'match') {
+      const rank = (post) => {
+        const title = normalize(post.title)
+        return title.includes(phrase) ? 2 : words.every((w) => title.includes(w)) ? 1 : 0
+      }
+      list.sort((a, b) => rank(b) - rank(a))
+    }
     if (sort.value === 'old') list.reverse()
     if (sort.value === 'az') list.sort((a, b) => a.title.localeCompare(b.title, lang))
     const total = Math.ceil(list.length / size)

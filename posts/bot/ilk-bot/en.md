@@ -1,55 +1,63 @@
 ---
-title: Your first Velity bot with Node.js
-description: Create a test bot and run a script that answers the /ping command.
+title: Build a working ping bot
+description: Install the Node.js SDK and measure reply time in a test chat.
 date: 2026-12-28
 order: 4
-tags: [developer, JavaScript, SDK, command]
+related:
+  - groups/add-bot
+  - groups/bot-permissions
+  - bot/komutlar
+  - bot/parametreler
+tags:
+  - Node.js
+  - JavaScript
+  - SDK
 ---
-
-Run a bot on your computer that sends `pong` to the same chat when you type `/ping`. You need Node.js 22.14 or later and a Velity account with Bot API access.
 
 ## Create a test bot
 
-In Velity, open **Settings → Bot** and create a bot. Store its token securely and expose it to the process as `VELITY_BOT_TOKEN`. Keep it out of your code and Git repository.
-
-> Use a dedicated test bot. Calling `setCommands` replaces the bot's command list.
+With Bot API access enabled, create a test identity under **Settings → Bot**. Save the one-time key securely. Set it as `VELITY_BOT_TOKEN` for the process. Keep it out of code and chat.
 
 ## Install the package
 
-Open a terminal and create a directory for the project.
+Use an empty directory and Node.js 22.14 or later.
 
 ```sh
-mkdir velity-ping
-cd velity-ping
 npm init -y
 npm install velity
 ```
 
 ## Register the command
 
-Save this as `ping.mjs` in the same directory. The script registers a listener first and sends the command list to Velity when the bot is ready.
+`first-bot.mjs`
 
 ```js
-import { Client, intents } from "velity"
-
+import { Client, Intents } from 'velity'
 const token = process.env.VELITY_BOT_TOKEN
-if (!token) throw new Error("Missing VELITY_BOT_TOKEN")
-
-const bot = new Client({ intents: [intents.Commands] })
-bot.on("command", ctx => {
-  if (ctx.name === "ping") return ctx.send("pong")
+if (!token) throw Error('Missing VELITY_BOT_TOKEN')
+const bot = new Client({ intents: [Intents.Commands] })
+process.once('SIGINT', () => bot.stop())
+process.once('SIGTERM', () => bot.stop())
+bot.once('ready', () =>
+  bot.setCommands([
+    { name: 'ping', description: 'Build a working ping bot', options: [] },
+  ]),
+)
+bot.on('command', async (ctx) => {
+  if (ctx.name !== 'ping') return
+  const start = Date.now()
+  await ctx.reply(last === undefined ? 'pong' : 'pong · ' + last + ' ms')
+  last = Date.now() - start
 })
-bot.once("ready", () => bot.setCommands([
-  { name: "ping", description: "Check availability" }
-]))
-process.once("SIGINT", () => bot.stop())
+/** @type {number | undefined} */
+let last
 await bot.login(token)
 ```
 
 ## Check the reply
 
-Run `node ping.mjs`. Start a conversation from the bot's profile and type `/` to see the command list. Select **ping** and send it. Look for `pong` in the chat.
+```sh
+node first-bot.mjs
+```
 
-If there's no reply, check that the process is still running and no other receiver is using the same token. Press Ctrl+C to stop it.
-
-See the [SDK examples](https://github.com/velity-app/velity-bot-node/tree/main/examples) for more ideas.
+Start the bot in a direct conversation. Send `/ping` twice. Each invocation should produce one pong with the elapsed time of the **previous** send. The first reply has no sample. A missing command? Verify gateway access and that only one receiver is running. Stop with Ctrl+C.

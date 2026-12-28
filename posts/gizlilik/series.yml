@@ -1,0 +1,42 @@
+- title:
+    en: Privacy and account access
+    tr: Gizlilik ve hesap erişimi
+  sections:
+    - title:
+        en: Audience controls
+        tr: Hedef kitle
+      posts:
+        - hesap
+        - requests
+        - group-invites
+        - mentions
+        - note-audience
+        - read-receipts
+        - online
+        - block
+        - unblock
+    - title:
+        en: Devices and passwords
+        tr: Cihazlar ve parolalar
+      posts:
+        - oturumlar
+        - change-password
+        - first-password
+        - lost-phone
+        - staff
+    - title:
+        en: Reports and decisions
+        tr: Bildirimler ve kararlar
+      posts:
+        - report-message
+        - report-chat
+        - my-reports
+        - account-status
+        - appeal
+    - title:
+        en: Before account deletion
+        tr: Hesap silmeden önce
+      posts:
+        - group-handover
+        - delete-account
+        - cancel-deletion

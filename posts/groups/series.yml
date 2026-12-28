@@ -1,0 +1,40 @@
+- title:
+    en: Running a group
+    tr: Grup yönetimi
+  sections:
+    - title:
+        en: Group setup
+        tr: Grup kurulumu
+      posts:
+        - create-group
+        - group-identity
+        - add-members
+        - member-limit
+        - announcements
+        - invite-policy
+    - title:
+        en: Roles and ownership
+        tr: Roller ve sahiplik
+      posts:
+        - promote
+        - demote
+        - remove-member
+        - transfer
+        - accept-transfer
+        - leave-group
+        - close-group
+    - title:
+        en: Group decisions
+        tr: Grup kararları
+      posts:
+        - create-poll
+        - availability
+        - change-vote
+        - vote-count
+        - end-poll
+    - title:
+        en: Group bots
+        tr: Grup botları
+      posts:
+        - add-bot
+        - bot-permissions

@@ -1,4 +1,4 @@
-export const size = 6
+export const size = 9
 export const t = (lang) => (tr, en) => (lang === 'tr' ? tr : en)
 export const pagePath = (base, n) => (n === 1 ? base : base + 'page/' + n + '/')
 export const svg = (id) =>

@@ -28,8 +28,8 @@ function icon(id) {
 }
 export const summary = (lang) =>
   t(lang)(
-    'Velity’den yenilikler, kullanım ipuçları ve teknik yazılar.',
-    'Product updates, practical tips and technical articles from Velity.',
+    'Velity için adım adım anlatımlar ve kod örnekleri.',
+    'Step-by-step instructions and code examples for Velity.',
   )
 const sprite = ['bookmark', 'clock-3', 'chevron-left', 'chevron-right']
   .map(
@@ -197,8 +197,13 @@ ${['en', 'tr'].map((code) => `<button lang="${code}" aria-pressed="${lang === co
 <div role="status" id="toast" hidden></div>`
 }
 function outline(series, current) {
+  const jump = t(series.steps[0].lang)('Bölüme git', 'Jump to section')
+  const chapters =
+    series.sections.length > 1
+      ? `<label class="jump">${icon('list')}<select aria-label="${jump}"><option value="">${jump}</option>${series.sections.map(({ title, posts }) => `<option value="${posts[0].id}">${e(title)}</option>`).join('')}</select>${icon('chevron-down')}</label>`
+      : ''
   return `<details class="outline" ${current ? 'open' : ''}><summary>${icon('list-ordered')}<span>${e(series.title)}</span><small>${current ? current.step : 0} / ${series.steps.length}</small></summary>
- <div class="outline-body">
+ <div class="outline-body">${chapters}
  ${series.sections.map((section) => `<strong>${e(section.title)}</strong>${section.posts.map((p) => `<a href="${p.path}" data-step="${p.id}" ${p === current ? 'aria-current="step"' : ''}><span>${p.step}</span>${e(p.title)}</a>`).join('')}`).join('')}</div></details>`
 }
 export function home(page, topics, series) {
@@ -214,6 +219,7 @@ export function home(page, topics, series) {
     .join('')
   return frame(
     `<section class="wrap hero">
+ <div class="edition">${icon('book-open')}${page.count} ${l('rehber', 'guides')}<span></span>${topic ? l('Konu dizini', 'Topic index') : topics.length + l(' konu', ' topics')}</div>
  <h1>${label ? e(label) : 'Velity <span>Blog</span>'}</h1><p>${e(topic ? page.description : summary(lang))}</p>
  <form role="search" action="${base}">${icon('search')}<input name="q" type="search" aria-label="${search}" placeholder="${search}…" autocomplete="off"><kbd>⌘ K</kbd></form>
  </section>
@@ -222,7 +228,7 @@ export function home(page, topics, series) {
  <nav aria-label="${l('Konular', 'Topics')}" class="topics">
  ${[{ topic: '', base: '/', label: all, icon: 'grid-2x2' }, ...topics].map((c) => `<a data-filter="${c.topic}" href="${c.base}" ${c.base === base ? 'aria-current="page"' : ''}>${icon(c.icon)}${e(c.label)}</a>`).join('')}
  </nav>
- <label class="sort">${icon('arrow-up-down')}<select aria-label="${l('Sırala', 'Sort')}"><option value="new">${l('En yeni', 'Newest')}</option><option value="old">${l('En eski', 'Oldest')}</option><option value="az">A → Z</option></select>${icon('chevron-down')}</label></div>
+ <label class="sort">${icon('arrow-up-down')}<select aria-label="${l('Sırala', 'Sort')}"><option value="match" hidden>${l('En ilgili', 'Best match')}</option><option value="new" selected>${l('En yeni', 'Newest')}</option><option value="old">${l('En eski', 'Oldest')}</option><option value="az">A → Z</option></select>${icon('chevron-down')}</label></div>
  ${tracks}
  <div class="results" hidden><span aria-live="polite"></span><a href="${base}">${l('Sıfırla', 'Reset')} ${icon('x')}</a></div>
  <div class="grid">${items.map(card).join('')}</div>
@@ -266,7 +272,7 @@ export function article(p, posts) {
  <h1>${e(p.title)}</h1>${p.lead ? '<p class="lead">' + e(p.lead) + '</p>' : ''}
  ${p.updated ? `<small>${l('Güncelleme', 'Updated')} · ${date(p.updated)}</small>` : ''}
  ${series ? `<div class="step-label"><a href="#series">${icon('list-ordered')} ${e(series.title)} · ${step}/${series.steps.length}</a><span>${e(p.section)}</span></div>` : ''}
- <img class="cover" fetchpriority="high" src="/assets/${p.cover}.webp" alt="" width="1200" height="600">
+ <img class="cover${p.cover.startsWith('field-') ? ' symbol-cover' : ''}" fetchpriority="high" src="/assets/${p.cover}.webp" alt="" width="1200" height="600">
  <div class="prose">${p.html}</div>
  ${
    series

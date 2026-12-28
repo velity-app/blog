@@ -1,8 +1,96 @@
 - title:
+    en: Building bots with Node.js
     tr: Node.js ile bot geliştirme
-    en: Building a bot with Node.js
   sections:
-    - title: { tr: Kurulum ve komutlar, en: Setup and commands }
-      posts: [ilk-bot, komutlar, parametreler]
-    - title: { tr: Etkileşimler, en: Interactions }
-      posts: [butonlar, grup-etiketleri]
+    - title:
+        en: Your first commands
+        tr: İlk komutlar
+      posts:
+        - ilk-bot
+        - komutlar
+        - parametreler
+        - butonlar
+        - grup-etiketleri
+    - title:
+        en: Inputs and validation
+        tr: Girdi ve doğrulama
+      posts:
+        - seat-count
+        - decimal
+        - switch
+        - user-option
+        - quoted-options
+        - option-errors
+        - command-list
+    - title:
+        en: Menus and forms
+        tr: Menüler ve formlar
+      posts:
+        - single-select
+        - multi-select
+        - form
+        - two-fields
+        - repeat-tap
+    - title:
+        en: Chat events
+        tr: Sohbet olayları
+      posts:
+        - welcome
+        - group-welcome
+        - group-exit
+        - keyword
+        - message-edit
+        - message-delete
+        - reaction-events
+        - react
+        - typing-indicator
+        - comment-reply-bot
+    - title:
+        en: History and pagination
+        tr: Geçmiş ve sayfalama
+      posts:
+        - recent-messages
+        - older-page
+        - newer-page
+        - history-iterator
+        - literal-search
+        - author-media
+        - time-window
+        - message-parent
+        - pins
+        - cache-hit
+    - title:
+        en: Collectors and delivery
+        tr: Yanıt toplama ve teslim
+      posts:
+        - one-answer
+        - collector-timeout
+        - edit-status
+        - moderator-pin
+        - uptime
+        - connection-log
+        - listeners
+        - retry-key
+    - title:
+        en: Files and publishing
+        tr: Dosyalar ve yayın
+      posts:
+        - text-file
+        - two-files
+        - incoming-file
+        - avatar
+        - publish-text
+        - publish-image
+        - community
+        - community-cursor
+        - community-replies
+        - community-media
+    - title:
+        en: Bot management
+        tr: Bot yönetimi
+      posts:
+        - rotate-key
+        - pause-bot
+        - bot-contact
+        - bot-username
+        - bot-slot

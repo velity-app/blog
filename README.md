@@ -2,6 +2,19 @@
 
 [Velity Blog](https://blog.velity.app/) publishes articles in English and Turkish. Every article, topic and paginated listing has one English URL. English is the default and works without JavaScript.
 
+## Browse the library
+
+Each collection has an ordered reading list. Use **Jump to section** to reach a chapter, or mark individual articles complete and resume from the first unfinished step. Progress and bookmarks are shared across the two languages in the same browser.
+
+- [Getting started](posts/baslangic/series.yml) covers sign-up, profiles, device preferences and notifications.
+- [Messaging](posts/mesajlasma/series.yml) covers conversations, files, location and calls.
+- [Groups](posts/groups/series.yml) covers roles, handovers, voting and bot permissions.
+- [Privacy](posts/gizlilik/series.yml) covers audiences, sessions, reports and account recovery.
+- [Sharing](posts/paylasim/series.yml) covers publishing, stories, archives and discovery.
+- [Bots](posts/bot/series.yml) includes standalone examples for the [Velity Node.js SDK](https://github.com/velity-app/velity-bot-node). Start with [a test bot](posts/bot/ilk-bot/en.md). Live examples need an enabled Bot API account. Run one receiver at a time and review command replacements and public actions before running any example.
+
+Listings show nine articles per page. Search matches all query words across the selected language and topic. Best match prioritizes a title phrase, then individual words in the title. Select a different sort order to browse matching articles by date or title.
+
 ## Local development
 
 Use Node.js 22.14 or later and npm.
@@ -42,7 +55,7 @@ important: false
 ```
 
 - Choose an English slug. The article folder name is the default. The example above publishes at `/bots/events/`. Set category paths, names and fallback artwork in [topics](src/content.js).
-- Add a unique 1200 × 600 WebP cover to [assets/](assets/). Use its filename without the extension for `cover`. Cards, articles and social previews share this file. Keep the subject centered on midnight blue with cool highlights and a small amber accent.
+- Add a unique 1200 × 600 WebP cover to [assets/](assets/). Use its filename without the extension for `cover`. Cards, articles and social previews share this file. Keep the subject centered on midnight blue with cool highlights and a small amber accent. Covers named `field-*` use [Lucide](https://lucide.dev/) symbols and a compact banner in the article. The build ships the icon license alongside the images.
 - Set `date` to the publication day in `YYYY-MM-DD` format. Use `updated` for later edits. Lower `order` values appear first on the same day. The default is 100.
 - Use `description` to override the first paragraph on article cards. Use folder IDs for `related` and canonical paths for links in the article.
 - Remove `draft: true` to publish on the next build. Future dates do not delay publication. Drafts committed to this public repository are visible on GitHub.
@@ -66,7 +79,7 @@ List article folders in reading order in `posts/<topic>/series.yml`. See the [bo
 
 Each article can belong to one series. Include every step in each language the series supports. The build generates the outline and previous and next links.
 
-The outline comes before the article in the HTML so it can load without moving the title. It starts collapsed on mobile when JavaScript is enabled and opens beside the article on desktop.
+For multi-section series, the chapter picker moves focus to the first article in the selected section. The outline comes before the article in the HTML so it can load without moving the title. It starts collapsed on mobile when JavaScript is enabled and opens beside the article on desktop.
 
 ## Recent articles
 

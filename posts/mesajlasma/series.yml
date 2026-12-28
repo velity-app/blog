@@ -1,0 +1,52 @@
+- title:
+    en: Everyday conversations
+    tr: Günlük sohbetler
+  sections:
+    - title:
+        en: Finding conversations
+        tr: Sohbetleri bulma
+      posts:
+        - sohbette-arama
+        - older-chats
+        - accept-request
+        - pending
+        - retry-send
+    - title:
+        en: Working with messages
+        tr: Mesaj işlemleri
+      posts:
+        - reply
+        - edit-message
+        - retract
+        - copy-text
+        - pin-message
+    - title:
+        en: Inbox organization
+        tr: Sohbet düzeni
+      posts:
+        - pin-chat
+        - mute
+        - mark-read
+        - hide-chat
+        - timestamps
+        - double-tap
+        - appearance
+    - title:
+        en: Files and locations
+        tr: Dosyalar ve konum
+      posts:
+        - document
+        - view-once
+        - expired-media
+        - gps
+        - meeting-place
+        - directions
+    - title:
+        en: Voice and video
+        tr: Ses ve görüntü
+      posts:
+        - voice
+        - voice-lock
+        - call-permissions
+        - call-audio
+        - call-safety

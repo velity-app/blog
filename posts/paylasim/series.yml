@@ -1,0 +1,72 @@
+- title:
+    en: Publishing and discovery
+    tr: Yayın ve keşif
+  sections:
+    - title:
+        en: Posts and drafts
+        tr: Gönderiler ve taslaklar
+      posts:
+        - new-post
+        - photo-set
+        - expired-draft
+        - processing
+        - failed-post
+        - delete-post
+    - title:
+        en: Polls in the feed
+        tr: Akış anketleri
+      posts:
+        - feed-poll
+        - poll-options
+        - poll-time
+        - poll-results
+    - title:
+        en: Stories
+        tr: Hikâyeler
+      posts:
+        - hikaye
+        - story-camera
+        - fit-or-fill
+        - story-type
+        - photo-sticker
+        - story-preview
+        - story-pending
+        - story-views
+        - story-reply
+        - story-sound
+    - title:
+        en: Archive and saved posts
+        tr: Arşiv ve kaydedilenler
+      posts:
+        - archive
+        - archive-calendar
+        - archive-state
+        - archive-share
+        - archive-delete
+        - saved
+        - likes
+    - title:
+        en: Conversation around a post
+        tr: Gönderi çevresindeki sohbet
+      posts:
+        - comment-reply
+        - comment-history
+        - comment-thread
+        - quote
+        - repost
+        - share-chat
+    - title:
+        en: Discovery and playback
+        tr: Keşif ve oynatma
+      posts:
+        - search-tags
+        - search-history
+        - reels
+        - post-insights
+    - title:
+        en: Media troubleshooting
+        tr: Medya sorunları
+      posts:
+        - local-copy
+        - video-format
+        - storage

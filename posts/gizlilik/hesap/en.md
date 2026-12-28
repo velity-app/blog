@@ -1,32 +1,32 @@
 ---
-title: Manage your privacy settings
-description: Choose who can see your posts, contact you or invite you to groups.
+title: Set boundaries before sharing
+description: Choose who can see a post, start a conversation or check whether you have read a message.
 date: 2026-12-28
 order: 3
-tags: [private account, followers, read receipts, activity]
+related:
+  - baslangic/ilk-adimlar
+  - paylasim/hikaye
+  - gizlilik/note-audience
+  - baslangic/connections
 ---
-
-You can let someone see your posts while limiting who can add you to a group. Open **Settings → Privacy** to manage each choice separately.
 
 ## Make your account private
 
-Turn on **Private account**. Only approved followers can see your content. You can review a person's profile before accepting a follow request.
+Open **Settings → Privacy → Private account**. Turn it on if you want to approve followers before they see your posts. Your profile can still appear in search. Check your [existing followers](/getting-started/remove-follower/) before publishing personal photos.
 
 ## Set message and group permissions
 
-Review the options on the same screen.
+Consider a club organizer who needs to hear from newcomers but wants only familiar people to add them to groups.
 
-- **Message requests** controls who can send a new request.
-- **Group invites** limits who can add you to a group chat.
-- **Tags** controls who can mention you.
-- **Notes** sets the audience for your notes.
+| Control | Choice |
+| --- | --- |
+| Message requests | Everyone |
+| Group invitations | People I follow |
+| Mentions | People I follow |
+| Notes | Followers |
 
-“Followers” means people who follow you. “Following” means people you follow. The two groups can be different.
+Notice the last row. Following a guest allows that person to invite you under this setup. They still have to follow you to see follower-only notes.
 
 ## Adjust activity and read receipts
 
-Turn off **Share activity** to hide when you're online. Check **Read receipts** if you also want to hide when you've read a message.
-
-> Turning off read receipts also stops you from seeing when others read your messages.
-
-To see which devices are signed in, [review your active sessions](/privacy/sessions/).
+Set activity sharing and read receipts independently. Disable receipts if you are comfortable losing the ability to see other people’s receipts too. Close and reopen Privacy to confirm all four choices and both switches.

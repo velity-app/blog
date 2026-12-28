@@ -1,26 +1,27 @@
 ---
-title: Share your first story
-description: Frame your photo, add a caption and preview the story before you share it.
+title: From camera to a 24-hour story
+description: Frame a vertical story, add readable text and check what viewers will see.
 date: 2026-12-28
-order: 6
-tags: [story, photo, text, archive]
+order: 5
+related:
+  - baslangic/ilk-adimlar
+  - gizlilik/hesap
+  - paylasim/story-reply
+  - paylasim/story-views
 ---
-
-When you turn a landscape photo into a vertical story, you can keep details at the edges or draw attention to one part of the scene.
 
 ## Pick a photo
 
-Open the story creator from your feed. Take a photo or tap **Choose from gallery** to use one from your phone.
+Open **Your story** to add a new item. Tap the shutter for a photo, hold for a clip or choose from your gallery. For an event announcement, start with a clear subject and some empty space for the date.
 
 ## Adjust the frame
 
-- **Fit** keeps the whole photo visible. Use **Background** to choose a color for any empty space.
-- **Fill** makes the photo cover the screen. Anything outside the frame will be cropped.
-
-Pinch to zoom and drag to reposition the image. Check both edges if you want everyone in a group shot to be visible.
+The story canvas is vertical, 9:16. Try **Fit** for a wide group photo. Choose **Fill** for a close-up, then pinch and drag. Check both outer faces and leave room for the viewer controls. [Compare the framing options](/sharing/fit-or-fill/).
 
 ## Add text and share
 
-Tap **Text** to add a short caption. Pick a dark color over a light photo. Tap the text again to edit it.
+1. Add one short line, such as “Pier 3 · 18:00”. Move it onto a quiet area.
+2. Preview the result. Add a text background if the lettering blends into the photo.
+3. Slide to share, then open your own story to verify the result.
 
-Select **Preview** to see the result. When you're ready, tap **Share**. After 24 hours, your story is visible only in your archive.
+The 24 hours start at publication. Find older stories in your [private archive](/sharing/archive/).

@@ -1,37 +1,63 @@
 ---
-title: Komut parametrelerini doğrula
-description: /echo ile birden fazla kelimeyi oku ve eksik girişleri yakala.
+title: Birden çok kelimelik başlık al
+description: Sondaki STRING alanını oku ve biçimlendirmeden önce boş girdiyi reddet.
 date: 2026-12-28
-order: 8
-tags: [JavaScript, Node.js, SDK]
+order: 1025
+related:
+  - bot/komutlar
+  - bot/butonlar
+  - bot/ilk-bot
+  - bot/quoted-options
+tags:
+  - Node.js
+  - JavaScript
+  - SDK
 ---
 
-`/echo merhaba dünya` komutunda iki kelime de yanıtın parçası olmalı. Son seçenek `STRING` ise SDK kalan sözcükleri birlikte alır.
+[Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
 ## Metni seçenek olarak tanımla
 
-Önceki süreci durdur. Aşağıdaki bağımsız örneği aynı klasörde `echo.mjs` olarak kaydet. Bu kez test botunun menüsünde yalnızca `/echo` olacak.
+`arguments.mjs`
 
 ```js
-import { Client, intents } from "velity"
-
-const bot = new Client({ intents: [intents.Commands] })
-bot.once("ready", () => bot.setCommands([{
-  name: "echo", description: "Repeat a phrase",
-  options: [{ name: "text", type: "STRING", required: true, description: "Phrase" }]
-}]))
-bot.on("command", ctx => {
-  if (ctx.name !== "echo") return
-  const text = ctx.options.getString("text")
-  if (!ctx.options.valid || !text?.trim()) return ctx.reply("/echo hello")
-  return ctx.reply(text)
+import { Client, Intents } from 'velity'
+const token = process.env.VELITY_BOT_TOKEN
+if (!token) throw Error('Missing VELITY_BOT_TOKEN')
+const bot = new Client({ intents: [Intents.Commands] })
+process.once('SIGINT', () => bot.stop())
+process.once('SIGTERM', () => bot.stop())
+bot.once('ready', () =>
+  bot.setCommands([
+    {
+      name: 'title',
+      description: 'Accept a multiword title',
+      options: [
+        {
+          name: 'text',
+          description: 'text',
+          type: 'STRING',
+          required: true,
+        },
+      ],
+    },
+  ]),
+)
+bot.on('command', async (ctx) => {
+  if (ctx.name !== 'title') return
+  const title = ctx.options.getString('text')?.trim()
+  if (!ctx.options.valid || !title)
+    return ctx.reply('Try /title Evening walk')
+  return ctx.reply('Agenda · ' + title.slice(0, 120))
 })
-process.once("SIGINT", () => bot.stop())
-await bot.login(process.env.VELITY_BOT_TOKEN)
+
+await bot.login(token)
 ```
 
 ## Boş değerleri dene
 
-`node echo.mjs` ile başlat. `/echo merhaba dünya` gönderdiğinde yanıt `merhaba dünya` olmalı. Metin olmadan bir istek ulaşırsa bot örnek kullanımı gösterir.
+```sh
+node arguments.mjs
+```
 
-Adı değiştirirken seçenek tanımını ve `getString` çağrısını birlikte güncelle. İsimler uyuşmazsa okuyucu `undefined` döndürür.
+`/title evening photo walk` dene. Son metin alanı kalan kelimeleri alır. İstemci izin veriyorsa boş argümanla kontrolü sına. Zorunlu değeri yazma alanı da engelleyebilir.

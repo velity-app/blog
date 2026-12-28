@@ -8,6 +8,7 @@ import { z } from 'zod'
 export const topics = {
   baslangic: ['Başlangıç', 'compass', 'first-steps', 'Getting started', 'getting-started'],
   mesajlasma: ['Mesajlaşma', 'messages-square', 'search-a-chat', 'Messaging', 'messaging'],
+  groups: ['Gruplar', 'users-round', 'field-create-group', 'Groups', 'groups'],
   gizlilik: ['Gizlilik', 'shield-check', 'account', 'Privacy', 'privacy'],
   bot: ['Botlar', 'bot', 'first-bot', 'Bots', 'bots'],
   paylasim: ['Paylaşım', 'images', 'first-story', 'Sharing', 'sharing'],

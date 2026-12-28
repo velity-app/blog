@@ -1,55 +1,63 @@
 ---
-title: Node.js ile ilk Velity botun
-description: Bir test botu oluştur ve /ping komutuna yanıt veren ilk kodunu çalıştır.
+title: Yanıt veren ilk botunu kur
+description: Node.js SDK’sını kur ve deneme sohbetinde yanıt süresini ölç.
 date: 2026-12-28
 order: 4
-tags: [geliştirici, JavaScript, SDK, komut]
+related:
+  - groups/add-bot
+  - groups/bot-permissions
+  - bot/komutlar
+  - bot/parametreler
+tags:
+  - Node.js
+  - JavaScript
+  - SDK
 ---
-
-Bu örnekte kendi bilgisayarında çalışan bir bot yazacaksın. Velity’de sohbete `/ping` yazdığında bot aynı konuşmaya `pong` gönderecek. Node.js 22.14 veya üzeri ve Bot API erişimi açık bir Velity hesabı gerekiyor.
 
 ## Test botunu hazırla
 
-Velity’de **Ayarlar → Bot** bölümünden yeni bir bot oluştur. API anahtarını güvenli bir yerde sakla. Anahtarı kaynak koduna veya Git deposuna yazma. Çalıştıracağın süreçte `VELITY_BOT_TOKEN` ortam değişkeni olarak tanımla.
-
-> Örnekteki `setCommands` çağrısı botun komut listesini değiştirir. Deneme için ayrı bir bot kullan.
+Bot API erişimi açık bir hesapta **Ayarlar → Bot** üzerinden test botu oluştur. Tek seferlik anahtarı güvenli bir yere kaydet. Çalıştıracağın sürece `VELITY_BOT_TOKEN` ortam değişkeni olarak ver. Koda veya sohbete yapıştırma.
 
 ## Paketi kur
 
-Terminalde yeni bir klasör aç ve resmî Node.js paketini yükle.
+Node.js 22.14 veya üstünde boş bir dizinde çalıştır.
 
 ```sh
-mkdir velity-ping
-cd velity-ping
 npm init -y
 npm install velity
 ```
 
 ## Komutu tanımla
 
-Aynı klasörde `ping.mjs` dosyası oluştur. Aşağıdaki kod önce komutu dinlemeye başlar. Bot hazır olduğunda komut listesini Velity’ye gönderir.
+`first-bot.mjs`
 
 ```js
-import { Client, intents } from "velity"
-
+import { Client, Intents } from 'velity'
 const token = process.env.VELITY_BOT_TOKEN
-if (!token) throw new Error("VELITY_BOT_TOKEN eksik")
-
-const bot = new Client({ intents: [intents.Commands] })
-bot.on("command", ctx => {
-  if (ctx.name === "ping") return ctx.send("pong")
+if (!token) throw Error('Missing VELITY_BOT_TOKEN')
+const bot = new Client({ intents: [Intents.Commands] })
+process.once('SIGINT', () => bot.stop())
+process.once('SIGTERM', () => bot.stop())
+bot.once('ready', () =>
+  bot.setCommands([
+    { name: 'ping', description: 'Build a working ping bot', options: [] },
+  ]),
+)
+bot.on('command', async (ctx) => {
+  if (ctx.name !== 'ping') return
+  const start = Date.now()
+  await ctx.reply(last === undefined ? 'pong' : 'pong · ' + last + ' ms')
+  last = Date.now() - start
 })
-bot.once("ready", () => bot.setCommands([
-  { name: "ping", description: "Bot çalışıyor mu?" }
-]))
-process.once("SIGINT", () => bot.stop())
+/** @type {number | undefined} */
+let last
 await bot.login(token)
 ```
 
 ## Yanıtı kontrol et
 
-Terminalden `node ping.mjs` çalıştır. Botun profilinden sohbet başlat ve `/` yazarak komut listesini aç. **ping** komutunu seçip gönder. Sohbette `pong` yanıtını gördüğünde deneme tamamdır.
+```sh
+node first-bot.mjs
+```
 
-Yanıt gelmiyorsa terminalde işlemin hâlâ çalıştığını ve aynı anahtarla çalışan başka bir alıcı olmadığını kontrol et. Denemeyi bitirmek için terminalde Ctrl + C kullan.
-
-Bir sonraki komutun için [SDK örneklerini](https://github.com/velity-app/velity-bot-node/tree/main/examples) inceleyebilirsin.
+Özel sohbette botu başlat. İki kez `/ping` gönder. Her komut, **önceki** gönderimin süresiyle bir pong üretmeli. İlk yanıtta ölçüm yoktur. Komut görünmüyorsa ağ geçidi erişimini ve tek dinleyici çalıştığını doğrula. Ctrl+C ile durdur.

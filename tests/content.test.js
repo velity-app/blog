@@ -142,3 +142,19 @@ test('Uzun liste ilk, geçerli ve son sayfa bağlantılarını tutar', () => {
     assert.ok(html.includes('href="' + path + '"'))
   assert.ok(!html.includes('/page/4/'))
 })
+
+test('Eski bölüm adresleri her iki dilde geçerli kalır', async () => {
+  const { default: redirects } = await import('../src/redirects.json', { with: { type: 'json' } })
+  const posts = loadPosts()
+  for (const [from, anchors] of Object.entries(redirects.headings)) {
+    for (const lang of ['en', 'tr']) {
+      const post = posts.find((p) => p.lang === lang && p.path === redirects.aliases[from])
+      assert.ok(post, from)
+      for (const anchor of Object.values(anchors))
+        assert.ok(
+          post.headings.some((h) => h.id === anchor),
+          from + '#' + anchor,
+        )
+    }
+  }
+})

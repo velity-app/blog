@@ -1,34 +1,56 @@
 ---
-title: Respond to mentions in groups
-description: Suggest a command when someone mentions the bot and check its reply in the same group.
+title: Answer a group mention in context
+description: Offer a room lookup when a member addresses the bot.
 date: 2026-12-28
-order: 10
-tags: [JavaScript, Node.js, SDK]
+order: 1045
+related:
+  - groups/bot-permissions
+  - groups/add-bot
+  - bot/moderator-pin
+  - bot/bot-contact
+tags:
+  - Node.js
+  - JavaScript
+  - SDK
 ---
 
-A group owner or administrator can add your test bot. When someone mentions the bot, suggest a command they can run.
+Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
 ## Listen for mentions
 
-Stop the running example. Save this as `mentions.mjs`. Register the listeners before logging in.
+`group-mentions.mjs`
 
 ```js
-import { Client, intents } from "velity"
-
-const bot = new Client({ intents: [intents.Commands, intents.Mentions] })
-bot.once("ready", () => bot.setCommands([
-  { name: "ping", description: "Check availability" }
-]))
-bot.on("mention", message => message.reply("/ping"))
-bot.on("command", ctx => {
-  if (ctx.name === "ping") return ctx.reply("pong")
+import { Client, Intents } from 'velity'
+const token = process.env.VELITY_BOT_TOKEN
+if (!token) throw Error('Missing VELITY_BOT_TOKEN')
+const bot = new Client({ intents: [Intents.Mentions, Intents.Commands] })
+process.once('SIGINT', () => bot.stop())
+process.once('SIGTERM', () => bot.stop())
+bot.once('ready', () =>
+  bot.setCommands([
+    {
+      name: 'room',
+      description: 'Answer a group mention in context',
+      options: [],
+    },
+  ]),
+)
+bot.on('command', async (ctx) => {
+  if (ctx.name !== 'room') return
+  return ctx.reply('Studio B · second floor')
 })
-process.once("SIGINT", () => bot.stop())
-await bot.login(process.env.VELITY_BOT_TOKEN)
+bot.on('mention', (m) => {
+  if (m.channel.kind === 'group')
+    return m.reply('Find the workshop with /room')
+})
+await bot.login(token)
 ```
 
 ## Try it in a group
 
-Run `node mentions.mjs` and mention the bot by its username in the group. Send the suggested `/ping` command and check for `pong`. If several bots offer the same command, select yours.
+```sh
+node group-mentions.mjs
+```
 
-Subscribing to mentions does not grant access to all group messages. A group interaction alone also doesn't grant permission to send a direct message.
+Ask an admin to add your bot. Mention it by username and try the suggested command. If several bots share the name, target yours with `/room@username`. A group mention alone grants no direct messaging access.
