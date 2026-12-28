@@ -13,6 +13,8 @@ npm run dev
 
 Open [localhost](http://127.0.0.1:4321/) and refresh after editing. Run `npm run check` to test the content and build the site in `dist/`. For browser tests, run `npx playwright install chromium` once, then `npm run e2e`.
 
+The homepage and topic pages share a [transparent illustration](assets/journal.webp) over Velity’s blue and amber background. When replacing it, keep the transparency and match the preload in [the page template](src/site.js) to the image in [the stylesheet](assets/style.css).
+
 ## Write an article
 
 Create a folder under [posts/](posts/) using lowercase letters, digits and hyphens. The folder ID connects translations, related articles, bookmarks and series progress. Keep it stable.

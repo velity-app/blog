@@ -275,6 +275,16 @@ test('Kategori değişince arama ve menü sabit kalır, açılış hareketi tekr
   )
   const original = await positions()
   expect(await page.locator('.hero img').count()).toBe(0)
+  const artwork = await page.locator('link[as="image"][fetchpriority="high"]').getAttribute('href')
+  expect(
+    await page.locator('.hero').evaluate((el) => getComputedStyle(el, '::before').backgroundImage),
+  ).toContain(artwork)
+  expect(
+    await page.evaluate(
+      (path) => performance.getEntriesByName(new URL(path, location.href).href).length,
+      artwork,
+    ),
+  ).toBe(1)
   await page.locator('[data-filter="bot"]').click()
   await expect(page.locator('html')).toHaveClass(/navigated/)
   await page.evaluate(() => document.activeViewTransition?.finished)

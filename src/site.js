@@ -107,7 +107,7 @@ export function layout(page, content, translation) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="${stylesheet}">
 <link rel="preload" as="image" href="/assets/velity.png">
-${page.items ? '<link rel="preload" as="image" href="/assets/orbit.webp" fetchpriority="high">' : ''}
+${page.items ? '<link rel="preload" as="image" href="/assets/journal.webp" fetchpriority="high">' : ''}
 <title>${e(title)}${title === name ? '' : ' · ' + name}</title>
 <meta name="description" content="${e(description)}">
 ${
