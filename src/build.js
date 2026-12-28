@@ -1,8 +1,9 @@
-import { size, t, pagePath } from '../assets/catalog.js'
+import { size, pagePath } from '../assets/catalog.js'
 import { cpSync, mkdirSync, rmSync, writeFileSync, existsSync } from 'node:fs'
 import { dirname } from 'node:path'
 import { loadPosts, escape as e, topics, category } from './content.js'
-import { client, layout, home, article, missing, origin, name, summary } from './site.js'
+import { client, layout, home, article, missing, summary } from './site.js'
+import { origin, name, listingMeta } from './seo.js'
 
 import redirects from './redirects.json' with { type: 'json' }
 
@@ -23,7 +24,6 @@ for (const lang of languages) {
   const labels = [...new Set([...Object.keys(topics), ...local.map((p) => p.topic)])]
     .filter((key) => local.some((p) => p.topic === key))
     .map((key) => category(key, lang))
-  const l = t(lang)
   for (const c of [{ base: '/' }, ...labels]) {
     const group = local.filter((p) => !c.topic || p.topic === c.topic)
     const tracks = c.topic ? [...new Set(group.map((p) => p.series).filter(Boolean))] : []
@@ -31,12 +31,6 @@ for (const lang of languages) {
     for (let n = 1; n <= total; n++) {
       const url = (i) => pagePath(c.base, i)
       const path = url(n)
-      const title =
-        n === 1 ? c.label || name : (c.label ? c.label + ' · ' : '') + l('Sayfa ', 'Page ') + n
-      const description =
-        (c.topic
-          ? (tracks[0]?.title ?? c.label + l(' hakkında tüm yazılar.', ' articles from Velity.'))
-          : summary(lang)) + (n > 1 ? ' ' + l('Sayfa ', 'Page ') + n : '')
       const page = {
         ...c,
         lang,
@@ -44,11 +38,10 @@ for (const lang of languages) {
         n,
         total,
         count: group.length,
-        title,
-        description,
+        ...listingMeta(c, lang, n, total, group.slice((n - 1) * size, n * size)),
+        intro: tracks[0]?.title ?? c.label,
         prev: n > 1 ? url(n - 1) : null,
         next: n < total ? url(n + 1) : null,
-        items: group.slice((n - 1) * size, n * size),
         headings: [{ id: 'main' }, { id: 'library' }],
       }
       register(page, () => home(page, labels, n === 1 ? tracks : []))
@@ -126,7 +119,34 @@ const recents = JSON.stringify(
 for (const path of ['/recents', '/recents.json', '/en/recents', '/en/recents.json'])
   write(path, recents)
 // Cloudflare cannot infer a JSON content type from an extensionless feed.
-write('/_headers', '/recents\n  Content-Type: application/json\n/en/recents\n  Content-Type: application/json\n')
+const feeds = [
+  '/recents',
+  '/recents.json',
+  '/search.json',
+  '/search.tr.json',
+  '/en/recents',
+  '/en/recents.json',
+  '/en/search.json',
+]
+write(
+  '/_headers',
+  feeds
+    .map(
+      (path) =>
+        path +
+        '\n  X-Robots-Tag: noindex\n' +
+        (path.endsWith('/recents') ? '  Content-Type: application/json\n' : ''),
+    )
+    .join(''),
+)
+// Fragments never reach the server. Keep the HTML remapper for translated section IDs.
+write(
+  '/_redirects',
+  Object.entries(redirects.aliases)
+    .filter(([from]) => !redirects.headings[from.replace(/^\/posts\//, '/')])
+    .map(([from, to]) => from + ' ' + to + ' 301')
+    .join('\n') + '\n',
+)
 for (const lang of languages) {
   const local = posts.filter((p) => p.lang === lang)
   const suffix = lang === 'en' ? '' : '.tr'
@@ -189,11 +209,11 @@ write('/robots.txt', 'User-agent: *\nAllow: /\nSitemap: ' + origin + '/sitemap.x
 write(
   '/sitemap.xml',
   `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${[...routes.values()]
   .map(
     ({ en: { page: p } }) =>
-      `<url><loc>${origin}${p.path}</loc>${p.date ? `<lastmod>${p.updated || p.date}</lastmod>` : ''}</url>`,
+      `<url><loc>${origin}${p.path}</loc>${p.date ? `<lastmod>${p.updated || p.date}</lastmod><image:image><image:loc>${origin}/assets/${p.cover}.webp</image:loc></image:image>` : ''}</url>`,
   )
   .join('\n')}
 </urlset>`,

@@ -13,7 +13,7 @@ Each collection has an ordered reading list. Use **Jump to section** to reach a 
 - [Sharing](posts/paylasim/series.yml) covers publishing, stories, archives and discovery.
 - [Bots](posts/bot/series.yml) includes standalone examples for the [Velity Node.js SDK](https://github.com/velity-app/velity-bot-node). Start with [a test bot](posts/bot/ilk-bot/en.md). Live examples need an enabled Bot API account. Run one receiver at a time and review command replacements and public actions before running any example.
 
-Listings show nine articles per page. Search matches all query words across the selected language and topic. Best match prioritizes a title phrase, then individual words in the title. Select a different sort order to browse matching articles by date or title.
+Listings show nine articles per page. Search matches all query words across the selected language and topic. Best match prioritizes a title phrase, then individual words in the title. Select a different sort order to browse matching articles by date or title. The sort and chapter menus support arrow keys, Home, End and Escape. The 404 page offers a search across all topics and a link back to the library.
 
 ## Local development
 
@@ -77,6 +77,14 @@ Keep executable snippets identical across translations. The [quoted arguments ex
 Add `tr.md` alongside `en.md` with the same publication date, order and heading hierarchy. Translated headings use the English section IDs in document order. For example, [English](posts/bot/ilk-bot/en.md) and [Turkish](posts/bot/ilk-bot/tr.md) both use [the same installation link](https://blog.velity.app/bots/first-bot/#install-the-package).
 
 The [page template](src/site.js) embeds the translation in the English HTML. The [language selector](src/language.js) switches content in place and remembers the choice on this browser. The sitemap, canonical metadata and social previews use the English page. The [redirect list](src/redirects.json) preserves previously published paths and section links. New translations need no redirects.
+
+## Search and sharing
+
+[Page metadata](src/seo.js) gives each article and listing its own title, description and canonical URL. Paginated descriptions use the first titles on that page. Add English and Turkish descriptions when creating a new topic. Each article includes its cover in the sitemap and uses the publication or revision date for `lastmod`.
+
+Cloudflare serves permanent redirects for old paths that need no section translation. Links with legacy section IDs use an HTML redirect so the browser can translate the fragment. JSON feeds and search indexes carry an HTTP `X-Robots-Tag` header. The browser sets `noindex` on searches, saved articles and custom sort views. These views share the underlying listing URL as their canonical address.
+
+The [SEO test](e2e/seo.spec.js) checks every sitemap entry against the generated HTML, social cards, breadcrumbs, article data and page contents.
 
 ## Series
 

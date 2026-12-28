@@ -15,11 +15,8 @@ test('Konu, tam metin, kalıcı yer imi ve Velity görünümü', async ({ page }
   const errors = []
   page.on('pageerror', (e) => errors.push(e.message))
   await page.goto('/')
-  await expect(page).toHaveTitle('Velity Blog')
-  await expect(page.locator('footer a[href^="https://github.com/"]')).toHaveAttribute(
-    'href',
-    'https://github.com/velity-app/blog',
-  )
+  await expect(page).toHaveTitle('Velity Blog · Guides and examples')
+  await expect(page.locator('footer a[href*="github.com"]')).toHaveCount(0)
   await expect(page.locator('html')).toHaveAttribute('lang', 'en')
   await switchLanguage(page, 'tr')
   await page.evaluate(() => document.fonts.ready)
@@ -106,9 +103,14 @@ test('Sayfalama, sıralama, arama ve çeviri', async ({ page }) => {
   await page.getByRole('searchbox').fill('username')
   await expect(page.locator('.card[data-path="/getting-started/first-steps/"]')).toBeVisible()
   await page.getByRole('searchbox').fill('')
+  await expect(page.locator('link[rel=canonical]')).toHaveAttribute(
+    'href',
+    'https://blog.velity.app/',
+  )
   await expect(page.locator('.grid .card')).toHaveCount(size)
   await expect(page.locator('.pager [rel=next]')).toHaveAttribute('href', '/page/2/')
-  await page.getByRole('combobox').selectOption('az')
+  await page.locator('.sort > button').click()
+  await page.locator('.sort [value=az]').click()
   await expect(page).toHaveURL(/s=az/)
   await page.locator('.pager [rel=next]').click()
   await expect(page).toHaveURL(/s=az&p=2/)
@@ -423,9 +425,10 @@ test('Uzun seride bölüme git, seçili adımı görünür tut ve dar ekrana ge�
   await page.emulateMedia({ reducedMotion: 'reduce' })
   await page.goto('/bots/')
   await page.locator('.track summary').click()
-  const chapters = page.locator('.track .jump select')
-  const target = await chapters.locator('option').last().getAttribute('value')
-  await chapters.selectOption(target)
+  await page.locator('.track .jump > button').click()
+  const last = page.locator('.jump .choices button').last()
+  const target = await last.getAttribute('value')
+  await last.click()
   const step = page.locator('[data-step="' + target + '"]')
   await expect(step).toBeFocused()
   await expect(step).toBeInViewport()
@@ -446,16 +449,66 @@ test('Başlık eşleşmesi, açık sıralama tercihi ve son sayfa', async ({ pag
   await page.goto('/')
   const input = page.getByRole('searchbox')
   await input.fill('incoming attachment')
-  const sort = page.locator('.sort select')
-  await expect(sort).toHaveValue('match')
+  const sort = page.locator('.sort [aria-pressed=true]')
+  await expect(sort).toHaveAttribute('value', 'match')
   await expect(page.locator('.card').first()).toHaveAttribute('data-path', '/bots/incoming-file/')
-  await sort.selectOption('new')
+  await page.locator('.sort > button').click()
+  await page.locator('.sort [value=new]').click()
   await page.reload()
-  await expect(sort).toHaveValue('new')
+  await expect(sort).toHaveAttribute('value', 'new')
   await input.fill('')
   await expect(page).toHaveURL(/4321\/$/)
   await page.locator('.pager a:not([rel])').last().click()
   await expect(page.locator('.pager [rel=next]')).toHaveCount(0)
   await expect(page.locator('.pager [rel=prev]')).toBeVisible()
   await expect(page.locator('.card').first()).toBeVisible()
+})
+
+test('404 araması, kısa sayfalarda altbilgi ve klavyeyle sıralama', async ({ page }) => {
+  expect((await page.goto('/missing/deep/path/')).status()).toBe(404)
+  const robots = page.locator('meta[name=robots]')
+  await expect(robots).toHaveAttribute('content', /^noindex/)
+  await expect(page.locator('link[rel=canonical],script[type="application/ld+json"]')).toHaveCount(
+    0,
+  )
+  await switchLanguage(page, 'tr')
+  await expect(page.locator('h1')).toHaveText('Sayfa bulunamadı')
+  await expect
+    .poll(() =>
+      page
+        .locator('footer')
+        .evaluate((el) => Math.round(el.getBoundingClientRect().bottom - innerHeight)),
+    )
+    .toBe(0)
+  await page.getByRole('searchbox').fill('hesap')
+  await page.getByRole('searchbox').press('Enter')
+  await expect(page).toHaveURL(/\/?\?q=hesap/)
+  await expect(robots).toHaveAttribute('content', /^noindex/)
+  const trigger = page.locator('.sort > button')
+  await trigger.press('ArrowDown')
+  await expect(page.locator('.sort [value=match]')).toBeFocused()
+  await page.keyboard.press('Escape')
+  await expect(trigger).toBeFocused()
+  await trigger.press('End')
+  await page.keyboard.press('Enter')
+  await expect(page).toHaveURL(/s=az/)
+  await page.locator('.results a').click()
+  await expect(robots).toHaveAttribute('content', /^index/)
+})
+
+test('Sıralama seçenekleri menüde ve ekran içinde kalır', async ({ page }) => {
+  await page.goto('/getting-started/')
+  await page.locator('.sort > button').click()
+  const menu = page.locator('.sort .choices')
+  const bounds = await menu.boundingBox()
+  expect(bounds.x + bounds.width).toBeLessThanOrEqual(page.viewportSize().width)
+  for (const option of await menu.locator('button:visible').all()) {
+    const rect = await option.boundingBox()
+    expect(rect.x).toBeGreaterThanOrEqual(bounds.x)
+    expect(rect.x + rect.width).toBeLessThanOrEqual(bounds.x + bounds.width)
+    expect(rect.y + rect.height).toBeLessThanOrEqual(bounds.y + bounds.height)
+  }
+  await page.locator('.sort [value=old]').click()
+  await expect(page).toHaveURL(/s=old/)
+  await expect(menu).toBeHidden()
 })

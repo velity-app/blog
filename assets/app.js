@@ -79,20 +79,78 @@ function mount() {
     }
   }
 
+  const sort = $('.sort')
+  let orderBy = 'new'
+  function setOrder(value) {
+    orderBy = value
+    const trigger = sort.firstElementChild
+    const label = sort.querySelector('.choices').getAttribute('aria-label')
+    for (const button of sort.querySelectorAll('.choices button')) {
+      button.setAttribute('aria-pressed', String(button.value === value))
+      if (button.value === value) {
+        trigger.querySelector('span').textContent = button.textContent
+        trigger.setAttribute('aria-label', label + ' · ' + button.textContent)
+      }
+    }
+  }
+  for (const picker of all('.picker')) {
+    const trigger = picker.firstElementChild
+    const menu = picker.querySelector('.choices')
+    function show(open) {
+      menu.hidden = !open
+      trigger.setAttribute('aria-expanded', String(open))
+    }
+    trigger.onclick = () => show(menu.hidden)
+    listen(document, 'click', (e) => {
+      if (!picker.contains(e.target)) show(false)
+    })
+    picker.onfocusout = (e) => {
+      if (e.relatedTarget && !picker.contains(e.relatedTarget)) show(false)
+    }
+    picker.onkeydown = (e) => {
+      if (e.key === 'Escape' && !menu.hidden) {
+        show(false)
+        trigger.focus()
+      }
+      if (!['ArrowDown', 'ArrowUp', 'Home', 'End'].includes(e.key)) return
+      e.preventDefault()
+      show(true)
+      const items = [...menu.querySelectorAll('button:not([hidden])')]
+      const index = items.indexOf(document.activeElement)
+      const last = items.length - 1
+      const target = {
+        Home: 0,
+        End: last,
+        ArrowUp: index <= 0 ? last : index - 1,
+        ArrowDown: index === last ? 0 : index + 1,
+      }
+      items[target[e.key]].focus()
+    }
+    menu.onclick = (event) => {
+      const button = event.target.closest('button')
+      if (!button) return
+      show(false)
+      if (picker === sort) {
+        setOrder(button.value)
+        trigger.focus({ preventScroll: true })
+        filter(true)
+      } else {
+        const body = picker.closest('.outline-body')
+        const step = body.querySelector('[data-step="' + button.value + '"]')
+        body.scrollTop +=
+          step.closest('.chapter').getBoundingClientRect().top -
+          body.getBoundingClientRect().top -
+          picker.offsetHeight
+        step.focus({ preventScroll: true })
+        const rect = step.getBoundingClientRect()
+        if (rect.bottom > innerHeight || rect.top < 0) body.scrollIntoView({ block: 'center' })
+      }
+    }
+  }
   // Keep native details open while its contents collapse. Reverse the same timeline
   // on rapid clicks so a half-closed outline never jumps to its full height.
   for (const panel of all('.outline')) {
     const body = panel.querySelector('.outline-body')
-    const jump = panel.querySelector('.jump select')
-    if (jump)
-      jump.onchange = () => {
-        const step = body.querySelector('[data-step="' + jump.value + '"]')
-        if (!step) return
-        jump.value = ''
-        const top = step.previousElementSibling.getBoundingClientRect().top
-        body.scrollTop += top - body.getBoundingClientRect().top - jump.offsetHeight
-        step.focus({ preventScroll: true })
-      }
     let animation
     panel.querySelector('summary').addEventListener('click', (event) => {
       if (!motion.matches || !body.animate) return
@@ -301,8 +359,7 @@ function mount() {
     listen(window, 'resize', position)
     position()
   }
-  const input = $('input[type=search]'),
-    sort = $('.sort select'),
+  const input = $('.hero input[type=search]'),
     library = $('.library')
   const params = new URLSearchParams(location.search)
   if (params.has('kayitli')) {
@@ -365,13 +422,21 @@ function mount() {
     if (query) params.set('q', query)
     else params.delete('q')
     const relevance = sort.querySelector('[value=match]')
-    if (query && relevance.hidden && sort.value === 'new' && !params.has('s')) sort.value = 'match'
-    if (!query && sort.value === 'match') sort.value = 'new'
+    if (query && relevance.hidden && orderBy === 'new' && !params.has('s')) setOrder('match')
+    if (!query && orderBy === 'match') setOrder('new')
     relevance.hidden = !query
-    if (sort.value === 'match' || (!query && sort.value === 'new')) params.delete('s')
-    else params.set('s', sort.value)
+    if (orderBy === 'match' || (!query && orderBy === 'new')) params.delete('s')
+    else params.set('s', orderBy)
     if (reset) params.delete('p')
-    const active = query || savedOnly || sort.value !== 'new'
+    const active = query || savedOnly || orderBy !== 'new'
+    document.querySelector('meta[name="robots"]').content = active
+      ? 'noindex, follow'
+      : 'index, follow, max-image-preview:large'
+    // The original paginated document cannot describe the first page after clearing filters.
+    if (!active && reset && library.dataset.page !== '1') {
+      location.replace(base)
+      return
+    }
     const countPage = Number(params.get('p')) || 1
     const filteredUrl = (i) => {
       const copy = new URLSearchParams(params)
@@ -409,15 +474,15 @@ function mount() {
         words.every((w) => p.search.includes(w)),
     )
     // Prefer a specific title match to an incidental mention in a long example.
-    if (phrase && sort.value === 'match') {
+    if (phrase && orderBy === 'match') {
       const rank = (post) => {
         const title = normalize(post.title)
         return title.includes(phrase) ? 2 : words.every((w) => title.includes(w)) ? 1 : 0
       }
       list.sort((a, b) => rank(b) - rank(a))
     }
-    if (sort.value === 'old') list.reverse()
-    if (sort.value === 'az') list.sort((a, b) => a.title.localeCompare(b.title, lang))
+    if (orderBy === 'old') list.reverse()
+    if (orderBy === 'az') list.sort((a, b) => a.title.localeCompare(b.title, lang))
     const total = Math.ceil(list.length / size)
     const current = Math.max(1, Math.min(total, Math.floor(countPage)))
     history.replaceState(history.state, '', filteredUrl(current))
@@ -459,7 +524,7 @@ function mount() {
       $('#saved').href = home
     }
     input.value = params.get('q') ?? ''
-    if (['az', 'old'].includes(params.get('s'))) sort.value = params.get('s')
+    setOrder(['az', 'old'].includes(params.get('s')) ? params.get('s') : 'new')
     if (!/Mac|iPhone|iPad/.test(navigator.platform)) $('kbd').textContent = 'Ctrl K'
     listen(document, 'keydown', (event) => {
       if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') {
@@ -469,7 +534,7 @@ function mount() {
       }
     })
     input.onfocus = load
-    input.oninput = sort.onchange = () => filter(true)
+    input.oninput = () => filter(true)
     input.form.onsubmit = (event) => {
       event.preventDefault()
       filter(true)
