@@ -1,6 +1,5 @@
 ---
 title: Validate command arguments
-slug: arguments
 description: Read a phrase with /echo and handle missing input.
 date: 2026-12-28
 order: 8

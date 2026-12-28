@@ -1,6 +1,5 @@
 ---
 title: Add a second command
-slug: commands
 description: Keep /ping available while adding /help and handling both with a single listener.
 date: 2026-12-28
 order: 7

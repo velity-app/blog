@@ -1,0 +1,92 @@
+{
+  "aliases": {
+    "/en/": "/",
+    "/sayfa/2/": "/page/2/",
+    "/en/page/2/": "/page/2/",
+    "/baslangic/ilk-adimlar/": "/getting-started/first-steps/",
+    "/en/getting-started/first-steps/": "/getting-started/first-steps/",
+    "/en/getting-started/": "/getting-started/",
+    "/baslangic/": "/getting-started/",
+    "/posts/baslangic/ilk-adimlar/": "/getting-started/first-steps/",
+    "/mesajlasma/sohbette-arama/": "/messaging/search-a-chat/",
+    "/en/messaging/search-a-chat/": "/messaging/search-a-chat/",
+    "/en/messaging/": "/messaging/",
+    "/mesajlasma/": "/messaging/",
+    "/posts/mesajlasma/sohbette-arama/": "/messaging/search-a-chat/",
+    "/gizlilik/hesap/": "/privacy/account/",
+    "/en/privacy/account/": "/privacy/account/",
+    "/en/privacy/": "/privacy/",
+    "/gizlilik/": "/privacy/",
+    "/posts/gizlilik/hesap/": "/privacy/account/",
+    "/bot/ilk-bot/": "/bots/first-bot/",
+    "/en/bots/first-bot/": "/bots/first-bot/",
+    "/en/bots/": "/bots/",
+    "/bot/": "/bots/",
+    "/posts/bot/ilk-bot/": "/bots/first-bot/",
+    "/gizlilik/oturumlar/": "/privacy/sessions/",
+    "/en/privacy/sessions/": "/privacy/sessions/",
+    "/posts/gizlilik/oturumlar/": "/privacy/sessions/",
+    "/paylasim/hikaye/": "/sharing/first-story/",
+    "/en/sharing/first-story/": "/sharing/first-story/",
+    "/en/sharing/": "/sharing/",
+    "/paylasim/": "/sharing/",
+    "/posts/paylasim/hikaye/": "/sharing/first-story/",
+    "/bot/komutlar/": "/bots/commands/",
+    "/en/bots/commands/": "/bots/commands/",
+    "/bot/parametreler/": "/bots/arguments/",
+    "/en/bots/arguments/": "/bots/arguments/",
+    "/bot/butonlar/": "/bots/buttons/",
+    "/en/bots/buttons/": "/bots/buttons/",
+    "/bot/grup-etiketleri/": "/bots/group-mentions/",
+    "/en/bots/group-mentions/": "/bots/group-mentions/"
+  },
+  "headings": {
+    "/baslangic/ilk-adimlar/": {
+      "hesabini-olustur": "create-an-account",
+      "profilini-duzenle": "edit-your-profile",
+      "ilk-paylasimini-sec": "choose-your-first-post"
+    },
+    "/mesajlasma/sohbette-arama/": {
+      "aramayi-ac": "open-search",
+      "sonuclar-arasinda-gezin": "move-between-results",
+      "aradigini-bulamazsan": "if-nothing-matches"
+    },
+    "/gizlilik/hesap/": {
+      "hesabini-gizle": "make-your-account-private",
+      "mesaj-ve-grup-izinlerini-sec": "set-message-and-group-permissions",
+      "aktiflik-ve-goruldu-bilgisini-ayarla": "adjust-activity-and-read-receipts"
+    },
+    "/bot/ilk-bot/": {
+      "test-botunu-hazirla": "create-a-test-bot",
+      "paketi-kur": "install-the-package",
+      "komutu-tanimla": "register-the-command",
+      "yaniti-kontrol-et": "check-the-reply"
+    },
+    "/gizlilik/oturumlar/": {
+      "cihazlarini-incele": "review-your-devices",
+      "tek-bir-oturumu-kapat": "end-one-session",
+      "diger-cihazlardan-cikis-yap": "sign-out-everywhere-else"
+    },
+    "/paylasim/hikaye/": {
+      "fotografini-sec": "pick-a-photo",
+      "kadrajini-ayarla": "adjust-the-frame",
+      "metin-ekle-ve-paylas": "add-text-and-share"
+    },
+    "/bot/komutlar/": {
+      "komut-listesini-birlikte-gonder": "register-both-commands-together",
+      "iki-yaniti-da-dene": "test-both-replies"
+    },
+    "/bot/parametreler/": {
+      "metni-secenek-olarak-tanimla": "define-a-text-option",
+      "bos-degerleri-dene": "try-an-empty-value"
+    },
+    "/bot/butonlar/": {
+      "iki-olayi-dinle": "listen-for-both-events",
+      "dugmeyi-kontrol-et": "check-the-button"
+    },
+    "/bot/grup-etiketleri/": {
+      "etiketleri-dinle": "listen-for-mentions",
+      "grup-icinde-dene": "try-it-in-a-group"
+    }
+  }
+}

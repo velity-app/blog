@@ -1,6 +1,5 @@
 ---
 title: Respond to mentions in groups
-slug: group-mentions
 description: Suggest a command when someone mentions the bot and check its reply in the same group.
 date: 2026-12-28
 order: 10

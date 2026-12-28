@@ -1,6 +1,5 @@
 ---
 title: Manage your privacy settings
-slug: account
 description: Choose who can see your posts, contact you or invite you to groups.
 date: 2026-12-28
 order: 3
@@ -30,4 +29,4 @@ Turn off **Share activity** to hide when you're online. Check **Read receipts** 
 
 > Turning off read receipts also stops you from seeing when others read your messages.
 
-To see which devices are signed in, [review your active sessions](/en/privacy/sessions/).
+To see which devices are signed in, [review your active sessions](/privacy/sessions/).

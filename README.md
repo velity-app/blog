@@ -1,6 +1,6 @@
 # Velity Blog
 
-[Velity Blog](https://blog.velity.app/) publishes articles in Turkish and English. Each article has a folder in [posts/](posts/) with one Markdown file per language.
+[Velity Blog](https://blog.velity.app/) publishes articles in English and Turkish. Every article, topic and paginated listing has one English URL. English is the default and works without JavaScript.
 
 ## Local development
 
@@ -13,43 +13,43 @@ npm run dev
 
 Open [localhost](http://127.0.0.1:4321/) and refresh after editing. Run `npm run check` to test the content and build the site in `dist/`. For browser tests, run `npx playwright install chromium` once, then `npm run e2e`.
 
-## Appearance and motion
-
-The [page template](src/site.js) draws the sapphire and amber lines as inline SVG. The [stylesheet](assets/style.css) keeps the search field and topic bar aligned across listings. Use the same header dimensions for all topics.
-
-Internal links use native navigation. Supporting browsers can prefetch a page on hover or press. When a cross-document transition runs, a single fade replaces the entrance animation. Reduced motion disables both effects. On browsers with the Navigation API, a thin loading bar appears if the next page takes more than 180 ms. Search and sorting reuse existing cards and animate changes to the result list without moving the search controls.
-
-Keep image dimensions in the generated HTML and reserve space for controls before JavaScript runs. The [browser tests](e2e/blog.spec.js) check the layout with slow assets and reduced motion.
-
 ## Write an article
 
-Create `posts/<topic>/<article>/` using lowercase letters, digits and hyphens. Keep this path stable. It connects translations, bookmarks and series progress.
+Create a folder under [posts/](posts/) using lowercase letters, digits and hyphens. The folder ID connects translations, related articles, bookmarks and series progress. Keep it stable.
 
-| Source | Published path |
-| --- | --- |
-| [bot/ilk-bot/tr.md](posts/bot/ilk-bot/tr.md) | `/bot/ilk-bot/` |
-| [bot/ilk-bot/en.md](posts/bot/ilk-bot/en.md) | `/en/bots/first-bot/` |
-
-For example, start a draft in `posts/bot/olaylar/en.md`.
+For example, add `posts/bot/events/en.md`.
 
 ```md
 ---
 title: Listen for bot events
-slug: events
 date: 2026-12-28
 tags: [bot, events]
 related: [bot/ilk-bot]
 draft: true
 ---
 
-Start with [your first bot](/en/bots/first-bot/) and add an event listener
-before signing in.
+Start with [your first bot](/bots/first-bot/) and add an event listener before signing in.
 ```
 
+Place shared settings in `config.yml` beside the Markdown files. See the [first steps example](posts/baslangic/ilk-adimlar/config.yml).
+
+```yaml
+slug: events
+cover: events
+important: false
+```
+
+- Choose an English slug. The article folder name is the default. The example above publishes at `/bots/events/`. Set category paths, names and fallback artwork in [topics](src/content.js).
+- Add a unique 1200 × 600 WebP cover to [assets/](assets/). Use its filename without the extension for `cover`. Cards, articles and social previews share this file. Keep the subject centered on midnight blue with cool highlights and a small amber accent.
 - Set `date` to the publication day in `YYYY-MM-DD` format. Use `updated` for later edits. Lower `order` values appear first on the same day. The default is 100.
-- Use `slug` to localize the URL and `description` to override the first paragraph on article cards. Set topic names, English paths and default covers in [topics](src/content.js).
-- Use `related` for links by folder ID in either language. In the article body, link to the published path in the reader’s language.
+- Use `description` to override the first paragraph on article cards. Use folder IDs for `related` and canonical paths for links in the article.
 - Remove `draft: true` to publish on the next build. Future dates do not delay publication. Drafts committed to this public repository are visible on GitHub.
+
+## Languages and links
+
+Add `tr.md` alongside `en.md` with the same publication date, order and heading hierarchy. Translated headings use the English section IDs in document order. For example, [English](posts/bot/ilk-bot/en.md) and [Turkish](posts/bot/ilk-bot/tr.md) both use [the same installation link](https://blog.velity.app/bots/first-bot/#install-the-package).
+
+The [page template](src/site.js) embeds the translation in the English HTML. The [language selector](src/language.js) switches content in place and remembers the choice on this browser. The sitemap, canonical metadata and social previews use the English page. The [redirect list](src/redirects.json) preserves previously published paths and section links. New translations need no redirects.
 
 ## Series
 
@@ -66,27 +66,21 @@ Each article can belong to one series. Include every step in each language the s
 
 ## Recent articles
 
-The [Turkish](https://blog.velity.app/recents.json) and [English](https://blog.velity.app/en/recents.json) feeds list up to 10 articles each, newest first. The extensionless paths `/recents` and `/en/recents` return the same data.
+[recents.json](https://blog.velity.app/recents.json) and [recents](https://blog.velity.app/recents) list the latest 10 articles in publication order. Both languages use the same feed.
 
 ```json
 [
   {
-    "seo": "baslangic/ilk-adimlar",
-    "url": "https://blog.velity.app/baslangic/ilk-adimlar/",
+    "seo": "getting-started/first-steps",
+    "url": "https://blog.velity.app/getting-started/first-steps/",
     "date": "2026-12-28",
     "important": false
   }
 ]
 ```
 
-To flag an article for in-app announcements, add [config.yml](posts/baslangic/ilk-adimlar/config.yml) beside its translations.
+Set `important: true` in the shared configuration for in-app announcements. The flag defaults to `false` and does not change the publication date or feed order.
 
-```yaml
-important: true
-```
+For a seven-day window, select the first unseen important item published today or in the previous six calendar days. The feed only covers the latest 10 articles. The app checks translation availability and folder IDs in `search.json` or `search.tr.json` and appends `VelityBlog/en` or `VelityBlog/tr` to the WebView user agent.
 
-The flag applies to both languages and defaults to `false`. It does not change the publication date or feed order.
-
-For a seven-day window, select the first unseen item with `important === true` and a `date` between today and six days ago, inclusive. Open its `url` in the WebView. The feed only covers the latest 10 articles, even if more were published this week.
-
-RSS includes up to 50 articles per language in [Turkish](https://blog.velity.app/rss.xml) and [English](https://blog.velity.app/en/rss.xml).
+RSS includes up to 50 articles per language in [English](https://blog.velity.app/rss.xml) and [Turkish](https://blog.velity.app/rss.tr.xml).

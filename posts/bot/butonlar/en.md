@@ -1,6 +1,5 @@
 ---
 title: Add a button to a message
-slug: buttons
 description: Send a meetup card and reveal the location when someone taps the button.
 date: 2026-12-28
 order: 9

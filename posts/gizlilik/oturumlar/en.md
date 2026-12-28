@@ -1,10 +1,8 @@
 ---
 title: Review active sessions
-slug: sessions
 description: Check which devices are signed in and sign out of any you no longer use.
 date: 2026-12-28
 order: 5
-cover: lock
 tags: [security, devices, log out]
 ---
 
@@ -22,4 +20,4 @@ Select the session you want to close and confirm. Once the list refreshes, check
 
 Select **End other sessions** to stay signed in only on this device. You'll need to log in again on the other devices.
 
-To change who can see your posts, [review your privacy settings](/en/privacy/account/).
+To change who can see your posts, [review your privacy settings](/privacy/account/).

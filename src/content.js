@@ -6,30 +6,33 @@ import { parse } from 'yaml'
 import { z } from 'zod'
 
 export const topics = {
-  baslangic: ['Başlangıç', 'compass', 'start', 'Getting started', 'getting-started'],
-  mesajlasma: ['Mesajlaşma', 'messages-square', 'messages', 'Messaging', 'messaging'],
-  gizlilik: ['Gizlilik', 'shield-check', 'privacy', 'Privacy', 'privacy'],
-  bot: ['Botlar', 'bot', 'bot', 'Bots', 'bots'],
-  paylasim: ['Paylaşım', 'images', 'stories', 'Sharing', 'sharing'],
-  genel: ['Genel', 'book-open', 'start', 'General', 'general'],
+  baslangic: ['Başlangıç', 'compass', 'first-steps', 'Getting started', 'getting-started'],
+  mesajlasma: ['Mesajlaşma', 'messages-square', 'search-a-chat', 'Messaging', 'messaging'],
+  gizlilik: ['Gizlilik', 'shield-check', 'account', 'Privacy', 'privacy'],
+  bot: ['Botlar', 'bot', 'first-bot', 'Bots', 'bots'],
+  paylasim: ['Paylaşım', 'images', 'first-story', 'Sharing', 'sharing'],
+  genel: ['Genel', 'book-open', 'first-steps', 'General', 'general'],
 }
 
 const slug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/
 const postId = z.string().regex(/^[a-z0-9]+(?:[-/][a-z0-9]+)*$/)
-const reserved = ['posts', 'en', 'assets', 'sayfa', 'page', 'recents']
-const postConfig = z.strictObject({ important: z.boolean().default(false) })
-export const root = (lang) => (lang === 'en' ? '/en/' : '/')
+const reserved = ['posts', 'en', 'tr', 'assets', 'sayfa', 'page', 'recents']
+const postConfig = z.strictObject({
+  important: z.boolean().default(false),
+  slug: z.string().regex(slug).optional(),
+  cover: z.string().regex(slug).optional(),
+})
 export function category(topic, lang) {
   const fallback = topic.replaceAll('-', ' ').replace(/^./, (c) => c.toLocaleUpperCase(lang))
   const [tr, icon, cover, en, slug] = Object.hasOwn(topics, topic)
     ? topics[topic]
-    : [fallback, 'book-open', 'start', fallback, topic]
+    : [fallback, 'book-open', 'first-steps', fallback, topic]
   return {
     topic,
     icon,
     cover,
     label: lang === 'tr' ? tr : en,
-    base: root(lang) + (lang === 'tr' ? topic : slug) + '/',
+    base: '/' + slug + '/',
   }
 }
 const metadata = z.strictObject({
@@ -37,10 +40,8 @@ const metadata = z.strictObject({
   description: z.string().trim().min(1).optional(),
   date: z.iso.date().optional(),
   updated: z.iso.date().optional(),
-  slug: z.string().regex(slug).optional(),
   related: z.array(postId).default([]),
   order: z.number().int().nonnegative().default(100),
-  cover: z.string().regex(slug).optional(),
   tags: z.array(z.string().trim().min(1)).default([]),
   draft: z.boolean().default(false),
 })
@@ -71,7 +72,7 @@ export function normalize(value) {
   return value.toLocaleLowerCase('tr').normalize('NFD').replace(/\p{M}/gu, '').replaceAll('ı', 'i')
 }
 
-export function parsePost(file, source) {
+export function parsePost(file, source, config = {}, english) {
   const raw = source.replaceAll('\r\n', '\n').trim()
   if (!raw) return null
   const header = raw.match(/^---\n([\s\S]*?)\n---(?:\n|$)/)
@@ -94,7 +95,7 @@ export function parsePost(file, source) {
     throw Error('Yayın veya güncelleme tarihini kontrol et')
   const id = parts.join('/')
   const { label, icon, cover, base } = category(topic, lang)
-  const path = base + (meta.slug ?? parts.slice(1).join('/')) + '/'
+  const path = base + (config.slug ?? parts.slice(1).join('/')) + '/'
   const tokens = md.parse(raw.slice(header?.[0].length ?? 0), {})
   if (tokens[0]?.tag === 'h1') {
     const h1 = plain(tokens[1])
@@ -110,6 +111,8 @@ export function parsePost(file, source) {
     'toast',
     'saved',
     'language',
+    'languages',
+    'translation',
     'progress',
     'series',
     'library',
@@ -128,8 +131,10 @@ export function parsePost(file, source) {
       const base =
         normalize(title)
           .replace(/[^a-z0-9]+/g, '-')
-          .replace(/^-|-$/g, '') || 'bolum'
-      let id = base,
+          .replace(/^-|-$/g, '') || 'section'
+      const original = english?.headings[headings.length]
+      if (english && original?.level !== level) throw Error('İngilizce bölüm sırasını kontrol et')
+      let id = original?.id ?? base,
         count = 1
       while (ids.has(id)) id = base + '-' + ++count
       ids.add(id)
@@ -147,6 +152,8 @@ export function parsePost(file, source) {
     }
     if (token.type === 'fence' || token.type === 'code_block') content.push(token.content)
   }
+  if (english && headings.length !== english.headings.length)
+    throw Error('İngilizce bölüm sayısını kontrol et')
   const text = content.join(' ').trim()
   if (!text || !meta.description) throw Error('Gövde ve özet veya ilk paragraf gerekli')
   return {
@@ -161,7 +168,8 @@ export function parsePost(file, source) {
     path,
     headings,
     links,
-    cover: meta.cover ?? cover,
+    cover: config.cover ?? cover,
+    important: config.important ?? false,
     minutes: Math.ceil(text.split(/\s+/).length / 200),
     search: normalize([meta.title, label, meta.description, ...meta.tags, text].join(' ')),
     html: md.renderer.render(tokens, md.options, { lang }),
@@ -184,8 +192,12 @@ export function connect(posts, seriesFiles) {
   const catalog = new Map()
   const routes = new Map()
   for (const p of posts) {
-    if (routes.has(p.path)) throw Error('Adres çakışması: ' + p.path)
-    routes.set(p.path, p)
+    if (
+      routes.has(p.lang + p.path) ||
+      (catalog.has(p.id) && Object.values(catalog.get(p.id))[0] !== p.path)
+    )
+      throw Error('Adres çakışması: ' + p.path)
+    routes.set(p.lang + p.path, p)
     const variants = catalog.get(p.id) ?? {}
     variants[p.lang] = p.path
     catalog.set(p.id, variants)
@@ -228,12 +240,12 @@ export function connect(posts, seriesFiles) {
   }
   for (const p of posts) {
     for (const link of p.links) {
-      const target = routes.get(link.split(/[?#]/)[0])
+      const target = routes.get(p.lang + link.split(/[?#]/)[0])
       if (target && target !== p) p.neighbors.add(target.id)
     }
   }
   for (const p of posts) {
-    for (const id of p.neighbors) routes.get(catalog.get(id)[p.lang])?.neighbors.add(p.id)
+    for (const id of p.neighbors) routes.get(p.lang + catalog.get(id)[p.lang])?.neighbors.add(p.id)
   }
   return posts
 }
@@ -242,6 +254,7 @@ export function loadPosts(directory = 'posts') {
   const seriesFiles = new Map()
   const configs = new Map()
   const posts = []
+  const english = new Map()
   const files = new Set(readdirSync(directory, { recursive: true }).sort())
   for (const file of files) {
     if (file.endsWith('/series.yml') && !/^[a-z0-9-]+\/series\.yml$/.test(file))
@@ -257,14 +270,25 @@ export function loadPosts(directory = 'posts') {
         continue
       }
       if (!file.endsWith('.md')) continue
-      const post = parsePost(file, readFileSync(directory + '/' + file, 'utf8'))
-      if (post) posts.push(post)
+      // The sorted file list puts config.yml and en.md before tr.md in each folder.
+      const id = dirname(file)
+      const original = english.get(id)
+      const post = parsePost(
+        file,
+        readFileSync(directory + '/' + file, 'utf8'),
+        configs.get(id),
+        original,
+      )
+      if (!post) continue
+      if (post.lang === 'en') english.set(id, post)
+      else if (!original || original.date !== post.date || original.order !== post.order)
+        throw Error('Yayımlanmış en.md, aynı tarih ve sıra gerekli')
+      posts.push(post)
     } catch (error) {
       throw Error(file + ' → ' + error.message, { cause: error })
     }
   }
   if (!posts.length) throw Error('Yayımlanabilir yazı yok')
-  for (const post of posts) post.important = configs.get(post.id)?.important ?? false
   return connect(posts, seriesFiles).sort(
     (a, b) => b.date.localeCompare(a.date) || a.order - b.order || a.id.localeCompare(b.id),
   )

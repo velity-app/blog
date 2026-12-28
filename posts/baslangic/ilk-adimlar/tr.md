@@ -24,4 +24,4 @@ Profilindeki **Profili düzenle** düğmesine dokun. Biyografine birkaç kelimey
 
 ## İlk paylaşımını seç
 
-Bir fotoğrafı yalnızca takipçilerinle paylaşmak istiyorsan önce [gizli hesap ayarını](/gizlilik/hesap/#hesabini-gizle) kontrol et. Bir anı 24 saatliğine paylaşmak içinse [ilk hikâyeni oluştur](/paylasim/hikaye/). Fotoğrafı yayımlamadan önce kadrajını ve üzerindeki metni düzenleyebilirsin.
+Bir fotoğrafı yalnızca takipçilerinle paylaşmak istiyorsan önce [gizli hesap ayarını](/privacy/account/#make-your-account-private) kontrol et. Bir anı 24 saatliğine paylaşmak içinse [ilk hikâyeni oluştur](/sharing/first-story/). Fotoğrafı yayımlamadan önce kadrajını ve üzerindeki metni düzenleyebilirsin.

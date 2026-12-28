@@ -1,6 +1,5 @@
 ---
 title: Share your first story
-slug: first-story
 description: Frame your photo, add a caption and preview the story before you share it.
 date: 2026-12-28
 order: 6

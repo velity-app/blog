@@ -1,6 +1,5 @@
 ---
 title: Your first Velity bot with Node.js
-slug: first-bot
 description: Create a test bot and run a script that answers the /ping command.
 date: 2026-12-28
 order: 4

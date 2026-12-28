@@ -29,4 +29,4 @@ Aynı ekrandaki seçenekleri sırayla gözden geçir.
 
 > Görüldü bilgisini kapattığında başkalarının mesajlarını okuyup okumadığını da göremezsin.
 
-Hesabının hangi cihazlarda açık olduğunu görmek için [açık oturumlarını kontrol et](/gizlilik/oturumlar/).
+Hesabının hangi cihazlarda açık olduğunu görmek için [açık oturumlarını kontrol et](/privacy/sessions/).

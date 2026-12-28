@@ -1,6 +1,5 @@
 ---
 title: Your first steps on Velity
-slug: first-steps
 description: Set up your account, choose a username and get ready to share your first photo.
 date: 2026-12-28
 order: 1
@@ -25,4 +24,4 @@ Tap **Edit profile**. Add a short bio about your interests. Under **Links**, ent
 
 ## Choose your first post
 
-To share a photo with followers only, check your [private account settings](/en/privacy/account/#make-your-account-private). To share a moment for 24 hours, [create a story](/en/sharing/first-story/). You can adjust the framing and add text before posting.
+To share a photo with followers only, check your [private account settings](/privacy/account/#make-your-account-private). To share a moment for 24 hours, [create a story](/sharing/first-story/). You can adjust the framing and add text before posting.

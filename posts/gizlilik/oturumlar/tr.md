@@ -3,7 +3,6 @@ title: Açık oturumlarını kontrol et
 description: Hesabının açık olduğu cihazları incele ve kullanmadığın oturumları kapat.
 date: 2026-12-28
 order: 5
-cover: lock
 tags: [güvenlik, cihaz, çıkış]
 ---
 
@@ -21,4 +20,4 @@ Kapatmak istediğin oturumu seç. Onay penceresinde seçimini doğrula. Liste ye
 
 Yalnızca elindeki cihazda oturumun açık kalsın istiyorsan **Diğer oturumları kapat** seçeneğini kullan. Onay verdiğinde hesabına diğer cihazlardan yeniden giriş yapman gerekir.
 
-Paylaşımlarını kimlerin görebildiğini de değiştirmek istersen [gizlilik ayarlarını incele](/gizlilik/hesap/).
+Paylaşımlarını kimlerin görebildiğini de değiştirmek istersen [gizlilik ayarlarını incele](/privacy/account/).

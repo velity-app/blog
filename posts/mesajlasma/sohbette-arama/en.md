@@ -1,6 +1,5 @@
 ---
 title: Find a message in a chat
-slug: search-a-chat
 description: Locate an old message, link or document without scrolling back through a conversation.
 date: 2026-12-28
 order: 2

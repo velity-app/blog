@@ -1,17 +1,23 @@
 import { t, pagePath, pager, meta, card, bookmark } from '../assets/catalog.js'
 import { readFileSync } from 'node:fs'
 import { createHash } from 'node:crypto'
-import { escape as e, root } from './content.js'
+import { escape as e } from './content.js'
 
 export const origin = 'https://blog.velity.app'
 export const name = 'Velity Blog'
 // A cached script must match the markup that was built with it.
-function asset(file) {
-  const hash = createHash('sha256').update(readFileSync('assets/' + file)).digest('hex')
+function asset(file, contents = readFileSync('assets/' + file)) {
+  const hash = createHash('sha256').update(contents).digest('hex')
   return '/assets/' + file + '?v=' + hash.slice(0, 12)
 }
+const language = readFileSync(new URL('./language.js', import.meta.url), 'utf8')
 const stylesheet = asset('style.css')
-const script = asset('app.js')
+const catalog = asset('catalog.js')
+export const client = readFileSync('assets/app.js', 'utf8').replace(
+  "'./catalog.js'",
+  "'" + catalog + "'",
+)
+const script = asset('app.js', client)
 const icons = new Map()
 function icon(id) {
   if (!icons.has(id)) {
@@ -32,24 +38,20 @@ const sprite = ['bookmark', 'clock-3', 'chevron-left', 'chevron-right']
   )
   .join('')
 const locale = (lang) => (lang === 'tr' ? 'tr_TR' : 'en_US')
-function layout(body, page) {
+export function layout(page, content, translation) {
   const {
     lang,
     path,
-    variants = {},
     title,
     description = summary(lang),
-    cover = 'start',
+    cover = 'first-steps',
     date,
     updated,
     prev,
     next,
     missing,
   } = page
-  const l = t(lang),
-    other = l('en', 'tr'),
-    home = root(lang)
-  const alternatives = { ...variants, 'x-default': variants.tr || variants.en }
+  const home = '/'
   const url = origin + path,
     image = origin + '/assets/' + cover + '.webp'
   const site = { '@type': 'WebSite', name, url: origin + home, inLanguage: lang }
@@ -95,7 +97,6 @@ function layout(body, page) {
         name: p.title,
       })),
     })
-  const save = l('Kaydedilenler', 'Saved')
   return `<!doctype html>
 <html lang="${lang}">
 <head>
@@ -106,21 +107,18 @@ function layout(body, page) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="${stylesheet}">
 <link rel="preload" as="image" href="/assets/velity.png">
+${page.items ? '<link rel="preload" as="image" href="/assets/orbit.webp" fetchpriority="high">' : ''}
 <title>${e(title)}${title === name ? '' : ' · ' + name}</title>
 <meta name="description" content="${e(description)}">
 ${
   missing
     ? '<meta name="robots" content="noindex">'
     : `<link rel="canonical" href="${url}">
-${Object.entries(alternatives)
-  .filter(([, value]) => value)
-  .map(([key, value]) => `<link rel="alternate" hreflang="${key}" href="${origin}${value}">`)
-  .join('\n')}
 ${prev ? `<link rel="prev" href="${origin}${prev}">` : ''}${next ? `<link rel="next" href="${origin}${next}">` : ''}
 <meta property="og:url" content="${url}">
 <meta property="og:site_name" content="${name}">
 <meta property="og:locale" content="${locale(lang)}">
-${variants[other] ? `<meta property="og:locale:alternate" content="${locale(other)}">` : ''}
+
 <meta property="og:type" content="${date ? 'article' : 'website'}">
 ${date ? `<meta property="article:published_time" content="${date}"><meta property="article:modified_time" content="${updated || date}">` : ''}
 <meta property="og:title" content="${e(title)}">
@@ -134,7 +132,7 @@ ${date ? `<meta property="article:published_time" content="${date}"><meta proper
 <script type="speculationrules">
 {"prefetch":[{"where":{"href_matches":"/*/"},"eagerness":"moderate"}]}
 </script>
-<link rel="modulepreload" href="/assets/catalog.js">
+<link rel="modulepreload" href="${catalog}">
 <script type="text/javascript">
   // A cross-document snapshot already animates the incoming content.
   addEventListener('pagereveal', event => {
@@ -145,14 +143,21 @@ ${date ? `<meta property="article:published_time" content="${date}"><meta proper
     if (event.target instanceof HTMLImageElement) event.target.classList.add('loaded')
   }, true)
   document.documentElement.classList.add('js')
+  const appLanguage = navigator.userAgent.match(/VelityBlog\\/(en|tr)\\b/)?.[1]
+  let preferred = appLanguage
+  try { preferred ??= localStorage.getItem('blog-language') } catch {}
+  if (${!!translation} && (preferred ?? history.state?.language) === 'tr') {
+    document.documentElement.lang = 'tr'
+    document.documentElement.classList.add('translating')
+  }
   const filters = new URLSearchParams(location.search)
-  if (filters.has('kayitli') || filters.get('q') || filters.get('s')) {
+  if (filters.has('saved') || filters.has('kayitli') || filters.get('q') || filters.get('s')) {
     document.documentElement.classList.add('filtering')
     const index = document.createElement('link')
     index.rel = 'preload'
     index.as = 'fetch'
     index.crossOrigin = 'anonymous'
-    index.href = '${home}search.json'
+    index.href = document.documentElement.lang === 'tr' ? '/search.tr.json' : '/search.json'
     document.head.append(index)
     addEventListener('error', event => {
       if (event.target instanceof HTMLScriptElement) document.documentElement.classList.remove('filtering')
@@ -163,38 +168,38 @@ ${date ? `<meta property="article:published_time" content="${date}"><meta proper
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute;width:0;height:0" aria-hidden="true">${sprite}</svg>
-<a class="skip" href="#main">${l('İçeriğe geç', 'Skip to content')}</a>
+${content}
+${translation ? `<template id="translation" lang="tr">${translation}</template>` : ''}
+<script type="text/javascript">
+${language}
+</script>
+</body></html>`
+}
+
+function frame(body, page) {
+  const { lang, title, description = summary(lang) } = page
+  const l = t(lang)
+  const save = l('Kaydedilenler', 'Saved')
+  const feed = lang === 'tr' ? '/rss.tr.xml' : '/rss.xml'
+  return `<a class="skip" href="#main">${l('İçeriğe geç', 'Skip to content')}</a>
 <header><nav class="wrap">
-<a class="brand" href="${home}"><img width="43" height="35" src="/assets/velity.png" alt="">velity<span>Blog</span></a>
-<a id="saved" aria-label="${save}" href="${home}?kayitli=1">${icon('bookmark')}<span>${save}</span></a>
-${variants[other] ? `<a id="language" lang="${other}" hreflang="${other}" href="${variants[other]}" aria-label="${l('English', 'Türkçe')}">${icon('globe')}${other.toUpperCase()}</a>` : `<span title="${l('İngilizce çeviri henüz yok', 'Turkish translation unavailable')}">${lang.toUpperCase()}</span>`}
+<a class="brand" href="/"><img width="43" height="35" src="/assets/velity.png" alt="">velity<span>Blog</span></a>
+<a id="saved" aria-label="${save}" href="/?saved=1">${icon('bookmark')}<span>${save}</span></a>
+<div class="languages">
+<button id="language" aria-expanded="false" aria-controls="languages" aria-label="${l('Dil', 'Language')}">${icon('globe')}${lang.toUpperCase()}${icon('chevron-down')}</button>
+<div id="languages" hidden>
+${['en', 'tr'].map((code) => `<button lang="${code}" aria-pressed="${lang === code}" ${page.variants[code] ? '' : 'disabled'}>${code === 'tr' ? 'Türkçe' : 'English'}${lang === code ? icon('check') : ''}</button>`).join('')}
+</div></div>
 <a class="visit portal" href="https://velity.app" aria-label="${l('Velity’ye git', 'Go to Velity')}"><i aria-hidden="true"></i><span>${l('Velity’ye git', 'Go to Velity')}</span>${icon('arrow-up-right')}</a>
 </nav></header>
-<main id="main">${body}</main>
-<footer class="wrap"><a href="${home}">${name}</a><a href="https://github.com/velity-app/blog">GitHub ${icon('arrow-up-right')}</a><a href="${home}rss.xml">${icon('rss')} RSS</a></footer>
-<div role="status" id="toast" hidden></div>
-</body></html>`
+<main id="main" data-title="${e(title)}${title === name ? '' : ' · ' + name}" data-description="${e(description)}">${body}</main>
+<footer class="wrap"><a href="/">${name}</a><a href="https://github.com/velity-app/blog">GitHub ${icon('arrow-up-right')}</a><a href="${feed}">${icon('rss')} RSS</a></footer>
+<div role="status" id="toast" hidden></div>`
 }
 function outline(series, current) {
   return `<details class="outline" ${current ? 'open' : ''}><summary>${icon('list-ordered')}<span>${e(series.title)}</span><small>${current ? current.step : 0} / ${series.steps.length}</small></summary>
- ${current ? `<script type="text/javascript">if (matchMedia('(max-width:920px)').matches) document.currentScript.parentElement.open = false</script>` : ''}
- ${series.sections.map((section) => `<strong>${e(section.title)}</strong>${section.posts.map((p) => `<a href="${p.path}" data-step="${p.id}" ${p === current ? 'aria-current="step"' : ''}><span>${p.step}</span>${e(p.title)}</a>`).join('')}`).join('')}</details>`
-}
-// Draw the two sides of the emblem in the first paint, without an image request.
-function wing(side) {
-  const lines = Array.from({ length: 17 }, (_, i) =>
-    `<path d="M-10 ${34 + i * 10} C170 ${62 + i * 12} 220 ${284 - i * 10} 560 ${272 - i * 3}"/>`,
-  )
-  return `<svg class="wing ${side}" aria-hidden="true" viewBox="0 0 560 320" preserveAspectRatio="none" fill="none">
-    <defs>
-      <linearGradient id="${side}" x2="1" y2="0">
-        <stop stop-color="currentColor" stop-opacity=".08"/>
-        <stop offset=".38" stop-color="currentColor" stop-opacity=".45"/>
-        <stop offset=".88" stop-color="currentColor" stop-opacity="0"/>
-      </linearGradient>
-    </defs>
-    <g stroke="url(#${side})" stroke-width=".8">${lines.join('')}</g>
-  </svg>`
+ <div class="outline-body">
+ ${series.sections.map((section) => `<strong>${e(section.title)}</strong>${section.posts.map((p) => `<a href="${p.path}" data-step="${p.id}" ${p === current ? 'aria-current="step"' : ''}><span>${p.step}</span>${e(p.title)}</a>`).join('')}`).join('')}</div></details>`
 }
 export function home(page, topics, series) {
   const { lang, topic, label, base, n, total, items } = page,
@@ -207,32 +212,22 @@ export function home(page, topics, series) {
         `<section class="track">${outline(s)}<a class="start" data-start href="${s.steps[0].path}">${l('Seriye başla', 'Start series')} ${icon('arrow-right')}</a></section>`,
     )
     .join('')
-  return layout(
-    `<section class="hero">
- ${wing('sapphire')}${wing('amber')}
+  return frame(
+    `<section class="wrap hero">
  <h1>${label ? e(label) : 'Velity <span>Blog</span>'}</h1><p>${e(topic ? page.description : summary(lang))}</p>
  <form role="search" action="${base}">${icon('search')}<input name="q" type="search" aria-label="${search}" placeholder="${search}…" autocomplete="off"><kbd>⌘ K</kbd></form>
  </section>
  <div class="wrap library" id="library" data-base="${base}" data-topic="${topic || ''}" data-page="${n}">
  <div class="tools">
  <nav aria-label="${l('Konular', 'Topics')}" class="topics">
- ${[{ topic: '', base: root(lang), label: all, icon: 'grid-2x2' }, ...topics].map((c) => `<a data-filter="${c.topic}" href="${c.base}" ${c.base === base ? 'aria-current="page"' : ''}>${icon(c.icon)}${e(c.label)}</a>`).join('')}
+ ${[{ topic: '', base: '/', label: all, icon: 'grid-2x2' }, ...topics].map((c) => `<a data-filter="${c.topic}" href="${c.base}" ${c.base === base ? 'aria-current="page"' : ''}>${icon(c.icon)}${e(c.label)}</a>`).join('')}
  </nav>
  <label class="sort">${icon('arrow-up-down')}<select aria-label="${l('Sırala', 'Sort')}"><option value="new">${l('En yeni', 'Newest')}</option><option value="old">${l('En eski', 'Oldest')}</option><option value="az">A → Z</option></select>${icon('chevron-down')}</label></div>
- <script type="text/javascript">
-   // Position the selected category before the first paint, even on a slow connection.
-   {
-     const tabs = document.querySelector('.topics')
-     const selected = tabs.querySelector('[aria-current]')
-     if (tabs.scrollWidth > tabs.clientWidth)
-       tabs.scrollLeft = selected.offsetLeft - tabs.offsetLeft - (tabs.clientWidth - selected.offsetWidth) / 2
-   }
- </script>
  ${tracks}
  <div class="results" hidden><span aria-live="polite"></span><a href="${base}">${l('Sıfırla', 'Reset')} ${icon('x')}</a></div>
  <div class="grid">${items.map(card).join('')}</div>
- <nav class="pager" aria-label="${l('Sayfalar', 'Pages')}">${pager(lang, n, total, (i) => pagePath(base, i, lang))}</nav>
- <div class="empty" hidden>${icon('book-open')}<h2></h2><p></p><a class="visit" href="${root(lang)}">${l('Tüm yazılara dön', 'All articles')}</a></div>
+ <nav class="pager" aria-label="${l('Sayfalar', 'Pages')}">${pager(lang, n, total, (i) => pagePath(base, i))}</nav>
+ <div class="empty" hidden>${icon('book-open')}<h2></h2><p></p><a class="visit" href="/">${l('Tüm yazılara dön', 'All articles')}</a></div>
  </div>`,
     page,
   )
@@ -254,15 +249,16 @@ export function article(p, posts) {
   const tocLinks = toc
     .map((h) => `<a class="level${h.level}" href="#${h.id}">${e(h.title)}</a>`)
     .join('')
-  return layout(
+  return frame(
     `<div id="progress"></div><div class="wrap reading">
- <nav class="crumbs"><a href="${root(lang)}">${back}</a>${icon('chevron-right')}<a href="${p.base}">${e(p.label)}</a></nav>
+ <nav class="crumbs"><a href="/">${back}</a>${icon('chevron-right')}<a href="${p.base}">${e(p.label)}</a></nav>
  <div class="columns">
  <article class="post"><div class="actions">${meta(p)}${date(p.date)}
  <button id="copy" title="${l('Bağlantıyı kopyala', 'Copy link')}" aria-label="${l('Bağlantıyı kopyala', 'Copy link')}">${icon('link')}</button>${bookmark(p)}</div>
  <h1>${e(p.title)}</h1>${p.lead ? '<p class="lead">' + e(p.lead) + '</p>' : ''}
  ${p.updated ? `<small>${l('Güncelleme', 'Updated')} · ${date(p.updated)}</small>` : ''}
- ${series ? `<div class="step-label"><a href="#series">${icon('list-ordered')} ${e(series.title)} · ${step}/${series.steps.length}</a><span>${e(p.section)}</span></div>` : `<img class="cover" fetchpriority="high" src="/assets/${p.cover}.webp" alt="" width="720" height="358">`}
+ ${series ? `<div class="step-label"><a href="#series">${icon('list-ordered')} ${e(series.title)} · ${step}/${series.steps.length}</a><span>${e(p.section)}</span></div>` : ''}
+ <img class="cover" fetchpriority="high" src="/assets/${p.cover}.webp" alt="" width="1200" height="600">
  <div class="prose">${p.html}</div>
  ${
    series
@@ -275,7 +271,7 @@ export function article(p, posts) {
  ${
    toc.length
      ? `<nav class="desktop-toc" aria-label="${tocLabel}"><strong>${tocLabel}</strong>${tocLinks}</nav>
- <details class="mobile-toc outline"><summary>${tocLabel}</summary><nav aria-label="${tocLabel}">${tocLinks}</nav></details>`
+ <details class="mobile-toc outline"><summary>${tocLabel}</summary><nav class="outline-body" aria-label="${tocLabel}">${tocLinks}</nav></details>`
      : ''
  }
  </aside></div>
@@ -284,8 +280,14 @@ export function article(p, posts) {
   )
 }
 export function missing() {
-  return layout(
-    `<section class="empty"><h1>Sayfa bulunamadı</h1><p lang="en">Page not found</p><a class="visit" href="/">Tüm yazılar</a> <a lang="en" class="visit" href="/en/">All articles</a></section>`,
-    { lang: 'tr', title: '404', missing: true, variants: { tr: '/', en: '/en/' } },
-  )
+  const page = { lang: 'en', title: '404', missing: true, variants: { en: '/', tr: '/' } }
+  const content = (lang) => {
+    const l = t(lang)
+    return frame(
+      `<section class="empty"><h1>${l('Sayfa bulunamadı', 'Page not found')}</h1>
+      <a class="visit" href="/">${l('Tüm yazılar', 'All articles')}</a></section>`,
+      { ...page, lang },
+    )
+  }
+  return layout(page, content('en'), content('tr'))
 }

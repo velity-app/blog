@@ -7,10 +7,8 @@
   --wash: rgb(255 255 255 / 6.5%);
   --link: #7dd3fc;
   --blue: #7dd3fc;
-  --purple: #c3abff;
   --mint: #6ce2c8;
   --peach: #fbbf24;
-  --pink: #ff99bd;
   --sapphire: #0ea5e9;
   --amber: #f59e0b;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
@@ -41,7 +39,7 @@ body::before {
   z-index: -1;
   background:
     radial-gradient(64% 48% at 12% 6%, #0284c742, #0369a11a 45%, transparent),
-    radial-gradient(52% 40% at 88% 16%, #f59e0b1c, transparent 72%),
+    radial-gradient(52% 40% at 88% 16%, #07598518, transparent 72%),
     radial-gradient(85% 68% at 50% 34%, #0b132b, #070c1b 60%, #04060e);
 }
 ::selection {
@@ -171,40 +169,32 @@ footer a:hover {
   width: 17px;
   height: 17px;
 }
+.translating body {
+  display: none;
+}
 .hero {
-  min-height: clamp(300px, 23vw, 348px);
+  min-height: clamp(310px, 25vw, 354px);
   display: flex;
   flex-direction: column;
-  align-items: center;
-  text-align: center;
+  align-items: flex-start;
   justify-content: center;
-  padding: 42px 20px 56px;
   isolation: isolate;
   position: relative;
-  overflow: hidden;
+  padding-block: 36px;
 }
-.wing {
+.hero::before {
+  content: '';
   position: absolute;
-  top: 0;
-  width: clamp(21%, calc(50% - 230px), 43%);
-  height: 85%;
+  inset: -2% 0;
+  background: url('/assets/orbit.webp') right center / auto 100% no-repeat;
   z-index: -1;
   pointer-events: none;
-}
-.sapphire {
-  left: 0;
-  color: #38bdf8;
-}
-.amber {
-  right: 0;
-  color: #fbb454;
-  transform: scaleX(-1);
+  mask-image: linear-gradient(90deg, transparent 23%, black 64%, black 90%, transparent),
+    linear-gradient(transparent, black 10%, black 90%, transparent);
+  mask-composite: intersect;
 }
 .hero h1 span {
   color: var(--link);
-  background: linear-gradient(105deg, var(--sapphire), #f8fafc 52%, var(--amber));
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
 }
 h1,
 h2 {
@@ -218,22 +208,23 @@ h2 {
   word-spacing: 0.06em;
 }
 .hero p {
-  margin: 10px 0 29px;
-  font-size: clamp(15px, 1.23vw, 19px);
+  margin: 12px 0 26px;
+  max-width: 55%;
+  font-size: clamp(15px, 1.2vw, 17px);
   letter-spacing: -0.025em;
   color: #b0bed2;
   font-weight: 460;
 }
 form {
-  background: #ffffff09;
+  background: #101d32ea;
   color: var(--muted);
   display: flex;
   align-items: center;
   gap: 14px;
   padding: 0 18px 0 22px;
-  min-height: 62px;
+  min-height: 54px;
   border-radius: 17px;
-  width: min(600px, 100%);
+  width: min(480px, 52%);
   border: 1px solid #ffffff20;
   box-shadow: 0 14px 42px -10px #02061799, inset 0 1px #ffffff08;
 }
@@ -252,7 +243,7 @@ input {
   min-width: 0;
   outline: none !important;
   color: var(--ink);
-  height: 56px;
+  height: 52px;
   letter-spacing: -0.012em;
 }
 input::placeholder {
@@ -365,11 +356,11 @@ select {
   border-radius: 19px 19px 0 0;
   margin-inline: -20px;
   overflow: hidden;
-  background: linear-gradient(125deg, #103357, #14213c 60%, #29202a);
+  background: #020d21;
 }
 .picture,
 .cover {
-  aspect-ratio: 720 / 358;
+  aspect-ratio: 2;
 }
 .picture img,
 .cover {
@@ -377,7 +368,6 @@ select {
   height: auto;
   display: block;
   object-fit: cover;
-  filter: brightness(0.91) saturate(1.08);
 }
 .card a:hover h2 {
   color: var(--link);
@@ -430,18 +420,6 @@ select {
   color: var(--tone);
   background: color-mix(in srgb, var(--tone) 10%, var(--bg));
   margin-right: 7px;
-}
-.topic-mesajlasma {
-  --tone: var(--purple);
-}
-.topic-gizlilik {
-  --tone: var(--mint);
-}
-.topic-bot {
-  --tone: var(--peach);
-}
-.topic-paylasim {
-  --tone: var(--pink);
 }
 .card h2 {
   font-size: 21px;
@@ -663,8 +641,15 @@ pre code {
   .grid {
     gap: 32px 19px;
   }
+  .hero::before {
+    background-size: auto 88%;
+    background-position: right -55px center;
+    mask-image: linear-gradient(90deg, transparent 42%, black 70%, black 93%, transparent),
+      linear-gradient(transparent 6%, black 19%, black 81%, transparent 94%);
+  }
   .hero p {
-    max-width: 500px;
+    min-height: 2lh;
+    align-content: center;
   }
   .columns {
     gap: 5%;
@@ -744,27 +729,28 @@ pre code {
     height: 21px;
   }
   .hero {
-    min-height: 284px;
-    padding: 30px 18px 44px;
+    min-height: 254px;
+    padding-block: 32px 22px;
+  }
+  .hero::before {
+    inset: 0 0 22%;
+    background-position: right min(0px, calc(35vw - 200px)) center;
+    background-size: auto 96%;
+    mask-image: linear-gradient(90deg, transparent 59%, black 87%),
+      linear-gradient(transparent, black 18%, black 67%, transparent);
   }
   .hero h1 {
-    font-size: 39px;
+    font-size: clamp(28px, 8.5vw, 44px);
   }
   .hero p {
     font-size: 14px;
-    max-width: 76%;
-    min-height: 2lh;
-    align-content: center;
-    margin: 9px 0 22px;
-    opacity: 1;
+    max-width: 62%;
+    min-height: 3lh;
+    margin: 4px 0 18px;
     text-wrap: balance;
   }
-  .wing {
-    width: 27%;
-    height: 60%;
-    opacity: .65;
-  }
   form {
+    width: 100%;
     padding: 0 15px;
     min-height: 53px;
     border-radius: 14px;
@@ -821,13 +807,78 @@ pre code {
   }
 }
 
+.languages {
+  position: relative;
+  z-index: 5;
+}
+html:not(.js) .languages {
+  display: none;
+}
 #language {
+  height: 40px;
   gap: 6px;
   font-size: 13px;
   font-weight: 650;
 }
 #language svg {
   width: 17px;
+}
+#language svg:last-child {
+  width: 14px;
+}
+#language[aria-expanded=true] svg:last-child {
+  transform: rotate(180deg);
+}
+#languages {
+  position: absolute;
+  top: calc(100% + 5px);
+  right: -12px;
+  width: 154px;
+  padding: 5px;
+  background: #0c172c;
+  border: 1px solid #b4d8ff26;
+  border-radius: 15px;
+  box-shadow: 0 16px 42px #01051280;
+  transform-origin: top right;
+}
+#languages button {
+  width: 100%;
+  padding: 10px 12px;
+  justify-content: space-between;
+  border-radius: 10px;
+}
+#languages button[aria-pressed=true] {
+  color: var(--link);
+  background: #38bdf815;
+}
+#languages button:hover {
+  background: var(--wash);
+}
+#languages button:disabled {
+  opacity: .5;
+  cursor: default;
+}
+#languages svg {
+  width: 16px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  #language svg:last-child {
+    transition: transform 180ms;
+  }
+  #languages {
+    transition: opacity 140ms, transform 180ms var(--ease), display 180ms allow-discrete;
+  }
+  #languages[hidden] {
+    opacity: 0;
+    transform: translateY(-4px) scale(.98);
+    pointer-events: none;
+  }
+  @starting-style {
+    #languages:not([hidden]) {
+      opacity: 0;
+      transform: translateY(-4px) scale(.98);
+    }
+  }
 }
 #language:hover,
 .results a:hover {
@@ -943,51 +994,6 @@ pre code {
   background: var(--wash);
   color: var(--link);
 }
-.code-art {
-  aspect-ratio: 720/358;
-  display: flex;
-  align-items: end;
-  position: relative;
-  padding: 6%;
-  color: #e8f6ff;
-  background: radial-gradient(ellipse at 93% 0%, var(--glow, #167abc), transparent 68%), #0b1933;
-  overflow: hidden;
-}
-.shade-1 {
-  --glow: #007d73;
-}
-.shade-2 {
-  --glow: #6544b9;
-}
-.shade-3 {
-  --glow: #ba501a;
-}
-.code-art:before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(#fff2 1px, transparent 1px) 0 0/14px 14px;
-  mask-image: linear-gradient(55deg, transparent, #000);
-}
-.code-art b {
-  font-size: clamp(46px, 5vw, 70px);
-  letter-spacing: -0.06em;
-  line-height: 1;
-  position: absolute;
-  top: 15%;
-  left: 6%;
-}
-.code-art span {
-  font: 500 13px system-ui;
-}
-.code-art i {
-  font: 600 48px monospace;
-  position: absolute;
-  right: 14%;
-  top: 26%;
-  opacity: 0.65;
-  transform: rotate(-12deg);
-}
 .track {
   border: 1px solid var(--line);
   border-radius: 16px;
@@ -1011,8 +1017,16 @@ pre code {
 .outline {
   overflow-wrap: anywhere;
 }
-.outline > :last-child:not(summary) {
-  margin-bottom: 14px;
+.outline-body {
+  display: flow-root;
+  box-sizing: border-box;
+}
+.outline-body > :last-child {
+  margin-bottom: 12px;
+}
+.outline.animating .outline-body {
+  overflow: hidden;
+  pointer-events: none;
 }
 .outline summary {
   font-weight: 680;
@@ -1033,7 +1047,7 @@ pre code {
   flex: none;
   margin-inline: 4px;
 }
-.outline[open] summary:after {
+.outline[open]:not(.closing) summary:after {
   transform: rotate(225deg);
 }
 .outline small {
@@ -1097,19 +1111,20 @@ pre code {
 }
 aside .outline {
   margin-bottom: 24px;
-  max-height: 50vh;
-  overflow: auto;
+  overflow: clip;
   border: 1px solid var(--line);
   border-radius: 15px;
-  padding-inline: 12px;
-  background: var(--surface);
+  background: #0c1629;
+}
+aside .outline-body {
+  max-height: 44vh;
+  overflow: auto;
+  scrollbar-width: thin;
+  padding-inline: 10px;
 }
 aside .outline summary {
-  position: sticky;
-  top: 0;
-  background: #0b132bf2;
-  margin-inline: -12px;
-  padding-inline: 12px;
+  padding-inline: 14px;
+  background: #0e1b32;
 }
 aside a.current {
   color: var(--link);
@@ -1214,7 +1229,7 @@ pre button:hover {
   header nav {
     gap: 10px;
   }
-  #language svg {
+  #language svg:first-child {
     display: none;
   }
   .portal {
@@ -1290,7 +1305,7 @@ pre button:hover {
   }
   .mobile-toc nav {
     gap: 0;
-    padding: 0;
+    padding-inline: 8px;
     border: 0;
   }
   .mobile-toc summary {
@@ -1396,10 +1411,11 @@ pre button:disabled {
     transition-duration: 80ms;
   }
   :is(.start, .portal, .results a, .brand, .bookmark, .complete) :is(svg, img),
-  .outline summary:after,
-  .picture img,
-  .code-art i {
+  .picture img {
     transition: transform 400ms var(--ease);
+  }
+  .outline summary:after {
+    transition: transform 230ms cubic-bezier(.35,0,.2,1);
   }
   .bookmark svg {
     fill: transparent;
@@ -1435,20 +1451,6 @@ pre button:disabled {
     transform-origin: left;
     animation: glide 1.2s var(--ease) infinite alternate;
   }
-  @supports (interpolate-size: allow-keywords) {
-    .outline::details-content {
-      interpolate-size: allow-keywords;
-      height: 0;
-      overflow: clip;
-      transition: height 220ms var(--ease), content-visibility 220ms allow-discrete;
-    }
-    .outline.jumping::details-content {
-      transition: none;
-    }
-    .outline[open]::details-content {
-      height: auto;
-    }
-  }
 }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   .card:has(a:hover),
@@ -1458,7 +1460,6 @@ pre button:disabled {
     box-shadow: 0 22px 44px -22px #0284c74d, 0 14px 32px -18px #f59e0b29;
   }
   .card a:hover img { transform: scale(1.025); }
-  .card a:hover .code-art i { transform: rotate(-4deg) scale(1.08); }
   .start:hover svg { transform: translateX(4px); }
   .portal:hover svg { transform: translate(2px, -2px); }
   .results a:hover svg { transform: rotate(90deg); }
