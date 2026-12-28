@@ -15,7 +15,9 @@ Open [localhost](http://127.0.0.1:4321/) and refresh after editing. Run `npm run
 
 ## Appearance and motion
 
-The blog uses Velity’s dark palette and system fonts. The [stylesheet](assets/style.css) defines the colors, page transitions and control states. Browsers that support cross-document view transitions animate internal navigation. Other browsers use the page entrance animations. The system’s reduced motion setting disables both.
+The [page template](src/site.js) draws the sapphire and amber lines as inline SVG. The [stylesheet](assets/style.css) keeps the search field and topic bar aligned across listings. Use the same header dimensions for all topics.
+
+Internal links use native navigation. Supporting browsers can prefetch a page on hover or press. When a cross-document transition runs, a single fade replaces the entrance animation. Reduced motion disables both effects. On browsers with the Navigation API, a thin loading bar appears if the next page takes more than 180 ms. Search and sorting reuse existing cards and animate changes to the result list without moving the search controls.
 
 Keep image dimensions in the generated HTML and reserve space for controls before JavaScript runs. The [browser tests](e2e/blog.spec.js) check the layout with slow assets and reduced motion.
 

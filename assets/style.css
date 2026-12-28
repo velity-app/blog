@@ -2,8 +2,8 @@
   color-scheme: dark;
   --bg: #06080f;
   --ink: #f8fafc;
-  --muted: #a7b5ca;
-  --line: rgb(255 255 255 / 11%);
+  --muted: #a5b3c8;
+  --line: rgb(255 255 255 / 8%);
   --wash: rgb(255 255 255 / 6.5%);
   --link: #7dd3fc;
   --blue: #7dd3fc;
@@ -30,6 +30,7 @@ body {
   font: 15px/1.55 system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   color: var(--ink);
   min-height: 100vh;
+  background-color: #04060e;
   isolation: isolate;
   -webkit-font-smoothing: antialiased;
 }
@@ -171,7 +172,7 @@ footer a:hover {
   height: 17px;
 }
 .hero {
-  min-height: clamp(315px, 24.6vw, 455px);
+  min-height: clamp(300px, 23vw, 348px);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -182,32 +183,26 @@ footer a:hover {
   position: relative;
   overflow: hidden;
 }
-.landscape,
-.hero::before {
+.wing {
   position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  z-index: -2;
+  top: 0;
+  width: clamp(21%, calc(50% - 230px), 43%);
+  height: 85%;
+  z-index: -1;
   pointer-events: none;
 }
-.landscape {
-  object-fit: cover;
-  object-position: center 58%;
-  mask-image: linear-gradient(transparent, #0004 19%, #000 52%, #000e 73%, transparent);
-  opacity: 0.62;
+.sapphire {
+  left: 0;
+  color: #38bdf8;
 }
-.hero::before {
-  content: '';
-  z-index: -1;
-  background:
-    radial-gradient(ellipse 54% 86% at 50% 40%, #070d20f5 8%, #071025bd 43%, transparent 90%),
-    linear-gradient(105deg, #0369a14d, transparent 46%, #f59e0b24);
-  mask-image: linear-gradient(transparent, black 35%, black 64%, transparent);
+.amber {
+  right: 0;
+  color: #fbb454;
+  transform: scaleX(-1);
 }
 .hero h1 span {
   color: var(--link);
-  background: linear-gradient(110deg, #a5e4ff, #38bdf8 58%, #0ea5e9);
+  background: linear-gradient(105deg, var(--sapphire), #f8fafc 52%, var(--amber));
   background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -226,12 +221,11 @@ h2 {
   margin: 10px 0 29px;
   font-size: clamp(15px, 1.23vw, 19px);
   letter-spacing: -0.025em;
-  color: #d7e2f2;
+  color: #b0bed2;
   font-weight: 460;
 }
 form {
-  background: #060c1cd9;
-  backdrop-filter: blur(18px);
+  background: #ffffff09;
   color: var(--muted);
   display: flex;
   align-items: center;
@@ -240,7 +234,7 @@ form {
   min-height: 62px;
   border-radius: 17px;
   width: min(600px, 100%);
-  border: 1px solid #ffffff30;
+  border: 1px solid #ffffff20;
   box-shadow: 0 14px 42px -10px #02061799, inset 0 1px #ffffff08;
 }
 form:focus-within {
@@ -400,7 +394,7 @@ select {
   height: 35px;
   box-shadow: 0 2px 5px #17365c0a;
 }
-.card .bookmark:hover {
+.card .bookmark:hover:not([aria-pressed='true']) {
   background: var(--bg);
   color: var(--link);
 }
@@ -670,7 +664,7 @@ pre code {
     gap: 32px 19px;
   }
   .hero p {
-    max-width: 440px;
+    max-width: 500px;
   }
   .columns {
     gap: 5%;
@@ -758,17 +752,17 @@ pre code {
   }
   .hero p {
     font-size: 14px;
-    max-width: 73%;
+    max-width: 76%;
+    min-height: 2lh;
+    align-content: center;
     margin: 9px 0 22px;
     opacity: 1;
     text-wrap: balance;
   }
-  .landscape {
-    object-position: 82% center;
-    opacity: 0.45;
-  }
-  .hero::before {
-    background: radial-gradient(ellipse 80% 65% at 50% 45%, #070d20f5, #070d2059);
+  .wing {
+    width: 27%;
+    height: 60%;
+    opacity: .65;
   }
   form {
     padding: 0 15px;
@@ -914,19 +908,6 @@ pre code {
 .portal:hover:after,
 .portal:focus-visible:after {
   transform: translateX(100%);
-}
-.portal:hover i:before {
-  animation-duration: 1.2s;
-}
-.hero.compact {
-  min-height: 230px;
-  padding: 28px 20px 40px;
-}
-.compact h1 {
-  font-size: clamp(34px, 4vw, 48px);
-}
-.compact p {
-  margin-bottom: 18px;
 }
 .results a,
 .start,
@@ -1196,6 +1177,7 @@ pre button:hover {
 }
 #toast {
   z-index: 6;
+  pointer-events: none;
 }
 @media (max-width: 920px) {
   .columns {
@@ -1253,9 +1235,6 @@ pre button:hover {
   }
   .track .outline {
     font-size: 14px;
-  }
-  .hero.compact {
-    min-height: 200px;
   }
   .actions {
     flex-wrap: wrap;
@@ -1330,6 +1309,7 @@ pre button:hover {
 .filtering body:has(.library) footer {
   visibility: hidden;
 }
+.waiting body::after,
 .filtering .library::after {
   content: '';
   display: block;
@@ -1338,6 +1318,12 @@ pre button:hover {
   background: linear-gradient(90deg, var(--sapphire), var(--amber));
   position: absolute;
   inset: 65px 28px auto;
+}
+.waiting body::after {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 7;
+  pointer-events: none;
 }
 pre button:disabled {
   visibility: hidden;
@@ -1363,16 +1349,12 @@ pre button:disabled {
 
 @keyframes rise {
   from {
-    opacity: 0;
-    transform: translateY(12px);
+    opacity: 0.55;
+    transform: translateY(6px);
   }
 }
 @keyframes appear {
   from { opacity: 0; }
-}
-@keyframes arrive {
-  from { opacity: 0; transform: translateY(7px); }
-  to { opacity: 1; transform: translateY(0); }
 }
 @keyframes glide {
   from { transform: scaleX(0.05); }
@@ -1382,11 +1364,17 @@ pre button:disabled {
   @view-transition {
     navigation: auto;
   }
+  /* Keep the old frame opaque. Fading both frames darkens the background. */
+  ::view-transition-group(root) {
+    animation-duration: 200ms;
+  }
   ::view-transition-old(root) {
-    animation-duration: 150ms;
+    animation: none;
+    mix-blend-mode: normal;
   }
   ::view-transition-new(root) {
-    animation: arrive 260ms var(--ease) both;
+    animation: appear 200ms ease-out both;
+    mix-blend-mode: normal;
   }
   html {
     scroll-behavior: smooth;
@@ -1397,14 +1385,15 @@ pre button:disabled {
       transform 320ms var(--ease), scale 200ms var(--ease), opacity 200ms;
   }
   :is(a, button, summary, .sort):active {
-    scale: 0.96;
+    scale: 0.975;
     transition-duration: 70ms;
   }
-  .card a:active {
+  :is(.card a, .outline summary, .outline a, .adjacent a):active {
     scale: 1;
   }
   .card:has(a:active) {
-    scale: 0.98;
+    scale: 0.992;
+    transition-duration: 80ms;
   }
   :is(.start, .portal, .results a, .brand, .bookmark, .complete) :is(svg, img),
   .outline summary:after,
@@ -1412,33 +1401,36 @@ pre button:disabled {
   .code-art i {
     transition: transform 400ms var(--ease);
   }
-  .js :is(.picture img, .landscape, .cover, .brand img, .prose img) {
-    transition: opacity 360ms ease-out, transform 500ms var(--ease);
+  .bookmark svg {
+    fill: transparent;
+    transition: fill 160ms, transform 220ms var(--ease);
   }
-  .js img:not(.loaded) {
+  .js :is(.picture img, .cover, .prose img) {
+    transition: opacity 160ms ease-out, transform 400ms var(--ease);
+  }
+  .js :is(.picture img, .cover, .prose img):not(.loaded) {
     opacity: 0;
   }
-  .hero h1,
-  .hero p,
-  .hero form,
-  .tools,
-  .track,
-  .reading .columns,
-  .empty,
+  html:not(.navigated) :is(.hero h1, .hero p, .hero form, .library, .reading .columns) {
+    animation: rise 270ms var(--ease) backwards;
+  }
   #toast {
-    animation: rise 420ms var(--ease) backwards;
+    transition: opacity 160ms, transform 180ms var(--ease), display 180ms allow-discrete;
   }
-  .hero p { animation-delay: 45ms; }
-  .hero form { animation-delay: 85ms; }
-  .tools, .track { animation-delay: 105ms; }
-  .card {
-    animation: rise 360ms var(--ease) backwards;
+  #toast[hidden] {
+    opacity: 0;
+    transform: translateY(6px);
   }
-  .card:nth-child(3n+2) { animation-delay: 40ms; }
-  .card:nth-child(3n) { animation-delay: 80ms; }
-  .results, .pager, .outline[open] > :not(summary) {
-    animation: appear 230ms ease-out;
+  @starting-style {
+    #toast:not([hidden]) {
+      opacity: 0;
+      transform: translateY(6px);
+    }
   }
+  .results, .empty {
+    animation: appear 160ms ease-out;
+  }
+  .waiting body::after,
   .filtering .library::after {
     transform-origin: left;
     animation: glide 1.2s var(--ease) infinite alternate;
@@ -1448,7 +1440,7 @@ pre button:disabled {
       interpolate-size: allow-keywords;
       height: 0;
       overflow: clip;
-      transition: height 260ms var(--ease), content-visibility 260ms allow-discrete;
+      transition: height 220ms var(--ease), content-visibility 220ms allow-discrete;
     }
     .outline.jumping::details-content {
       transition: none;
@@ -1461,17 +1453,17 @@ pre button:disabled {
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   .card:has(a:hover),
   .card:has(a:focus-visible) {
-    transform: translateY(-4px);
+    transform: translateY(-3px);
     border-color: #38bdf866;
     box-shadow: 0 22px 44px -22px #0284c74d, 0 14px 32px -18px #f59e0b29;
   }
-  .card a:hover img { transform: scale(1.045); }
+  .card a:hover img { transform: scale(1.025); }
   .card a:hover .code-art i { transform: rotate(-4deg) scale(1.08); }
   .start:hover svg { transform: translateX(4px); }
   .portal:hover svg { transform: translate(2px, -2px); }
   .results a:hover svg { transform: rotate(90deg); }
-  .brand:hover img, .bookmark:hover svg { transform: scale(1.1); }
+  .brand:hover img, .bookmark:hover svg { transform: scale(1.06); }
   :is(.topics a, .pager a, .adjacent a, .bookmark, .complete, .sort):hover {
-    transform: translateY(-2px);
+    transform: translateY(-1px);
   }
 }

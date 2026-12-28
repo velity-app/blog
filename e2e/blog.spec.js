@@ -214,3 +214,67 @@ test('Bölüm bağlantısı seçilen başlığa kaydırır', async ({ page }) =>
     (heading) => Math.abs(heading.getBoundingClientRect().top - 30),
   )).toBeLessThan(2)
 })
+
+test('Kategori değişince arama ve menü sabit kalır, açılış hareketi tekrarlanmaz', async ({ page }) => {
+  await page.addInitScript(() => {
+    window.entrances = 0
+    addEventListener('animationstart', (event) => {
+      if (event.animationName === 'rise') window.entrances++
+    })
+  })
+  await page.goto('/')
+  const positions = () => page.evaluate(() =>
+    ['form', '.topics'].map((key) => document.querySelector(key).getBoundingClientRect().top),
+  )
+  await expect.poll(() => page.evaluate(() => window.entrances)).toBeGreaterThan(0)
+  await page.evaluate(() => Promise.all(
+    document.getAnimations().filter((a) => a.animationName === 'rise').map((a) => a.finished),
+  ))
+  const original = await positions()
+  expect(await page.locator('.hero img').count()).toBe(0)
+  await page.locator('[data-filter="bot"]').click()
+  await expect(page.locator('html')).toHaveClass(/navigated/)
+  await page.evaluate(() => document.activeViewTransition?.finished)
+  expect(await positions()).toEqual(original)
+  expect(await page.evaluate(() => window.entrances)).toBe(0)
+  const start = await page.evaluate(() => performance.timeOrigin)
+  await page.locator('[aria-current="page"][data-filter]').click()
+  expect(await page.evaluate(() => performance.timeOrigin)).toBe(start)
+  await page.locator('[data-start]').click()
+  await expect(page.locator('html')).toHaveClass(/navigated/)
+  await page.evaluate(() => document.activeViewTransition?.finished)
+  expect(await page.evaluate(() => window.entrances)).toBe(0)
+})
+
+test('Dar ekranda sayfalama başlığı arama alanını kaydırmaz', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 720 })
+  await page.emulateMedia({ reducedMotion: 'reduce' })
+  await page.goto('/en/')
+  const top = () => page.locator('form').evaluate((form) => form.getBoundingClientRect().top)
+  const original = await top()
+  await page.locator('.pager [rel=next]').click()
+  await expect(page).toHaveURL(/\/en\/page\/2\/$/)
+  expect(await top()).toEqual(original)
+})
+
+test('Yavaş geçişte ilerleme çizgisi görünür ve gezinme iptalinde temizlenir', async ({ page }) => {
+  await page.goto('/')
+  // Inspect the pending navigation in the old document. Locator assertions wait for commit.
+  await page.route('**/bot/', async (route) => {
+    await new Promise((resolve) => setTimeout(resolve, 1200))
+    await route.abort().catch(() => {})
+  })
+  await page.evaluate(() => {
+    const observer = new MutationObserver(() => {
+      if (!document.documentElement.classList.contains('waiting')) return
+      observer.disconnect()
+      window.observedWaiting = true
+      window.stop()
+    })
+    observer.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] })
+    document.querySelector('[data-filter="bot"]').click()
+  })
+  await expect.poll(() => page.evaluate(() => window.observedWaiting)).toBe(true)
+  await expect(page.locator('html')).not.toHaveClass(/waiting/)
+  await expect(page).toHaveURL(/4321\/$/)
+})

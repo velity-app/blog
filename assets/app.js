@@ -6,6 +6,23 @@ const lang = document.documentElement.lang,
   home = l('/', '/en/')
 const toast = $('#toast')
 const motion = matchMedia('(prefers-reduced-motion: no-preference)')
+// Leave fast navigations alone. A slow response gets a signal without delaying the click.
+window.navigation?.addEventListener('navigate', (event) => {
+  const url = new URL(event.destination.url)
+  if (event.destination.sameDocument || url.origin !== location.origin || event.downloadRequest != null)
+    return
+  const root = document.documentElement
+  const delay = setTimeout(() => root.classList.add('waiting'), 180)
+  const stop = () => {
+    clearTimeout(delay)
+    root.classList.remove('waiting')
+    removeEventListener('pageswap', stop)
+    removeEventListener('pagehide', stop)
+  }
+  event.signal.addEventListener('abort', stop, { once: true })
+  addEventListener('pageswap', stop, { once: true })
+  addEventListener('pagehide', stop, { once: true })
+})
 let timer
 function notify(text) {
   toast.textContent = text
@@ -79,12 +96,24 @@ function marks() {
   }
 }
 document.addEventListener('click', (event) => {
+  const link = event.target.closest('a[href]')
+  if (
+    link?.href === location.href &&
+    !link.hash && !link.target && !link.hasAttribute('download') &&
+    !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey &&
+    event.button === 0 && !event.defaultPrevented
+  ) {
+    event.preventDefault()
+    window.scrollTo({ top: 0 })
+    return
+  }
   const button = event.target.closest('button')
-  if (button && motion.matches) {
-    const target = button.querySelector('svg') ?? button
-    target.animate(
-      [{ scale: '0.84' }, { scale: '1.1', offset: 0.55 }, { scale: '1' }],
-      { duration: 280, easing: 'ease-out' },
+  const icon = button?.querySelector('svg')
+  if (icon && motion.matches) {
+    icon.getAnimations().find((a) => a.id === 'press')?.cancel()
+    icon.animate(
+      [{ scale: '0.88' }, { scale: '1' }],
+      { id: 'press', duration: 180, easing: 'ease-out' },
     )
   }
   const mark = event.target.closest('[data-save],[data-done]')
@@ -127,14 +156,18 @@ if (post) {
     toc.open = false
     requestAnimationFrame(() => toc.classList.remove('jumping'))
   })
+  let current
   function position() {
     const rect = post.getBoundingClientRect()
+    const active = headings.findLast(([, el]) => el.getBoundingClientRect().top <= 100)
     $('#progress').style.transform =
       'scaleX(' +
       Math.max(0, Math.min(1, scrollY / Math.max(1, scrollY + rect.bottom - innerHeight))) +
       ')'
-    const active = headings.findLast(([, el]) => el.getBoundingClientRect().top <= 100)
-    for (const row of headings) row[0].classList.toggle('current', row === active)
+    if (active === current) return
+    current?.[0].classList.remove('current')
+    active?.[0].classList.add('current')
+    current = active
   }
   addEventListener('scroll', position, { passive: true })
   addEventListener('resize', position)
@@ -161,10 +194,12 @@ function load() {
   return pending
 }
 // Keep decoded images and focus when consecutive queries return the same cards.
-function showCards(items) {
+function showCards(items, previousTop) {
   const grid = $('.grid')
   const cards = new Map([...grid.children].map((el) => [el.dataset.path, el]))
   const paths = new Set(items.map((item) => item.path))
+  const order = [...cards.keys()]
+  const changed = cards.size !== items.length || items.some((p, i) => order[i] !== p.path)
   for (const [path, el] of cards) if (!paths.has(path)) el.remove()
   items.forEach((item, i) => {
     const el = cards.get(item.path)
@@ -174,6 +209,17 @@ function showCards(items) {
     } else if (next) next.insertAdjacentHTML('beforebegin', card(item, i))
     else grid.insertAdjacentHTML('beforeend', card(item, i))
   })
+  // Only animate an actual result change. Keep the search field and toolbar live.
+  if (previousTop != null && items.length) {
+    const offset = previousTop - grid.offsetTop
+    if (!changed && !offset) return
+    grid.getAnimations().find((a) => a.id === 'results')?.cancel()
+    const y = Math.abs(offset) > 100 ? 4 : offset || 4
+    grid.animate(
+      [{ opacity: changed ? 0.55 : 1, transform: `translateY(${y}px)` }, { opacity: 1, transform: 'none' }],
+      { id: 'results', duration: 160, easing: 'ease-out' },
+    )
+  }
 }
 async function filter(reset = false) {
   const { topic, base } = library.dataset
@@ -211,6 +257,8 @@ async function filter(reset = false) {
     link.href = url
   }
   const index = await load()
+  const animate = motion.matches && !document.activeViewTransition &&
+    !document.documentElement.classList.contains('filtering')
   document.documentElement.classList.remove('filtering')
   if (!index || location.pathname + location.search !== request) return
   const saved = read('blog-saved')
@@ -226,7 +274,7 @@ async function filter(reset = false) {
   const total = Math.ceil(list.length / size)
   const current = Math.max(1, Math.min(total, Math.floor(countPage)))
   history.replaceState(null, '', filteredUrl(current))
-  showCards(list.slice((current - 1) * size, current * size))
+  const previousTop = animate ? $('.grid').offsetTop : null
   $('.pager').innerHTML = pager(
     lang,
     current,
@@ -250,6 +298,7 @@ async function filter(reset = false) {
       )
     : l('Başka bir konu veya anahtar kelime dene.', 'Try a different topic or keyword.')
   for (const track of all('.track')) track.hidden = !!active
+  showCards(list.slice((current - 1) * size, current * size), previousTop)
   marks()
 }
 if (input) {
@@ -279,10 +328,6 @@ if (input) {
     filter(true)
     library.scrollIntoView()
   }
-  const tabs = $('.topics')
-  const selected = $('[aria-current="page"][data-filter]')
-  tabs.scrollLeft =
-    selected.offsetLeft - tabs.offsetLeft - (tabs.clientWidth - selected.offsetWidth) / 2
 }
 function refresh() {
   marks()

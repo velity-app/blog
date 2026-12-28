@@ -39,7 +39,7 @@ function layout(body, page) {
     variants = {},
     title,
     description = summary(lang),
-    cover = 'lake',
+    cover = 'start',
     date,
     updated,
     prev,
@@ -101,9 +101,11 @@ function layout(body, page) {
 <head>
 <meta charset="utf-8">
 <meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#06080f">
+<meta name="theme-color" content="#04060e">
 <style>html{background:#04060e;color:#f8fafc}</style>
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="${stylesheet}">
+<link rel="preload" as="image" href="/assets/velity.png">
 <title>${e(title)}${title === name ? '' : ' · ' + name}</title>
 <meta name="description" content="${e(description)}">
 ${
@@ -129,10 +131,15 @@ ${date ? `<meta property="article:published_time" content="${date}"><meta proper
 }
 <link rel="icon" href="/assets/velity.png">
 <link rel="alternate" type="application/rss+xml" href="${home}rss.xml" title="${name}">
-<link rel="stylesheet" href="${stylesheet}">
-${page.items ? '<link rel="preload" as="image" href="/assets/lake.webp" fetchpriority="high">' : ''}
+<script type="speculationrules">
+{"prefetch":[{"where":{"href_matches":"/*/"},"eagerness":"moderate"}]}
+</script>
 <link rel="modulepreload" href="/assets/catalog.js">
 <script type="text/javascript">
+  // A cross-document snapshot already animates the incoming content.
+  addEventListener('pagereveal', event => {
+    if (event.viewTransition) document.documentElement.classList.add('navigated')
+  })
   // Listen before the parser reaches any images, including cached ones.
   document.addEventListener('load', event => {
     if (event.target instanceof HTMLImageElement) event.target.classList.add('loaded')
@@ -141,6 +148,12 @@ ${page.items ? '<link rel="preload" as="image" href="/assets/lake.webp" fetchpri
   const filters = new URLSearchParams(location.search)
   if (filters.has('kayitli') || filters.get('q') || filters.get('s')) {
     document.documentElement.classList.add('filtering')
+    const index = document.createElement('link')
+    index.rel = 'preload'
+    index.as = 'fetch'
+    index.crossOrigin = 'anonymous'
+    index.href = '${home}search.json'
+    document.head.append(index)
     addEventListener('error', event => {
       if (event.target instanceof HTMLScriptElement) document.documentElement.classList.remove('filtering')
     }, true)
@@ -167,6 +180,22 @@ function outline(series, current) {
  ${current ? `<script type="text/javascript">if (matchMedia('(max-width:920px)').matches) document.currentScript.parentElement.open = false</script>` : ''}
  ${series.sections.map((section) => `<strong>${e(section.title)}</strong>${section.posts.map((p) => `<a href="${p.path}" data-step="${p.id}" ${p === current ? 'aria-current="step"' : ''}><span>${p.step}</span>${e(p.title)}</a>`).join('')}`).join('')}</details>`
 }
+// Draw the two sides of the emblem in the first paint, without an image request.
+function wing(side) {
+  const lines = Array.from({ length: 17 }, (_, i) =>
+    `<path d="M-10 ${34 + i * 10} C170 ${62 + i * 12} 220 ${284 - i * 10} 560 ${272 - i * 3}"/>`,
+  )
+  return `<svg class="wing ${side}" aria-hidden="true" viewBox="0 0 560 320" preserveAspectRatio="none" fill="none">
+    <defs>
+      <linearGradient id="${side}" x2="1" y2="0">
+        <stop stop-color="currentColor" stop-opacity=".08"/>
+        <stop offset=".38" stop-color="currentColor" stop-opacity=".45"/>
+        <stop offset=".88" stop-color="currentColor" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+    <g stroke="url(#${side})" stroke-width=".8">${lines.join('')}</g>
+  </svg>`
+}
 export function home(page, topics, series) {
   const { lang, topic, label, base, n, total, items } = page,
     l = t(lang)
@@ -179,9 +208,9 @@ export function home(page, topics, series) {
     )
     .join('')
   return layout(
-    `<section class="hero ${topic ? 'compact' : ''}">
- <img class="landscape" src="/assets/lake.webp" width="2172" height="724" alt="" fetchpriority="high">
- <h1>${label ? e(label) : 'Velity <span>Blog</span>'}</h1><p>${e(page.description)}</p>
+    `<section class="hero">
+ ${wing('sapphire')}${wing('amber')}
+ <h1>${label ? e(label) : 'Velity <span>Blog</span>'}</h1><p>${e(topic ? page.description : summary(lang))}</p>
  <form role="search" action="${base}">${icon('search')}<input name="q" type="search" aria-label="${search}" placeholder="${search}…" autocomplete="off"><kbd>⌘ K</kbd></form>
  </section>
  <div class="wrap library" id="library" data-base="${base}" data-topic="${topic || ''}" data-page="${n}">
@@ -190,6 +219,15 @@ export function home(page, topics, series) {
  ${[{ topic: '', base: root(lang), label: all, icon: 'grid-2x2' }, ...topics].map((c) => `<a data-filter="${c.topic}" href="${c.base}" ${c.base === base ? 'aria-current="page"' : ''}>${icon(c.icon)}${e(c.label)}</a>`).join('')}
  </nav>
  <label class="sort">${icon('arrow-up-down')}<select aria-label="${l('Sırala', 'Sort')}"><option value="new">${l('En yeni', 'Newest')}</option><option value="old">${l('En eski', 'Oldest')}</option><option value="az">A → Z</option></select>${icon('chevron-down')}</label></div>
+ <script type="text/javascript">
+   // Position the selected category before the first paint, even on a slow connection.
+   {
+     const tabs = document.querySelector('.topics')
+     const selected = tabs.querySelector('[aria-current]')
+     if (tabs.scrollWidth > tabs.clientWidth)
+       tabs.scrollLeft = selected.offsetLeft - tabs.offsetLeft - (tabs.clientWidth - selected.offsetWidth) / 2
+   }
+ </script>
  ${tracks}
  <div class="results" hidden><span aria-live="polite"></span><a href="${base}">${l('Sıfırla', 'Reset')} ${icon('x')}</a></div>
  <div class="grid">${items.map(card).join('')}</div>
