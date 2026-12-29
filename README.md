@@ -28,6 +28,8 @@ Each collection has an ordered reading list. Use **Jump to section** to reach a 
 
 Listings show nine articles per page. Search matches all query words across the selected language and topic. Best match prioritizes a title phrase, then individual words in the title. Select a different sort order to browse matching articles by date or title. The sort and chapter menus support arrow keys, Home, End and Escape. The 404 page offers a search across all topics and a link back to the library.
 
+The browser prepares a local article or listing after a short hover or keyboard focus. On touchscreens it can also prepare the next step when its link comes into view. [Navigation](assets/app.js) uses low-priority requests for up to four distinct pages per document and skips filtered URLs, the in-app reader, and connections reporting data saving or 3G speeds and below. Links work normally even if a request fails.
+
 ## Local development
 
 Use Node.js 22.14 or later and npm.
@@ -44,6 +46,8 @@ The homepage and topic pages share a [transparent illustration](assets/journal.w
 ## Deployment
 
 Cloudflare builds the `main` branch from the repository root with `npm run build`. The [build script](src/build.js) writes static files and feed headers to `dist/` and a routing manifest to `generated/routes.json`. The connected build then runs `npx wrangler deploy` to publish the assets and [Worker](src/worker.js) together. [Wrangler](wrangler.jsonc) serves matching files directly. Keep `assets_navigation_has_no_effect` enabled so unmatched browser navigations reach the Worker before the custom 404 page.
+
+[Response headers](src/headers.js) let browsers reuse localized HTML for 60 seconds and shared assets for an hour. Language redirects and in-app responses remain uncached. Keep the blog’s own empty `Speculation-Rules` file in place. It prevents [Cloudflare Speed Brain](https://developers.cloudflare.com/speed/optimization/content/speed-brain/) from adding speculative requests that Cloudflare rejects on Worker routes. The [navigation tests](e2e/navigation.spec.js) check these rules and browser cache reuse.
 
 Run `npm run check` and `npm run e2e` before pushing. To preview the built site with Cloudflare routing, run `npx wrangler dev --local`. Run `WRANGLER=1 npm run e2e` to test against the local Worker instead of the Node development server.
 

@@ -1,3 +1,4 @@
+import { headers, pageHeaders } from './headers.js'
 import { neutralRoutes } from './build.js'
 import { resolveLanguage } from './routing.js'
 import { createServer } from 'node:http'
@@ -34,10 +35,11 @@ createServer(async (req, res) => {
     const data = await readFile(file)
     res
       .writeHead(200, {
+        'Content-Type': types[extname(file).slice(1)] ?? 'text/plain; charset=utf-8',
+        ...headers['/*'],
+        ...headers[path],
+        ...(/-(en|tr)\/$/.test(path) && pageHeaders),
         ...match?.headers,
-        'Content-Type':
-          types[path.endsWith('/recents') ? 'json' : extname(file).slice(1)] ??
-          'text/plain; charset=utf-8',
       })
       .end(data)
   } catch {

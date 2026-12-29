@@ -5,7 +5,7 @@ import { loadPosts, escape as e, topics, category, renderIntro } from './content
 import { client, layout, home, article, missing } from './site.js'
 import { collections } from './collections.js'
 import { origin, name, listingMeta } from './seo.js'
-
+import { headers, rulesPath } from './headers.js'
 import redirects from './redirects.json' with { type: 'json' }
 
 const posts = loadPosts()
@@ -152,26 +152,14 @@ const recents = JSON.stringify(
 )
 for (const path of ['/recents', '/recents.json', '/en/recents', '/en/recents.json'])
   write(path, recents)
-// Cloudflare cannot infer a JSON content type from an extensionless feed.
-const feeds = [
-  '/recents',
-  '/recents.json',
-  '/search.json',
-  '/search.tr.json',
-  '/en/recents',
-  '/en/recents.json',
-  '/en/search.json',
-]
+write(rulesPath, JSON.stringify({ prefetch: [] }))
 write(
   '/_headers',
-  feeds
-    .map(
-      (path) =>
-        path +
-        '\n  X-Robots-Tag: noindex\n' +
-        (path.endsWith('/recents') ? '  Content-Type: application/json\n' : ''),
+  Object.entries(headers)
+    .map(([pattern, fields]) =>
+      [pattern, ...Object.entries(fields).map(([key, value]) => '  ' + key + ': ' + value)].join('\n'),
     )
-    .join(''),
+    .join('\n') + '\n',
 )
 // Fragments never reach the server. Keep the HTML remapper for translated section IDs.
 write(

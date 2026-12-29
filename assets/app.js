@@ -2,6 +2,62 @@ import { t, card, pager, size, pagePath, localized } from './catalog.js'
 const $ = (selector) => document.querySelector(selector)
 const all = (selector) => [...document.querySelectorAll(selector)]
 const motion = matchMedia('(prefers-reduced-motion: no-preference)')
+// Warm the HTTP cache without intercepting clicks or entering Cloudflare's speculative request path.
+function warmLinks() {
+  if (/\bVelityBlog\/(en|tr)\b/.test(navigator.userAgent)) return
+  const warmed = new Set()
+  async function warm(link) {
+    const connection = navigator.connection
+    if (connection?.saveData || ['slow-2g', '2g', '3g'].includes(connection?.effectiveType)) return
+    const { origin, pathname, search } = link
+    if (
+      document.hidden || !link.isConnected || link.hasAttribute('download') || link.target ||
+      origin !== location.origin || search || pathname === location.pathname ||
+      !/-(en|tr)\/$/.test(pathname) || warmed.has(pathname) || warmed.size >= 4
+    ) return
+    warmed.add(pathname)
+    try {
+      const response = await fetch(pathname, { priority: 'low', mode: 'same-origin', redirect: 'error' })
+      if (response.ok) await response.arrayBuffer()
+    } catch {
+      // A failed warm-up never affects normal navigation.
+    }
+  }
+
+  let timer
+  function cancel() {
+    clearTimeout(timer)
+  }
+  function prepare(event) {
+    const link = event.target.closest('a[href]')
+    if (!link || link.contains(event.relatedTarget) || event.pointerType === 'touch') return
+    cancel()
+    timer = setTimeout(() => warm(link), 120)
+  }
+  function leave(event) {
+    const link = event.target.closest('a[href]')
+    if (link && !link.contains(event.relatedTarget)) cancel()
+  }
+  document.addEventListener('pointerover', prepare)
+  document.addEventListener('pointerout', leave)
+  document.addEventListener('focusin', prepare)
+  document.addEventListener('focusout', leave)
+  document.addEventListener('click', cancel, true)
+  window.addEventListener('pagehide', cancel)
+
+  // Touchscreens have no hover. Only prepare the next step when the reader reaches it.
+  const next = $('.adjacent a:last-child, .pager [rel=next]')
+  if (next && matchMedia('(hover: none)').matches && 'IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return
+      observer.disconnect()
+      warm(next)
+    })
+    observer.observe(next)
+  }
+}
+warmLinks()
+
 // Leave fast navigations alone. A slow response gets a signal without delaying the click.
 window.navigation?.addEventListener('navigate', (event) => {
   const url = new URL(event.destination.url)

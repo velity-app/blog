@@ -49,9 +49,6 @@ ${page.items ? '<link rel="preload" as="image" href="/assets/journal.webp" fetch
 ${seo(page)}
 <link rel="icon" href="/assets/velity.png">
 <link rel="alternate" type="application/rss+xml" href="${lang === 'tr' ? '/rss.tr.xml' : '/rss.xml'}" title="${name}">
-<script type="speculationrules">
-{"prefetch":[{"where":{"href_matches":"/*/"},"eagerness":"moderate"}]}
-</script>
 <link rel="modulepreload" href="${catalog}">
 <script type="text/javascript">
   // A cross-document snapshot already animates the incoming content.
