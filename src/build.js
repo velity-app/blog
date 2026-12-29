@@ -1,4 +1,4 @@
-import { size, pagePath } from '../assets/catalog.js'
+import { size, pagePath, localized } from '../assets/catalog.js'
 import { cpSync, mkdirSync, rmSync, writeFileSync, existsSync } from 'node:fs'
 import { dirname } from 'node:path'
 import { loadPosts, escape as e, topics, category, renderIntro } from './content.js'
@@ -35,7 +35,7 @@ for (const lang of languages) {
   for (const c of [{ base: '/' }, ...labels]) {
     const group = local.filter((p) => !c.topic || p.topic === c.topic)
     const tracks = c.topic ? [...new Set(group.map((p) => p.series).filter(Boolean))] : []
-    const intro = renderIntro(collections[c.topic ?? 'home']?.[lang]?.intro ?? '')
+    const intro = renderIntro(collections[c.topic ?? 'home']?.[lang]?.intro ?? '', lang)
     const total = Math.ceil(group.length / size)
     for (let n = 1; n <= total; n++) {
       const url = (i) => pagePath(c.base, i)
@@ -94,15 +94,35 @@ rmSync('dist', { recursive: true, force: true })
 cpSync('assets', 'dist/assets', { recursive: true })
 write('/assets/app.js', client)
 cpSync('node_modules/lucide-static/LICENSE', 'dist/assets/lucide-static-LICENSE.txt')
+export const neutralRoutes = {}
+const pages = new Map()
 for (const [path, versions] of routes) {
-  const { en, tr } = versions
-  if (!en) throw Error('Eksik İngilizce sayfa: ' + path)
-  for (const { page } of Object.values(versions)) page.variants = { en: path, tr: tr && path }
-  write(path, layout(en.page, en.render(), tr?.render()))
+  if (!versions.en) throw Error('Eksik İngilizce sayfa: ' + path)
+  const variants = {}
+  for (const lang of Object.keys(versions)) {
+    const target = localized(path, lang)
+    if (routes.has(target) || pages.has(target) || redirects.aliases[target])
+      throw Error('Adres çakışması: ' + target)
+    variants[lang] = target
+    pages.set(target, versions[lang].page)
+  }
+  neutralRoutes[path] = variants
+  for (const { page, render } of Object.values(versions)) {
+    page.variants = variants
+    write(variants[page.lang], layout(page, render()))
+  }
+}
+mkdirSync('generated', { recursive: true })
+writeFileSync('generated/routes.json', JSON.stringify(neutralRoutes))
+
+function aliasTarget(from, path) {
+  const lang = from.startsWith('/en/') ? 'en' : 'tr'
+  return neutralRoutes[path][lang] ?? neutralRoutes[path].en
 }
 // Only existing bookmarks need redirect files. New articles never create aliases.
-for (const [from, path] of Object.entries(redirects.aliases)) {
-  if (routes.has(from) || !routes.has(path)) throw Error('Geçersiz yönlendirme: ' + from)
+for (const [from, original] of Object.entries(redirects.aliases)) {
+  if (routes.has(from) || !routes.has(original)) throw Error('Geçersiz yönlendirme: ' + from)
+  const path = aliasTarget(from, original)
   const anchors = redirects.headings[from.replace(/^\/posts\//, '/')] ?? {}
   write(
     from,
@@ -158,7 +178,7 @@ write(
   '/_redirects',
   Object.entries(redirects.aliases)
     .filter(([from]) => !redirects.headings[from.replace(/^\/posts\//, '/')])
-    .map(([from, to]) => from + ' ' + to + ' 301')
+    .map(([from, to]) => from + ' ' + aliasTarget(from, to) + ' 301')
     .join('\n') + '\n',
 )
 for (const lang of languages) {
@@ -201,13 +221,13 @@ for (const lang of languages) {
   write(
     '/rss' + suffix + '.xml',
     `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>${name}</title><link>${origin}/</link>
+<rss version="2.0"><channel><title>${name}</title><link>${origin}${localized('/', lang)}</link>
 <description>${e(collections.home[lang].description)}</description><language>${lang}</language>
 ${local
   .slice(0, 50)
   .map(
     (p) => `<item><title>${e(p.title)}</title>
-<link>${origin}${p.path}</link><guid>${origin}${p.path}</guid>
+<link>${origin}${localized(p.path, lang)}</link><guid isPermaLink="false">${origin}${p.path}</guid>
 <description>${e(p.description)}</description>
 <pubDate>${new Date(p.date).toUTCString()}</pubDate></item>`,
   )
@@ -224,12 +244,12 @@ write(
   '/sitemap.xml',
   `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-${[...routes.values()]
+${[...pages]
   .map(
-    ({ en: { page: p } }) =>
-      `<url><loc>${origin}${p.path}</loc>${p.date ? `<lastmod>${p.updated || p.date}</lastmod><image:image><image:loc>${origin}/assets/${p.cover}.webp</image:loc></image:image>` : ''}</url>`,
+    ([path, p]) =>
+      `<url><loc>${origin}${path}</loc>${p.date ? `<lastmod>${p.updated || p.date}</lastmod><image:image><image:loc>${origin}/assets/${p.cover}.webp</image:loc></image:image>` : ''}</url>`,
   )
   .join('\n')}
 </urlset>`,
 )
-console.log(posts.length + ' dil sürümü, ' + routes.size + ' sayfa oluşturuldu.')
+console.log(posts.length + ' dil sürümü, ' + pages.size + ' sayfa oluşturuldu.')

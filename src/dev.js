@@ -1,4 +1,5 @@
-import './build.js'
+import { neutralRoutes } from './build.js'
+import { resolveLanguage } from './routing.js'
 import { createServer } from 'node:http'
 import { readFile, stat } from 'node:fs/promises'
 import { extname, resolve, sep } from 'node:path'
@@ -17,17 +18,23 @@ const root = resolve('dist') + sep
 const port = Number(process.env.PORT || 4321)
 createServer(async (req, res) => {
   try {
-    const path = decodeURIComponent(new URL(req.url, 'http://localhost').pathname)
+    const url = new URL(req.url, 'http://localhost')
+    const match = resolveLanguage(neutralRoutes, url, new Headers(req.headers))
+    if (match?.location) {
+      res.writeHead(302, { ...match.headers, Location: match.location }).end()
+      return
+    }
+    const path = match?.rewrite ?? decodeURIComponent(url.pathname)
     const file = resolve(root, '.' + path + (path.endsWith('/') ? 'index.html' : ''))
     if (!file.startsWith(root)) throw Error()
     if (!path.endsWith('/') && (await stat(file)).isDirectory()) {
-      const url = new URL(req.url, 'http://localhost')
       res.writeHead(301, { Location: url.pathname + '/' + url.search }).end()
       return
     }
     const data = await readFile(file)
     res
       .writeHead(200, {
+        ...match?.headers,
         'Content-Type':
           types[path.endsWith('/recents') ? 'json' : extname(file).slice(1)] ??
           'text/plain; charset=utf-8',

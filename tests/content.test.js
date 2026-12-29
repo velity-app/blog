@@ -195,7 +195,7 @@ test('The article graph links to visible sections and cites each reference once'
     .find((item) => item['@type'] === 'BlogPosting')
   assert.deepEqual(graph(doc).citation, [{ '@type': 'CreativeWork', url }])
   assert.deepEqual(graph(doc).hasPart, [{
-    '@type': 'WebPageElement', name: 'Compare retries', url: 'https://blog.velity.app/bots/demo/#try-it',
+    '@type': 'WebPageElement', name: 'Compare retries', url: 'https://blog.velity.app/bots/demo-en/#try-it',
   }])
   assert.equal(graph({ ...doc, links: ['/bots/'] }).citation, undefined)
 })

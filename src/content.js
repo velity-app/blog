@@ -1,5 +1,6 @@
 import { readFileSync, readdirSync } from 'node:fs'
 import { basename, dirname } from 'node:path'
+import { localized } from '../assets/catalog.js'
 import MarkdownIt from 'markdown-it'
 import hljs from 'highlight.js/lib/common'
 import { parse } from 'yaml'
@@ -54,12 +55,22 @@ const md = new MarkdownIt({
 })
 export const escape = md.utils.escapeHtml
 
-export function renderIntro(source) {
+// Keep the original targets for validation and related-article discovery.
+md.renderer.rules.link_open = (tokens, i, options, env, renderer) => {
+  const token = tokens[i]
+  const href = token.attrGet('href')
+  const match = /^(?:https:\/\/blog\.velity\.app)?(\/(?:[a-z0-9-]+\/)*)([?#].*)?$/.exec(href)
+  if (match && !match[1].startsWith('/assets/'))
+    token.attrSet('href', localized(match[1], env.lang) + (match[2] ?? ''))
+  return renderer.renderToken(tokens, i, options)
+}
+
+export function renderIntro(source, lang) {
   const tokens = md.parseInline(source, {})
   const links = tokens[0].children
     .filter((t) => t.type === 'link_open')
     .map((t) => t.attrGet('href'))
-  return { html: md.renderer.render(tokens, md.options, {}), links }
+  return { html: md.renderer.render(tokens, md.options, { lang }), links }
 }
 
 // Render the toolbar with the code so adding clipboard support never moves the text.

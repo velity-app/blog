@@ -170,9 +170,7 @@ footer a:hover {
   width: 17px;
   height: 17px;
 }
-.translating body {
-  display: none;
-}
+
 .hero {
   min-height: clamp(330px, 29vw, 394px);
   display: flex;
@@ -958,23 +956,20 @@ html:not(.js) .languages {
   box-shadow: 0 16px 42px #01051280;
   transform-origin: top right;
 }
-#languages button {
+#languages a {
   width: 100%;
   padding: 10px 12px;
   justify-content: space-between;
   border-radius: 10px;
 }
-#languages button[aria-pressed=true] {
+#languages a[aria-current] {
   color: var(--link);
   background: #38bdf815;
 }
-#languages button:hover {
+#languages a:hover {
   background: var(--wash);
 }
-#languages button:disabled {
-  opacity: .5;
-  cursor: default;
-}
+
 #languages svg {
   width: 16px;
 }

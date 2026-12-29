@@ -1,7 +1,11 @@
 {
   "name": "blog",
+  "main": "src/worker.js",
   "compatibility_date": "2026-06-01",
+  // Let the Worker negotiate neutral URLs before the custom 404 handles navigations.
+  "compatibility_flags": ["assets_navigation_has_no_effect"],
   "assets": {
+    "binding": "ASSETS",
     "directory": "./dist",
     "not_found_handling": "404-page"
   }

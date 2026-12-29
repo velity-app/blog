@@ -1,6 +1,6 @@
 # Velity Blog
 
-[Velity Blog](https://blog.velity.app/) publishes articles in English and Turkish. Every article, topic and paginated listing has one English URL. English is the default and works without JavaScript.
+[Velity Blog](https://blog.velity.app/) publishes articles in English and Turkish. Each translation has a stable URL and complete HTML that works without JavaScript. The final segment ends in `-en` or `-tr`.
 
 ## Browse the library
 
@@ -43,9 +43,9 @@ The homepage and topic pages share a [transparent illustration](assets/journal.w
 
 ## Deployment
 
-Cloudflare builds the `main` branch from the repository root with `npm run build`. The connected Workers build runs `npx wrangler deploy` to publish only the static files in `dist/`. [Wrangler](wrangler.jsonc) serves the site's custom 404 page. The [build script](src/build.js) writes `_headers` so the extensionless feeds return JSON.
+Cloudflare builds the `main` branch from the repository root with `npm run build`. The [build script](src/build.js) writes static files and feed headers to `dist/` and a routing manifest to `generated/routes.json`. The connected build then runs `npx wrangler deploy` to publish the assets and [Worker](src/worker.js) together. [Wrangler](wrangler.jsonc) serves matching files directly. Keep `assets_navigation_has_no_effect` enabled so unmatched browser navigations reach the Worker before the custom 404 page.
 
-Run `npm run check` and `npm run e2e` before pushing. To preview the built site locally with Cloudflare routing, run `npx wrangler dev --local`.
+Run `npm run check` and `npm run e2e` before pushing. To preview the built site with Cloudflare routing, run `npx wrangler dev --local`. Run `WRANGLER=1 npm run e2e` to test against the local Worker instead of the Node development server.
 
 ## Write an article
 
@@ -74,10 +74,10 @@ cover: events
 important: false
 ```
 
-- Choose an English slug. The article folder name is the default. The example above publishes at `/bots/events/`. Set category paths, names and fallback artwork in [topics](src/content.js).
+- Choose an English slug. The article folder name is the default. The example above publishes at `/bots/events-en/`. Its Turkish translation uses `/bots/events-tr/`. Set category paths, names and fallback artwork in [topics](src/content.js).
 - Add a unique 1200 × 600 WebP cover to [assets/](assets/). Use its filename without the extension for `cover`. Cards, articles and social previews share this file. Keep the subject centered on midnight blue with cool highlights and a small amber accent. Covers named `field-*` use [Lucide](https://lucide.dev/) symbols and a compact banner in the article. The build ships the icon license alongside the images.
 - Set `date` to the publication day in `YYYY-MM-DD` format. Use `updated` for later edits. Lower `order` values appear first on the same day. The default is 100.
-- Write a distinct `description` for each published article in each language. It appears on cards, below the headline, in search metadata and in RSS. Use folder IDs for `related` and canonical paths for links in the article.
+- Write a distinct `description` for each published article in each language. It appears on cards, below the headline, in search metadata and in RSS. Use folder IDs for `related` and neutral paths such as `/bots/first-bot/` in Markdown. The build resolves internal links in the language of the article.
 - Remove `draft: true` to publish on the next build. Future dates do not delay publication. Drafts committed to this public repository are visible on GitHub.
 
 ## Review a guide
@@ -92,7 +92,16 @@ Add `tr.md` alongside `en.md` with the same publication date, order and heading 
 
 When renaming an English section, preserve its published link by adding the old ID to the heading. For example, `## Open the checklist {#try-it}` keeps links ending in `#try-it` working in both languages. Use a unique lowercase slug and omit the marker from the translation. The visible heading also names the section in the article’s structured data.
 
-The [page template](src/site.js) embeds the translation in the English HTML. The [language selector](src/language.js) switches content in place and remembers the choice on this browser. The sitemap, canonical metadata and social previews use the English page. The [redirect list](src/redirects.json) preserves previously published paths and section links. New translations need no redirects.
+| Neutral entry | English | Turkish |
+| --- | --- | --- |
+| `/` | `/home-en/` | `/home-tr/` |
+| `/bots/` | `/bots-en/` | `/bots-tr/` |
+| `/bots/page/2/` | `/bots/page/2-en/` | `/bots/page/2-tr/` |
+| `/bots/first-bot/` | `/bots/first-bot-en/` | `/bots/first-bot-tr/` |
+
+The [language resolver](src/routing.js) sends a temporary, non-cacheable redirect for known neutral paths. It uses the highest-priority supported language in `Accept-Language` and falls back to English. Explicit language links always open the requested edition. The [language menu](assets/app.js) keeps the current query and section when switching. The [legacy redirects](src/redirects.json) preserve links from earlier English and Turkish URL schemes.
+
+The sitemap lists each published language separately. Every [page](src/site.js) has a self-referencing canonical URL, reciprocal `hreflang` links, English as `x-default`, and localized social metadata and structured data.
 
 ## Search and sharing
 
@@ -138,6 +147,6 @@ For multi-section series, the chapter picker moves focus to the first article in
 
 Set `important: true` in the shared configuration for in-app announcements. The flag defaults to `false` and does not change the publication date or feed order.
 
-For a seven-day window, select the first unseen important item published today or in the previous six calendar days. The feed only covers the latest 10 articles. The app checks translation availability and folder IDs in `search.json` or `search.tr.json` and appends `VelityBlog/en` or `VelityBlog/tr` to the WebView user agent.
+For a seven-day window, select the first unseen important item published today or in the previous six calendar days. The feed only covers the latest 10 articles. The app checks translation availability and folder IDs in `search.json` or `search.tr.json` and appends `VelityBlog/en` or `VelityBlog/tr` to the WebView user agent. The feed and search indexes keep neutral paths. For these WebView requests the Worker serves localized HTML at the original feed address so the app can verify the URL and record the read.
 
-RSS includes up to 50 articles per language in [English](https://blog.velity.app/rss.xml) and [Turkish](https://blog.velity.app/rss.tr.xml).
+RSS links open the corresponding language directly and retain existing item identifiers. Each feed includes up to 50 articles in [English](https://blog.velity.app/rss.xml) and [Turkish](https://blog.velity.app/rss.tr.xml).

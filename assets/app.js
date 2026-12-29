@@ -1,4 +1,4 @@
-import { t, card, pager, size, pagePath } from './catalog.js'
+import { t, card, pager, size, pagePath, localized } from './catalog.js'
 const $ = (selector) => document.querySelector(selector)
 const all = (selector) => [...document.querySelectorAll(selector)]
 const motion = matchMedia('(prefers-reduced-motion: no-preference)')
@@ -25,14 +25,9 @@ window.navigation?.addEventListener('navigate', (event) => {
 })
 
 function mount() {
-  const controller = new AbortController()
-  const { signal } = controller
-  function listen(target, type, handler, options) {
-    target.addEventListener(type, handler, { ...options, signal })
-  }
   const lang = document.documentElement.lang,
     l = t(lang),
-    home = '/'
+    home = localized('/', lang)
   const toast = $('#toast')
   const language = $('#language')
   const options = $('#languages')
@@ -41,43 +36,38 @@ function mount() {
     language.setAttribute('aria-expanded', String(open))
   }
   language.onclick = () => showLanguages(options.hidden)
-  listen(document, 'click', (event) => {
+  document.addEventListener('click', (event) => {
     if (!event.target.closest('.languages')) showLanguages(false)
   })
-  listen(document, 'focusin', (event) => {
+  document.addEventListener('focusin', (event) => {
     if (!event.target.closest('.languages')) showLanguages(false)
   })
-  listen(document, 'keydown', (event) => {
+  document.addEventListener('keydown', (event) => {
     if (event.key === 'Escape' && !options.hidden) {
       showLanguages(false)
       language.focus()
     }
   })
-  for (const button of options.querySelectorAll('button')) {
-    button.onclick = () => {
-      showLanguages(false)
-      language.focus()
-      if (button.lang === lang) return
-      try {
-        localStorage.setItem('blog-language', button.lang)
-      } catch {}
-      history.replaceState({ language: button.lang }, '')
-      const update = () => {
-        controller.abort()
-        clearTimeout(timer)
-        toast.hidden = true
-        document.documentElement.classList.add('navigated')
-        window.renderLanguage(button.lang)
-        mount()
-        $('#language').focus({ preventScroll: true })
-        // Reattach :target to the replacement heading without adding a history entry.
-        if (location.hash && document.getElementById(location.hash.slice(1)))
-          location.replace(location.hash)
-      }
-      if (motion.matches && document.startViewTransition) document.startViewTransition(update)
-      else update()
+  function updateLanguages() {
+    if (!document.querySelector('link[rel=canonical]')) return
+    for (const link of options.querySelectorAll('a')) {
+      // A filtered page can change from /page/2-en/ to /home-en/ without navigating.
+      if (/-(en|tr)\/$/.test(location.pathname))
+        link.pathname = location.pathname.replace(/-(en|tr)\/$/, '-' + link.lang + '/')
+      link.search = location.search
+      link.hash = location.hash
     }
   }
+  options.addEventListener('click', (event) => {
+    const current = event.target.closest('a[aria-current]')
+    if (current) {
+      event.preventDefault()
+      language.focus()
+    }
+    showLanguages(false)
+  })
+  updateLanguages()
+  window.addEventListener('hashchange', updateLanguages)
 
   const sort = $('.sort')
   let orderBy = 'new'
@@ -101,7 +91,7 @@ function mount() {
       trigger.setAttribute('aria-expanded', String(open))
     }
     trigger.onclick = () => show(menu.hidden)
-    listen(document, 'click', (e) => {
+    document.addEventListener('click', (e) => {
       if (!picker.contains(e.target)) show(false)
     })
     picker.onfocusout = (e) => {
@@ -184,7 +174,6 @@ function mount() {
   }
   let timer
   function notify(text) {
-    if (signal.aborted) return
     toast.textContent = text
     toast.hidden = false
     clearTimeout(timer)
@@ -256,7 +245,7 @@ function mount() {
       track.querySelector('small').textContent = count + ' / ' + steps.length
     }
   }
-  listen(document, 'click', (event) => {
+  document.addEventListener('click', (event) => {
     const link = event.target.closest('a[href]')
     if (
       link?.href === location.href &&
@@ -328,11 +317,11 @@ function mount() {
     })
     if (outline) {
       const narrow = matchMedia('(max-width: 920px)')
-      listen(narrow, 'change', () => {
+      narrow.addEventListener('change', () => {
         for (const effect of outline.querySelector('.outline-body').getAnimations()) effect.finish()
         outline.open = !narrow.matches
       })
-      listen(window, 'resize', revealStep)
+      window.addEventListener('resize', revealStep)
     }
     revealStep()
     $('.step-label a')?.addEventListener('click', () => (outline.open = true))
@@ -355,8 +344,8 @@ function mount() {
       active?.[0].classList.add('current')
       current = active
     }
-    listen(window, 'scroll', position, { passive: true })
-    listen(window, 'resize', position)
+    window.addEventListener('scroll', position, { passive: true })
+    window.addEventListener('resize', position)
     position()
   }
   const input = $('.hero input[type=search]'),
@@ -417,7 +406,8 @@ function mount() {
     }
   }
   async function filter(reset = false) {
-    const { topic, base } = library.dataset
+    const { topic, base: root } = library.dataset
+    const base = localized(root, lang)
     const query = input.value.trim()
     if (query) params.set('q', query)
     else params.delete('q')
@@ -450,6 +440,7 @@ function mount() {
     }
     const request = filteredUrl(countPage)
     history.replaceState(history.state, '', request)
+    updateLanguages()
     for (const link of all('[data-filter]')) {
       const url = new URL(link.href)
       url.search = params.toString()
@@ -457,7 +448,6 @@ function mount() {
       link.href = url
     }
     const index = await load()
-    if (signal.aborted) return
     const animate =
       motion.matches &&
       !document.activeViewTransition &&
@@ -486,12 +476,13 @@ function mount() {
     const total = Math.ceil(list.length / size)
     const current = Math.max(1, Math.min(total, Math.floor(countPage)))
     history.replaceState(history.state, '', filteredUrl(current))
+    updateLanguages()
     const previousTop = animate ? $('.grid').offsetTop : null
     $('.pager').innerHTML = pager(
       lang,
       current,
       total,
-      active ? filteredUrl : (i) => pagePath(base, i),
+      active ? filteredUrl : (i) => localized(pagePath(root, i), lang),
     )
     $('.results').hidden = !active
     $('.results span').textContent =
@@ -526,7 +517,7 @@ function mount() {
     input.value = params.get('q') ?? ''
     setOrder(['az', 'old'].includes(params.get('s')) ? params.get('s') : 'new')
     if (!/Mac|iPhone|iPad/.test(navigator.platform)) $('kbd').textContent = 'Ctrl K'
-    listen(document, 'keydown', (event) => {
+    document.addEventListener('keydown', (event) => {
       if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') {
         event.preventDefault()
         input.focus()
@@ -546,18 +537,10 @@ function mount() {
     if (input) filter()
   }
   refresh()
-  listen(window, 'pageshow', (event) => {
+  window.addEventListener('pageshow', (event) => {
     if (!event.persisted) return
-    try {
-      if (
-        localStorage.getItem('blog-language') &&
-        localStorage.getItem('blog-language') !== lang &&
-        !options.querySelector(':disabled')
-      )
-        return location.reload()
-    } catch {}
     refresh()
   })
-  listen(window, 'storage', refresh)
+  window.addEventListener('storage', refresh)
 }
 mount()

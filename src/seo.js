@@ -1,5 +1,5 @@
 import { escape as e } from './content.js'
-import { t } from '../assets/catalog.js'
+import { t, localized } from '../assets/catalog.js'
 import { collections, features } from './collections.js'
 
 export const origin = 'https://blog.velity.app'
@@ -45,7 +45,10 @@ export const titleTag = (title) => (title.startsWith(name) ? title : title + ' Â
 export function seo(page) {
   if (page.missing) return '<meta name="robots" content="noindex, follow">'
   const { path, title, description, cover = 'first-steps', date, updated, prev, next, lang } = page
-  const url = origin + path
+  const url = origin + localized(path, lang)
+  const variants = page.variants ?? { [lang]: localized(path, lang) }
+  const alternates = { ...variants, 'x-default': variants.en ?? variants[lang] }
+  const locales = { en: 'en_US', tr: 'tr_TR' }
   const image = origin + '/assets/' + cover + '.webp'
   const publisher = { '@id': 'https://velity.app/#publisher' }
   const site = { '@id': origin + '/#website' }
@@ -63,7 +66,7 @@ export function seo(page) {
       url: 'https://velity.app/',
       logo: { '@type': 'ImageObject', url: origin + '/assets/velity.png', width: 144, height: 117 },
     },
-    { ...site, '@type': 'WebSite', name, url: origin + '/', publisher, inLanguage: lang },
+    { ...site, '@type': 'WebSite', name, url: origin + '/', publisher, inLanguage: ['en', 'tr'] },
     {
       ...doc,
       '@type': date ? 'WebPage' : 'CollectionPage',
@@ -108,7 +111,7 @@ export function seo(page) {
           itemListElement: page.items.map((p, i) => ({
             '@type': 'ListItem',
             position: i + 1,
-            url: origin + p.path,
+            url: origin + localized(p.path, lang),
             name: p.title,
           })),
         },
@@ -121,7 +124,7 @@ export function seo(page) {
         '@type': 'ListItem',
         position: i + 1,
         name: c.title,
-        item: origin + c.path,
+        item: origin + localized(c.path, lang),
       })),
     })
   const data = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replaceAll(
@@ -130,10 +133,14 @@ export function seo(page) {
   )
   return `<meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="${url}">
-${prev ? `<link rel="prev" href="${origin}${prev}">` : ''}${next ? `<link rel="next" href="${origin}${next}">` : ''}
+${Object.entries(alternates).map(([code, target]) =>
+  `<link rel="alternate" hreflang="${code}" href="${origin}${target}">`).join('\n')}
+${prev ? `<link rel="prev" href="${origin}${localized(prev, lang)}">` : ''}${next ? `<link rel="next" href="${origin}${localized(next, lang)}">` : ''}
 <meta property="og:url" content="${url}">
 <meta property="og:site_name" content="${name}">
-<meta property="og:locale" content="en_US">
+<meta property="og:locale" content="${locales[lang]}">
+${Object.keys(variants).filter((code) => code !== lang).map((code) =>
+  `<meta property="og:locale:alternate" content="${locales[code]}">`).join('\n')}
 <meta property="og:type" content="${date ? 'article' : 'website'}">
 ${
   date

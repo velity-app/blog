@@ -1,4 +1,5 @@
 import { test, expect } from '@playwright/test'
+import { localized } from '../assets/catalog.js'
 import { escape } from '../src/content.js'
 
 test('Site haritasındaki her adres, sosyal önizleme ve yapılandırılmış veri tutarlı', async ({
@@ -11,12 +12,12 @@ test('Site haritasındaki her adres, sosyal önizleme ve yapılandırılmış ve
   const urls = new Set(paths.map(([, url]) => url))
   const titles = new Set()
   const descriptions = new Set()
-  const translated = new Set()
-  const trCatalog = new Map(
-    (await (await request.get('/search.tr.json')).json()).map((post) => [post.path, post]),
-  )
-  const articles = await (await request.get('/search.json')).json()
-  const catalog = new Map(articles.map((article) => [article.path, article]))
+  const catalog = new Map()
+  for (const file of ['/search.json', '/search.tr.json']) {
+    for (const article of await (await request.get(file)).json())
+      catalog.set(localized(article.path, article.lang), article)
+  }
+  expect(urls.size).toBe(paths.length)
   expect(urls.size).toBeGreaterThan(catalog.size)
   for (const [, url, extras] of paths) {
     const path = new URL(url).pathname
@@ -33,15 +34,26 @@ test('Site haritasındaki her adres, sosyal önizleme ve yapılandırılmış ve
     descriptions.add(description)
     expect(head).toContain(`property="og:description" content="${description}"`)
     expect(head).toContain(`name="twitter:description" content="${description}"`)
-    const [base, tr] = html.split('<template id="translation"')
-    expect(base).toContain(`data-description="${description}"`)
-    if (tr) {
-      const local = tr.match(/data-description="([^"]+)"/)[1]
-      expect(local, path).not.toBe(description)
-      expect(translated.has(local), path).toBe(false)
-      translated.add(local)
+    const lang = path.match(/-(en|tr)\/$/)?.[1]
+    expect(lang, path).toBeTruthy()
+    expect(html).toContain(`<html lang="${lang}">`)
+    expect(html).not.toContain('<template id="translation"')
+    expect(head).toContain(`property="og:locale" content="${lang === 'en' ? 'en_US' : 'tr_TR'}"`)
+    const neutral = path.replace(/-(en|tr)\/$/, '/')
+    for (const code of ['en', 'tr', 'x-default']) {
+      const target = 'https://blog.velity.app' + localized(neutral, code === 'tr' ? 'tr' : 'en')
+      if (code === 'tr' && !urls.has(target)) {
+        expect(head).not.toContain('hreflang="tr"')
+        continue
+      }
+      expect(urls.has(target), target).toBe(true)
+      expect(head).toContain(`rel="alternate" hreflang="${code}" href="${target}"`)
     }
-    if (trCatalog.has(path)) expect(tr, path).toBeTruthy()
+    const broken = [...html.matchAll(/(?:href|action)="(\/[^"?#]*)/g)]
+      .map(([, value]) => value)
+      .filter((value) => !value.startsWith('/assets/') && !value.endsWith('.xml'))
+      .filter((value) => !urls.has('https://blog.velity.app' + value))
+    expect(broken, path).toEqual([])
     const graph = JSON.parse(head.match(/ld\+json">(.+?)<\/script>/)[1])['@graph']
     const doc = graph.find((node) => node.url === url && node.mainEntity)
     const main = graph.find((node) => node['@id'] === doc.mainEntity['@id'])
@@ -49,13 +61,15 @@ test('Site haritasındaki her adres, sosyal önizleme ve yapılandırılmış ve
     expect(escape(doc.description)).toBe(description)
     expect(head).toContain(`property="og:image" content="${image}"`)
     expect(head).toContain(`name="twitter:image" content="${image}"`)
-    if (path !== '/') {
+    expect(doc.inLanguage).toBe(lang)
+    if (neutral !== '/home/') {
       const crumbs = graph.find((node) => node['@id'] === doc.breadcrumb['@id'])
       expect(crumbs.itemListElement.at(-1).item).toBe(url)
       for (const { item } of crumbs.itemListElement) expect(urls.has(item)).toBe(true)
     }
     if (catalog.has(path)) {
       expect(main['@type']).toBe('BlogPosting')
+      expect(main.inLanguage).toBe(lang)
       expect(main.headline).toBe(catalog.get(path).title)
       expect(main.description).toBe(catalog.get(path).description)
       expect(main.image).toBe(image)
@@ -71,7 +85,7 @@ test('Site haritasındaki her adres, sosyal önizleme ve yapılandırılmış ve
       }
       const cards = [...html.split('<template')[0].matchAll(/data-path="([^"]+)"/g)]
       expect(main.itemListElement.map((item) => new URL(item.url).pathname)).toEqual(
-        cards.map(([, target]) => target),
+        cards.map(([, target]) => localized(target, lang)),
       )
     }
   }
@@ -93,7 +107,9 @@ test('Giriş bağlantıları, yerel açıklama ve RSS dil değişiminde tutarlı
     expect(xml.split('<item>')[0]).toContain(`<language>${lang}</language>`)
     expect(xml.split('<item>')[0]).toContain(`<description>${escape(description)}</description>`)
     expect(await page.locator('.hero p a').count()).toBeGreaterThan(0)
-    await expect(page.locator('link[rel=canonical]')).toHaveAttribute('href', 'https://blog.velity.app/')
+    await expect(page.locator('link[rel=canonical]')).toHaveAttribute(
+      'href', 'https://blog.velity.app' + localized('/', lang),
+    )
     await expect(page.locator('meta[name=description]')).toHaveAttribute('content', /Velity/)
     expect(await page.locator('.hero p').innerText()).not.toBe(description)
   }

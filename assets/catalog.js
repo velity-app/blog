@@ -1,5 +1,7 @@
 export const size = 9
 export const t = (lang) => (tr, en) => (lang === 'tr' ? tr : en)
+// The final segment alone identifies the language, even on paginated topic pages.
+export const localized = (path, lang) => (path === '/' ? '/home' : path.slice(0, -1)) + '-' + lang + '/'
 export const pagePath = (base, n) => (n === 1 ? base : base + 'page/' + n + '/')
 export const svg = (id) =>
   `<svg aria-hidden="true" class="lucide-${id}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round"><use href="#icon-${id}"></use></svg>`
@@ -18,7 +20,7 @@ export function meta(p) {
 }
 export function card(p, i) {
   const cover = `<img src="/assets/${p.cover}.webp" alt="" width="1200" height="600" ${i >= 3 ? 'loading="lazy"' : ''}>`
-  return `<article class="card" data-topic="${p.topic}" data-path="${p.path}"><a href="${p.path}"><div class="picture">${cover}</div>
+  return `<article class="card" data-topic="${p.topic}" data-path="${p.path}"><a href="${localized(p.path, p.lang)}"><div class="picture">${cover}</div>
  ${meta(p)}<h2>${e(p.title)}</h2><p>${e(p.description)}</p></a>${bookmark(p)}</article>`
 }
 export function pager(lang, n, total, url) {
