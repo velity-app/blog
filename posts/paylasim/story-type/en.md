@@ -16,7 +16,7 @@ A white caption that looks crisp against a dark stage can disappear when a spotl
 
 “Please remember that the last shuttle back to the station leaves from gate B at half past ten tonight” asks people to read while watching the stage. Try two short lines instead.
 
-> Last shuttle to the station
+> Last shuttle to the station\
 > Gate B · 22:30
 
 The destination tells viewers whether the message concerns them. The second line puts the two details they need to remember together.
@@ -30,3 +30,9 @@ The destination tells viewers whether the message concerns them. The second line
 ## Test with the sound off
 
 [Preview the story](/sharing/story-preview/) from the beginning. Read the caption while the stage is dark and again during the brightest moment. At normal viewing distance, can you distinguish B from 8? If the answer is uncertain, move the type onto a quieter area or use [Fit](/sharing/fit-or-fill/) to free up space around the image.
+
+## Can someone read it in five seconds?
+
+A still story normally advances after about five seconds once loaded. Time a first reading with a friend. Show the screen once, put it down and ask which gate and what time. If they remember “station” but miss the time, put **22:30** first and try again.
+
+For two routes, keep each time on the same line as its destination. “22:15 · Airport · Gate A” and “22:30 · Station · Gate B” are easier to match than two times above a list of gates. Put the full timetable in a [feed post](/sharing/new-post/) if readers need to compare several departures.

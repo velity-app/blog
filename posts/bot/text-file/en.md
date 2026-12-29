@@ -17,7 +17,7 @@ A camera crew asks for the same checklist before each shoot. Generating the file
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
-## Implementation
+## Encode the checklist in memory {#implementation}
 
 `text-file.mjs`
 
@@ -53,7 +53,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Try it
+## Open the document sent by /checklist {#try-it}
 
 ```sh
 node text-file.mjs
@@ -70,3 +70,18 @@ Open the delivered document. The message text `checklist.txt` is a caption. The 
 ## Upload succeeded but sending failed
 
 Save the returned file reference with the pending send. Reuse it with the original operation if the result was uncertain. A separate assignment needs a fresh upload. If the crew also needs a venue note, [attach both files together](/bots/two-files/).
+
+## Test a checklist that contains Turkish characters
+
+Save this as `encoding.mjs` and run `node encoding.mjs`. The line break takes one byte. The letter Ş takes two bytes in UTF-8. If a size check uses the length of the string, it can pass even when the upload exceeds a byte limit.
+
+```js
+import assert from 'node:assert/strict'
+const text = ['1. Check camera', '2. Şarj kablosunu götür'].join('\n')
+const bytes = Buffer.from(text, 'utf8')
+assert.equal(bytes.length, text.length + 3)
+assert.equal(bytes.toString('utf8'), text)
+assert.equal(bytes.at(15), 10)
+```
+
+Try replacing `utf8` in the encoder with `ascii`. Even if the words look similar at a glance, the round trip will fail. Keep the original text as the expected value so the test can catch a lossy conversion.

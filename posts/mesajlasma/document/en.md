@@ -23,6 +23,16 @@ Three files in the same conversation are called “final.xlsx”. Your team need
 2. Open the intended conversation and choose **Add attachment → Document**. Select the file carefully in the phone’s picker. Choosing a document can start the upload immediately.
 3. Check the filename on the card. Send “Use budget-june-v2.xlsx for June. Transport now includes the return trip.” Ask the recipient to verify that line.
 
+## Check one row before sending the whole budget
+
+A return journey costs 12.50 each way. The corrected total should be **25.00**. Open the exported file, find the transport row and compare three details with your workbook.
+
+- Does the description, “Pier, return trip”, still occupy one column? A comma in the label can split an incorrectly exported CSV.
+- Does the amount import as a number? If the recipient’s software expects a decimal comma, test the import settings with this one row before totaling the entire file.
+- Does the PDF show both the amount and its currency on the same page?
+
+If the team needs to change the fare and recalculate totals, send the workbook. Label any accompanying PDF as a snapshot of that revision.
+
 ## If the attachment fails
 
 The mobile document limit is **100 MB**. Split oversized reports by month or remove unnecessary embedded images. For a format warning, export a supported Office, PDF, text, CSV or ZIP file. Renaming an extension alone cannot convert the contents.

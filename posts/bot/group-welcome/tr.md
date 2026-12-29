@@ -19,7 +19,7 @@ Bir asistanı üç atölye grubuna eklediğini düşün. Her grubun bot geldiği
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Abonelikler girişte uygulanır.
 
-## Uygulama
+## Bot katıldığında grubu selamla
 
 `group-welcome.mjs`
 
@@ -38,7 +38,7 @@ bot.on('groupAdded', (c) =>
 await bot.login(token)
 ```
 
-## Deneme
+## Bot ekleme ile üye eklemeyi karşılaştır
 
 ```sh
 node group-welcome.mjs
@@ -55,3 +55,13 @@ Bir deneme grubuna önce botu, sonra bir arkadaşını ekle. Ardından botu ikin
 ## Bot katıldı ama mesaj görünmedi
 
 [Grup izinlerini](/groups/bot-permissions/) değiştirmeden önce katılım dinleyicisinin çalışıp çalışmadığını kontrol et. Çalıştıysa gönderim hatasını incele. Bu tanıtım için gruptaki olağan konuşmaları okumaya gerek yok. Yalnızca kurulu botun desteklediği işlevleri tanıt.
+
+## Çıkarılan bot yeniden davet edilirse
+
+Düzenleyici kurulum sırasında botu yanlışlıkla çıkarıp geri ekliyor. Bu durumda aynı grupta iki tanıtım görmek doğru olabilir. Kısa bir denemede üyelik değişikliklerini sırayla izle.
+
+- Bir eklemenin ardından üç karşılama geliyorsa aynı olayı farklı adlarla dinleyip her birinde mesaj gönderiyor olabilirsin.
+- Ekleme, çıkarma ve yeniden ekleme işlemleri mevcut dinleyiciyle iki karşılama üretmeli.
+- Botu çıkardıktan sonra yerine bir kişi davet edersen ikinci bir karşılama gelmemeli.
+
+Her atölye için bir tanıtım isteniyorsa atölye ve grubu birlikte kaydet. Aynı grupta gelecek ay yeni atölye düzenlendiğinde yeniden tanıtım yapılabilsin. [Aynı olayın tekrar teslim edilmesi](/bots/retry-key/) ile yeni daveti ayrı ele al.

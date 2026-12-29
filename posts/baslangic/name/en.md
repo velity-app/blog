@@ -28,3 +28,11 @@ The app checks the trimmed name for at least one letter and a length of 1 to 60.
 Type a short version by hand. Pasting decorative text can introduce symbols you did not intend. Add back the second name, then punctuation, watching for the warning after each step. If you restore the original spelling without changing anything else, Save stays disabled.
 
 Save once and open your profile. Check both lines, especially when your name and handle were previously identical.
+
+## Which punctuation works in a shared name?
+
+Two illustrators want both names on a studio profile. They paste “Ada + Lâle ✦ Prints”. Try these edits one at a time.
+
+1. Remove the star. “Ada + Lâle” still contains a plus sign, which the field rejects.
+2. Try “Ada & Lâle” or “Ada / Lâle”. The name field accepts both separators and the accent in Lâle.
+3. Put “Limited edition prints” in the [bio](/getting-started/bio/). If the studio has a working handle, keep it. Changing the byline alone leaves the [username change allowance](/getting-started/rename-user/) intact.

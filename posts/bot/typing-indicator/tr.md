@@ -17,7 +17,7 @@ Sefer önizlemesini hazırlamak bir saniye sürüyor. Yolcu geri bildirim alamay
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
-## Uygulama
+## Önizleme yüklenirken yazıyor göstergesini başlat
 
 `typing-indicator.mjs`
 
@@ -52,7 +52,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Deneme
+## Gönderimden sonra göstergeyi izle
 
 ```sh
 node typing-indicator.mjs
@@ -69,3 +69,23 @@ Hata yolunu denemek için yerel bir sahte kanal kullan ve beklemeyi `throw Error
 ## İş uzadığında
 
 Gösterge kanala aittir. Çakışan işler birbirinin göstergesini kapatabilir. İstekler çakışıyorsa bekleyen işleri kanal bazında izle. Uzun bir işlemde okuyucunun kalıcı durum bilgisine ihtiyacı varsa her aşamadan sonra [aynı yanıtı güncelle](/bots/edit-status/).
+
+## Göstergeyi kapatırken de hata olursa
+
+Bağlantı kesildiğinde hem önizleme gönderimi hem de `stopTyping()` başarısız olabilir. İlk örnekte bu durumda kapatma hatası gönderim hatasının yerini alır. Teşhis için ilk hatayı korumak istiyorsan `try … catch` bloğunun tamamını şöyle değiştir.
+
+```js
+try {
+  await new Promise(resolve => setTimeout(resolve, 1000))
+  await ctx.send('Preview ready')
+} catch (error) {
+  try {
+    await ctx.channel.stopTyping()
+  } catch {
+    console.warn('Typing cleanup failed')
+  }
+  throw error
+}
+```
+
+Yerel denemede sorgu `lookup unavailable`, kapatma işlemi `offline` hatası versin. Önce kapatma uyarısını, sonra asıl sorgu hatasını görmelisin. Olayın tamamını günlüğe yazma. Gösterge beş saniye sonra kendiliğinden kaybolduğu için kaybolması yanıtın gittiğini kanıtlamaz.

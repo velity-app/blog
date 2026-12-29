@@ -26,6 +26,12 @@ Yaz dönemi bitince bir topluluk hesabını kapatmayı düşünüyorsun. Yeni d�
 
 ## Onaydan sonra ne olur?
 
-Hesabın hemen gizlenir. Cihazdaki kurtarma son tarihini kaydet. Kalıcı silme yedi gün sonra başlar, iptali son ana bırakma.
+Hesabın hemen gizlenir. Cihazdaki kurtarma son tarihini kaydet. Kalıcı silme yedi gün sonra başlar. İptali son ana bırakma.
 
 Örneğin pazartesi saat 16.00’da yaptığın bir talep, ertesi pazartesi gece yarısına kadar süre vermez. Ekranda gösterilen kesin zamanı esas al. Fikrini değiştirirsen hemen iptal edip profilin açıldığını doğrula. Kurtarma sonunda hâlâ sahibi olduğun gruplar kapanır.
+
+## Sahibi olduğum bota ne olur?
+
+Hesap silme talebi, hesaba bağlı botların çalışmasını da kesintiye uğratır. Velity talep anında botların erişim anahtarlarını geçersiz kılar ve teslim edilmeyi bekleyen olayları temizler. Kullanıcılara kesintiyi haber vermek için yedi gün beklemek geç olur.
+
+Örneğin kulüp botu atölyeye kayıt alıyorsa onaydan önce kendi sistemindeki kayıtları kontrol et. Bekleyen teyitleri tamamla ve yeni başvuruların nereye gönderileceğini gruba duyur. Grubun sahipliğini bir arkadaşına devretmen botun sahipliğini aktarmaz. Hesap silmeyi iptal etsen bile eski anahtarla bot yeniden çalışmaz. [Yeni API anahtarı](/bots/rotate-key/) almayı ve komutları tekrar denemeyi planla.

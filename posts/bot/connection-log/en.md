@@ -19,7 +19,7 @@ A receiver prints `Attempt 1` and then goes quiet. That line records the decisio
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. Subscriptions apply at login.
 
-## Implementation
+## Log the receiver’s connection events {#implementation}
 
 `connection-log.mjs`
 
@@ -41,7 +41,7 @@ try {
 }
 ```
 
-## Try it
+## Observe a brief network interruption {#try-it}
 
 ```sh
 node connection-log.mjs
@@ -58,3 +58,20 @@ This example registers `ready` with `once`. Waiting for another copy of the init
 ## When the process exits
 
 The outer catch sets exit code 1 on rejection. Capture that status and the error name, then check configuration before starting another receiver. Avoid logging the full request, token or message body. Two receivers can obscure the original symptom.
+
+## Measure time to the first fresh message
+
+Set `TEST_CHAT_ID` to the ID of a dedicated test conversation. Place this probe before login alongside the existing listeners. After restoring connectivity, send the exact text `connection check` in that chat. Avoid sending the phrase before reconnecting, since a queued message could confuse the result.
+
+```js
+let offlineAt
+bot.on('disconnect', () => { offlineAt ??= performance.now() })
+bot.on('message', m => {
+  if (m.channel.id !== process.env.TEST_CHAT_ID) return
+  if (offlineAt === undefined || m.content !== 'connection check') return
+  console.log('Elapsed ms', Math.round(performance.now() - offlineAt))
+  offlineAt = undefined
+})
+```
+
+A result of `8400` means 8.4 seconds elapsed between the observed disconnect and delivery of the test phrase. That includes your own delay before typing. It is an upper estimate for this trial, unsuitable as a measurement of network latency. Remove the probe after testing.

@@ -17,7 +17,7 @@ A timetable preview takes a second to prepare. Without feedback a passenger may 
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
-## Implementation
+## Start typing while a preview loads {#implementation}
 
 `typing-indicator.mjs`
 
@@ -52,7 +52,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Try it
+## Observe the indicator after a successful send {#try-it}
 
 ```sh
 node typing-indicator.mjs
@@ -69,3 +69,23 @@ To exercise failure safely, use a local mock for the channel and replace the del
 ## When work takes longer
 
 Typing belongs to the channel. Overlapping jobs can clear one another’s indicator. Track outstanding work per channel if requests overlap. For a longer operation where the reader needs a persistent progress message, [edit one status reply](/bots/edit-status/) as stages finish.
+
+## What if clearing the indicator also fails?
+
+A connection loss can reject both the preview send and `stopTyping()`. With the original catch block, the cleanup error then replaces the send error. If the first failure should drive diagnosis, replace the entire `try … catch` statement with this version.
+
+```js
+try {
+  await new Promise(resolve => setTimeout(resolve, 1000))
+  await ctx.send('Preview ready')
+} catch (error) {
+  try {
+    await ctx.channel.stopTyping()
+  } catch {
+    console.warn('Typing cleanup failed')
+  }
+  throw error
+}
+```
+
+In a local test make the lookup throw `lookup unavailable` and the cleanup throw `offline`. Expect a cleanup warning followed by the original lookup failure. Do not print the full event. The indicator expires after five seconds, so its disappearance alone cannot confirm a successful response.

@@ -19,7 +19,7 @@ A studio publishes opening times through the word `hours`. A sentence such as �
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. Subscriptions apply at login.
 
-## Implementation
+## Match a private message after trimming spaces {#implementation}
 
 `keyword.mjs`
 
@@ -37,7 +37,7 @@ bot.on('message', (m) => {
 await bot.login(token)
 ```
 
-## Try it
+## Compare a single keyword with a sentence {#try-it}
 
 ```sh
 node keyword.mjs
@@ -56,3 +56,22 @@ To support a question mark deliberately, compare against `new Set(['hours', 'hou
 ## A bilingual shortcut
 
 Map `hours` and `saatler` to separate replies. Include the city or time zone if visitors are remote. A weekday range alone says nothing about holiday changes. For group use, prefer an [explicit mention](/bots/group-mentions/) so a discussion about opening hours can continue uninterrupted.
+
+## Answer in the language of the shortcut
+
+Replace the original listener with this bilingual version. Keep the reply language tied to the word the visitor typed. No profile lookup is needed.
+
+```js
+const hours = new Map([
+  ['hours', 'Mon–Fri · 10:00–17:00 · Istanbul'],
+  ['saatler', 'Pazartesi–Cuma · 10.00–17.00 · İstanbul'],
+])
+bot.on('message', m => {
+  if (m.channel.isGroup) return
+  const key = m.content.trim().toLowerCase().replace(/\?$/, '')
+  const answer = hours.get(key)
+  if (answer) return m.reply(answer)
+})
+```
+
+Test `SAATLER?`, `hours` and `hours??`. The first two receive the same opening times in different languages. The last stays unanswered because the expression removes only one final question mark. For a public list of discoverable shortcuts, consider [registering commands](/bots/commands/).

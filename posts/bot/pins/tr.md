@@ -18,7 +18,7 @@ Grup güncel toplantı bağlantısını sabit tutuyor. Sonradan gelen yüzlerce 
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
-## Uygulama
+## Sohbetin sabitlenmiş mesajlarını getir
 
 `pins.mjs`
 
@@ -51,7 +51,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Deneme
+## Sabitlemeyi kaldırmadan önce ve sonra sonuçları karşılaştır
 
 ```sh
 node pins.mjs
@@ -68,3 +68,13 @@ Deneme grubunda en yeni yirmi mesajdan eski bir programı sabitle. `/pins` çal�
 ## Sabitleri okumak ve değiştirmek
 
 `fetchPinned()` bir dizi döndürür ama sohbette aynı anda tek mesaj sabitlenir. Program sabitken [bir düzeltmeyi sabitle](/messaging/pin-message/). Sayı bir kalır. Değişikliği doğrulamak için mesaj kimliğini karşılaştır. Reddedilen istekle boş listeyi ayır. Botun [komutu başlatan mesajı sabitlemesi](/bots/moderator-pin/) için yönetim iznini ayrıca kontrol et.
+
+## Yeni sabitleme ile düzenlemeyi ayırt et
+
+Saat 09.00’da toplantı duyurusunun kimliği A, sürümü 1 olsun. 09.15’te yine tek sabit mesaj görüyorsun. Her başarılı okumada kimliği ve sürümü ayrı değerler olarak sakla.
+
+- A ve sürüm 2, aynı mesajın daha yeni bir sürümü olduğunu gösterir. Eski saati paylaşmadan önce ayrıntıları kontrol et.
+- B ve sürüm 1, başka bir mesajın sabitlendiğini gösterir. Sadece sürüme bakarsan değişimi kaçırırsın.
+- Boş liste, bu sorguda görünür sabit mesaj dönmediğini gösterir. Çağrı hata verirse son başarılı kontrolün güncelliğini yitirdiğini belirt.
+
+Her kanalın kaydını ayrı tut. [Önbellekteki mesaj nesnesinin](/bots/cache-hit/) tamamını saklarsan önceki kaydın da kendiliğinden değişebilir.

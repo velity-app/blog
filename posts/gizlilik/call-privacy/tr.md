@@ -33,3 +33,12 @@ Ada, Deniz’in mesaj isteğini geçen hafta kabul etti. Bugün Deniz, Ada’yı
 - **Kullanıcı meşgul.** Gizlilik tercihleriyle ilgili bir sonuç çıkarma. Daha sonra konuşmak için mesaj bırak.
 
 Gizlilik uyarısı karşı tarafın hangi seçeneği işaretlediğini açıklamaz. Arayan kişiysen kendi telefonunun kamera iznini değiştirerek bu tercihi değiştiremezsin.
+
+## Biri arayamazken diğeri geri arayabilir mi?
+
+Evet. Ada **Hiç kimse**, Deniz ise **Takip ettiklerim** seçimini yaptı. Deniz, Ada’yı takip ediyor. Sohbetleri önceden kabul edilmiş.
+
+- **Deniz, Ada’yı arıyor.** Alıcı Ada olduğu için onun tercihi aramayı engeller.
+- **Ada, Deniz’i arıyor.** Bu kez alıcı Deniz. Ada’yı takip ettiği için bu yöndeki arama istek filtresinden geçer. Meşguliyet veya eksik mikrofon izni yine de görüşmeyi engelleyebilir.
+
+İkisi de konuşmak istiyorsa Ada “Seni altıda arayabilirim. Uygun musun?” diye yazabilir. Böylece ayarlarını koruyarak saati birlikte belirleyebilirler. İlk denemenin başarısız olması üst üste arama gerekçesi değildir.

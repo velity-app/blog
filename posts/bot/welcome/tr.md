@@ -19,7 +19,7 @@ Atölye asistanı, sohbet başladığında erişim için kime başvurulacağın�
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Abonelikler girişte uygulanır.
 
-## Uygulama
+## İlk sohbet olayını işle
 
 `welcome.mjs`
 
@@ -36,7 +36,7 @@ bot.on('chatStarted', (c) =>
 await bot.login(token)
 ```
 
-## Deneme
+## Normal mesajlarda karşılama tekrarlanıyor mu?
 
 ```sh
 node welcome.mjs
@@ -53,3 +53,22 @@ Bu dinleyicide `once` kullanma. Çalışan süreç ilk başlangıcı gördüğü
 ## İlk mesaj hiç gelmiyorsa
 
 Denemeden önce alıcının bağlandığını ve `Intents.Chats` aboneliğini kontrol et. Fonksiyonun başına geçici sayaç koyarak olayın gelmesiyle gönderimin başarısını ayrı izle. Gönderim hatasının SDK’ya ulaşması için `send` sonucunu döndür. Grup daveti [groupAdded yolunu](/bots/group-welcome/) izler.
+
+## Olayın gelmemesiyle gönderim hatasını ayırt et
+
+Deneme sırasında ilk dinleyiciyi aşağıdakiyle değiştir. Sayaçlar yalnızca bu süreçte yaşar. Konuşmaları kaydetmeden kaç kez gönderim denendiğini ve kaçının tamamlandığını görebilirsin.
+
+```js
+let started = 0, sent = 0
+bot.on('chatStarted', async c => {
+  started++
+  try {
+    await c.send('Welcome. Ask the organizer for access.')
+    sent++
+  } finally {
+    console.log({ started, sent })
+  }
+})
+```
+
+İki sohbet birer defa başlar ve iki gönderim başarılı olursa iki sayaç da 2 olur. `started: 2` ve `sent: 1` görürsen bir gönderim henüz bitmemiş veya başarısız olmuş olabilir. Aboneliği değiştirmeden önce bekleyen işlemleri ve hataları incele. Sayılar eşitken aynı kişi iki karşılama alıyorsa [birden fazla dinleyici](/bots/listeners/) olup olmadığına bak. Bu sayılardan benzersiz ziyaretçi sayısı çıkaramazsın.

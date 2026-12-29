@@ -33,3 +33,12 @@ In this example both people have regular accounts, the chat is accepted and neit
 - **User is busy.** Leave a message to arrange a better time. This notice tells you nothing about their privacy preferences.
 
 The privacy warning doesn’t reveal which option the recipient chose. As the caller, changing camera permissions on your own phone cannot change their preference.
+
+## Can one person call back when the other can’t get through?
+
+Yes. Suppose Ada chooses **Nobody** and Deniz chooses **People I follow**. Deniz follows Ada. Their chat is already accepted.
+
+- **Deniz calls Ada.** Ada receives the call attempt. Her setting stops it.
+- **Ada calls Deniz.** Deniz receives the attempt. Because Deniz follows Ada, this direction passes the request filter. A busy line or missing microphone permission can still prevent a conversation.
+
+If both people want the call, Ada can write “I can call you at six. Does that work?” This gives Deniz a chance to confirm a time while both keep their existing settings. A failed attempt on its own is no reason to keep redialing.

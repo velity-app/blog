@@ -17,6 +17,12 @@ Aynı cihaz ve hesapta **Yeni gönderi** ekranını aç. Taslak medyasının sü
 
 Önizlemeleri kaldırmadan asıl dosyaları bul. Örneğin bir pazar duyurusunda geçen hafta seçtiğin afiş, dün eklediğin harita ve ikisini anlatan bir açıklama olsun. Afişi galeride tam boy aç. Yalnızca buluttaki önizleme geliyorsa [asıl dosyayı indir](/sharing/local-copy/).
 
+## Dün düzenlediğin taslaktaki dosyanın süresi nasıl doldu?
+
+Süre her yükleme için ayrı işler. Afişi 2 Haziran’da ekledin, 7 Haziran’da açıklamadaki açılış saatini değiştirdin, 8 Haziran’da haritayı yükledin. 10 Haziran’a geldiğinde afiş yedi günü geçmiş olur. Harita ise iki günlüktür. Açıklamayı düzenlemek afişi yeniden yüklemez.
+
+Yeni afişteki bilgileri hem açıklamayla hem de haritayla karşılaştır. Pazar 2 Haziran’dan sonra başka bir yere taşındıysa hâlâ kullanılabilen harita ziyaretçileri eski adrese götürebilir. Velity dosyayı kabul etse bile bu durumda haritayı da değiştir.
+
 ## Ekleri tek tek değiştir
 
 1. Süresi dolan afişi taslaktan kaldır. Haritayı bırak. Uyarıda hangi fotoğraf olduğu belirtilmiyorsa yeniden ekleyebileceğin en eski yüklemeyle başla.

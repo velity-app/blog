@@ -78,3 +78,16 @@ Sayaç, API’den yanıt beklenen süre dâhil `ctx.reply` çağrısını ölçe
 Betiğin bulunduğu dizinde `node -v` ve `npm ls velity` çalıştır. Ardından aynı ortamda `node -p "Boolean(process.env.VELITY_BOT_TOKEN)"` komutunu dene. `true` yalnızca değerin dolu olduğunu gösterir. Anahtar reddedilirse [yenilemeden önce](/bots/rotate-key/) hangi bota ait olduğunu denetle.
 
 Süreç çalışmaya devam ediyorsa [kayıtlı komutlara bak](/bots/command-list/). Listede `ping` varsa aynı botla sohbet başlat ve terminalde hata olup olmadığını kontrol et. Gönderim hatasının dinleyiciye ulaşması için yanıttaki `await` veya `return` ifadesini koru.
+
+## Anahtar almadan neyi sınayabilirsin?
+
+Alıcıyı başlatmadan önce `first-bot.mjs` dosyasının bulunduğu klasörde şu iki komutu çalıştır.
+
+```sh
+node --check first-bot.mjs
+node --input-type=module -e "import {Client, Intents} from 'velity'; console.log(typeof Client, Intents.Commands)"
+```
+
+İlk komut paketleri yüklemeden söz dizimini denetler. İlki sessizce biter ve ikincisi `ERR_MODULE_NOT_FOUND` verirse Node dosyayı okuyabilmiş ama burada SDK’yı bulamamıştır. Başka bir projede kurulum başarılı olsa bile bu dizinde `npm ls velity` çalıştır.
+
+[Velity Node SDK](https://github.com/velity-app/velity-bot-node#login-and-subscriptions) ile `function 2` görmelisin. Buradaki 2, komut aboneliğini temsil eder. İki kontrol de mesaj göndermez. Bağlanmadan önce komutu işleyen kodu da denemek için [yerel bir sohbet benzetimi kur](/bots/test-commands/).

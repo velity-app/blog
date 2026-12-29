@@ -34,3 +34,9 @@ Ekmek tarifinde hamuru üç dakika yoğurman gerekiyor. Telefonun normalde 30 sa
 [Profil bağlantısından](/getting-started/profile-link/) açtığın tarif tarayıcıda görüntüleniyor olabilir. Yeniden denemeden önce Velity’deki asıl gönderiye dön. Tercih cihazda saklanır. Telefondan tablete geçtiğinde tabletin Görünüm ayarına ayrıca bak.
 
 İşin bitince pil tüketimini azaltmak için ayarı kapat. Özel mesajlar açıkken telefonu bırakmadan önce kendin kilitle.
+
+## Aynı telefonda profil değiştirirsem ekran açık kalır mı?
+
+Bu ayar telefondaki diğer profillerde de geçerlidir. Müzik grubunun hesabında prova programını açık tuttuktan sonra mesaj okumak için [kişisel profiline geçtiğini](/getting-started/add-account/) düşün. Ekran orada da açık kalabilir. Hesaplar arasında gidip gelmek normal bekleme süresini geri getirmez.
+
+Ortak prova odasında programı aç, ayarı etkinleştir ve ekranda yalnızca o gönderiyi bırak. Prova bittiğinde henüz program görünürken ayarı kapat. Ardından gelen kutuna bak veya telefonu sahibine ver. Böylece ayarı kontrol ederken özel bir sohbet ekranda kalmaz.

@@ -28,3 +28,9 @@ Bir fotoğraf yayımlanmadı ve geçen hafta bir uyarı gördüğünü hatırlı
 2 Mayıs’ta kayda geçen ve 5 Mayıs’ta bitecek bir kısıtlamada 2 Mayıs hem işlem tarihidir hem de 30 günlük itiraz süresinin başlangıcıdır. 5 Mayıs ise kısıtlamanın bitişidir. Yanıtını planlarken [İtiraz et](/privacy/appeal/) düğmesi yanında gösterilen son tarihi kullan. Daha sonraki kararın tarihleri ayrıdır.
 
 Kuralları görmek için durum açıklamasını genişlet. Üst bölümde bekleyen itirazlara, her kararda kendi sonucuna bak. Kaldırılan bir karar artık hesap durumuna yansımaz.
+
+## Kısıtlı durumu neden Risk altında olarak değişti?
+
+Hesap kapatma veya etkin bir kısıtlama öncelik taşımıyorsa Velity son 30 gündeki geçerli kararları sayar. Hiç karar yoksa **Çok iyi**, bir karar varsa **Uyarı var**, iki veya daha çok karar varsa **Risk altında** görünür. İtirazın incelemede olması kararı tek başına bu sayıdan düşürmez.
+
+4 ve 10 Nisan’da iki karar kaydedildiğini, ikinci karardaki kısıtlamanın 12 Nisan’da sona erdiğini düşün. 13 Nisan’da iki karar da hâlâ son 30 gün içinde olduğu için hesap Risk altında görünebilir. 15 Nisan’da ilk karar kaldırılırsa geriye tek karar kalır. Başka kısıtlama yoksa artık Uyarı var yazabilir. Değişimin nedenini karar kartlarından kontrol edebilirsin.

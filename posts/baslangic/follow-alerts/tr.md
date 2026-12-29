@@ -29,3 +29,9 @@ Gizli bir fotoğrafçılık sayfasına takip isteği gönderiyor ve iki katılı
 Bildirim geldiğinde onay kararı hâlâ sende. Benzer görünen bir kullanıcı adını kabul etmeden önce isteği gönderenin profilini kontrol et.
 
 Telefonundaki uyarıyı temizlediysen de bekleyen listeyi kullan. İstekler listede görünüyor ama bildirim gelmiyorsa [sistem izinlerine](/getting-started/missing-alerts/) bak. Yanlış hesabı kabul ettiysen [çıkarmadan önce](/getting-started/remove-follower/) Takipçi listesinde kullanıcı adını doğrula.
+
+## İki uyarı geldiği hâlde neden tek istek var?
+
+09.00’da Ada, 09.05’te Ece gizli sınıf hesabını takip etmek istedi. Ada daha sonra profilindeki **İstek gönderildi** düğmesine tekrar dokunup isteğini geri çekti. Telefonunda iki uyarı görmüş olsan da artık yalnızca Ece için karar vermen gerekir.
+
+Sınıf hesabından istek listesini aç. Yalnızca Ece varsa işlem yapmadan önce kullanıcı adını sınıf listesiyle karşılaştır. Daha önce onaylamış olma ihtimaline karşı Ada’yı takipçilerinde de ara. İkisinde de görünmüyorsa eski uyarıdan tek başına ne olduğunu anlayamazsın. İki sayıyı eşitlemek için benzer isimli başka bir hesabı kabul etme.

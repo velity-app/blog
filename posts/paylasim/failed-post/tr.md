@@ -19,6 +19,12 @@ related:
 
 **İşleniyor.** İşlem sürüyor. Değişiklik yapmadan önce [ilerlemeyi kontrol et](/sharing/processing/).
 
+## Yeniden denerken açıklamayı neden değiştiremiyorum?
+
+Tren tünele girmeden hemen önce “Son sipariş günü cuma” yazıp Paylaş’a dokundun. Şimdi cumayı perşembe olarak düzeltmek istiyorsun. Yeniden denediğinde **cuma** yazan gönderimin sonucu kontrol edilir. Sonuç belirsizken gönderi ekranını yeniden açsan bile Velity o metni ve eklerini birlikte saklar.
+
+Bağlantı kurulunca işlemin seni gönderiye mi yoksa taslağa mı götürdüğüne bak. Cuma yazan duyuru yayımlandıysa gerekirse [gönderiyi geri çek](/sharing/delete-post/) ve okuyanlara haber ver. Taslak yeniden düzenlenebiliyorsa hem açıklamadaki hem de ekli fiyat listesindeki günü düzeltip tekrar onayla.
+
 ## Üç fotoğraflık bir gönderiyi onar
 
 Malzemeler, hamur ve pişmiş ekmek fotoğraflarıyla tarif paylaştığını düşün. Ortadaki önizlemede uyarı var.

@@ -17,7 +17,7 @@ Bir gösterge paneli etkinlik sırasında botu davet eden grupları sayıyor. D�
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Abonelikler girişte uygulanır.
 
-## Uygulama
+## Bot ayrıldığında yerel kayıtları temizle
 
 `group-exit.mjs`
 
@@ -40,7 +40,7 @@ bot.on('group_removed', (c) => {
 await bot.login(token)
 ```
 
-## Deneme
+## Grup sayısının sıfıra indiğini doğrula
 
 ```sh
 node group-exit.mjs
@@ -57,3 +57,19 @@ B hâlâ etkin durumdayken süreci yeniden başlat. Küme boş başlar. B çıka
 ## Doğru odanın kayıtlarını temizle
 
 SDK, `group_removed` öncesinde grubun mesaj yöneticisini temizleyip kanalı önbellekten çıkarır. Kendi sayaçlarını ve planlanmış duyurularını sen temizlemelisin. Bunları `c.id` ile ayır ki A’yı çıkarmak B’nin işlerini durdurmasın. Bunu [katılım duyurusundan](/bots/group-welcome/) bağımsız dene.
+
+## Veda mesajı göndermeden bekleyen zamanlayıcıyı iptal et
+
+Panelin her grup için bir yenileme planladığını düşün. `setTimeout` sonucunu `timers` içinde grup kimliğiyle sakla. Dinleyicileri kaydetmeden önce bu haritayı tanımla ve çıkarılma olayında `cancelRefresh(c.id)` çağır.
+
+```js
+const timers = new Map()
+function cancelRefresh(id) {
+  const timer = timers.get(id)
+  if (timer === undefined) return
+  clearTimeout(timer)
+  timers.delete(id)
+}
+```
+
+A ve B için kısa bir gecikmeyle yenileme planla. Süre dolmadan A için iptali iki kez çalıştır. Yalnız B yenilenmeli. Zamanlayıcıyı temizlemek henüz başlamayan işlevi durdurur. İşlem çoktan başladıysa sonucunu kullanmadan önce üyeliği yeniden kontrol et.

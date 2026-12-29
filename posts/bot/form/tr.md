@@ -17,7 +17,7 @@ Bir eğitmen çalışma molası için süre önizlemesi istiyor. Katılımcılar
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
-## Uygulama
+## Form gönderildiğinde süre alanını doğrula
 
 `form.mjs`
 
@@ -64,7 +64,7 @@ bot.on('interaction', (c) => {
 await bot.login(token)
 ```
 
-## Deneme
+## Sıfırı, tam dakikaları ve bilimsel gösterimi dene
 
 ```sh
 node form.mjs
@@ -81,3 +81,17 @@ Boşluklu ` 5 `, `05` ve `5.0` değerlerini karşılaştır. İlki `5 min` olur.
 ## Önizlemeyi hatırlatmaya dönüştürmeden önce
 
 Onayda hatırlatmanın ne zaman gönderileceğini açıkça yaz. Otuz dakika `30 * 60 * 1000` milisaniyedir. Yeniden başlatmadan sonra da çalışması gerekiyorsa hedef zamanı kaydet. İş planlamadan önce [yinelenen gönderimleri denetle](/bots/repeat-tap/). Önizleme tek başına iş oluşturmaz.
+
+## Gece yarısını geçen bir bitiş saati hesapla
+
+Katılımcı UTC ile 23.50’de yirmi dakikalık mola istiyor. Yalnızca “00.10” kaydedersen gün bilgisi kaybolur. Aşağıdaki hesabı `deadline.mjs` dosyasına kaydedip `node deadline.mjs` ile dene.
+
+```js
+import assert from 'node:assert/strict'
+const start = Date.parse('2026-12-31T23:50:00Z')
+const due = start + 20 * 60_000
+assert.equal(new Date(due).toISOString(), '2027-01-01T00:10:00.000Z')
+assert.equal(due - Date.parse('2027-01-01T00:08:00Z'), 120_000)
+```
+
+Beklenen tarih 1 Ocak. Süreç 00.08’de yeniden çalışırsa iki dakika kalmıştır. Bu süreyi kayıtlı bitiş anıyla o anki saat arasındaki farktan hesapla. Baştan yirmi dakika beklersen hatırlatma 00.28’e kayar. Süresi geçmiş bir hatırlatmayı nasıl ele alacağını ayrıca belirle.

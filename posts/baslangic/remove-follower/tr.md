@@ -30,3 +30,13 @@ Konuğun takipçi listenden çıktığını doğruladın ama herkese açık bir 
 Atölyeden önce konuğun hesabını sen de takip ettiysen, çıkarma işleminden sonra kendi akışında onun gönderilerini görmeye devam edebilirsin. Hangi listede aradığın önemli. **Takipçi** seni izleyenleri, **Takip** ise senin izlediğin hesapları gösterir.
 
 Gelecek istekleri tek tek onaylamak için [hesabını gizle](/privacy/account/). Sorun istenmeyen özel mesajlarsa [engellemeyi](/privacy/block/) incele. Sen de konuğu takip etmeyi bırakmak istiyorsan [Takip](/getting-started/connections/) sekmesini aç. Bu kararların her biri aranızdaki ilişkinin farklı bir yönünü değiştirir.
+
+## Doğru kişiyi gördüğüm hâlde Çıkar neden görünmüyor?
+
+Aynı konuğu üç farklı yerde görebilirsin. Satırda hangi işlemlerin bulunduğunu açtığın liste belirler.
+
+- **Konuğun takipçileri** arasında onu takip edenleri görürsün. Kendi profiline dön.
+- **Senin takip ettiklerin** arasında kimleri izleyeceğine karar verirsin. Satıra basılı tutmadan önce takipçilerine geç.
+- **Proje hesabının takipçileri** arasından konuğu çıkarabilirsin. Konuk kişisel hesabını da takip ediyorsa o ilişki sürer.
+
+Birden fazla profil yönetiyorsan aramadan önce [hesap değiştir](/getting-started/add-account/). Onaydaki kişi kadar listenin hangi hesaba ait olduğuna da dikkat et.

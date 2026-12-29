@@ -24,6 +24,12 @@ For example, if the list includes “ceramics”, “train times” and “birth
 
 Submitting a search or opening a result can remember the term. Repeating a query with different capitalization can bring it to the top without adding a second copy. After five distinct searches, an older one can fall off the list.
 
+## Which term drops out after your next search?
+
+Read these five entries from newest to oldest. **Ceramics**, **train**, **market**, **clay**, **ferry**. Submit “TRAIN” again. Train moves to the top, ceramics moves down one place and ferry remains fifth. Submit “museum” and ferry now falls off the visible list.
+
+Searching for **#train** can also push out an older entry. The hashtag is part of the saved query, so “train” and “#train” can occupy separate rows. If you want to remove both, check for each spelling under Recent searches. A suggestion under Popular tags is a separate item.
+
 ## Check the scope of the change
 
 Return to Search with an empty field and verify the result. If you use another profile or device, check its own history separately. Removing a query leaves [saved posts](/sharing/saved/), messages and the underlying content alone. To find a topic again, [search by keyword or tag](/sharing/search-tags/).

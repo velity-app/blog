@@ -17,7 +17,7 @@ Günlük raporda pazartesi ve salı sayıları toplanıyor. Tam gece yarısında
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
-## Uygulama
+## Mesajları UTC gününe göre süz
 
 `time-window.mjs`
 
@@ -53,7 +53,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Deneme
+## UTC ile yerel tarihini karşılaştır
 
 ```sh
 node time-window.mjs
@@ -70,3 +70,19 @@ SDK milisaniye alır. `setUTCHours(0, 0, 0, 0)` zaman damgası döndürür. 86.4
 ## Yerel raporun farkını açıkla
 
 UTC+3’te salı 01.30, UTC’ye göre hâlâ pazartesi 22.30’dur. Yanıtta saat dilimini yaz. Yerel takvim kullanacaksan iki gece yarısını da hedef saat diliminde hesapla. `50+` yerine toplam vermek için [aynı aralıkta sayfaları tara](/bots/history-iterator/). Tarama sınırına ulaşırsan bunu belirt.
+
+## Bilgisayarın saatini değiştirmeden UTC+3 gününü doğrula
+
+Sabit UTC+3 farkıyla 29 Aralık raporu için `day.mjs` dosyasında iki sınırı da açıkça yaz. Herhangi bir saat diliminde `node day.mjs` çalıştır.
+
+```js
+import assert from 'node:assert/strict'
+const since = Date.parse('2026-12-29T00:00:00+03:00')
+const until = Date.parse('2026-12-30T00:00:00+03:00')
+const inside = ms => since <= ms && ms < until
+assert.equal(inside(Date.parse('2026-12-28T21:00:00Z')), true)
+assert.equal(inside(until - 1), true)
+assert.equal(inside(until), false)
+```
+
+28 Aralık saat 21.00 UTC’deki satır, yerel takvimde 29 Aralık’ın ilk satırıdır. Ertesi gün aynı UTC saati 30 Aralık’a aittir. Rapor bölgesinde mevsime göre saat değişiyorsa iki tarih için farkı ayrı ayrı hesapla. Tam 24 saat eklediğinde yerel gece yarısını kaçırabilirsin.

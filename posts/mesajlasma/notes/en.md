@@ -31,3 +31,9 @@ When you’re the one replying, check the author’s name before you send. After
 Open **Your note**. If just one person has confirmed, change the number to one and tap **Update**. That changes the existing invitation. Once the second player confirms, choose **Delete note** or change the text to “Tuesday game is full”.
 
 Notes stay up for 24 hours. A note posted at 3 pm on Tuesday can still be visible on Wednesday morning, long after the match. Check the remaining time on your note. Send the court address directly to both players so they can find it after the note disappears.
+
+## Find a reply after your note disappears
+
+A player sent “I can bring the spare net” before the match. Two days later, you need to return it. Open your direct conversation with the player and [search in chat](/messaging/search-a-chat/) for `spare net`. The answer is searchable even if the original invitation said nothing about equipment. Searching for `Need 2 players` may miss the reply because that phrase came from your note.
+
+When you answer someone else’s invitation, give your reply a useful detail. “I’ll bring the net to Pier 4 on Tuesday” is easier to find afterwards than “Sure”.

@@ -23,6 +23,16 @@ First [find the team conversation](/messaging/older-chats/) in **Messages**. Ope
 2. Try “june.csv” if the sender included the [document name](/messaging/document/) in a text message or “/plans/june” for part of a shared address. Try a shorter piece if the full filename includes a version number you cannot remember.
 3. Read the messages before and after a hit. Compare the [times](/messaging/timestamps/) of “approved” and “replace this copy”. A later reply might refer to an earlier attachment.
 
+## Why does “June budget” miss “June travel budget”?
+
+Chat search looks for a continuous piece of text. It ignores capitalization, but the words still need to appear together in the same order. With these three messages, try the searches below.
+
+- **09:00** — “June budget attached”
+- **11:00** — “June travel budget needs a return fare”
+- **14:00** — “Approved the return fare in v2”
+
+Searching for `June budget` finds the 09:00 message. Searching for `return fare` finds the approval first, then the correction. Use **Next match** to move back to 11:00. If you only remember “June” and “approved”, try each separately. Combining them skips all three messages.
+
 ## What to type for other message types
 
 - **Poll** · Try a choice such as “Pier Café” if you forgot the exact question.

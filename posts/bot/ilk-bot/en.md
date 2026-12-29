@@ -78,3 +78,16 @@ This clock covers the call to `ctx.reply`, including time spent waiting for the 
 Run `node -v` and `npm ls velity` in the script directory. Check the launch environment with `node -p "Boolean(process.env.VELITY_BOT_TOKEN)"`. A result of `true` confirms presence only. For a rejected key, check which bot issued it before [rotating it](/bots/rotate-key/).
 
 If the process stays open, [inspect the registered commands](/bots/command-list/). If `ping` exists, start a conversation with that exact bot and watch for a handler failure. Keep the return or `await` on the reply so a failed send reaches the receiver.
+
+## Can the bot start before you have a key?
+
+Run these commands in the folder containing `first-bot.mjs` before starting the receiver.
+
+```sh
+node --check first-bot.mjs
+node --input-type=module -e "import {Client, Intents} from 'velity'; console.log(typeof Client, Intents.Commands)"
+```
+
+The first command checks syntax without running imports. A quiet exit followed by `ERR_MODULE_NOT_FOUND` on the second command means Node parsed your file but could not resolve the SDK here. Run `npm ls velity` in this directory, even if you installed it successfully in another project.
+
+With the [Velity Node SDK](https://github.com/velity-app/velity-bot-node#login-and-subscriptions), expect `function 2`. The 2 identifies the commands subscription. Neither check sends anything. To exercise a real command handler before connecting, [simulate a conversation locally](/bots/test-commands/).

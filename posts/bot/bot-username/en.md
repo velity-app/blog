@@ -29,3 +29,9 @@ Suppose your pottery studio wants a schedule bot. Use **Çınar Studio Schedule*
 ## Verify the bot after creation
 
 Create the bot and store the one-time API key securely. Open its profile and check the public details. Run the [receiver on your own infrastructure](/bots/first-bot/) and test a harmless command before inviting people to use it.
+
+## Test the name where people will use it
+
+Before creation, write a sample instruction using the proposed username, for example “Ask @cinar_pier_bot for Saturday’s hours.” Hand it to someone who knows the studio but has never seen the bot. Can they tell which branch it serves and whether it takes bookings?
+
+If both the test bot and the public bot are called **Çınar Schedule**, put the branch in the public display name and clearly label the test profile. After creation, open the mention from a test group where the bot has been added. Compare the username and links with the announcement before distributing it. When two bots offer the same command, show readers [how to choose the intended bot](/groups/choose-command/).

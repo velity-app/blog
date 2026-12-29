@@ -17,6 +17,12 @@ The archive is private. **Share memory** opens your phone's sharing options so y
 2. Inspect the individual memory. A day with three stories can have a single thumbnail. Open the day and check the actual frame before using **Memory options**.
 3. On a story tile, hold the item or open its options. Choose **Share memory**. Inspect the message in the system share sheet and the destination app before confirming.
 
+## Why does holding a day show the wrong memory?
+
+A calendar day can represent several posts. Holding the date opens options for the newest matching entry. Imagine a morning schedule followed by an evening thank-you note. With both in the results, holding that date targets the thank-you note.
+
+Tap the date briefly to browse both. If the schedule is a published post, open the morning post and use its own sharing controls. If it’s an expired story, find the schedule under **Stories** and hold its individual tile. Cancel the share sheet if the proposed message still refers to the evening event.
+
 ## What actually gets shared?
 
 For a post with a caption, Velity can include that text and a link to the **first** media item. Imagine a three-picture post containing a conference badge, a map and the stage. If someone needs the map, the first link may point to the badge. Cancel and find the map in your own library instead.

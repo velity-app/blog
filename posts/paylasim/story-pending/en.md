@@ -19,6 +19,12 @@ A connection drop after you slide to share can happen after the file has already
 
 For example, if the first story is the concert poster and the second is a soundcheck, seeing the poster alone doesn't confirm that the soundcheck arrived. Check the next frame.
 
+## Why does retry skip the editor?
+
+Imagine the poster says “Doors open at 19:00”. During the upload the venue changes it to 19:30. The pending screen refers to the **already uploaded version**. Choosing Try again sends the request to publish that version. Changing a file in your gallery won't change its contents.
+
+If the old time would mislead people, first check what is already visible in Your story. If a frame with the wrong time is live, open that frame and remove it. Send the corrected time directly to attendees. Don't use the pending retry as a way to publish an edited poster.
+
 ## Identify an earlier failure
 
 **Couldn't open this photo** means the editor needs a readable file. Open it in the gallery and [make it available locally](/sharing/local-copy/). Choose it again after it loads.

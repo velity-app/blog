@@ -29,3 +29,9 @@ Suppose you read messages between lessons but reply in the evening. You may want
 A pending message request has its own visibility rules. Review your preferences before accepting it, when that extra restriction ends.
 
 Use an established conversation for a check with a friend. A sender waiting on [your decision](/messaging/accept-request/) already has limited visibility, so that example cannot tell you what the same person would see after acceptance.
+
+## How recent is the activity indicator?
+
+Velity uses a 15-minute window from the last recorded activity. Both accounts must share activity for that signal to be visible. When you turn off your own sharing, you also lose that view of other accounts.
+
+For example, activity recorded at 14:02 can still qualify at 14:12 even if the person put their phone down at 14:03. With no further activity it falls outside the window at 14:17. The indicator cannot tell you that a conversation is open or a person is free for a call. If timing matters, ask “Is now a good time for a five-minute call?”

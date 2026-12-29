@@ -27,6 +27,12 @@ The response can appear under Ada's original question because both messages belo
 
 If the wrong name appears, close the reply banner and choose Reply on the correct comment. Read the beginning of your draft again. Changing targets can replace a leading mention. If you back out accidentally, choose **Keep writing** when warned that the comment hasn't been sent.
 
+## What if the same person asked twice?
+
+Bora asks about scissors under Ada’s question, then asks about the entrance in a separate comment. Both Reply buttons put the same username in the box. The comment you tapped determines which discussion your answer joins. Editing the name in the text won't switch the thread.
+
+Go back to the scissors question and select Reply there. If the whole class also needs directions, answer the entrance question separately. “Use the courtyard door for the 10:00 class” will still make sense to someone reading only that discussion. Check [Your comments](/sharing/comment-history/) afterward to revisit each answer.
+
 ## Where is Send?
 
 When [Hide send button](/getting-started/keyboard-send/) is enabled, use the keyboard's Send key. If the post says comments are turned off, the composer is unavailable. After sending, reopen the thread to confirm the reply before submitting another copy.

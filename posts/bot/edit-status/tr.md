@@ -19,7 +19,7 @@ Bir rapor hazır olmadan önce sıraya giriyor ve işleniyor. Üç ayrı duyuru 
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
-## Uygulama
+## Her aşamada aynı yanıtı düzenle
 
 `edit-status.mjs`
 
@@ -54,7 +54,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Deneme
+## Tek mesajın Ready durumuna ulaştığını doğrula
 
 ```sh
 node edit-status.mjs
@@ -71,3 +71,13 @@ node edit-status.mjs
 ## Tamamlanmış işi geriye götürme
 
 Çakışmadan sonra başka bir çalışanın raporu hazır olarak işaretleyip işaretlemediğine bak. Geç kalan `Working` güncellemesini at. Düzenleme ekleri korur. Rapor dosyası değiştiyse yenisini ayrıca gönder. Çok kısa beklemelerde [yazıyor göstergesi](/bots/typing-indicator/) yeterli olabilir.
+
+## Son düzenleme yapılıp yanıtı kaybolursa
+
+Saat 10.04’te raporu hazırlayan süreç 2. sürüm üzerinden `Ready` gönderiyor. Yanıt gelmeden bağlantı kopuyor. İlk düzenleme başarılı olsa bile 2. sürümle yeniden denemek çakışma yaratabilir.
+
+1. Raporun tamamlandığını iş kaydından doğrula. Botun [geçmiş erişimi](/bots/cache-hit/) sürüyorsa aynı mesajı kimliğiyle getir.
+2. Bu işe ait kayıtlı metin zaten `Ready` ise yeni mesaj göndermeden tamamlandığını kaydet.
+3. `Cancelled` yazıyorsa işi kimin değiştirdiğini incele. Daha yeni bir sürüm numarası bulduğun için iptalin üzerine yazma.
+
+İş kimlikleriyle mesaj kimliklerini ayrı tut. Aynı sohbette iki farklı rapor tamamlanabilir.

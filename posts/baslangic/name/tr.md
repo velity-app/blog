@@ -28,3 +28,11 @@ Uygulama baştaki ve sondaki boşlukları temizledikten sonra adın 1 ile 60 kar
 Kısa bir sürümü elle yaz. Süslü bir metni yapıştırdığında fark etmediğin semboller de gelebilir. Önce ikinci adı, ardından noktalama işaretlerini ekle. Uyarının hangi adımda döndüğüne bak. İlk hâliyle aynı adı yazdıysan kaydedilecek değişiklik kalmaz.
 
 Kaydet ve profilini aç. Özellikle eskiden adınla kullanıcı adın aynıysa iki satırı da kontrol et.
+
+## Ortak bir adda hangi işaretleri kullanabilirsin?
+
+İki çizer stüdyo profilinde ikisinin de adını göstermek istiyor. “Ada + Lâle ✦ Baskı” yazısını yapıştırdılar. Aşağıdaki düzenlemeleri sırayla dene.
+
+1. Süslemeyi çıkar. “Ada + Lâle” içindeki artı işareti hâlâ adın kabul edilmesini engeller.
+2. “Ada & Lâle” veya “Ada / Lâle” yaz. Ad alanı her iki ayırıcıyı ve Lâle’deki şapkalı harfi kabul eder.
+3. “Sınırlı sayıda baskı” ifadesini [biyografiye](/getting-started/bio/) taşı. Stüdyonun kullanıcı adını koru. Yalnızca görünen adı düzenlersen [kullanıcı adı değiştirme hakkın](/getting-started/rename-user/) azalmaz.

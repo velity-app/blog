@@ -25,6 +25,12 @@ Sergi bitti ama sanatçıların eserlerini teslim alacakları saatleri henüz bi
 
 Yanıt bekliyorsan yazma kuralına bak. Yazışma sınırlıysa üyelerin ulaşabileceği başka bir yol belirt.
 
+## Duyuruya saat yazınca grup kendiliğinden kapanır mı?
+
+Mesajda “Cuma 17.00” yazması o saatte grubu kapatmaz. Grup sahibine hatırlatıcı kurmasını söyle. Saat 16.45’te teslim listesini son yanıtlarla karşılaştırıp cevap bekleyen olup olmadığına bak.
+
+Örneğin bir sanatçı eserini ancak pazartesi alabiliyorsa grubu kapatmadan önce onu teslimatı yapacak kişiyle görüştür ve saati kesinleştir. Bekleyen birkaç kişi varsa [yeni son tarihi içeren duyuruyu sabitle](/messaging/pin-message/) ve grubu açık bırak. İlk duyurudaki “Tüm eserler teslim edildi” ifadesi, yalnız o mesajı görenleri yanıltabilir.
+
 ## Kalıcı işlemi doğrula
 
 1. **Grup bilgisi → Üyeler** bölümünde grubu ve **Sahip** rolünü doğrula. Yönetici kendi üyeliğini ilgilendiren [Gruptan ayrıl](/groups/leave-group/) seçeneğini görür.

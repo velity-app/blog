@@ -40,3 +40,11 @@ For a small audience, [review your privacy settings](/privacy/account/) first. U
 ## Check the result as a reader
 
 Open the post from your profile. Can you identify the gate in the published crop? Ask one intended reader to find the exact handle, open the post and tell you which entrance they would use. If they find the profile but cannot open the post, check for a [pending follow request](/getting-started/follow-alerts/) before publishing a second copy.
+
+## What if the meeting point changes?
+
+The east gate closes for repairs on Friday. Anyone looking at a saved copy of the photo could still walk there on Saturday. Give the correction enough context to stand on its own.
+
+> Saturday 14 June, 09:00 walk · Use the library entrance on Pine Street. The east gate is closed. Same start time.
+
+A story can alert people checking today. Put the correction in the place members use for plans too. For a walk with a fixed guest list, [start a group](/groups/create-group/) and send the change there. Ask one person who saw the first announcement to tell you the new gate and time. If the reply is “Which Saturday?”, put the date on future announcements as well as corrections.

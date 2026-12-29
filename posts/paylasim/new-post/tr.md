@@ -17,11 +17,20 @@ Otobüste akışa göz atan biri ilk cümleyi okuyunca nereye gideceğini anlaya
 
 “Cumartesi hakkında önemli gelişme, lütfen okuyun” diye başlamak yerine şu örneği dene.
 
-> 9 Mayıs Cumartesi saat 14.00’teki baskı atölyesi kütüphanenin 4 numaralı salonuna taşındı.
-> Doğu girişini kullanabilirsiniz. Eski biletler geçerli.
+> 9 Mayıs Cumartesi saat 14.00’teki baskı atölyesi kütüphanenin 4 numaralı salonuna taşındı.\
+> Doğu girişini kullanabilirsiniz. Eski biletler geçerli.\
 > Basamaksız geçiş için 13.50’de asansörün yanında görevliyle buluşabilirsiniz.
 
 İlk cümle yeni adresi verir. İkinci satır olası bilet sorusunu yanıtlar. Son satır buluşma noktasını tarif eder. Duyuruyu iki gün sonra gören biri bile ilk daveti aramadan hangi etkinlikten söz ettiğini anlayabilir.
+
+## Sadece bir seansın yeri değiştiyse ne yazmalı?
+
+Aynı gün sabah ve öğleden sonra iki baskı atölyesi düzenleniyor. “Atölyemiz taşındı” yazarsan iki grup da 4 numaralı salona gidebilir. Her grup için tek başına iletilebilecek bir satır yaz.
+
+- **9 Mayıs, 10.00 baskı atölyesi** — Sabah grubu yine Çınar Sokak’taki stüdyoda buluşacak.
+- **9 Mayıs, 14.00 baskı atölyesi** — Kütüphanenin 4 numaralı salonuna gelin. Stüdyodan yürüyerek on dakikada ulaşabilirsiniz.
+
+Eski duyuru hâlâ dolaşıyorsa [ilk gönderiyi alıntıla](/sharing/quote/). Güncel saati ve adresi kendi metnine yaz. Alıntıyı elinle kapatarak düzeltmeyi oku. Eski gönderi erişime kapansa geç kalan biri yalnızca bu metne bakarak doğru salonu bulabilir mi?
 
 ## Paylaşmadan önce taslağı kontrol et
 

@@ -25,6 +25,12 @@ A museum announces free entry. Someone asks whether the offer includes the eveni
 
 If you need clarification, [reply to the museum's correction](/sharing/comment-reply/) and name the exhibition. A new comment saying “Does this count?” loses that context.
 
+## Why do replies appear in a different order on my friend’s phone?
+
+Velity can show your own replies first within an expanded discussion. If you asked the museum a second question at 15:00, it may sit above the staff’s answer from 14:00. Your friend may see their own contribution first. A position like “second reply down” is a poor way to direct them.
+
+Give them the original question and a distinctive phrase to look for, such as “permanent collection”. Check which question each mention addresses. If the staff answer predates your question about the evening exhibition, you still need confirmation.
+
 ## Return after leaving
 
 If you participated, use [Your comments](/sharing/comment-history/) to find your contribution. Otherwise save the post. A deleted parent or closed comments can change what is available when you return.

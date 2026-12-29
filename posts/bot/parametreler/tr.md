@@ -77,6 +77,21 @@ Eksik zorunlu alanı ayrıştırıcı bildirir. Boşluklardan oluşan metin ise 
 
 120 birimlik önizleme bu örneğe ait. JavaScript’te `slice` UTF-16 birimlerini sayar ve bir emojiyi ortadan bölebilir. Yayımlanan bir programda daha kısa başlık isteyebilir veya `Intl.Segmenter` ile görünen karakterlere göre bölebilirsin. Salon alanı eklersen önce salonu al, [çok kelimeli salon adlarını tırnakla grupla](/bots/quoted-options/) ve serbest başlığı sona bırak.
 
+## Emojiyle biten bir başlığı dene
+
+Afişte kalan son karaktere bir bayrak sığdırmak istiyorsun. Bu bağımsız deneyi `poster.mjs` olarak kaydet ve `node poster.mjs` ile çalıştır.
+
+```js
+import assert from 'node:assert/strict'
+const title = 'A'.repeat(118) + '🇹🇷'
+const parts = new Intl.Segmenter('tr', { granularity: 'grapheme' })
+const preview = Array.from(parts.segment(title), p => p.segment).slice(0, 120).join('')
+assert.notEqual(title.slice(0, 120), title)
+assert.equal(preview, title)
+```
+
+İki kontrol de geçer. İlk kesim bayrağı oluşturan iki işaretten yalnızca birini bırakır. İkincisi bayrağı bütün tutar. Program önizlemesinde ikinci yöntemi kullanıp düzenleme için başlığın aslını sakla. Görünen karakter sayısı, satırın seçtiğin yazı tipinde afişe sığacağını tek başına göstermez.
+
 ## Giriş yapmadan ayrıştırıcıyı sına
 
 Örneğin yanına `check.mjs` dosyasını kaydet. Aynı SDK kurulu dizinde `node check.mjs` çalıştır. Satırlarda sırasıyla ham girdi, beklenen değerler ve hatalı alanlar var. Bir sonuç değişirse hata iletisinde girdiyi görürsün. Çıktı yoksa tüm kontroller geçti.

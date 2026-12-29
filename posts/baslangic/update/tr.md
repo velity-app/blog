@@ -28,3 +28,9 @@ Güncelleme düğmesiyle mağazadaki Velity sayfasına git. Kurulum bitince uygu
 **Mevcut sürüm** ifadesini ara. Tek başına gösterilen sürüm numarası istenen en düşük sürüme ait olabilir. Ekranda gördüğünü aynen kaydet. Uygulamaya girebildiğinde sürüme Ayarlar bölümünün en altından da bakabilirsin.
 
 Örneğin “Android, 08.15. Google Play’de Aç yazıyor. Dokununca Güncelleme Gerekli ekranına dönüyorum. Tekrar denediğimde de aynı uyarı geliyor.” Gördüğün sürüm bilgilerini ekle. Böylece giriş bilgilerini paylaşmadan kurulum sorunuyla [hesaba giriş sorununu](/getting-started/login-code/) ayırabilirsin.
+
+## İki telefonda aynı sürüm numarası varken biri neden açılmıyor?
+
+Sorunsuz çalışan telefonda Ayarlar’da 2.4.0 yazdığını düşün. İkinci telefonun güncelleme ekranında da tek başına 2.4.0 görünüyor. İlk sayı kurulu sürümü, ikincisi ise Velity’nin istediği sürümü gösterebilir. Karşılaştırmak için ikinci telefonda kurulu sürümü de öğrenmen gerekir.
+
+Kurulum bitince o telefonda hangi ekranın açıldığına bak. Sırada e-posta alanı varsa güncelleme denetimini geçtin. Mağazada indirme yarıda kaldıysa önce bu sorunu çöz. Parola sıfırlama isteği, eksik kurulumu tamamlamaz.

@@ -19,7 +19,7 @@ Bir fotoğraf kulübü son konuşmada medyalı mesajların payını görmek isti
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
-## Uygulama
+## Ek içeren mesajları say
 
 `recent-messages.mjs`
 
@@ -52,7 +52,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Deneme
+## Fotoğraf geldikten sonra sayıyı karşılaştır
 
 ```sh
 node recent-messages.mjs
@@ -69,3 +69,16 @@ Paydada `items.length` kullan. On yalnızca istenen üst sınır. Oranı yüzdey
 ## Tekrarlanan komut oranı değiştirebilir
 
 Her yeni komut ve yanıt eski bir fotoğrafı aralığın dışına itebilir. Tutarlı karşılaştırma için iki istekte de aynı [before sınırını](/bots/older-page/) kullan. Tek bir fotoğrafçıyı inceliyorsan sorguda [yazara göre süz](/bots/author-media/).
+
+## Örneklemi küçültmeden komutu dışarıda bırak
+
+Kulüp komuttan **önceki** on mesajı istiyorsa sınır olarak komutun kendisini kullan. Mesajları getiren satırı şöyle değiştir.
+
+```js
+const items = await ctx.channel.fetchMessages({
+  before: ctx.message.id,
+  limit: 10,
+})
+```
+
+Önceki on mesajın üçünde birer fotoğraf var ve en eski mesaj da fotoğraflı. Komut dahil son on mesajı alırsan iki fotoğraflı mesaj bulursun. Komutu yerelde çıkarırsan sonuç dokuzda iki olur. Önceki on mesajı istediğinde doğru oran olan onda üçü elde edersin. Boş sonuç daha eski satır dönmediğini gösterir. Reddedilen isteği ayrıca bildir.

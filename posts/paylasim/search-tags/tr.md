@@ -22,6 +22,12 @@ related:
 
 İzmir’de hafta sonu kurulacak bir seramik pazarı gördüğünü düşün. Uzun bir tarif yazmadan önce “seramik” kelimesini veya mekânın adını dene. İlgili bir gönderiyi açıp etiketlerine bak. Etkinliğe özgü bir etiket varsa dokunarak aynı pazarla ilgili başka gönderileri karşılaştır.
 
+## Onlarca gönderi olabilecekken neden sadece iki tane görüyorum?
+
+Kısa bir kelimeyle arama yaptığında hesap sonuçlarının arasında **en fazla iki gönderi** önizlemesi görebilirsin. Aşağı kaydırmaya devam edersen kişi listesini tararsın. Gönderilere geçmek için son önizlemenin altındaki **Daha fazla gönderi** seçeneğine dokun. İfadeyi sonradan değiştirirsen hesap önerilerinin geri gelip gelmediğine bak.
+
+Pazar örneğinde semt adını yazıp Daha fazla gönderi’ye geç. Afişlerdeki yılı ve düzenleyenin kullanıcı adını karşılaştır. Her bahar tekrarlanan bir etkinlik aynı etiketi kullanabilir. Tarihleri doğruladığında [güncel duyuruyu kaydet](/sharing/saved/).
+
 ## Kelimeleri nerede gördün?
 
 Boş arama ekranında [son aramaların](/sharing/search-history/) yanında popüler etiketler de görünebilir. Bir etiketin önerilmesi onu daha önce aradığını göstermez. Arkadaşın pazar adresini özel mesajla ilettiyse [sohbet içinde ara](/messaging/search-a-chat/).

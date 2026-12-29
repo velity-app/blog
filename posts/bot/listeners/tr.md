@@ -19,7 +19,7 @@ Alıcıyı incelerken konuşmayı kaydetmeden mesaj geldiğini doğrulamak istiy
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Abonelikler girişte uygulanır.
 
-## Uygulama
+## İşlev referansıyla dinleyiciyi kaldır
 
 `listeners.mjs`
 
@@ -39,7 +39,7 @@ console.log(bot.listenerCount('message'))
 await bot.login(token)
 ```
 
-## Deneme
+## Yalnızca ilk mesajın kaydedildiğini doğrula
 
 ```sh
 node listeners.mjs
@@ -56,3 +56,23 @@ Aynı `probe` fonksiyonunu iki kez kaydet. SDK dinleyicileri bir kümede saklar.
 ## Koşullu dinleyiciyi doğru anda kaldır
 
 Yalnızca deneme kanalını izleyeceksen diğer kanal kimliklerinde `off` çağrısından önce dön. Doğrudan `once` kullanırsan ilk ilgisiz mesaj da dinleyiciyi tüketir. [Bağlantı toparlanmasını](/bots/connection-log/) incelerken deneme mesajından önce dinleyiciyi kur. Mesaj gelmezse kapanışta kaldır.
+
+## Deneme mesajı hiç gelmese bile dinleyiciyi kaldır
+
+Yukarıdaki geçici dinleyiciyi bu sürümle değiştir ve `TEST_CHAT_ID` değerine deneme sohbetini ver. Eşleşmede de otuz saniye dolduğunda da aynı temizlik işlevi çalışır.
+
+```js
+const cleanup = () => {
+  clearTimeout(timer)
+  bot.off('message', probe)
+}
+const probe = m => {
+  if (m.channel.id !== process.env.TEST_CHAT_ID) return
+  cleanup()
+  console.log('Observed')
+}
+const timer = setTimeout(cleanup, 30_000)
+bot.on('message', probe)
+```
+
+Önce yalnızca başka sohbete yaz. Başlangıçtaki dinleyici sayısı görünebilir ama `Observed` satırı çıkmamalı. Otuz saniye geçtikten sonra deneme sohbetindeki mesaj da sessiz kalmalı. Yeniden başlatıp hemen deneme sohbetine yazınca tek bir `Observed` satırı görmelisin. Bu dinleyici süre içindeki teslimi ölçer. Alıcıyı durdurmaz.

@@ -19,6 +19,12 @@ Akış yenilenmeden önce kalbe dokunduysan **Ayarlar → Hareketlerim → Beğe
 
 Birbirine benzeyen iki klipte kâğıttan turna yapıldığını düşün. Aradığın videoda son kanat katlaması anlatılıyor. İki klibin son saniyelerine bak. Takip edeceğin videoda [Kaydet](/sharing/saved/) seçeneğini kullan. Böylece ilgisiz beğeniler arasında aramadan bulabilirsin.
 
+## Kalbin içi dolup yeniden boşaldıysa
+
+Velity dokunuşunu hemen ekrana yansıtır. İstek başarısız olursa kalp ve sayı son doğrulanan duruma dönebilir. Diyelim ki 18 beğeni gördün, bir kez dokununca 19 oldu, ardından hata çıktı ve kalp yeniden boşaldı. Tekrar denemeden önce bağlantıyı kurup aynı gönderiyi aç.
+
+Toplam hâlâ 19 olsa bile **kendi kalp simgene** bak. Sen bağlanırken başka biri videoyu beğenmiş olabilir. Aynı gönderiyi [Reels’te](/sharing/reels/) de yazarından ve açıklamasından tanıyabilirsin. Bir yerde beğenmen yeterli. Diğer ekrandaki dolu kalbe dokunursan beğenini kaldırabilirsin.
+
 ## Gönderi listede yoksa
 
 Belki yalnızca soru yazdın. [Yorumlarım](/sharing/comment-history/) bölümünü açıp yazdığın kelimeleri ara. Arkadaşına gönderdiysen sohbetteki gönderi bağlantısına bak. “Ters katlama” gibi ayırt edici bir ifade hatırlıyorsan [gönderi aramasını](/sharing/search-tags/) dene.

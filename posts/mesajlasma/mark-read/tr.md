@@ -16,7 +16,7 @@ Kuryenin “Teslim edildi” mesajını bildirimden okudun. Sohbette hâlâ bir 
 
 **Okundu olarak işaretle** işlemi konuşmanın okunma konumunu uygulamadaki son mesaja kadar ilerletir. O noktaya kadar tüm konuşmayı kapsar. Sayaç beş gösteriyor ama bildirimde yalnızca son cümleyi gördüysen önce sohbeti aç. Önceki iletilerde teslimat talimatı veya yanıt bekleyen bir soru olabilir.
 
-Örneğin ilk bildirimde “Kaçıncı kat?”, sonuncuda “Girişteyim” yazabilir. Konuşmanın tamamını okundu işaretlemek ilk soruyu yanıtlama ihtiyacını hatırlatan tek işareti kaldırabilir.
+Örneğin ilk bildirimde “Kaçıncı kat?”, sonuncuda “Girişteyim” yazabilir. Konuşmanın tamamını okundu olarak işaretlemek ilk soruyu yanıtlama ihtiyacını hatırlatan tek işareti kaldırabilir.
 
 ## Bir sohbetin sayacını temizle
 
@@ -28,4 +28,10 @@ Kuryenin “Teslim edildi” mesajını bildirimden okudun. Sohbette hâlâ bir 
 
 Teslimat notunu okundu olarak işaretledikten hemen sonra fotoğraf gelirse yeni bir okunmamış öğe oluşabilir. Aynı işlemi tekrarlamadan önce önizlemeyi ve [mesaj saatlerini](/messaging/timestamps/) karşılaştır.
 
-Gelecek bildirimleri durdurmak için [sessize al](/messaging/mute/). Gönderenin ne göreceği önemliyse [okundu bilgisi ayarını](/privacy/read-receipts/) incele. Seçimini yaparken işaretlemenin gerçek bir okuma işlemi olduğunu dikkate al.
+Normal mesajların bildirimlerini azaltmak için [sessize al](/messaging/mute/). Gönderenin ne göreceği önemliyse [okundu bilgisi ayarını](/privacy/read-receipts/) incele. Seçimini yaparken işaretlemenin gerçek bir okuma işlemi olduğunu dikkate al.
+
+## Sessize aldığın sohbetin yanında sayı yoksa
+
+Sessize alınan bir konuşmada okunmamış mesaj sayısının yerinde üstü çizili zil simgesi görünebilir. İçeride hâlâ okumadığın mesajlar olabilir. Satırı basılı tutup **Okundu olarak işaretle** seçeneği var mı bak. Gelenleri görmediysen karar vermeden önce konuşmayı aç.
+
+Saat 09.00’da kurye sessize aldığın sohbete teslimat fotoğrafı gönderiyor. 09.05’te fotoğrafı inceleyip mesajları okudun. [Sessize alma süresi](/messaging/mute/) devam ettiği için zil simgesi kalır. Sonraki sıradan teslimat bildirimi de sessiz gelsin istiyorsan ayarı değiştirmen gerekmez.

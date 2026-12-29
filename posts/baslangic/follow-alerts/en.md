@@ -29,3 +29,9 @@ Imagine you request access to a private photography page and invite two particip
 Receiving a notification leaves the approval decision with you. Recheck the requester’s profile before accepting a similar-looking username.
 
 Use the pending list even after clearing a phone alert. If requests appear there without a push, check [system permissions](/getting-started/missing-alerts/). If you accepted the wrong account, verify its handle in Followers before [removing it](/getting-started/remove-follower/).
+
+## Two alerts came in. Why is there only one request?
+
+At 09:00 Ada asks to follow your private class page. At 09:05 Ece does the same. Ada then taps **Requested** again on your profile to withdraw her request. You can still remember two alerts even though only Ece needs a decision now.
+
+Open the request list under the class account. If only Ece is there, compare her handle with the class roster before acting. Check Followers for Ada in case you already approved her. If she appears in neither place, the old alert alone cannot tell you what happened. Avoid accepting a similar username just to clear the discrepancy.

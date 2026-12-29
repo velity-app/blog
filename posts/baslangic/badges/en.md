@@ -30,3 +30,9 @@ A local festival receives partnership offers from three accounts with similar na
 Check the verification reason and any expiry shown. A Bot label means software can answer messages, even if the profile uses a person’s name.
 
 Check the exact username against the one published by the organization. For example, a profile saying “Press desk” in its [bio](/getting-started/bio/) can still be a personal subscription account. Ask about the proposal through a contact channel you already know if those details disagree.
+
+## A screenshot shows a badge I can’t find. What should I check?
+
+A forwarded screenshot may show an earlier account name or an old verification period. A symbol pasted into a picture can also look like a badge. Open the sender’s current profile from the original message and look for details you can open inside Velity.
+
+Say the screenshot names a verified magazine but the message comes from a separate contributor account. Even if both profiles have badges, read the reason on the contributor’s profile. To check an assignment, contact the magazine using its published editorial address. Include the sender’s exact handle, the proposed article title and the event date so the editor can identify the request.

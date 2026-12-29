@@ -28,3 +28,13 @@ Put the registration page in [Links](/getting-started/profile-link/). If you pre
 The editor counts up to 300 characters. The profile preview uses three lines, so the first sentence matters on a narrow screen. Extra blank lines can collapse when saved. Put the main idea first and read the result on your phone without expanding it.
 
 If the discard prompt appears, keep editing and save. Read the collapsed profile first. A visitor should understand the activity before expanding the text.
+
+## What belongs in a bio when the schedule keeps changing?
+
+Divide the invitation by how long each detail will stay true. For a club that changes routes every week, “Meet at the clock tower tomorrow” is already ambiguous to someone who finds the profile on Sunday.
+
+- **Bio** — “Beginner photo walks in İzmir. Saturday mornings. Reserve a spot below.” This still works next month.
+- **Registration page** — Put the current route, date and remaining places here. When the walk fills up, change the page to show that signups have closed.
+- **[Message to a participant](/messaging/meeting-place/)** — Send the exact meeting pin after confirmation if it is only for the group.
+
+Read the three together. If the page has no signup form anymore, change the invitation in the bio as well.

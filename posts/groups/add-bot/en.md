@@ -25,6 +25,14 @@ Type **/** in the message field. If the bot offers a schedule command, select it
 
 Now compare an ordinary “When do we meet?” message. Default access covers directed commands, mentions and replies. Silence on general conversation can therefore be expected. A reply also depends on what the developer implemented.
 
+## Three checks before the first club meeting
+
+Suppose the maintainer tells you the example command `/next` should return “Thursday · 18:30 · Court 2”.
+
+1. **Check the source.** Compare the reply with the timetable. If the bot gives last week’s court, ask the maintainer to update its schedule. Changing access won’t correct its data.
+2. **Check the recipient.** If two bots offer the same shortcut, [choose the timetable bot by username](/groups/choose-command/). Repeat the lookup with the same text.
+3. **Check the audience.** Ask a member to find the answer in the group before relying on it. Put the final schedule in a [pinned notice](/messaging/pin-message/) so nobody needs to run a command to get to the right court.
+
 ## If the command fails
 
 Check membership, posting restrictions and the selected command first. Ask the maintainer whether the bot is running and the command is registered. Review [bot permissions](/groups/bot-permissions/) only when a specific task needs extra access.

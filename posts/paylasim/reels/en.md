@@ -19,6 +19,12 @@ For a recipe or demonstration, the useful detail can be a single movement halfwa
 
 For example, a cook folds dough at 00:18 while the caption says “turn the bowl a quarter turn”. Seek to 00:15. Watching the hand position before the fold can explain more than pausing at the finished shape.
 
+## Replay a step using a screen reader
+
+Focus the adjustable **Video progress** control. It reports the current position and total duration. Use the decrease action to go back ten seconds or increase to go forward ten seconds. On a 40-second video, moving back once from 00:24 lands at 00:14, just before the fold. Moving back from 00:06 takes you to the start.
+
+If sliding the bar seems to do nothing, wait for the clip duration to load. Drag horizontally on the bar and lift your finger to seek. A spinning indicator while the next frames load calls for a short wait. A play symbol means you can resume.
+
 ## Control sound separately
 
 Use **Mute** for silent playback. Use **Unmute** to hear instructions. If the video stops after you disconnect headphones or another app takes audio focus, check the play symbol before assuming the stream failed.

@@ -29,6 +29,12 @@ Dört müzisyenin yanıtlarını düşün. Piyanist Ada, solist Efe.
 
 **Oyları Gör** ekranında seçenekler arasında geçiş yap. Satırlardaki [altı oy](/groups/vote-count/) dört kişiden geldi. Düet için 8 Mayıs 18.00 uygun. Tam kadro prova için hiçbir seçenek yeterli değil. Kazanan ilan etmek yerine yeni saatler öner.
 
+## Herkese uyan saat yoksa yedek plan çıkar
+
+8 Mayıs 18.00’de salon yalnızca 30 dakika boşsa Ada ve Efe’ye daha kısa bir düet provası önerebilirsin. Ancak verdikleri yanıtlardan 17.30’da gelebilecekleri sonucunu çıkaramazsın. O saati ayrıca sor.
+
+Tam kadro prova için en uygun saatte gelemeyenlerden başla. Can ve Mel’den ikişer alternatif iste. Salon takvimiyle karşılaştırıp yalnızca ayırtabileceğin saatlerle [yeni anket gönder](/groups/create-poll/). “Hiçbiri uymuyor” seçeneğini ayrı bir satıra yaz ve bu yanıtı verecek kişilerden diğer saatleri boş bırakmalarını iste.
+
 ## Uygunlukla kesin katılımı ayır
 
 [Anketi bitir](/groups/end-poll/) ve tek bir tarih, yer ve geliş saati duyur. Salon ücreti ödemeden önce son bir teyit iste. Oy vermeyen kişi yalnızca soruyu gözden kaçırmış olabilir.

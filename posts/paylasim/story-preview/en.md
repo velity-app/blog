@@ -27,6 +27,12 @@ Move the text higher. Use **Undo** to see the original placement, then **Redo** 
 
 If a prompt asks whether to leave the editor, cancel it to continue. **Discard changes** removes the work. Use Undo to reverse the last edit.
 
+## Replace the photo without trusting the old layout
+
+The shop owner sends a newer picture after you have placed the address and the sticker. In **Media options**, choose **Replace photo or video**. Velity keeps the extra layers but resets the placement of the new base image. A price tag on the right can now sit behind yesterday’s caption.
+
+Read the number on the door against your caption again. If either is missing, try [fitting the whole photo](/sharing/fit-or-fill/) before making the sticker smaller. Recheck the phone screen from arm’s length. The shop name, date and address should still be readable in one pass.
+
 ## Know when you are publishing
 
 Wait for the base photo and added images to appear. Slide until you see **Release to share**, then release only when ready. Preparation, upload and publication may take time. If confirmation is interrupted, [retry the pending story](/sharing/story-pending/) before starting over.

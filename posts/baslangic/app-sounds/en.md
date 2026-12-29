@@ -29,3 +29,9 @@ You are taking notes during a rehearsal. Each time you send a cue to the lightin
 A sound from a locked phone comes through device notifications. Check system permissions and sound controls separately for that case.
 
 A click on every letter is more likely to come from keyboard feedback. For alerts from just one group, use [chat mute](/messaging/mute/). If no background notification appears at all, review [notification permissions](/getting-started/missing-alerts/) before changing the effects again.
+
+## Why can I still feel a tap with sounds off?
+
+Velity handles the sound and the brief vibration of a reaction separately. With **In-App Sounds** off you can still feel feedback on a supported phone. That small tap against a wooden desk can be surprisingly audible.
+
+Repeat the test holding the phone in your hand. Wait a moment between reactions, since Velity can skip repeated effects in quick succession. Check the visible reaction on the message to confirm it took effect. If the phone stays quiet in your hand but rattles on the desk, changing chat notification categories is unlikely to help. Check the device’s vibration controls instead.

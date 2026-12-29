@@ -16,7 +16,7 @@ Karanlık sahnede çok net görünen beyaz bir yazı spot ışığı geçtiğind
 
 “Bu akşam istasyona dönecek son servisin saat on buçukta B kapısından kalkacağını hatırlatmak isteriz” cümlesini sahneyi izlerken okumak zordur. İki kısa satır dene.
 
-> İstasyona son servis
+> İstasyona son servis\
 > B kapısı · 22.30
 
 İlk satır mesajın kimi ilgilendirdiğini gösterir. İkinci satır hatırlanması gereken iki bilgiyi yan yana verir.
@@ -30,3 +30,9 @@ Karanlık sahnede çok net görünen beyaz bir yazı spot ışığı geçtiğind
 ## Ses kapalıyken dene
 
 [Hikâyeyi baştan önizle](/sharing/story-preview/). Sahne karanlıkken ve en aydınlık anda yazıyı oku. Normal izleme mesafesinde B ile 8 rakamını ayırabiliyor musun? Emin değilsen yazıyı daha sade bir alana taşı veya [Sığdır](/sharing/fit-or-fill/) seçeneğiyle görselin çevresinde yer aç.
+
+## Beş saniyede okunuyor mu?
+
+Fotoğraflı bir hikâye yüklendikten sonra normalde yaklaşık beş saniyede sonraki kareye geçer. Bir arkadaşına ekranı bu süre boyunca gösterip kapat. Servisin saatini ve kapıyı sor. İstasyonu hatırlıyor ama saati kaçırıyorsa **22.30** bilgisini başa alıp tekrar dene.
+
+İki güzergâh varsa her saati gideceği yerle aynı satırda tut. “22.15 · Havalimanı · A kapısı” ve “22.30 · İstasyon · B kapısı” satırlarında hangi saatin hangi kapıya ait olduğu hemen anlaşılır. Birden fazla seferi karşılaştırmak gerekiyorsa tam tarifeyi [akışta paylaş](/sharing/new-post/).

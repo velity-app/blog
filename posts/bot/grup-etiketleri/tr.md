@@ -71,3 +71,18 @@ Aynı komutu sunan ikinci bir botla son denemeyi tekrarla. Hedefi belirtince yan
 ## Yalnızca bir yol çalışıyorsa
 
 Etiket çalışıyorsa ek izin istemeden önce [komut kaydını incele](/bots/command-list/). Komut çalışıyorsa kullanıcı adını ve girişteki `Intents.Mentions` değerini kontrol et. Hiç yanıt yoksa [grup üyeliğine](/groups/add-bot/) ve çalışan dinleyiciye bak. Bu akış için tüm sohbeti okuma yetkisi gerekmez. Yol tarifini grupta bırak. Özel yanıt isteyen kişi botla kendi sohbetini başlatmalı.
+
+## Aynı botu ikinci bir mekânda kullan
+
+Fotoğraf grubu B stüdyosunda, radyo kulübü alt katta buluşuyor. Kod hangi grubun sorduğuna bakmadığı için şu an ikisine de B stüdyosunu söyler. İki grupla denemek için komut dinleyicisini aşağıdakiyle değiştir. Etiket dinleyicisini koru.
+
+```js
+const venues = new Map([['photo-id', 'Studio B'], ['radio-id', 'Ground floor']])
+
+bot.on('command', ctx => {
+  if (ctx.name !== 'room') return
+  return ctx.reply(venues.get(ctx.channel.id) ?? 'No room assigned here')
+})
+```
+
+Anahtar olarak gerçek kanal kimliklerini kullan. Listede olmayan üçüncü bir grupta da dene. Adı ilk grubunkiyle aynı olsa bile salon tanımlanmadığı anlaşılmalı. [Gruptaki komut seçimi](/groups/choose-command/) isteğin hangi bota gideceğini belirler. Mekânı yine senin kodun bulur.

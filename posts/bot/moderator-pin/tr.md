@@ -19,7 +19,7 @@ Bir düzenleyici deneme grubuna bir günlük işaret koymak istiyor. Botun sabit
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
-## Uygulama
+## Sabitlemeden önce organizatör kimliğini kontrol et
 
 `moderator-pin.mjs`
 
@@ -49,7 +49,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Deneme
+## Organizatörü ve grup izinlerini doğrula
 
 ```sh
 node moderator-pin.mjs
@@ -68,3 +68,16 @@ Programı yanıtlasan bile `ctx.event` komutu gösterir. Programın kendisini sa
 ## Yerel kontrol ile izin hatasını ayır
 
 `ORGANIZER_ID` tanımsızsa yerel karşılaştırma başarısız olur. 403 ise istek hizmete ulaştıktan sonra gelir. Tekrar denemeden [bot izinlerini](/groups/bot-permissions/) incele. Örnek uygun her grupta düzenleyiciye izin verir. Tek grup için `ctx.channel.id` değerini de kontrol et.
+
+## Düzenleyicinin yetkisini prova grubuyla sınırla
+
+Aynı düzenleyici prova grubuyla gerçek etkinlik grubunu yönetiyor. Yanlış yerde verilen `/mark` canlı duyurunun yerini alabilir. `REHEARSAL_ID` değerine deneme kanalının kimliğini ver. `moderate` öncesindeki kullanıcı kontrolünü bu satırlarla değiştir.
+
+```js
+const { ORGANIZER_ID, REHEARSAL_ID } = process.env
+if (!ORGANIZER_ID || !REHEARSAL_ID) return
+if (!ctx.channel.isGroup || ctx.channel.id !== REHEARSAL_ID) return
+if (ctx.user.id !== ORGANIZER_ID) return
+```
+
+İlk çalıştırmada deneme grubu kimliğini boş bırak. Düzenleyici bile sabitleme yapamamalı. Kimliği ayarla ve yalnızca prova grubunda tekrar dene. Oradaki [sabit mesajı](/bots/pins/) doğrula. Başka kanaldan gelen isteğin `moderate` çağrısına ulaşmadığını yerel bir taklitle denetle. Canlı duyuruyu değiştirmen gerekmez.

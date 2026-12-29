@@ -43,3 +43,9 @@ Before sharing a members-only photo, use [both connection lists](/getting-starte
 ## After registration closes
 
 If the club no longer takes enquiries, narrow message requests and update any “DM to join” text in your [bio](/getting-started/bio/). Review existing conversations separately. Ask one approved member to locate a harmless test post before you publish anything personal.
+
+## Can a member read announcements without being able to call?
+
+Yes. Take Eda from the example. She still follows the club when you narrow **Message requests** to **People I follow**. The club doesn’t follow her. She can read the private announcement and see the follower-only note in Messages. If you accepted a chat with her during registration, she can still write there. A new call from Eda can now run into the [call privacy check](/privacy/call-privacy/).
+
+If the announcement says “Call us if you’re late”, decide whether a chat reply would do. Give members a contact method that works under the settings you intend to keep.

@@ -24,6 +24,12 @@ related:
 
 Aramayı göndermek veya bir sonucu açmak sorguyu geçmişe ekleyebilir. Büyük küçük harf farkıyla aynı kelimeyi aradığında ikinci kopya oluşmadan üst sıraya taşınabilir. Beş farklı aramadan sonra eski terim listeden düşebilir.
 
+## Sıradaki aramada hangi kayıt düşer?
+
+En yeniden eskiye beş kayıt şöyle olsun. **Seramik**, **tren**, **pazar**, **kil**, **vapur**. Yeniden “TREN” ara. Tren başa geçer, seramik bir sıra aşağı iner, vapur beşinci sırada kalır. Şimdi “müze” aradığında vapur görünen listeden çıkar.
+
+**#tren** araması da eski bir kaydı listeden çıkarabilir. Kare işareti kaydedilen ifadenin bir parçasıdır. Bu yüzden “tren” ve “#tren” ayrı satırlarda yer alabilir. İkisini de kaldırmak istiyorsan Son aramalar altında iki yazımı da kontrol et. Popüler etiketler altındaki öneri ayrı bir öğedir.
+
 ## Değişikliğin kapsamını kontrol et
 
 Boş arama ekranına dönüp sonucu doğrula. Başka profil veya cihaz kullanıyorsan onun geçmişine ayrıca bak. Sorguyu kaldırmak [kaydedilen gönderileri](/sharing/saved/), mesajları veya içerikleri silmez. Konuyu tekrar bulmak için [kelime veya etiketle ara](/sharing/search-tags/).

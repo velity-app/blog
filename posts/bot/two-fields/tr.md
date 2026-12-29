@@ -17,7 +17,7 @@ Yolcu aynı durağı bir alana `Park`, diğerine `park` yazıyor. Yanıtlar tek 
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
-## Uygulama
+## İki form değerini aynı biçime getirip karşılaştır
 
 `two-fields.mjs`
 
@@ -66,7 +66,7 @@ bot.on('interaction', (c) => {
 await bot.login(token)
 ```
 
-## Deneme
+## Büyük harf ve boşluk farklarını dene
 
 ```sh
 node two-fields.mjs
@@ -83,3 +83,17 @@ Form yanıtları `from` ve `to` ile okur. Start ve End etiketlerini çevirebilir
 ## Türkçe bir rotada İzmir’i dene
 
 `İzmir` ile `izmir` yazımlarını karşılaştır. Varsayılan küçük harf dönüşümünde fazladan bir birleşen nokta kalabilir. Yalnızca Türkçe adlardan oluşan bir listede iki değere de `toLocaleLowerCase('tr')` uygula. Sabit bir ağda aynı adlı iki istasyonu da ayırabilmek için [durak kimlikleri kullan](/bots/single-select/).
+
+## Rota onayında I ve İ ayrımını sına
+
+Karşılaştırmayı `stops.mjs` olarak kaydet ve `node stops.mjs` çalıştır. İlk iki kontrol aynı adın farklı yazımlarını kapsar. Üçüncüsü bütün ı harflerini i yapmanın yol açabileceği hatayı yakalar.
+
+```js
+import assert from 'node:assert/strict'
+const key = s => s.normalize('NFC').trim().replace(/\s+/gu, ' ').toLocaleLowerCase('tr')
+assert.equal(key(' İZMİR  Liman '), key('izmir liman'))
+assert.equal(key('IŞIK'), key('ışık'))
+assert.notEqual(key('I'), key('İ'))
+```
+
+Yalnızca karşılaştırma sırasında iki alana da `key` uygula. Yolcu yazım hatasını görebilsin diye onayda özgün adları göster. İki farklı sonuç elde etmen, durakların gerçekten o güzergâhta bulunduğunu kanıtlamaz.

@@ -24,6 +24,12 @@ Az önce çektiğin fotoğraf düzenleyicide açılıyor ama geçen yılın tati
 
 Her fotoğrafta erişim uyarısı alıyorsan cihaz ayarlarında uygulamanın fotoğraf ve video izinlerine bak. Kullanacağın dosyalara erişim verip seçiciyi yeniden aç.
 
+## Küçük görseller aynıysa hangi dosyayı seçmelisin?
+
+45 saniyelik provan ve onunla aynı kareyle başlayan 12 saniyelik kısa kurgun var. Yalnızca kısa sürüm telefonda olsa bile galeride ikisini de görebilirsin. Önce süreyi kontrol et, ardından iki kurguyu ayıran anı oynat. Örneğin 00:39’daki selamlama uzun kaydı ayırt etmeni sağlar.
+
+Uzun sürümü indirdiysen seçiciyi tekrar aç. Açıklamaya “Gösterinin tamamı” yazmadan önce son saniyeleri doğrula. 12 saniyelik kurgu açılıyor ama 45 saniyelik kayıt hâlâ hata veriyorsa çalışan kopyayı koru ve [asıl kaydın sonundan kısa bir bölüm dışa aktar](/sharing/video-format/).
+
 ## Sonraki uyarıya göre ilerle
 
 Dosya açıldığı hâlde hazırlık başarısızsa [boş alanı](/sharing/storage/) veya [video uyumluluğunu](/sharing/video-format/) kontrol et. Taslakta yedi günlük süre uyarısı varsa yerel dosya çalışsa bile [süresi dolan yüklemeyi yenile](/sharing/expired-draft/).

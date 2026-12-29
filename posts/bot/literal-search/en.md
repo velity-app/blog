@@ -17,7 +17,7 @@ A ferry team needs every mention of North Pier in its handover notes. An operato
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
-## Implementation
+## Find North Pier in message history {#implementation}
 
 `literal-search.mjs`
 
@@ -49,7 +49,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Try it
+## Check which page the match belongs to {#try-it}
 
 ```sh
 node literal-search.mjs
@@ -68,3 +68,19 @@ In an otherwise empty chat the sample should count the first row. Replace the qu
 ## Avoid counting the same note twice
 
 For two accepted place names, run a search for each and merge message IDs before counting. A note may mention both names. Apply the same [time window](/bots/time-window/) to both searches and continue beyond a full page if an exact total is needed.
+
+## Merge two place names without collecting the text
+
+The ferry stop has an old name, North Pier, and a new name, Blue Dock. In a fresh, empty test chat send one message for each name and one announcing “North Pier is now Blue Dock”. Replace the original search and reply with the following.
+
+```js
+const ids = new Set()
+const until = Date.now()
+for (const query of ['North Pier', 'Blue Dock']) {
+  const page = await ctx.channel.messages.search({ query, until, limit: 20 })
+  for (const row of page) ids.add(row.id)
+}
+return ctx.reply('Distinct messages in sample: ' + ids.size)
+```
+
+Each query matches two messages, while the combined result is three. If either query reaches its limit the answer is a sample. Freeze the upper time boundary before both calls so that a new announcement arriving between them does not enter just one side of the count.

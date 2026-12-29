@@ -28,3 +28,9 @@ URL alanına `https://` dahil tam adresi yapıştır. Özel önizleme parametrel
 Devam etmeden hedefi kontrol et. Portfolyo hizmetinden çıkış yapmışken de dene. Yalnızca düzenleyene açılan bir sayfa ziyaretçiye bozuk bağlantı gibi görünür.
 
 Portfolyo hizmetinde erişimi düzenle veya herkese açık tanıtım sayfasının adresini ekle. Bağlantıyı kaldırmak için alanı temizleyip kaydet ve profiline dön. Biyografide kaldırdığın bağlantıya yönlendiren bir davet kaldıysa onu da sil.
+
+## Tarayıcıda açılan adres neden kaydedilmiyor?
+
+Velity hem hedefi hem de adresten oluşturduğu etiketi denetler. Hedef HTTPS kullanmalı. Etiket en fazla 40 karakter olabilir. Uzun bir sayfa adresi sorunsuz açılsa bile bu ikinci sınırı aşabilir.
+
+Örneğin `https://www.example.org/seramik/el-yapimi-koleksiyon/bahar-sergisi/` adresinin etiketi `example.org/seramik/el-yapimi-koleksiyon/bahar-sergisi` olur. Başlangıç kısmı çıkarıldığında bile etiket çok uzun. Sitende `https://example.org/bahar/` gibi kısa bir adres yayımlayıp aynı sergiye ulaştığını doğrula. Uzun adresi 40. karakterde kesersen ziyaretçi olmayan bir sayfaya gidebilir.

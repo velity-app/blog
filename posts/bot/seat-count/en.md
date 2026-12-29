@@ -17,7 +17,7 @@ Each café table seats two. A host wants to know how many tables to set aside, b
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
-## Implementation
+## Restrict the seat count with INTEGER {#implementation}
 
 `seat-count.mjs`
 
@@ -55,7 +55,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Try it
+## Check both limits and a fractional value {#try-it}
 
 ```sh
 node seat-count.mjs
@@ -74,6 +74,20 @@ For four-seat tables, change the divisor to four. Try four guests and then five.
 ## Why 3.0 fails and 007 parses
 
 `INTEGER` checks the entire token before conversion. Leading zeros survive that check, while a decimal point fails it. A shortcut like `parseInt('3chairs', 10)` would silently accept 3. If the user needs to distinguish format from capacity, [return field errors](/bots/option-errors/) before checking the range. For real bookings, confirm available inventory separately.
+
+## Can you combine two parties before rounding?
+
+A group of three and a solo guest arrive together. With separate tables the first party needs two and the second needs one. Adding the four guests first gives only two tables and assumes somebody will share.
+
+For separate bookings add the following checks to `check.mjs` after the loop. Run the file again. If both results ever become two, check where you moved the rounding step.
+
+```js
+const tables = guests => Math.ceil(guests / 2)
+assert.equal(tables(3) + tables(1), 3)
+assert.equal(tables(3 + 1), 2)
+```
+
+The [offline handler test](/bots/test-commands/) takes this one step further and verifies the reply a host actually sees.
 
 ## Check the parser without signing in
 

@@ -28,3 +28,13 @@ Kayıt sayfasını [Bağlantılar](/getting-started/profile-link/) alanına ekle
 Düzenleyicideki sayaç 300 karaktere kadar çıkar. Profilin kısa görünümü üç satır kullandığı için dar ekranda ilk cümle önem kazanır. Kaydederken fazla boş satırlar birleşebilir. Ana fikri başa al ve sonucu telefonda metni genişletmeden oku.
 
 Vazgeçme uyarısı çıkarsa düzenlemeye devam edip kaydet. Profilinin kapalı görünümünü oku. Ziyaretçi metni genişletmeden etkinliği anlayabilmeli.
+
+## Program sık değişiyorsa biyografide ne kalmalı?
+
+Bilgileri ne kadar süre geçerli olduklarına göre ayır. Rotası her hafta değişen bir kulübün profilinde “Yarın saat kulesinde buluşuyoruz” yazıyorsa pazar günü gelen ziyaretçi hangi günün kastedildiğini bilemez.
+
+- **Biyografi** — “İzmir’de yeni başlayanlar için fotoğraf yürüyüşleri. Cumartesi sabahları. Katılım için aşağıdan yer ayır.” Bu metin gelecek ay da işe yarar.
+- **Kayıt sayfası** — Güncel rota, tarih ve kalan kontenjanı buraya koy. Yer kalmadığında kaydın kapandığını belirt.
+- **[Katılımcıya mesaj](/messaging/meeting-place/)** — Buluşma noktası gruba özelse tam konumu katılım kesinleşince gönder.
+
+Üçünü birlikte oku. Sayfada kayıt formu artık yoksa biyografideki çağrıyı da değiştir.

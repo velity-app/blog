@@ -29,3 +29,9 @@ Seramik atölyen için program botu hazırladığını düşün. Görünen ada *
 ## Oluşturduktan sonra doğrula
 
 Botu oluşturup tek seferlik API anahtarını güvenle sakla. Profilini açıp görünen bilgileri kontrol et. [Dinleyiciyi kendi ortamında çalıştır](/bots/first-bot/) ve kullanıcıları davet etmeden önce zararsız bir komutla dene.
+
+## Adı kullanılacağı yerde dene
+
+Oluşturmadan önce seçtiğin kullanıcı adıyla örnek bir duyuru yaz. “Cumartesi saatlerini @cinar_iskele_bot hesabına sorabilirsin” cümlesini atölyeyi bilen ama botu hiç görmemiş birine okut. Hangi şubeyi temsil ettiğini ve rezervasyon alıp almadığını anlayabiliyor mu?
+
+Deneme botuyla asıl botun adı **Çınar Program** ise herkese açık adın içine şubeyi ekle. Deneme profilini de açıkça işaretle. Botu oluşturup deneme grubuna ekledikten sonra gruptaki etiketten profili aç. Duyuruyu dağıtmadan önce kullanıcı adını ve bağlantıları metinle karşılaştır. Aynı komutu iki bot sunuyorsa [doğru botun nasıl seçileceğini](/groups/choose-command/) göster.

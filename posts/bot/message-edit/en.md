@@ -19,7 +19,7 @@ An organizer corrects the meeting point from Gate 2 to Gate 3. The bot wants to 
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. Subscriptions apply at login.
 
-## Implementation
+## Read both versions of an edited message {#implementation}
 
 `message-edit.mjs`
 
@@ -44,7 +44,7 @@ bot.on('message_edit', (before, after) => {
 await bot.login(token)
 ```
 
-## Try it
+## Edit a message after restarting the bot {#try-it}
 
 ```sh
 node message-edit.mjs
@@ -63,3 +63,18 @@ Send a message and correct it. Compare the log after restarting the receiver and
 ## Avoid false change alerts
 
 Check `partial` before comparing with an empty string. The SDK retains up to 100 messages per channel, so even a long-running receiver can lose an older baseline. Learn how a [cache hit](/bots/cache-hit/) differs from fetching the current version. Fetching now cannot reconstruct the previous wording.
+
+## Should a punctuation change alert the group?
+
+The original listener treats `Gate 2` → `Gate 2!` and `Gate 2` → `Gate 3` alike. If the organizer uses a dedicated gate line, compare the numbers instead. Replace the entire listener body with the following.
+
+```js
+if (before.partial) return console.log('No baseline')
+const gate = text => /^Gate\s+(\d+)[.!]?$/i.exec(text.trim())?.[1]
+const from = gate(before.content)
+const to = gate(after.content)
+if (!from || !to) console.log('Check manually')
+else if (from !== to) console.log('Gate changed')
+```
+
+The exclamation mark now leaves the group quiet. A changed digit produces one signal. A sentence such as “Meet at Gate 4 after lunch” falls outside the agreed format. Route it for manual review instead of assuming the gate stayed the same.

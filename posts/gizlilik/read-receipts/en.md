@@ -29,3 +29,9 @@ You sent a meeting time to an existing teammate and introduced yourself to a new
 A pending request hides read status from its sender. A missing receipt alone cannot establish whether somebody saw or ignored your message.
 
 Try “We moved to Room 3. Can you confirm before 16:00?” An explicit reply tells you whether the new location works. Even a visible receipt could not tell you that. [Activity sharing](/privacy/online/) is another independent choice.
+
+## Will turning receipts back on reveal earlier reads?
+
+Suppose you turned receipts off, read “Room 2” and cleared the unread count. Once the app has recorded that read privately, turning the switch on again doesn’t send a retroactive receipt for “Room 2”. Your own unread count can change while the sender still sees no confirmation.
+
+If both of you want to test read status, use an accepted chat with receipts enabled on both accounts. Ask for a fresh message such as “Room 3 confirmed” and open it after the settings have saved. Compare that message with the earlier one. A new receipt and a missing old one can be consistent.

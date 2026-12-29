@@ -28,3 +28,9 @@ You meant to send a draft price list to your teammate but sent it to a customer.
 ## What retraction cannot undo
 
 Someone may have read a notification or saved a file already. Review access to any linked document separately. For a simple typo sent to the right person, [editing](/messaging/edit-message/) may be sufficient. Group moderators also have removal tools, so a notice about an admin deletion has a different origin.
+
+## Does retracting a pinned message clear the pin?
+
+Yes. Retracting the currently pinned message removes that pin too. Suppose you posted a draft price list at 09:10, then a separate approval at 09:40. Check which of the two is pinned before you retract the draft. A pin pointing to the 09:40 approval stays in place when you retract the 09:10 draft.
+
+Read any remaining message that says “Use the file above”. Once the draft is gone, that instruction might point readers to a completely different attachment. Share the approved copy with a distinct [document name](/messaging/document/) and [pin the current instruction](/messaging/pin-message/) if needed.

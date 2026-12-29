@@ -77,6 +77,21 @@ The order of checks matters. A missing required field sets a parser error. White
 
 The 120-unit preview is a choice in this script. JavaScript `slice` counts UTF-16 units and may cut an emoji. For a published agenda, ask for a shorter title or divide the text with `Intl.Segmenter` using grapheme granularity. If you add a room name, put the room first and [quote multiword rooms](/bots/quoted-options/). Keep the free-form title last.
 
+## Test a title that ends in an emoji
+
+Suppose the last available space on a poster should hold a flag. Save this separate experiment as `poster.mjs` and run `node poster.mjs`.
+
+```js
+import assert from 'node:assert/strict'
+const title = 'A'.repeat(118) + '🇹🇷'
+const parts = new Intl.Segmenter('tr', { granularity: 'grapheme' })
+const preview = Array.from(parts.segment(title), p => p.segment).slice(0, 120).join('')
+assert.notEqual(title.slice(0, 120), title)
+assert.equal(preview, title)
+```
+
+Both assertions pass. The first cut leaves a single regional indicator. The second keeps the flag together. For the agenda, use the second expression for the preview and retain the original title for editing. A count of visible characters alone cannot tell you whether the line fits a particular font.
+
 ## Check the parser without signing in
 
 Save this as `check.mjs` beside the example. Run `node check.mjs` with the same SDK installed. Each row gives the raw arguments, expected values and invalid fields. An assertion failure identifies the input that changed. A silent exit means all cases passed.

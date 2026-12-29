@@ -19,7 +19,7 @@ An event organizer wants a one-day marker in a test group. The bot may have perm
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
-## Implementation
+## Check the organizer ID before pinning {#implementation}
 
 `moderator-pin.mjs`
 
@@ -49,7 +49,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Try it
+## Verify the organizer and group permissions {#try-it}
 
 ```sh
 node moderator-pin.mjs
@@ -68,3 +68,16 @@ Even as a reply to a schedule, `ctx.event` refers to the command. To pin the sch
 ## Separate refusal from a missing grant
 
 An unset `ORGANIZER_ID` causes the local comparison to fail. A 403 comes after a request reaches the service. Review [bot permissions](/groups/bot-permissions/) before retrying. The example allows the organizer in any eligible group. Check `ctx.channel.id` too for a single-room deployment.
+
+## Limit the organizer to a rehearsal group
+
+The same organizer manages rehearsal and production. An accidental `/mark` in production could replace the live pin. Configure `REHEARSAL_ID` with the test channel ID and replace the caller guard with these lines before `moderate`.
+
+```js
+const { ORGANIZER_ID, REHEARSAL_ID } = process.env
+if (!ORGANIZER_ID || !REHEARSAL_ID) return
+if (!ctx.channel.isGroup || ctx.channel.id !== REHEARSAL_ID) return
+if (ctx.user.id !== ORGANIZER_ID) return
+```
+
+Leave the test ID unset for the first run. Even the organizer should get no pin. Set it and retry only in rehearsal. Verify the [current pin](/bots/pins/) there. Use a local mock to check that an unrelated channel never reaches `moderate`. There is no need to disturb a live announcement.

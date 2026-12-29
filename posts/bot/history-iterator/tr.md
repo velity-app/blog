@@ -18,7 +18,7 @@ Bir koordinatör fotoğraflarla dolu sohbette son paylaşılan belgeyi arıyor. 
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
-## Uygulama
+## Geçmiş taramasını ilk belgede durdur
 
 `history-iterator.mjs`
 
@@ -52,7 +52,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Deneme
+## Belge paylaştıktan sonra /scan komutunu çalıştır
 
 ```sh
 node history-iterator.mjs
@@ -69,3 +69,19 @@ Belgeden daha yeni bir fotoğrafla dene. `kind === 'file'` koşulu fotoğrafı a
 ## Yarıda kalan tarama kesin sonuç vermez
 
 Her sayfada erişim yeniden denetlenir. İlk sayfadan sonra izin değişirse veya sınır tekrarlanırsa hatayı görünür kıl. “Dosya yok” demek eksik aramayı gizler. Elle devam etmek için [son incelenen mesajın kimliğini](/bots/older-page/) ve kalan tarama hakkını sakla.
+
+## 120 mesajın 63’ünü inceledikten sonra devam et
+
+63. satırda durduğunu düşün. İkinci istekte 51’den 100’e kadar satırlar çoktan gelmiş olabilir. Son **indirilen** kimliği saklarsan 64 ile 100 arasını atlarsın. 63. satırı inceledikten sonra o satırın kimliğini, kanalı ve kalan 57 kontrol hakkını kaydet.
+
+```js
+const rest = ctx.channel.messages.iterate({
+  before: lastCheckedId,
+  limit: 120 - 63,
+})
+for await (const row of rest) {
+  if (row.attachments.some(a => a.kind === 'file')) return ctx.reply('File found')
+}
+```
+
+Yeni komutun işleyicisinde onun `ctx` değeriyle devam et. Önceki teslim bittiğinden eski yanıt işlevini kullanamazsın. Bu parçada `lastCheckedId` aynı kanala ait olmalı. 64. sıradaki belge, devam ettiğinde ilk eşleşme olmalı. Küçük bir deneme için beş satırlık taramayı iki satırdan sonra durdur ve tek belgeyi üçüncü sıraya yerleştir. İki çağrıda da aynı filtreleri kullan.

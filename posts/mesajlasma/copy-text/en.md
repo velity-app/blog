@@ -26,6 +26,12 @@ A second reply of “Make that three” is ambiguous once copied. Ask whether Ed
 - A [location card](/messaging/directions/) has a map destination. Check the pin and street before transcribing an address.
 - A [document](/messaging/document/) has a filename and an attachment. Copying a message cannot extract rows from the file.
 
+## Keep leading zeros in a copied reference
+
+A second order arrives as “Locker 0042 · Bag 07”. Paste it into a blank draft first. If you move only the numbers into a spreadsheet, the destination may turn `0042` into `42` or `07` into `7`. Set the destination cells to text before pasting, or keep the words “Locker” and “Bag” alongside the numbers.
+
+Compare the final entry with the original message. If the zeros were present in your draft but disappeared in the order sheet, fix the destination formatting first. Repeating the copy without changing the format gives you the same problem.
+
 ## Keep a conversation reference
 
 If your goal is to confirm the order with Eda, [reply directly](/messaging/reply/) so she can return to the question. If the pasted text is stale, copy the correct bubble again and verify it privately before sending.

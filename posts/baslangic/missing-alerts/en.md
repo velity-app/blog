@@ -30,3 +30,9 @@ Now ask for a second, distinct message in the affected group. Use “blue” in 
 ## If you need help
 
 Record the device, test time, category and whether the messages appeared after opening the app. Those details are more useful than a screenshot of a private conversation.
+
+## How do I get a fair result from the group test?
+
+Ask for a new, ordinary group message. A direct reply to one of your messages or a mention of your exact @username can still alert you in a muted conversation. “Green” as a standalone message tests a different case from “@deniz green”.
+
+If the standalone message stays quiet, open the group’s notification settings. Unmute the group, put Velity in the background again and ask for “green two” as a fresh message. If that one alerts you, you have isolated a conversation setting. Leave the system permission alone. If only the group alerts you, check the direct chat’s own mute setting too.

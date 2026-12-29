@@ -17,7 +17,7 @@ A support queue keeps a marker for each recent question. When someone retracts a
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. Subscriptions apply at login.
 
-## Implementation
+## Track support requests by message ID {#implementation}
 
 `message-delete.mjs`
 
@@ -42,7 +42,7 @@ bot.on('message_delete', (m) => {
 await bot.login(token)
 ```
 
-## Try it
+## Retract a test request and inspect the queue {#try-it}
 
 ```sh
 node message-delete.mjs
@@ -59,3 +59,19 @@ The SDK evicts the deleted message from its own cache before calling the listene
 ## When the count stays unchanged
 
 The 201st distinct message removes the earliest marker across all chats. A later deletion of that old message cannot lower the count again. To diagnose this, inspect the Boolean returned by `recent.delete(key)`. For a support tool, cancel any reminder tied to that same key. Handle [edits](/bots/message-edit/) separately so a corrected question retains its place.
+
+## Test a removal after the SDK loses the original text
+
+The two caches have different limits. Reproduce the distinction offline instead of sending hundreds of messages. In `delete.mjs`, assume the SDK has already dropped the oldest message in a busy channel, while the application still holds its marker.
+
+```js
+import assert from 'node:assert/strict'
+const key = (room, id) => JSON.stringify([room, id])
+const open = new Set([key('A', '42'), key('B', '42')])
+assert.equal(open.delete(key('A', '42')), true)
+assert.equal(open.delete(key('A', '42')), false)
+assert.equal(open.size, 1)
+assert.ok(open.has(key('B', '42')))
+```
+
+Run `node delete.mjs`. The first deletion succeeds despite the missing text. The duplicate does nothing. The final size proves that clearing the marker for A left B alone. In a live group, check [read access](/groups/bot-permissions/) before expecting a deletion event.

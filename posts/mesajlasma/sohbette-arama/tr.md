@@ -23,6 +23,16 @@ Haziran bütçesinin düzeltilmiş halini arıyorsun. Birkaç hafta içinde bir 
 2. Gönderen mesajında [belge adını](/messaging/document/) yazdıysa “haziran.csv”, paylaşılan adresin bir bölümü için “/plan/haziran” dene. Dosya adında hatırlamadığın bir sürüm numarası varsa daha kısa bir parça ara.
 3. Sonucun öncesini ve sonrasını oku. “Onaylandı” ve “Bunun yerine yenisini kullanın” mesajlarının [saatlerini](/messaging/timestamps/) karşılaştır. Son yanıt eski bir eki işaret ediyor olabilir.
 
+## “Haziran bütçesi” neden “Haziran yol bütçesi” mesajını bulmuyor?
+
+Sohbet araması büyük ve küçük harf ayrımı yapmaz. Yine de yazdığın sözcüklerin aynı sırayla, aralarına başka sözcük girmeden geçmesi gerekir. Şu üç mesajı düşün.
+
+- **09.00** — “Haziran bütçesi ekte”
+- **11.00** — “Haziran yol bütçesi için dönüş bileti ekleyelim”
+- **14.00** — “İkinci sürümdeki dönüş bileti tutarını onayladım”
+
+`Haziran bütçesi` araması 09.00’daki mesajı getirir. `dönüş bileti` yazarsan önce onay, ardından düzeltme çıkar. **Sonraki sonuç** ile 11.00’deki mesaja dönebilirsin. Yalnızca “Haziran” ve “onayladım” sözcüklerini hatırlıyorsan ayrı ayrı ara. Yan yana yazarsan üç mesajı da kaçırırsın.
+
 ## Başka mesaj türlerinde ne yazmalı?
 
 - **Anket** · Soruyu hatırlamıyorsan “İskele Kafe” gibi bir seçenek ara.

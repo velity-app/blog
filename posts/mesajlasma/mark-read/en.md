@@ -29,3 +29,9 @@ For example, the first notification may ask “Which floor?” and the last may 
 If a new photo arrives moments after you marked the delivery note, the photo can create a new unread item. Compare the preview and [message times](/messaging/timestamps/) before repeating the action.
 
 Use [Mute](/messaging/mute/) for future notifications. Review [read receipt visibility](/privacy/read-receipts/) if you care about the sender’s view. Treat marking as read as an actual read action when making that choice.
+
+## The muted chat has no number beside it
+
+A muted conversation can show a crossed-out bell in the space normally used for the unread count. You can still have unread messages. Press and hold the row to check whether **Mark as read** is available. If you haven’t seen the contents, open the chat before deciding.
+
+At 09:00 the courier sends a delivery photo to a muted chat. At 09:05 you review the photo and clear the unread messages. The bell remains because the [mute period](/messaging/mute/) is still active. You can leave it alone if you want the next routine delivery update to stay quiet.

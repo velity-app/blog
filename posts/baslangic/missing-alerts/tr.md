@@ -30,3 +30,9 @@ Ardından sorun yaşadığın gruba farklı bir mesaj gönderilmesini iste. İki
 ## Yardım isterken
 
 Cihazı, deneme saatini, kategoriyi ve uygulamayı açınca mesajların görünüp görünmediğini belirt. Bu bilgiler özel konuşmanın ekran görüntüsünden daha işe yarar.
+
+## Grup denemesini nasıl doğru yapabilirim?
+
+Gruptan yeni ve sıradan bir mesaj iste. Senin bir mesajına doğrudan yanıt verilirse veya tam @kullanıcı adın yazılırsa sessizdeki sohbetten bile bildirim gelebilir. Tek başına “yeşil” yazmakla “@deniz yeşil” yazmak farklı durumları sınar.
+
+Tek başına yazılan mesaj sessiz kaldıysa grubun bildirim ayarını aç. Sessize almayı kaldır, Velity’yi yeniden arka plana gönder ve yeni bir mesaj olarak “yeşil iki” yazılmasını iste. Bildirim gelirse farkı yaratan sohbet ayarıdır. Sistem iznini değiştirmene gerek yok. Yalnızca grup bildirimi geliyorsa bire bir sohbetin de sessizde olup olmadığına bak.

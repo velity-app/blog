@@ -17,7 +17,7 @@ Yeni sürüm `/help` komutuna yanıt veriyor ama eskiden çalışan bir kısayol
 
 [Test botunu](/bots/first-bot/) hazırla. Bu örnek olay dinlemeyi başlatmadan API isteği yapar.
 
-## Uygulama
+## Etkin komutları fetchCommands ile oku
 
 `command-list.mjs`
 
@@ -32,7 +32,7 @@ console.log([...commands.keys()].sort())
 console.log('Count', commands.size)
 ```
 
-## Deneme
+## help ve ping sırasını doğrula
 
 ```sh
 node command-list.mjs
@@ -49,3 +49,17 @@ Yardım örneğinden sonra deneme botunda çalıştır. Sıralı olarak help ve 
 ## Kayıtlı komut neden sessiz?
 
 Yeni bir komut gönder. Çalışan alıcının komutlara abone olduğunu ve adı bire bir eşleştirdiğini doğrula. Liste almak yalnızca okuma erişimini doğrular. Okuma hatasını başarılı ama boş bir sonuçtan ayır. Geçici bir okuma sorunu yüzünden tanımları yeniden yazma.
+
+## Eksik komutu sürüm kontrolünde yakala
+
+`venue` komutunu içermesi gereken sürüm için `command-list.mjs` sonuna aşağıdaki kodu ekle. Beklenen adları sınadığın sürümde tut. Beklenen ve gerçek listeyi aynı sunucudan okursan her seferinde eşleşirler.
+
+```js
+const expected = new Set(['help', 'ping', 'venue'])
+const missing = [...expected].filter(name => !commands.has(name))
+const unexpected = [...commands.keys()].filter(name => !expected.has(name))
+console.log({ missing, unexpected })
+if (missing.length || unexpected.length) process.exitCode = 1
+```
+
+Sunucuda `help`, `ping` ve `room` varsa eksik ad olarak `venue`, beklenmeyen ad olarak `room` görünür ve süreç 1 koduyla biter. Bir değişiklik yapmadan önce adın bilerek değiştirilip değiştirilmediğini kontrol et. Bu karşılaştırma yalnızca anahtarları okuduğu için açıklamalar ve seçenek türlerini ayrıca denetlemelisin.

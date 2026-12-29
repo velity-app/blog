@@ -28,3 +28,9 @@ Suppose you reset a password at 14:00 and try to sign in at 14:03. The reset mes
 ## Why Resend is unavailable
 
 After a password challenge, allow 30 seconds for **Resend login code** to become available. A new request clears the previous entry. The [provider sign-in](/getting-started/social-signup/) screen can omit this button. If you did not start a sign-in at all, keep the code private and review [active sessions](/privacy/sessions/) from your own device.
+
+## What if I started sign-in on two phones?
+
+Each sign-in has its own verification request. The email may show the same recipient for both. If you started on a tablet and then tried again on a phone, the five boxes on the tablet still belong to the tablet’s request. A full row of digits tells you only that the entry has the right length.
+
+Pick the device you want to use now. Leave the other form alone. On the chosen phone, wait until you can request a fresh code, then use that reply on that phone. Finish signing in and check the username before starting a separate sign-in on the tablet.

@@ -30,3 +30,9 @@ A photography club wants a handle someone can write down after hearing it once. 
 Taken means someone already uses it. Reserved names also require another choice. Try a meaningful suffix like `cagri_foto` before changing your displayed name.
 
 The app checks the format before asking whether the name is free. Pause after typing the last character. If the result says available but Continue is disabled, review the name and [date of birth](/getting-started/birthday/) on the same form. After registration, copy the saved spelling into invitations. [Changing it later](/getting-started/rename-user/) is limited.
+
+## Why does the spelling change when I paste a name?
+
+The sign-up field converts capitals to lowercase and drops unsupported characters as you type. It can remove a letter entirely. For example, pasting `Çağrı Kaya` leaves `arkaya` because the space and the letters ç, ğ and ı disappear. That shorter name could pass the format check.
+
+Read the result in the field before relying on the green availability message. Try typing `cagri_kaya` yourself. Now imagine saying it over the phone. If two listeners write different spellings, include the exact handle with every invitation and keep **Çağrı Kaya** as the name people see.

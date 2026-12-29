@@ -34,3 +34,9 @@ Cuma günü yeni telefona geçtin, çizim yapmak için tabletini de kullanmaya d
 ## Kalan oturumları doğrula
 
 Son kullanım zamanı bir etkinlik ipucudur. Telefonun kimin elinde olduğunu tek başına göstermez. Saatleri açıklayamıyorsan [kayıp telefon adımlarını](/privacy/lost-phone/) izle. [Birden fazla hesap](/getting-started/add-account/) kullanıyorsan incelemeyi etkilenen her profilde tekrarla. Bir profilin oturumunu kaldırmak diğer hesabın durumu hakkında bilgi vermez.
+
+## Diğer oturumları kapatınca hangisi açık kalır?
+
+İşlemi hangi cihazdan onayladığın sonucu belirler. Eski telefonunda, tabletinde ve yeni telefonunda aynı hesap açık olsun. **Diğer oturumları kapat** seçeneğini tabletten onaylarsan yalnızca tabletteki oturum kalır. Yeni telefondan onaylarsan yalnızca yeni telefondaki oturum kalır.
+
+Telefonunu takasa vermeden önce yeni cihazını eline al. Tabletin de bağlı kalacaksa sadece eski telefonun satırını kaldır. Sonra beklediğin iki satırın kaldığını kontrol et. Yükleme hatası veya boş bir liste, eski oturumun kapandığını doğrulamaz.

@@ -17,7 +17,7 @@ Bağlantısı yavaş bir katılımcı Join düğmesine dokunuyor. Onay gelmeden 
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
-## Uygulama
+## Her kartın katılım kayıtlarını izle
 
 `repeat-tap.mjs`
 
@@ -57,7 +57,7 @@ bot.on('interaction', (c) => {
 await bot.login(token)
 ```
 
-## Deneme
+## İki kez katılmayı dene ve başka karta geç
 
 ```sh
 node repeat-tap.mjs
@@ -76,3 +76,13 @@ Kontrol ve ekleme ilk ağ beklemesinden önce gerçekleşir. Aralarına yavaş b
 ## Rezervasyon hangi kapsamda tekil olmalı?
 
 501. farklı anahtar en eskisini çıkarır. Gerçek buluşmada her kartı sabit bir etkinlik kimliğine bağla. Depolamada etkinlik ve kullanıcı çiftini benzersiz tut. Rezervasyonu ve kontenjan değişikliğini birlikte kaydet, sonra onay gönder. [Yanıtı yeniden göndermen gerekirse](/bots/retry-key/) kontenjana dokunmadan önce kaydı oku.
+
+## Son yere iki kişi aynı anda başvurursa ne olur?
+
+Etkinlik ve kullanıcı çiftini benzersiz tutmak Ada’nın iki kez yazılmasını önler. Oysa son koltuk için Ada ve Bora ayrı ayrı kayıt açabilir. Kapasiteyi bir boş yer ve iki farklı kullanıcıyla ayrıca sına.
+
+1. Tek veritabanı işlemi içinde önce mevcut rezervasyonu ara. Yalnızca kalan sayı pozitifse bir yer düş. Kayıt eklenemezse yer sayısındaki değişikliği de geri al.
+2. İki isteği birlikte çalıştır. Tek onay, bir doluluk yanıtı ve sıfır boş koltuk bekle.
+3. Salon dolduktan sonra yer alan kişinin isteğini tekrarla. Önceki onayını görmeli. Mevcut kayda bakmadan kapasiteyi denetlersen ona yanlışlıkla salonun dolu olduğunu söylersin.
+
+Yanıtı kayıtlı sonuca göre oluştur. Sohbet mesajı gönderilemedi diye onaylanmış koltuğu kendiliğinden boşa çıkarma.

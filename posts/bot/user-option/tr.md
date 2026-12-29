@@ -19,7 +19,7 @@ Ada çalışma grubuna katılan Atlas’ı karşılamak istiyor. `/greet @atlas`
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
-## Uygulama
+## getUser ile kullanıcı adını al
 
 `user-option.mjs`
 
@@ -56,7 +56,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Deneme
+## @ işaretinin sonuçta nasıl işlendiğine bak
 
 ```sh
 node user-option.mjs
@@ -73,6 +73,16 @@ node user-option.mjs
 ## Katılımı gönderen kişiye bağla
 
 İki kişiden aynı adı selamlamasını iste. İstekleri farklı kişiler göndermesine rağmen yanıtlar aynı olur. Yoklama ekliyorsan herkes [düğmeyle kendisi onay versin](/bots/repeat-tap/). Etkileşimdeki kullanıcı kimliğini kaydet. Bir arkadaşın yazdığı ad katılımı doğrulamaz.
+
+## Aynı satırdaki iki @ işareti farklı işler yapabilir
+
+Grupta iki bot `greet` komutunu sunuyor. Ada gruba `/greet@host @atlas` yazıyor. Satırı üç parçaya ayır.
+
+- `host`, [grup komutunun yönlendirilmesi](/bots/group-mentions/) sırasında alıcı botu seçer.
+- `ctx.name` değeri `greet` olur. Çevrimdışı ayrıştırıcıya yalnızca `@atlas` girilir.
+- `ctx.user.id` Ada’yı gösterir. Grup sohbetinde `Welcome, atlas` yanıtı görünür.
+
+Şimdi yalnızca son adı `@deniz` yap. Selamlama değişir, gönderen ve bot aynı kalır. Denemede `greet@host` görürsen veya eğik çizgi reddedilirse `CommandOptions` işlevine yalnızca argüman kısmını verdiğini doğrula.
 
 ## Giriş yapmadan ayrıştırıcıyı sına
 

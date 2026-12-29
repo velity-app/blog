@@ -30,7 +30,7 @@ Son satıra dikkat et. Bu düzende konuğu takip edersen seni gruba davet edebil
 
 ## Aktiflik ve görüldü bilgisini ayarla
 
-Aktiflik ve okundu bilgisini ayrı seç. Okundu bilgisini kapattığında sen de başkalarının okundu bilgisini göremezsin. Gizliliği kapatıp yeniden açarak dört seçimi ve iki anahtarı kontrol et.
+Aktiflik ve okundu bilgisini ayrı seç. Okundu bilgisini kapattığında sen de başkalarının okundu bilgisini göremezsin. Gizlilik ekranından çıkıp geri dönerek dört seçimi ve iki anahtarı kontrol et.
 
 ## Kulüp ayarlarını üç kişi üzerinden sına
 
@@ -43,3 +43,9 @@ Aktiflik ve okundu bilgisini ayrı seç. Okundu bilgisini kapattığında sen de
 ## Kayıtlar kapandığında
 
 Kulüp artık başvuru almıyorsa mesaj isteklerini sınırla ve [biyografideki](/getting-started/bio/) “Katılmak için yaz” çağrısını güncelle. Mevcut konuşmaları ayrıca gözden geçir. Kişisel bilgi paylaşmadan önce onaylı bir üyeden deneme gönderisini bulmasını iste.
+
+## Bir üye duyuruyu okuyabildiği hâlde seni arayamayabilir mi?
+
+Evet. Örnekteki Eda, **Mesaj istekleri** ayarını **Takip ettiklerim** olarak daralttığında da kulübü takip ediyor. Kulüp ise Eda’yı takip etmiyor. Eda gizli hesaptaki duyuruyu okuyabilir ve takipçilere özel notu Mesajlar’da görebilir. Kayıt sırasında sohbetini kabul ettiysen oradan hâlâ yazabilir. Yeni bir arama başlattığındaysa [arama gizliliği denetimine](/privacy/call-privacy/) takılabilir.
+
+Duyuruda “Gecikirseniz arayın” yazıyorsa sohbetten yanıt almanın yeterli olup olmayacağına karar ver. Üyelere, korumak istediğin ayarlarla çalışan bir iletişim yolu ver.

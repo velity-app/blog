@@ -28,3 +28,9 @@ For a photo, poll or document, the preview may identify a type or filename. Ment
 ## Correct a misunderstanding
 
 If your answer contains a typo, [edit the text](/messaging/edit-message/) while eligible. If it quotes the wrong question, send a new reply attached to the right one. Write out both times if necessary, for example “Rehearsal starts at 18:00. The venue closes at 21:00.”
+
+## Can the rest of the group see a quoted answer?
+
+A reply in a group stays in that conversation. The quote identifies the question you answered. It doesn’t start a private exchange with Mira. If Mira asks who needs a lift, you could reply “I have two spare seats” in the rehearsal group, then discuss a home address in a direct chat.
+
+If someone [retracts the original](/messaging/retract/) or you can no longer open it, a bare “Yes” leaves the plan unclear. Ask for confirmation using a detail everyone in the group can see, such as “Can we still use Studio B at 18:00?”

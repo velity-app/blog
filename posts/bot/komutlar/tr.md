@@ -66,3 +66,18 @@ Menüyü Türkçeleştirirken açıklamayı “Stüdyoyu bul” yapabilirsin. Ko
 Önce [sunucudaki listeyi](/bots/command-list/) yerel diziyle karşılaştır. Eksik bir satır, kaydın başarısız olmasından veya listenin sonradan değişmesinden kaynaklanabilir. Kayıtlı komut yanıtsızsa yönlendirmeyi ve olay teslimini incele. Grupta [botu açıkça seç](/bots/group-mentions/).
 
 Adı küçük İngilizce harfle başlat. Devamında küçük İngilizce harf, rakam veya alt çizgi kullan. Ad en fazla 32 karakter olabilir. Açıklamayı tek satırda ve 100 Unicode kod noktası içinde tut. Modülleri birleştirirken aynı adı iki kez kaydetme. Yapılandırma okunamadığında boş dizi gönderirsen menüyü temizlersin.
+
+## Menüyü değiştirmeden önce yinelenen komutları yakala
+
+İki modül de `help` adında bir komut tanımlamış olsun. Son tanımı sessizce kabul edersen menü “Salonları listele” derken ilk dinleyici genel yardım metnini gönderebilir. `commands` dizisini oluşturduktan sonra, `ready` dinleyicisini eklemeden önce şu kontrolü koy.
+
+```js
+const seen = new Set()
+for (const { name } of commands) {
+  if (seen.has(name)) throw Error('Duplicate command: ' + name)
+  seen.add(name)
+}
+if (seen.size === 0) throw Error('No commands loaded')
+```
+
+Denemek için `help` satırını dizide bir kez daha tekrarla. Betik oturum açmadan durmalı ve mevcut menü korunmalı. Kopyayı kaldırıp yeniden dene. Bu kontrol yalnızca yerelde birleştirdiğin adları kapsar. Sonradan yapılan başka bir dağıtım menüyü yine değiştirebilir.

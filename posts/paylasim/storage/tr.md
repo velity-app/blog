@@ -27,6 +27,12 @@ Arka planda yoğun çalışan uygulamaları kapatıp daha kısa bir bölümle de
 
 Cihazda yer açmak eki küçültmez. Gereksiz görüntüleri kes veya daha küçük bir kopya oluştur. Hedef için gösterilen sınıra bak. Gönderiye sığan dosya hikâyeye büyük gelebilir.
 
+## Videoyu kısaltınca ne kadar yer kazanırsın?
+
+Yaklaşık boyut için ses ve görüntünün toplam ortalama bit hızını saniye cinsinden süreyle çarpıp sekize böl. Saniyede **8 megabit** hızla dışa aktarılan 50 saniyelik video yaklaşık **50 megabayt** yer kaplar. Aynı hızda süreyi 35 saniyeye indirirsen tahmini boyut 35 MB olur.
+
+Değişken bit hızı ve dosyanın içerdiği ek bilgiler sonucu değiştirebilir. Dışa aktardığın dosyanın gerçek boyutuna bak ve uygulamadaki sınırın biraz altında kal. Bütün saniyeler önemliyse bir adımı kesmek yerine dışa aktarırken bit hızını düşür. Hızlı hareket içeren bölümü oynatıp ayrıntıların hâlâ seçilebildiğine bak.
+
 ## Kontrollü bir deneme yap
 
 Tek bir küçük [yerel fotoğrafı](/sharing/local-copy/) yayımlamadan düzenleyicide dene. Çalışırsa asıl dosyayı tek başına dene. Küçük fotoğraf da hata veriyorsa video ayarlarını değiştirmeden önce erişimi ve dosyanın Velity dışında açıldığını kontrol et.

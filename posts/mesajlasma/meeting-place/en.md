@@ -13,7 +13,7 @@ You are at home planning tomorrow’s breakfast. The café has two branches, one
 
 ## Search for a destination
 
-1. In the intended chat, open **Add attachment → Location**. Wait for the initial position and map to load. The place search uses a location as its starting point.
+1. In the intended chat, open **Add attachment → Location**. Wait for the initial position and map to load. Place search uses your map position as its starting point.
 2. Enter the café name and district, or search for its street. Compare the addresses of the results. The nearest branch to you may be the wrong one.
 3. Tap the correct row **once**. This moves the pin to the selected business. Tapping the selected place again can send it, so inspect the map before another tap.
 
@@ -26,3 +26,9 @@ Zoom in on the pier and adjoining streets. Look for **Share** followed by the ve
 ## Make the entrance easy to find
 
 Send a short follow-up such as “Pier branch, street entrance across from the ferry, 09:30.” Ask a friend to [open directions](/messaging/directions/) and compare the street name. If you picked the wrong branch, [retract the card](/messaging/retract/) where available and send a new one. Location cards cannot be edited as plain text.
+
+## The business is right but the pin is at the back door
+
+A café can have a delivery entrance on Market Street and a public entrance on Pier Road. The result may point to the centre of the building. For a group arriving on foot, compare the storefront with the road on the map. If you drag the map to the public entrance, Velity clears the selected business and uses the new pin coordinates. Wait for the address to update before sharing.
+
+To send the named branch after inspecting the street, select the business again and confirm its name on the button. Send “Use the Pier Road door” as a separate message. That makes the street easier to [find later in chat](/messaging/search-a-chat/).

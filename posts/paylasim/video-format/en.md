@@ -22,6 +22,14 @@ A phone can play a video and still struggle to prepare it for upload. Keep the o
 
 If the short copy succeeds, export the intended sequence using those settings. For a [story](/sharing/first-story/), keep it within 60 seconds. A working ten-second sample doesn't guarantee the full recording will fit the file size or duration limits shown by the app.
 
+## A ten-second sample works but the full clip fails
+
+Make the next comparison at the point where playback went wrong. Suppose a 52-second school performance starts cleanly but loses sound at 00:42. Export 00:38–00:48 using exactly the settings from your first test. Listen to that interval in the original and the new copy.
+
+- If both are silent at the same moment, check the source recording and your editor’s audio tracks before converting again.
+- If only the exported copy loses speech, inspect the audio settings for that section.
+- If both sound right locally but only the full export fails in Velity, check the size warning and [space for temporary files](/sharing/storage/). Keep the same settings while testing a shorter cut.
+
 ## When another export won’t help
 
 A missing hardware encoder or unsupported operating system is a device limitation. If the warning concerns [storage or working memory](/sharing/storage/), address that first. If the file uploads and the post says [Processing](/sharing/processing/), check the existing publication before starting a new conversion.

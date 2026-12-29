@@ -21,9 +21,15 @@ Use the viewer list on the story you care about. If you shared an invitation, a 
 
 ## Interpret a drop between frames
 
-Say the invitation has 48 views, the map has 31 and the correction has 12. You can report 12 views for the correction. Subtracting 12 from 48 won't tell you exactly which 36 people missed it. The correction may have gone live later and the audiences may differ.
+Say the invitation has 48 views, the map has 31 and the correction has 12. You can report 12 views for the correction. Subtracting 12 from 48 won't tell you how many of the original viewers missed it. The correction may have gone live later and the audiences may differ.
 
 A like and a view are different signals. Neither confirms that somebody understood a change. For essential directions, send a message to the people affected and ask them to confirm.
+
+## Check overlap before you count missed updates
+
+Suppose Ada, Mina and Can saw the invitation. Mina and Efe saw the correction. The counts went from three to two, but **two** people from the original list are missing from the second one. Efe saw only the update.
+
+For a small team, open each active frame separately. Tap near the left edge to return to the invitation or the right edge to advance to the correction. Match usernames against the people you need to reach. Ask Ada and Can to confirm the gate in chat. Give Efe the start time too, since it appeared only on the invitation.
 
 ## Why the list might be missing
 

@@ -94,3 +94,20 @@ bot.on('command', preview)
 ```
 
 This fragment assumes the earlier `commands` array and `bot` client already exist. Include the definition once, before the existing call to setCommands replaces the menu. Send `/preview 3 North Club` and then `/help`. Expect one estimate and the normal help reply. If both estimates and help are missing, [inspect the registered names](/bots/command-list/) before changing the calculation.
+
+## Prove the handler waits for a failed reply
+
+A fake that always succeeds can hide a missing `return`. Append this independent case to `preview.test.mjs`. The simulated chat refuses the send, and the test expects that exact failure to reach the caller.
+
+```js
+test('propagates the send failure', async () => {
+  const failure = new Error('chat unavailable')
+  await assert.rejects(preview({
+    name: 'preview',
+    options: new CommandOptions(options, '2 Ada'),
+    reply: async () => { throw failure },
+  }), error => error === failure)
+})
+```
+
+Run `node --test preview.test.mjs` again. With the original eight rows you now have nine passing tests. If the handler catches the error and returns normally, the assertion fails. This matters because the [receiver acknowledges a completed handler](/bots/retry-key/). A swallowed error could leave a guest without an answer.

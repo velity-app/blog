@@ -17,7 +17,7 @@ During a roll call, twenty separate “received” replies can bury the original
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
-## Implementation
+## Add a check mark to the command message {#implementation}
 
 `react.mjs`
 
@@ -45,7 +45,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Try it
+## Locate the reaction on /seen {#try-it}
 
 ```sh
 node react.mjs
@@ -62,3 +62,9 @@ For a reversible test, add `await ctx.message.unreact('✅')` after the reaction
 ## Where to put the acknowledgement
 
 If the check means a booking succeeded, wait for the reservation to finish before reacting. If it only means the request arrived, explain how the final result will appear. Listening for [other people’s reactions](/bots/reaction-events/) requires its own subscription. Adding that subscription will not fix a failed outgoing reaction.
+
+## Separate a saved check-in from its visible mark
+
+Imagine a check-in desk where the entry is saved at 09:02 but the reaction request fails. The attendee sees no check and sends `/seen` again at 09:03. The two commands have different message IDs, so deduplicating by message alone would count two visits.
+
+For one visit per workshop, look up the workshop and participant together. If a record already exists, leave its original time intact and acknowledge the new command. Test with two commands from Ada and one from Bora. You want three marked messages and two attendees. This is the same [reservation rule as a repeated button tap](/bots/repeat-tap/).

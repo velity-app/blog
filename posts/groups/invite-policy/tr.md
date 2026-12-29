@@ -30,3 +30,14 @@ Sınıfın tamamını etkileyen kuralı değiştirmeden önce üç noktayı kont
 ## Yeni dönem kayıtlarını aç
 
 Yeni dönemde öğrenciler arkadaşlarını ekleyebilecekse yalnızca davet kısıtını kapat. Kişisel [gizlilik tercihleri](/privacy/group-invites/) geçerliliğini korur. Dönem bitince mevcut üyeleri ayrıca gözden geçir. Yeni davet kuralı eski katılımcıları çıkarmaz.
+
+## Öğrenciler yalnızca duyuru yapılan gruba arkadaş ekleyebilir mi?
+
+Yalnızca yazmayı kısıtladıysan ekleyebilirler. Ders programı için karar verirken yönetici olmayan bir öğrencinin hangi işlemleri yapabilmesini istediğine bak.
+
+- **Yazsın ve arkadaş eklesin** — İki kısıt da kapalı kalsın.
+- **Yazsın ama üye ekleyemesin** — Yalnızca üye eklemeyi kısıtla. Kapalı çalışma grubunda bu düzen kullanışlıdır.
+- **Üye eklesin ama yazamasın** — Yalnızca yazmayı kısıtla. Herkese açık seminer programı için uygun olabilir.
+- **Yalnızca duyuruları okusun** — Kayıtlı öğrencilere özel duyurularda iki kısıtı da aç.
+
+Bu seçenekler normal üyelerin yetkilerini belirler. Bir asistan hâlâ iki işlemi de yapabiliyorsa ayarları tekrar değiştirmeden önce [yönetici olup olmadığına](/groups/promote/) bak.

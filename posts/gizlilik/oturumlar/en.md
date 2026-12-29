@@ -34,3 +34,9 @@ You moved to a new phone on Friday and kept your tablet for drawing. The old pho
 ## Verify what remains
 
 Last use is a clue about activity. The time alone cannot identify who held the phone. If you cannot reconcile the times, use the [lost phone procedure](/privacy/lost-phone/). For [multiple accounts](/getting-started/add-account/), repeat the review on each affected profile. Removing a session from one profile tells you nothing about the other one.
+
+## Which session survives when you revoke the others?
+
+The device you use to confirm the action determines the result. Imagine three active sessions on a phone, a tablet and a replacement phone. If you choose **Revoke other sessions** on the tablet, only the tablet stays signed in. If you choose it on the replacement phone, only the replacement phone stays signed in.
+
+Before a trade-in, keep the replacement phone in hand. If your tablet also needs to stay connected, remove just the old phone’s row. Afterward, check for the two expected rows. A loading error or an empty list gives you no confirmation that the old session ended.

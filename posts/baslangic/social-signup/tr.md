@@ -28,3 +28,9 @@ Cihazında görünen sağlayıcı düğmesini kullan. Velity kayıt tamamlama fo
 Velity için ayrı bir parola belirle ve koşulları incele. Mevcut profilini bekliyorsan yeni kaydı tamamlamadan geri dönüp seçtiğin Google veya Apple hesabını kontrol et.
 
 Yeni parolan en az sekiz karakter olmalı. Düğme pasif kalırsa [kullanıcı adı sonucunu](/getting-started/handle/), adındaki simgeleri ve [doğum tarihini onayladığını](/getting-started/birthday/) kontrol et. Sözleşmeyi okuyup kabul ediyorsan kutucuğu işaretle. Başka bir cihazda aynı hesaba dönebilmek için seçtiğin sağlayıcıyı yeni kullanıcı adınla birlikte not et.
+
+## Önerilen kullanıcı adı hangi bilgileri açığa çıkarabilir?
+
+Sağlayıcı e-posta adresini ilettiğinde Velity, @ işaretinden önceki bölümden bir kullanıcı adı önerebilir. Örneğin `mina.atolye42@example.com` adresinden `mina_atolye42` çıkabilir. Adresindeki bölüm adı, mezuniyet yılı veya personel numarası böylece herkesle paylaştığın kullanıcı adına taşınabilir.
+
+Kaydetmeden önce öneriyi oku. Mina, kullanıcı adı için `mina_ciziyor`, [görünen adı](/getting-started/name/) için “Mina Atölye” seçebilir. Yeni yazımın uygunluk sonucunu bekle. İleride başka bir kayıt formunda yine `mina_atolye42` önerisini görmesi, `mina_ciziyor` hesabına girdiği anlamına gelmez.

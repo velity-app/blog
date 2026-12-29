@@ -28,3 +28,9 @@ Imagine a message saying “Your profile will close today. Send the code from yo
 ## Keep the report focused
 
 [Report the message](/privacy/report-message/) that asks for the code. “The sender claimed to be support and asked me to forward my login code” explains the problem without repeating the code itself. If you already shared it, review [active sessions](/privacy/sessions/) promptly and [change your password](/privacy/change-password/) if you disclosed it.
+
+## What if the sender only wants a screenshot?
+
+A screenshot of a [login email](/getting-started/login-code/) can give away the same digits as a typed reply. A request to “show that the email arrived” can have exactly that effect. Keep the inbox and the code out of the conversation.
+
+For example, a useful report can say “At 11:20 this account asked for a screenshot of my verification email after I declined to send the code.” Include the request itself by reporting that message. You can describe the sequence without forwarding the email. The [FTC’s explanation of verification-code scams](https://consumer.ftc.gov/consumer-alerts/2024/03/whats-verification-code-why-would-someone-ask-me-it) describes why even a convincing caller should never receive that code.

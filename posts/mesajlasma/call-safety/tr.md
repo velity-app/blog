@@ -26,3 +26,9 @@ Yalnızca görüşmeyi kapatmak için **Aramayı Sonlandır** düğmesini kullan
 **Şikayet et** arayan hesabın incelenmesine yönelik ekranı açar. Belirli bir sohbet mesajı önemliyse [o mesajı şikâyet et](/privacy/report-message/). Böylece hangi içeriğin incelenmesini istediğin anlaşılır. Engelleme tek başına şikâyet göndermez.
 
 Ortak gruplarda o kişinin mesajları görünebilir. Engellemenin başarısız olduğunu düşünmeden önce sohbet başlığını doğrula. Yanlışlıkla aynı adlı birini engellediysen [engeli kaldırmadan önce kullanıcı adını kontrol et](/privacy/unblock/).
+
+## Şikâyet ekranını açtın ama arama sürüyorsa
+
+**Şikayet et** seçeneği arayan hesapla ilgili formu açar. Formu açmak görüşmeyi bitirmez. Konuşmayı hemen kesmek istiyorsan arama düğmelerine dönüp görüşmeyi sonlandır. Neyi bildireceğine görüşme bittikten sonra da karar verebilirsin.
+
+Aramalar tekrarlanıyorsa günleri, yaklaşık saatleri ve ne olduğunu not et. Örneğin “Salı 19.15 civarında iki kez aradı. Aramamasını istedikten sonra 19.40’ta tekrar aradı” diye yazabilirsin. Başkalarıyla ilgili gereksiz ayrıntıları çıkar. Gönderdikten sonra aynı hesapla [şikâyetlerinin durumuna bak](/privacy/my-reports/). Engellenenler listesini ayrıca kontrol et.

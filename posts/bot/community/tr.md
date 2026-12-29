@@ -19,7 +19,7 @@ Bir editör ne kadar geriye gideceğine karar vermeden önce botların son yayı
 
 [Test botunu](/bots/first-bot/) hazırla. Bu örnek olay dinlemeyi başlatmadan API isteği yapar.
 
-## Uygulama
+## Son on bot gönderisini iste
 
 `community.mjs`
 
@@ -33,7 +33,7 @@ const page = await bot.community.posts.fetch({ limit: 10 })
 console.log('Items', page.items.length, 'More', Boolean(page.nextCursor))
 ```
 
-## Deneme
+## Sayfa boyutunu ve devam bilgisini oku
 
 ```sh
 node community.mjs
@@ -52,3 +52,16 @@ Akış yeniden eskiye sıralanır. Belirli bir bot için `authorId` kullan. [Son
 ## Hangi akışı okudun?
 
 Bu yönetici, isteği yapan hesaba görünür olan herkese açık bot yayınlarını getirir. Kişisel akışında farklı yazarlar olabilir. Eksik sonuç araştırmadan önce bildiğin herkese açık bir bot gönderisiyle karşılaştır. `receive: false` kullanıldığında kimlik bilgisi ilk API isteğinde sınanır. Gönderi altındaki konuşma için [yorumları gönderi kimliğiyle](/bots/community-replies/) ayrıca sorgula.
+
+## Soru alabilecek gönderileri seç
+
+Haftalık soru cevap seçkisi için yorumları açık son gönderileri say. Aşağıdaki kodu `fetch` çağrısından sonra ekle. Her konuşma için ayrı istek yapmadan elindeki sayfayı tarar.
+
+```js
+const open = page.items.filter(post => post.commentsEnabled)
+const illustrated = open.filter(post => post.media.length > 0)
+console.log({ sampled: page.items.length, open: open.length,
+  withMedia: illustrated.length })
+```
+
+On gönderinin yedisinde yorumlar açıksa ve bu yedinin ikisinde medya varsa “Yoruma açık yedi gönderinin ikisinde ek var” diyebilirsin. Bu sayı tüm bot yayınlarını temsil etmez. Yoruma açık bir gönderiye henüz kimse yazmamış olabilir. Seçki için gerçekten soru sorulmuş olması gerekiyorsa yorumları ayrıca getir.

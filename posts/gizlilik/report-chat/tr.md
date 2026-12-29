@@ -27,3 +27,9 @@ Bir satıcı reddetmene rağmen aynı tanıtımı üç kez yolluyor. Teklifler s
 En yakın nedeni seç. Örneğin “Salı günü ilk teklifi reddettim. Gönderene durmasını söyledikten sonra iki kopya daha geldi” yazabilirsin. Yalnızca konuşmada belirleyebildiğin olayları anlat. Diğer seçeneğinde açıklama zorunludur.
 
 Bir kez gönderip onayı bekle. Sohbet şikâyetinde kişiyi engelleme kutusu bulunmaz. Özel iletişimi durdurmak için sohbetten [engellemeyi](/privacy/block/) ayrıca incele. Kararı [Şikâyetlerim](/privacy/my-reports/) bölümünden takip et.
+
+## Grup şikâyetine kimlerin mesajları girebilir?
+
+Son mesajlar arasında senin yanıtların ve farklı üyelerin yazdıkları da bulunabilir. Kendinden gizlediğin, geri çekilmiş veya tek görüntülemelik iletiler inceleme kesitine girmez. Olay sırasının hâlâ kapsama sığıp sığmadığını değerlendirirken görebildiğin uygun mesajları say.
+
+Bir atölye grubunda aynı satıcının iki tanıtımı arasında dört kişi konuşmuş olabilir. Teklifi kimin yinelediğini ve hangi yanıtta durmasının istendiğini belirt. “Eğitmen yalnızca dersle ilgili soruları istedi, ardından aynı satıcı teklifi yeniden paylaştı” ifadesi sorunu “Herkes reklam yapıyor” cümlesinden daha iyi anlatır. Sorun yalnızca belirli bir yanıtsa doğrudan o mesajı seç.

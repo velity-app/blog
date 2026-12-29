@@ -28,3 +28,9 @@ Yakınına bir [konum kartı](/messaging/meeting-place/) ekle. Her sohbette tek 
 ## Eski planı değiştir
 
 Kapı değişirse tarihli bir düzeltme gönderip sabitle. **Sabitlemeyi kaldır** işlemi konuşmadaki güncel sabitlemeyi kaldırdığından önce üstte hangi mesajın olduğunu kontrol et. Tüm konuşmayı kendi kutunda yukarı taşımak için [Sohbeti sabitle](/messaging/pin-chat/) seçeneğini kullan.
+
+## Sabit duyuru gezi başlamadan neden kayboldu?
+
+Pazartesi günü cumartesi programını yedi günlüğüne sabitledin. Cuma günü başka bir yönetici malzeme listesini bir günlüğüne sabitledi. Malzeme listesi sabit alanda programın yerini alır. Bir gün dolunca eski program kendiliğinden geri gelmez. İlk buluşma noktasını [sohbette ara](/messaging/search-a-chat/) ve planın hâlâ geçerli olduğundan emin ol.
+
+Hem program hem malzeme listesi önemliyse tek bir özet gönderip gezi boyunca sabitle. İlk mesaj [geri alındıysa](/messaging/retract/) sabitlemesi de kalkar. Katılımcıları artık bulunmayan bir mesaja yönlendirmek yerine düzenleyenden yeni bir duyuru iste.

@@ -24,6 +24,12 @@ Make a two-second test recording. On the first attempt your phone may ask for mi
 2. Keep holding while the baker turns the tin over. Keep Velity in the foreground. Leaving the camera during recording can interrupt the capture.
 3. Let the loaf settle, then release to finish. The story camera stops at **60 seconds**. For a longer process, record the decisive moment separately.
 
+## Photos work, but holding the shutter does nothing
+
+Test the camera and microphone separately. Take one still, return to the story camera and hold the shutter until you see elapsed time next to the recording dot. If the still works but the timer never appears, check Velity’s **microphone** permission in device settings. A working camera preview only confirms that you can see the scene.
+
+A greyed-out **Flash** button has a different explanation. Velity disables it on the front camera and during capture. Finish recording, switch to the rear camera and wait for the preview before changing the light. Check reflective trays for glare before recording again.
+
 ## If the camera stays blank
 
 If you see the access screen, open device settings and review camera access for Velity. If the camera failed to start, use **Try again** or **Choose photo or video** to select an existing clip.

@@ -25,6 +25,12 @@ related:
 
 **Yayını durdur** görünüyorsa yayın işlemi başlamıştır. Bunu yalnızca yayınlamaktan vazgeçtiğinde kullan. Örneğin kaydın sonunda özel bir konuşma kaldığını fark etmiş olabilirsin. Durdurma isteğine yanıt gelmesini bekle ve sonucu profilinden kontrol et.
 
+## Kapakları aynı iki videoyu nasıl ayırt edersin?
+
+Provanın iki ayrı kurgusunu kaydettin. Biri alkışla bitiyor, diğerinin sonunda biri adresini söylüyor. Metin alanını hâlâ düzenleyebiliyorsan seçtiğin kaydı galeriden oynat. Hangisini seçtiğinden emin değilsen eki kaldırıp göndermeden önce [doğruladığın dosyayı seç](/sharing/video-format/).
+
+Gönderimden sonra işlem sonuçlanana kadar açıklama ve ekler kilitli kalabilir. Yayını durdurmaya çalıştığında tamamlanmış gönderi açılırsa gerçekten hangi sürümün yayımlandığına bak. Adres duyuluyorsa [yayımlanan gönderiyi kaldır](/sharing/delete-post/). Telefonda duran videoyu silmek yayını geri çekmez.
+
 ## Sonucu doğrula
 
 Gönderimden önce işlenen bir video hâlâ düzenlenebilir bir taslakta durabilir. Açıklamayı bitirip hazır olduğunda **Paylaş** seçeneğine dokun. Gönderinin taslağa döndüğü yazıyorsa yeniden onay vermeden [sorunlu ekleri kontrol et](/sharing/failed-post/).

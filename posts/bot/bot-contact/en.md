@@ -28,3 +28,9 @@ Return to **Message access** and tap **Stop bot**. Check that messages are disab
 ## What this changes for your group
 
 Stopping direct messages affects your contact with the bot. A group administrator manages [group permissions](/groups/bot-permissions/) separately. If you still see a bot reply to somebody else in the group after stopping it, check which conversation you are viewing before changing your settings again.
+
+## Check that access stayed off without starting the bot again
+
+You turned off private reminders, then received a notification with the bot’s name. Open the notification and check the conversation title. A message in **Saturday volunteers** belongs to the group. If the title is the bot’s own name, check when the message was sent and which account received it.
+
+Reopen the direct chat settings and inspect **Message access** without sending a test message. Sending a command to check whether a stopped bot responds can change the very permission you wanted to verify. If you use two accounts, repeat the check from the one that received the notification.

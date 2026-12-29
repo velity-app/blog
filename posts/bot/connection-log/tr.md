@@ -19,7 +19,7 @@ Alıcı `Attempt 1` yazıp sessiz kalıyor. Bu satır yeniden deneme kararını 
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Abonelikler girişte uygulanır.
 
-## Uygulama
+## Dinleyicinin bağlantı olaylarını kaydet
 
 `connection-log.mjs`
 
@@ -41,7 +41,7 @@ try {
 }
 ```
 
-## Deneme
+## Kısa bir ağ kesintisini gözlemle
 
 ```sh
 node connection-log.mjs
@@ -58,3 +58,20 @@ Geliştirme bağlantısı kullan. Geçici kesintide ready ile yeniden bağlanma 
 ## Süreç kapanıyorsa
 
 Dıştaki catch bölümü reddedilen girişte çıkış kodunu 1 yapar. Bu durumu ve hata adını kaydet. Başka alıcı açmadan önce yapılandırmayı denetle. İsteğin tamamını, anahtarı veya mesaj gövdesini günlüğe yazma. İki alıcı asıl sorunu gizleyebilir.
+
+## Kesintiden sonra ilk yeni mesajı ölç
+
+`TEST_CHAT_ID` değerine deneme sohbetinin kimliğini yaz. Oturum açmadan önce mevcut dinleyicilerin yanına bu ölçümü ekle. Bağlantıyı geri getirdikten sonra sohbete tam olarak `connection check` yaz. Önceden gönderirsen kuyrukta kalmış eski bir mesaj sonucu yanıltabilir.
+
+```js
+let offlineAt
+bot.on('disconnect', () => { offlineAt ??= performance.now() })
+bot.on('message', m => {
+  if (m.channel.id !== process.env.TEST_CHAT_ID) return
+  if (offlineAt === undefined || m.content !== 'connection check') return
+  console.log('Elapsed ms', Math.round(performance.now() - offlineAt))
+  offlineAt = undefined
+})
+```
+
+`8400` sonucu, kopmanın algılanmasıyla deneme mesajının teslimi arasında 8,4 saniye geçtiğini gösterir. Mesajı yazana kadar beklediğin süre de buna dahildir. Bu değer deneme için bir üst sınır verir, ağ gecikmesini ölçmek için uygun değildir. İşin bittiğinde geçici dinleyiciyi kaldır.

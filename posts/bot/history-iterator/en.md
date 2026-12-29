@@ -18,7 +18,7 @@ A coordinator needs the latest document shared in a chat full of pictures. Fetch
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
-## Implementation
+## Stop the history iterator at the first file {#implementation}
 
 `history-iterator.mjs`
 
@@ -52,7 +52,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Try it
+## Run /scan after sharing a document {#try-it}
 
 ```sh
 node history-iterator.mjs
@@ -69,3 +69,19 @@ Test with a photo more recent than a document. The `kind === 'file'` condition s
 ## An interrupted scan has no final answer
 
 Each page is authorized separately. If access changes after page one or a cursor repeats, let the error surface. Reporting “no file” would conceal an incomplete search. To resume manually, preserve the [last inspected message ID](/bots/older-page/) and the remaining budget.
+
+## Resume after checking 63 of 120 messages
+
+Imagine pausing after row 63. The second request may already have returned rows 51 through 100. Saving the last **downloaded** ID would skip rows 64 through 100. Save the ID of row 63 after inspecting it, together with the channel and the remaining 57 checks.
+
+```js
+const rest = ctx.channel.messages.iterate({
+  before: lastCheckedId,
+  limit: 120 - 63,
+})
+for await (const row of rest) {
+  if (row.attachments.some(a => a.kind === 'file')) return ctx.reply('File found')
+}
+```
+
+Resume inside a fresh command handler using its own `ctx`. The original delivery has ended, so its reply callback is no longer valid. This fragment assumes `lastCheckedId` belongs to this channel. A file in position 64 should be the first hit after resuming. To test with a smaller fixture, pause after two rows of a five-row scan and place the only file in the third row. Keep the same filters on both calls.

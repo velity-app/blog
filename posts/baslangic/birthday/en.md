@@ -27,3 +27,9 @@ Choose the year and month of birth, then check the day and confirm. If a date li
 Age changes on your birthday. If your thirteenth birthday is still ahead, wait until then to register. Use your real date even on a public account.
 
 For someone born on 12 June 2013, the age check returns 12 on 11 June 2026 and 13 on 12 June. Velity uses the UTC calendar day, so the change may come after local midnight. If the age is correct but Continue is still disabled, check your [username](/getting-started/handle/) and [display name](/getting-started/name/).
+
+## How does Velity count a leap-day birthday?
+
+Take someone born on 29 February 2012. On 28 February 2025 the month matches, but day 28 still comes before day 29. The age shown by the app is 12. On 1 March 2025 the month has advanced, so the same date of birth gives 13. Keep 29 February as the date you enter.
+
+There is a second boundary if your clock is ahead of UTC. At 01:00 on 1 March in a UTC+3 time zone, it is still 22:00 on 28 February UTC. Check the date again after the UTC day changes.

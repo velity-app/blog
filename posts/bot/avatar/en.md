@@ -17,7 +17,7 @@ A small venue logo looks clear in a design file but loses its name in a chat lis
 
 Set up a [test bot](/bots/first-bot/). This script calls the API without starting a receiver.
 
-## Implementation
+## Check the PNG and call setAvatar {#implementation}
 
 `avatar.mjs`
 
@@ -35,7 +35,7 @@ if (!png.length || png.length > 5 * 1024 * 1024)
 await bot.setAvatar(png, 'image/png')
 ```
 
-## Try it
+## Apply the logo to the test bot {#try-it}
 
 After review, run the following in a POSIX shell to apply the change. Without `UPDATE_AVATAR=yes` the script stops before calling the API.
 
@@ -54,3 +54,16 @@ Run `node -p "process.cwd()"` in the same terminal. Relative paths start there e
 ## Verify the public result
 
 Confirm the [bot username](/bots/bot-username/) before running the script. Inspect both the profile and a small chat row after the update. If the outer edge is clipped, add space around the symbol in the source image and export again.
+
+## Catch a mislabeled image before upload
+
+Add this immediately before `setAvatar`. It catches a common export mistake without a network call. A valid PNG starts with an eight-byte signature.
+
+```js
+const signature = Buffer.from('89504e470d0a1a0a', 'hex')
+if (!png.subarray(0, 8).equals(signature)) {
+  throw Error('Export the logo as PNG')
+}
+```
+
+Try the guard on a copy of a JPEG named `avatar.png` in a separate local script with only the file read and the check. It should stop with `Export the logo as PNG`. A truncated PNG can still pass, so open the exported file and inspect the transparent corners against both light and dark backgrounds.

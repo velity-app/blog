@@ -24,6 +24,12 @@ Her okurun bir yanıt seçmesi yeterliyse akışta anket aç. Kitap kulübü gel
 3. **1 saat**, **24 saat** veya **7 gün** seç. Başlangıçta 24 saat seçilidir. **Tamam** ile taslağa dön.
 4. Seçeneklerin üzerindeki soruyu oku. Düzeltmek için taslakta bir yanıta dokun. Liste ve süre doğruysa **Paylaş** düğmesini kullan.
 
+## Kitabı kim seçecek?
+
+Takipçilerine bir kitap önermek ile on iki kişi adına ücretli sipariş vermek farklı kararlar. Öneri için gönderiyi görenlerin oyunu alabilirsin. Sipariş vereceksen [kulübün grubunda sor](/groups/feed-or-group-poll/) ve adetleri ayrıca teyit et. Jane Eyre için beş oy çıkması, beş kişinin o kitabı tercih ettiğini gösterir. Aralarında kitabı zaten edinmiş olanlar bulunabilir.
+
+Sonuçlar yakın çıkabilecekse eşitlik kuralını sorunun sonuna ekle. “İki kitap aynı sayıda oy alırsa yarın 18.00’de yalnız o ikisi için bir saatlik ikinci bir anket açacağız.” Sipariş vermeden önce ikinci turun bitmesine de zaman bırak.
+
 ## Grafik düğmesi yoksa veya etkin değilse
 
 Ekli fotoğraflar veya devam eden bir gönderim düğmeyi devre dışı bırakabilir. Önce bu işlemi tamamla. Düğmenin görünmesi için oylama özelliğinin de kullanılabilir olması gerekir. Kitap kapaklarını ayrı bir gönderide paylaşabilirsin.

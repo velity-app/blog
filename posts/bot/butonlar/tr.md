@@ -75,3 +75,15 @@ Cuma ve cumartesi iki farklı atölyen olduğunu düşün. İki kart da `time` k
 ## Kart görünüyor ama dokununca yanıt gelmiyor
 
 `Intents.Interactions` aboneliğini kontrol et ve değişiklikten sonra yeniden başlat. Kimliği koddaki koşulla bire bir karşılaştır. Yeni bir kart gönder. Bir kartı düzenlemek veya geri çekmek eylemlerini devre dışı bırakır. Aynı kartta her kimlik benzersiz olmalı. 1–48 İngilizce harf, rakam, kısa çizgi veya alt çizgi kullan. Kayıt topluyorsan katılımcı eklemeden önce [ikinci dokunuşu ele al](/bots/repeat-tap/).
+
+## Cuma kartına cumartesi dokunulursa ne olmalı?
+
+Bir katılımcı cumartesi oturumu başladıktan sonra cuma kartına dönüyor. Cumartesi saatini gösterirsen yanlış salona gidebilir. Her kartın saat düğmesine ayrı kimlik ver ve eski `time` koşulunu şu satırlarla değiştir.
+
+```js
+if (ctx.custom_id === 'fri_time') return ctx.reply('Friday has ended')
+if (ctx.custom_id === 'sat_time') return ctx.reply('Saturday · 11:00')
+if (ctx.custom_id === 'time') return ctx.reply('Send /agenda for the current day')
+```
+
+Cuma kartında `fri_time`, cumartesi kartında `sat_time` kullan. Ters sırayla dene. Cumartesi, cuma, ardından tekrar cumartesi düğmelerine basınca iki aynı cumartesi yanıtının arasında cuma oturumunun bittiğini görmelisin. Son koşul, ilk sürümden kalmış ve gün bilgisi taşımayan etkin kartları karşılar.

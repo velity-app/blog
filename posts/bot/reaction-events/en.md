@@ -17,7 +17,7 @@ Two volunteers acknowledge a packing list with a thumbs-up. One then withdraws i
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. Subscriptions apply at login.
 
-## Implementation
+## Listen for changes to one emoji {#implementation}
 
 `reaction-events.mjs`
 
@@ -34,7 +34,7 @@ bot.on('reaction_update', (r) => {
 await bot.login(token)
 ```
 
-## Try it
+## Add and remove a thumbs-up {#try-it}
 
 ```sh
 node reaction-events.mjs
@@ -51,3 +51,19 @@ Repeat on message B. If your count mixes A and B, inspect the key used for the l
 ## Make repeated events harmless
 
 For each target, add `r.user.id` to a set on addition and delete it on removal. Repeating either operation leaves the same membership. Starting from an empty set midway through a discussion misses earlier reactions. For the opposite direction, learn to [send a reaction](/bots/react/).
+
+## Test duplicate deliveries and a late removal
+
+Put this sequence in `roll-call.mjs` and run `node roll-call.mjs`. Each pair represents the user ID and `added` flag for one message after the emoji check.
+
+```js
+import assert from 'node:assert/strict'
+const present = new Set()
+for (const [id, added] of [['Ada', true], ['Ada', true], ['Bora', true], ['Ada', false]]) {
+  if (added) present.add(id)
+  else present.delete(id)
+}
+assert.deepEqual([...present], ['Bora'])
+```
+
+A counter that blindly adds or subtracts one would end at two. The set contains only Bora. Now reverse Ada’s last two **different** actions. A removal followed by an addition should leave Ada on the list. A set tolerates repeated actions but cannot repair an incorrect event order. Keep changes to the same list in order when [processing jobs concurrently](https://github.com/velity-app/velity-bot-node#delivery-and-recovery).

@@ -28,3 +28,9 @@ Kartta açılış hatası görüyorsan bağlantıya ve kartın son durumuna bak.
 ## İkinci kez bakmak gerekiyorsa
 
 Talimatlar için [normal belge](/messaging/document/) ya da metin özeti gönder. Tek görüntüleme Velity içindeki tekrarı sınırlar. Birinin kopya almayacağı garanti edilemeyeceğinden yalnızca alıcıya göstermekte sakınca görmediğin içerikleri paylaş.
+
+## Grupta fotoğrafı ilk açan herkesin hakkını kullanır mı?
+
+Velity her alıcının görüntülemesini ayrı kaydeder. Ceketin fotoğrafını Ada ve Efe’nin olduğu bir gruba gönderdiğini düşün. Ada 09.00’da açtığında kendi hakkını kullanır. Medya hâlâ erişilebiliyorsa Efe daha sonra açabilir. Ada aynı hesapla başka telefona geçse de ikinci bir hak kazanmaz.
+
+Renkleri sonradan karşılaştıracaksan gönderen olarak fotoğrafın aslını sakla. Kendi gönderdiğin fotoğrafı alıcı gibi açıp kontrol edemezsin. Ceketi yalnızca Ada görsün istiyorsan göndermeden önce onunla özel sohbetini seç. Tek görüntüleme, grupta fotoğrafı görebilecek kişi sayısını bire indirmez.

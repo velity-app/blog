@@ -14,8 +14,14 @@ Hafta sonu atölyesinin kapısını sen ve Deniz açacaksınız. Önce ikinizin 
 ## İlk sohbeti kur
 
 1. **Mesajlar → Grup oluştur** ekranında **Atölye · 18 Mayıs · Kurulum** gibi bir ad yaz. Ad için 60, açıklama için 500 karakterin var. Adres tarifini açıklamaya taşı.
-2. Kendin dışında en az bir kişiyi seç. İlk listede takip ettiğin hesaplar var. Deniz’i göremezsen kullanıcı adıyla ara. Seçim ekranından ayrılmadan önce işaretli isimleri gözden geçir.
+2. Kendin dışında en az bir kişiyi seç. Önerilerde takip ettiğin hesapları ve özelden yazıştığın kişileri görebilirsin. Deniz’i göremezsen kullanıcı adıyla ara. Seçim ekranından ayrılmadan önce işaretli isimleri gözden geçir.
 3. **Grup oluştur** yanındaki sayı seçtiğin hesapları gösterir. Bir kişi seçtiğinde seninle birlikte iki kişilik bir sohbet açılır.
+
+## Üye listesini onaylayınca grup hemen açılır mı?
+
+Yeni grupta **Onayla** seni kurulum formuna döndürür. Üye listesini hâlâ değiştirebilirsin. Deniz’in yanında yanlışlıkla iki konuk işaretlediysen **Üye ekle** ekranını tekrar aç, konukların seçimini kaldır ve onayla. **Grup oluştur** düğmesine dokunmadan önce seçili kişi sayısının bire düştüğüne bak. Formdan yanlışlıkla çıkarsan **Düzenlemeye devam et** seçeneğini kullan.
+
+Grubu kurduktan sonra aynı ekrandan [doğrudan üye ekleyebilirsin](/groups/add-members/). Hazırlık sırasında yalnızca ekibin bilmesi gereken ayrıntıları konuşacaksan konuklara ayrı bir duyuru grubu aç. Kapı şifresini iki grubun da açıklamasına yazma.
 
 ## İki izni ayrı ayrı belirle
 

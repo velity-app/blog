@@ -17,6 +17,12 @@ Arşivin özeldir. **Anıyı paylaş** seçeneği belirli bir içeriği başka b
 2. Anıyı tek başına incele. Üç hikâye paylaştığın bir günde tek küçük görsel olabilir. **Anı seçenekleri** bölümüne geçmeden günü açıp gerçek kareyi kontrol et.
 3. Hikâye kutucuğuna basılı tut veya seçeneklerini aç. **Anıyı paylaş** seçeneğini kullan. Onaylamadan önce telefonun paylaşım ekranındaki ve hedef uygulamadaki mesajı incele.
 
+## Güne basılı tutunca neden başka bir anı çıkıyor?
+
+Takvimde bir gün birden fazla gönderiyi temsil edebilir. Tarihe basılı tuttuğunda filtreye uyan en yeni kaydın seçenekleri açılır. Sabah programı paylaşıp akşam bir teşekkür yazısı yayımladığını düşün. İkisi de sonuçlarda görünüyorsa güne basılı tutmak teşekkür yazısını seçer.
+
+İki kaydı da incelemek için tarihe kısaca dokun. Program yayındaki bir gönderiyse sabahki gönderiyi açıp kendi paylaşım seçeneklerini kullan. Süresi dolmuş bir hikâyeyse **Hikâyeler** altında programın kendi kutucuğunu bulup ona basılı tut. Önerilen mesajda hâlâ akşamki yazı varsa paylaşımı iptal et.
+
 ## Gerçekte ne gönderilir?
 
 Açıklamalı bir gönderide Velity metinle birlikte **ilk** medya öğesinin bağlantısını ekleyebilir. Sırasıyla konferans kartı, harita ve sahne fotoğrafı içeren bir gönderi düşün. Haritayı göndermek isterken ilk bağlantı karta çıkabilir. İptal edip haritayı kendi galerinden bul.

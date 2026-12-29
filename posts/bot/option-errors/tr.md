@@ -19,7 +19,7 @@ Bir matbaa etiket ölçülerini milimetre olarak alıyor. Müşteri `6 blue` yaz
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
-## Uygulama
+## Doğrulama hatalarını seçenek adına göre oku
 
 `option-errors.mjs`
 
@@ -66,7 +66,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Deneme
+## Geçerli genişlik ve hatalı yükseklik dene
 
 ```sh
 node option-errors.mjs
@@ -83,6 +83,17 @@ Serbest giriş mümkünse `/box 6 blue` dene. Hata listesinde height görünür.
 ## Hatayı düzeltme önerisine dönüştür
 
 `height` için “İkinci ölçüyü tam milimetre olarak gir, örneğin /box 6 4” diyebilirsin. Yanıta mm² birimini ekle. Matbaa kesirli ölçü almaya başlarsa hesaplamayı değiştirmeden önce alan türünü değiştir ve [ondalık biçimleri dene](/bots/decimal/).
+
+## Alanlar eşit olduğunda iki ölçüyü de göster
+
+6 × 4 ile 3 × 8 etiketlerin ikisi de 24 mm² alan kaplar. İlki 7 mm genişliğinde ve 5 mm yüksekliğinde bir rozete sığar, ikincisi taşar. Tasarımı döndüremeyen bir yazıcı için başarı yanıtını şu kontrolle değiştir.
+
+```js
+if (w > 7 || h > 5) return ctx.reply('Maximum 7 mm wide × 5 mm high')
+return ctx.reply(w + ' × ' + h + ' mm · ' + w * h + ' mm²')
+```
+
+Sırasıyla `/box 6 4`, `/box 3 8` ve `/box 4 6` gönder. Yalnızca ilki sığar. Son durum, sadece çarpımı sınadığında gözden kaçacak bir hatayı, genişlik ve yüksekliğin yer değiştirmesini yakalar.
 
 ## Giriş yapmadan ayrıştırıcıyı sına
 

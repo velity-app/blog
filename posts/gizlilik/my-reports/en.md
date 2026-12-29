@@ -29,3 +29,9 @@ On Monday you reported [a message](/privacy/report-message/). On Tuesday you rep
 An eligible report card can offer an appeal directly. Tapping it submits the request, so confirm the date and type first. An [appeal against an action on your own account](/privacy/appeal/) has a different form with an explanation field.
 
 If the list is empty, check which profile sent the report. Decisions affecting your own account appear in Account status.
+
+## What can I learn from a resolved report?
+
+A finding describes the review of the item on that card. It doesn’t tell you the other person’s full account status. A decision on a single message can coexist with an open review of a conversation. Also check whether the alert you dismissed concerned a report you sent or an action on your own content.
+
+For example, a message card says **Violation found**, but you still see the sender in a shared group. You can record the outcome and separately decide whether to [block private contact](/privacy/block/). If the alert instead concerns a restriction on your posts, read its dates in [Account status](/privacy/account-status/).

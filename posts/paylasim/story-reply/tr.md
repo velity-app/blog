@@ -17,6 +17,12 @@ Hikâye yanıtı izlediğin kareyle ilişkilidir. Hikâye sohbetten açılamaz h
 2. **Hikâyeye mesaj gönder…** alanına dokun. Yazarken hikâye duraklar. “Gün batımı yürüyüşüne istasyondan mı, parkurun kuzey girişinden mi başladın?” gibi açık bir soru yaz.
 3. Bir kez gönder ve **Mesaj gönderildi** yazısını kontrol et. Sohbeti açıp mesajı ve hikâye bağlantısını birlikte incele.
 
+## Yanıtın yürüyüş rehberine mi yoksa sıradaki kişiye mi gitti?
+
+Oynatma bir hesabın son hikâyesinden başka birinin ilk hikâyesine geçebilir. Göndermeden önce adı yanlış görürsen alanı temizle ve parkur videosuna dön. Kullanıcı adını kontrol ederken görüntüye basılı tutarak hikâyeyi duraklat. Parmağını kaldırıp o karenin mesaj alanına dokun.
+
+Soruyu gönderdiysen **Mesajlar** bölümünden kime gittiğine bak. Doğru kareye ikinci kez yanıt vermek ilk mesajı silmez. Yanlış kişiye bilgi verdiysen yeni ayrıntılar eklemeden önce [o mesajı geri alma](/messaging/retract/) seçeneğinin hâlâ kullanılabilir olup olmadığına bak.
+
 ## Hata görürsen ne yapmalısın?
 
 Boş veya yalnızca boşluklardan oluşan bir yanıt gönderemezsin. Önceki yanıtın gönderimi sürüyorsa bekle. Deneme başarısız olur ve yeni bir mesaj yazmaya başlamazsan metnin tekrar görünebilir. Soruyu yinelemeden önce sohbeti kontrol et.

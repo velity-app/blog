@@ -17,7 +17,7 @@ Bir çekim ekibi her işten önce aynı kontrol listesini istiyor. Dosyayı meti
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
-## Uygulama
+## Listeyi bellekte baytlara dönüştür
 
 `text-file.mjs`
 
@@ -53,7 +53,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Deneme
+## /checklist ile gönderilen belgeyi aç
 
 ```sh
 node text-file.mjs
@@ -70,3 +70,18 @@ Gelen belgeyi aç. Mesajdaki `checklist.txt` açıklamadır. Mobil istemci belge
 ## Yükleme başarılı ama gönderim başarısızsa
 
 Dönen dosya referansını bekleyen gönderimle sakla. Sonuç belirsizse ilk işlemi aynı referansla tekrarla. Ayrı bir çekim için yeniden yükle. Ekibin bir de mekân notuna ihtiyacı varsa [iki dosyayı birlikte ekle](/bots/two-files/).
+
+## Türkçe karakterli listeyi dosya oluşturmadan sına
+
+Bunu `encoding.mjs` dosyasına kaydedip `node encoding.mjs` çalıştır. Satır sonu bir bayt, Ş harfi UTF-8 ile iki bayt yer kaplar. Boyutu metnin uzunluğuyla denetlersen bayt sınırını aşan bir dosya kontrolden geçebilir.
+
+```js
+import assert from 'node:assert/strict'
+const text = ['1. Check camera', '2. Şarj kablosunu götür'].join('\n')
+const bytes = Buffer.from(text, 'utf8')
+assert.equal(bytes.length, text.length + 3)
+assert.equal(bytes.toString('utf8'), text)
+assert.equal(bytes.at(15), 10)
+```
+
+`Buffer.from` çağrısında `utf8` yerine `ascii` dene. Sözcükler ilk bakışta benzer görünse bile dosyadan geri okunan metin eşitlik denetiminden geçmez. Dönüşümdeki kaybı yakalamak için beklenen değer olarak özgün metni kullan.

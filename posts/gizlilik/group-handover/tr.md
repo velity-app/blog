@@ -27,4 +27,15 @@ Sahibi olduğun toplam grup sayısını oku. Yirmiden fazlaysa kalanlar için so
 
 ## Toplamları karşılaştır
 
-23 gruptan 21’inde teklif kabul edildiyse başka değişiklik olmadığında iki grup kalmalı. [Silme istemeden önce](/privacy/delete-account/) bu iki grubu da belirle. Sahibi olduğun gruplar kurtarma süresinden sonra kapanır. Koruyacağın bir grupta onay bekleniyorsa dur ve önce devri tamamla.
+23 gruptan 21’inde teklif kabul edildiyse başka değişiklik olmadığında iki grup kalmalı. [Silme talebi oluşturmadan önce](/privacy/delete-account/) bu iki grubu da belirle. Sahibi olduğun gruplar kurtarma süresinden sonra kapanır. Koruyacağın bir grupta onay bekleniyorsa dur ve önce devri tamamla.
+
+## İki grubun adı tamamen aynıysa nasıl ayırt ederim?
+
+İki grubun adı da “Seramik” olsun. Biri devam eden cumartesi sınıfı, diğeri bitmiş yaz kursu. Her devir teklifinin yanına **Grup bilgisi** ekranından doğrulayabileceğin bir ayrıntı yaz. Eğitmenin tam kullanıcı adını kullanabilirsin.
+
+| Grup | Ayırt edici bilgi | Kontrol edilecek nokta |
+| --- | --- | --- |
+| Cumartesi | `@seda_art` grupta üye | Teklif gitti, sahip rozeti hâlâ sende |
+| Yaz | Yeni sahip `@ali_clay` | Toplamın bir azaldığını kontrol et |
+
+İki teklif de cuma günü gitmiş ama yalnızca Ali kabul etmişse cumartesi sınıfı hâlâ senin hesabına bağlıdır. Silmeyi onaylamadan önce bu satırı sonuçlandır. “Ben devralırım” mesajı anlaşmayı gösterir. Devrin gerçekleştiğini rozetten doğrula.

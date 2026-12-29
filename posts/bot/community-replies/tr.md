@@ -19,7 +19,7 @@ Bir atölye duyurusunda ziyaretçinin sorusu ve botun yanıtı var. Botların ya
 
 [Test botunu](/bots/first-bot/) hazırla. Bu örnek olay dinlemeyi başlatmadan API isteği yapar.
 
-## Uygulama
+## Son görünür gönderinin yorumlarını getir
 
 `community-replies.mjs`
 
@@ -39,7 +39,7 @@ if (post) {
 } else console.log('No posts')
 ```
 
-## Deneme
+## Görünen yanıt sayısını yorumla
 
 ```sh
 node community-replies.mjs
@@ -56,3 +56,15 @@ Betik çalışma anında en yeni görünür gönderiyi seçer. Arada başka bot 
 ## Gönderi mi yok, yanıt mı?
 
 `No posts` ikinci sorgunun hiç çalışmadığını gösterir. Sıfır yazılması ise bir gönderinin seçildiğini ve sayfada görünür yorum gelmediğini anlatır. Diğer sayfalarda imleçle birlikte `postId` değerini koru. Gerçek bir etikete yanıt vermek için teslim sırasında [commentMention](/bots/comment-reply-bot/) kullan.
+
+## Ziyaretçi yorumlarını ve doğrudan yanıtları ayrı say
+
+`if (post)` bloğunda, `replies` geldikten sonra iki ayrı sayım yap. `bot` alanı yazarı, `replyToId` ise yorumun konuşmadaki yerini belirtir.
+
+```js
+const visitorComments = replies.items.filter(c => !c.bot).length
+const nested = replies.items.filter(c => c.replyToId !== null).length
+console.log({ visitorComments, nested })
+```
+
+Bir ziyaretçi otoparkı sorsun, bot yanıtlasın ve ziyaretçi botun yanıtının altına ikinci bir soru yazsın. Sayfada yalnızca bu üç kayıt varsa `visitorComments: 2` ve `nested: 2` görürsün. İkinci soru iki sayımda da yer alır. Sayıları toplarsan kişi sayısını da yorum sayısını da bulamazsın.

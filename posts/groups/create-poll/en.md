@@ -30,3 +30,11 @@ Use clear labels like “Pier Café · outside” and “Park Hall · indoors”
 Members need permission to send in the group to vote. Check [posting restrictions](/groups/announcements/) if their choices fail to stick. Once there are votes, **View votes** reveals who chose each option. Avoid collecting confidential responses.
 
 Writing “Tuesday at noon” in the question does not start a timer. Return as the author to [end the poll](/groups/end-poll/) at that time.
+
+## Repair two options that mean the same thing
+
+You spot “Park Hall” and “Park Hall · indoors” on the same card after two people have voted. Simply adding those votes together would hide a problem. One guest thought the shorter label meant a terrace. Ask the sender to close that card, explain the mix-up and send a new poll with distinct options.
+
+> Please vote again on this card. Park Hall has indoor seating only. Pier Café has outdoor seating only. We’ll use the results here at noon.
+
+[Reply to the original poll](/messaging/reply/) to direct people to the replacement. Count only the new responses so returning voters don’t get a second vote.

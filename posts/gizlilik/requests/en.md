@@ -28,3 +28,9 @@ You have five books to exchange. You want to hear from new readers over the week
 With People I follow selected, a follower you do not follow back cannot send a new request. If you already accepted their request, the two of you can keep using that conversation.
 
 A pickup arranged in an accepted conversation is a poor test of a first-contact filter. For unwanted direct contact from one person, review [blocking](/privacy/block/). For too many alerts from a useful chat, [mute it](/messaging/mute/) without closing requests to other readers.
+
+## Why did one introduction go straight to a chat?
+
+With **Everyone** selected, compare two readers who have never messaged you. You already follow Leyla. You have no connection with Ali. Leyla’s first message can go straight to a conversation. Ali’s arrives as a request for you to review. If Ali says he can’t send a second message, look for his [pending introduction](/messaging/pending/) before adjusting the filter.
+
+There is one more consequence when you close the exchange. Switching to **Nobody** can also prevent a [new call](/privacy/call-privacy/) from a reader with an accepted chat. Send the pickup details in that conversation while you still have their attention.

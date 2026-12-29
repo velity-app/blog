@@ -17,7 +17,7 @@ Vapur ekibi devir notlarında North Pier geçen yerleri arıyor. Düzenli ifadel
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
-## Uygulama
+## Mesaj geçmişinde North Pier ifadesini ara
 
 `literal-search.mjs`
 
@@ -49,7 +49,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Deneme
+## Eşleşmenin hangi sayfada olduğunu kontrol et
 
 ```sh
 node literal-search.mjs
@@ -68,3 +68,19 @@ Başka kayıt olmayan sohbette örnek ilk satırı saymalı. Sorguyu `North.*Pie
 ## Aynı notu iki kez sayma
 
 İki yer adı da geçerliyse ayrı ayrı ara ve saymadan önce mesaj kimliklerini tek kümede birleştir. Bir not iki adı da içerebilir. İki sorguda aynı [zaman aralığını](/bots/time-window/) kullan. Kesin toplam gerekiyorsa dolu sayfadan sonra devam et.
+
+## İki yer adını mesaj metnini saklamadan birleştir
+
+İskelenin eski adı North Pier, yeni adı Blue Dock. Boş bir deneme sohbetine her ad için bir mesaj ve “North Pier is now Blue Dock” yazan bir duyuru gönder. İlk aramayı ve yanıtı şu kodla değiştir.
+
+```js
+const ids = new Set()
+const until = Date.now()
+for (const query of ['North Pier', 'Blue Dock']) {
+  const page = await ctx.channel.messages.search({ query, until, limit: 20 })
+  for (const row of page) ids.add(row.id)
+}
+return ctx.reply('Distinct messages in sample: ' + ids.size)
+```
+
+İki sorgu da ikişer mesaj bulur ama birleşimde üç mesaj vardır. Sorgulardan biri sınıra ulaşırsa sonuç yalnızca bir örneklemdir. İki istek arasına giren yeni bir duyuru tek tarafta sayılmasın diye üst zaman sınırını ikisinden önce belirle.

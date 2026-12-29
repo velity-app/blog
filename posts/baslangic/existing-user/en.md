@@ -30,3 +30,9 @@ Suppose you install Velity on a new phone for a club you already run. The keyboa
 If you remember the address but no longer know the password, start the reset from that screen. A reset request needs the registered email even if you normally sign in by username.
 
 Search your own inboxes for previous Velity correspondence. Start a [password reset](/getting-started/reset-password/) from the app with the matching address. Once signed in, compare the handle and an older post before telling members that you are back. A brand new, empty profile is a reason to recheck the account selection.
+
+## Two profiles have the same club name. Which one is mine?
+
+Imagine both profiles say “Riverside Runners” and use the same blue logo. The last event flyer lists `@riverside_run`, but the old phone shows `@riverside_juniors`. Look for a post unique to the team you manage, such as the juniors’ race timetable. An old flyer alone can be misleading if someone [changed the username](/getting-started/rename-user/).
+
+Once you find the right account, keep that session open while signing in on the new phone. Check that both phones show the same handle and timetable. Only then [sign out on the old device](/getting-started/logout/) if you are handing it over.

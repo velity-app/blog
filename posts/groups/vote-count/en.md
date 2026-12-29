@@ -30,3 +30,9 @@ Each percentage is rounded separately. Three equally popular options each show 3
 ## Check before reserving seats
 
 [Multiple answers](/groups/availability/) let people appear in several lists. In a single-choice poll, each current vote represents one account. Until the author [ends voting](/groups/end-poll/), anyone eligible can [change their response](/groups/change-vote/). Check the final names for the selected session before ordering tickets.
+
+## Can you cover everyone with two sessions?
+
+Using the same results, Monday plus Tuesday gives five selections. Ada appears twice, so four people can attend at least once. Tuesday plus Wednesday gives four selections, but Can appears twice. That pair covers only Ada, Can and Mel. Efe has no session.
+
+For two rooms with two seats each, assign Efe and Ada to Monday, then Can and Mel to Tuesday. Ask Ada to confirm Monday before booking. If Ada chooses Tuesday instead, you still reach four people across the dates, but Tuesday would need **three seats**. That’s a capacity problem the vote bars can’t show.

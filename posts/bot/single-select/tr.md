@@ -17,7 +17,7 @@ Cumartesi sahilde iki ekip buluşacak. Fotoğrafçılar parkın doğu kapısın�
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
-## Uygulama
+## Tek seçimi yol tarifiyle eşleştir
 
 `single-select.mjs`
 
@@ -63,7 +63,7 @@ bot.on('interaction', (c) => {
 await bot.login(token)
 ```
 
-## Deneme
+## Park için giriş bilgisini kontrol et
 
 ```sh
 node single-select.mjs
@@ -80,3 +80,17 @@ Menüden `select` türünde etkileşim gelir. Hangi satıra dokunursan dokun `cu
 ## Yalnız bir satır yanıt veriyorsa
 
 Çalışan satır etkileşimlerin bota ulaştığını gösterir. Yanıt vermeyen seçeneğin kimliğini koddaki değerle büyük küçük harf dahil karşılaştır. Eski bir kimliği kaldırdıysan hiçbir koşul eşleşmediğinde kullanıcıdan `/venue` komutunu yeniden açmasını iste. İki hedef için [çoklu seçime geç](/bots/multi-select/).
+
+## Menüyle yol tarifini birlikte güncelle
+
+Bir gönüllü seçeneklere kafeyi ekleyip yanıtı unutmuş olsun. Seçeneklerle tarifleri dinleyicilerin üstünde tek listede tut. Bileşenin `options` alanına `places.map(({ id, label }) => ({ id, label }))` ver. Böylece menüye yalnızca gereken iki alanı gönderirsin.
+
+```js
+const places = [
+  { id: 'park', label: 'Park', directions: 'East gate' },
+  { id: 'pier', label: 'Pier', directions: 'Dock 2' },
+  { id: 'cafe', label: 'Café', directions: 'Terrace entrance' },
+]
+```
+
+Etkileşim türünü ve kimliğini denetledikten sonra `const stop = places.find(p => p.id === c.values.choice)` ile durağı bul ve `return c.reply(stop?.directions ?? 'Open /venue again')` yaz. Kafeyi listeden kaldırıp eski kartı tekrar dene. Eski seçenek artık kullanıcıyı güncel menüye yönlendirir.

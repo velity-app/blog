@@ -24,6 +24,12 @@ Suppose a picture you just took opens in the editor but last year's holiday phot
 
 If you get an access warning for every photo, review the app's photo and video permissions in device settings. Grant access to the items you intend to use, then reopen the picker.
 
+## Which file should you choose when both thumbnails match?
+
+You have a 45-second rehearsal and a 12-second cut with the same opening frame. The gallery can show both even if only the short version is on the phone. Check duration first, then play the moment that distinguishes them. For example, the final bow at 00:39 identifies the longer take.
+
+If you download the long version, open the picker again. Verify the last few seconds before adding a caption that promises the full performance. If the 12-second cut opens and the 45-second one still fails, keep the working copy and test a [short export from the end of the original](/sharing/video-format/).
+
 ## Follow the next warning
 
 If the file opens but preparation fails, check [available storage](/sharing/storage/) or [video compatibility](/sharing/video-format/). If the draft mentions a seven-day limit, [replace the expired upload](/sharing/expired-draft/) even if the local original works.

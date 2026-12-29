@@ -10,7 +10,7 @@ Bir konferans grubunda iki botun da `/room` komutu olduğunu düşün. `@program
 
 Buradaki adlar örnek. Kendi grubunda [eklenmiş botların](/groups/add-bot/) sunduğu komutlar ve istedikleri bilgiler farklı olabilir.
 
-## Alıcıyı gönderirken seç
+## Göndermeden önce alıcıyı seç
 
 1. Grup sohbetinde yeni, boş bir mesaj aç. `/` yaz. Komutların yanında botların kullanıcı adları görünür.
 2. `/ro` yazarak listeyi daralt. İki `/room` satırını kullanıcı adı ve açıklamasına göre karşılaştır. Oturum adına göre salon arayan `@program` satırına dokun.
@@ -24,6 +24,12 @@ Gruptaki botun tam kullanıcı adını biliyorsan [komutta doğrudan belirtebili
 `/room` yazıp devam ettiğinde uygulama hangi botu seçtiğini soruyorsa metni baştan yazma. İlgili satıra dokun, ardından yazdığın bilgilerin hâlâ doğru olduğunu kontrol et. Komut adını değiştirirsen önceki seçime güvenme. Yeni komut için alıcıyı yeniden kontrol et.
 
 Menüde `/room` ile `/rooms` birlikte görünüyorsa bunlar farklı komutlardır. Harfleri yazarken menü aynı başlangıca sahip adları gösterir. Tam adı yazıp boşluk bıraktığında o komutun bilgilerini girmeye başlarsın.
+
+## Program botundan oturum yerine kat bilgisi geldiyse
+
+Sorduğun soruyla gelen yanıtın türünü karşılaştır. “İkinci kat” yanıtı muhtemelen mekân sorgusunun çalıştığını gösterir. “Salon B adlı oturum bulunamadı” ise program botuna salon adını vermiş olabileceğini düşündürür. İki yanıt da mesajın ulaştığı bot açısından doğru olabilir.
+
+Yeni bir mesajda iki işlemin alıcısını açıkça yaz. Bu örnekte önce `/room@program Fotoğraf atölyesi` gönder. Gelen salon adını aynen kullanarak `/room@mekan Salon B` yaz. Atölye farklı saatlerde tekrarlanıyorsa ve program botu iki salon döndürürse yol tarifi istemeden önce görevliyle başlangıç saatini netleştir.
 
 ## Menü görünmüyorsa
 

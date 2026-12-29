@@ -32,3 +32,9 @@ Aynı kurs için iki afiş yayımladığını düşün. İlkinde **Salı 18.00**
 [Özel arşivinde](/sharing/archive-state/) fotoğraf artık açılmasa bile silinen içeriğin kaydı kalabilir. Kaydın görünmesi, takipçilerinin gönderiyi görebildiği anlamına gelmez. Dosyayı geri almak için bu kayda güvenme.
 
 Yanlış saati sohbette de duyurduysan oraya ayrıca düzeltme gönder. Gönderinin silinmesi ekran görüntülerini veya kopyalanmış programları güncellemez.
+
+## Yanlış tarih bir alıntıdaysa hangi gönderiyi silmelisin?
+
+Tarihi kimin yazdığına bak. Stüdyo asıl duyuruda çarşamba gününü doğru yazmış ama kulübün alıntının üstüne “Salı görüşürüz” eklemiş olsun. Kulüp hesabından kendi alıntılı gönderini sil. Stüdyonun doğru duyurusu yerinde kalır.
+
+Peki ya hata tersiyse? Kulübün açıklaması doğru ama stüdyonun afişinde hâlâ salı yazıyorsa alıntını silmek afişi düzeltmez. Stüdyoya haber ver. Tarih, saat ve salon bilgisini içeren [ayrı bir düzeltme yayımla](/sharing/new-post/). Daha sonra yeniden alıntı yapacaksan önce kaynağı açıp güncel afişi seçtiğini kontrol et.

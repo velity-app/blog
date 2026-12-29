@@ -31,6 +31,14 @@ In the group chat, choose **Add attachment → Poll**, enter three dates and ena
 
 Deniz can operate the projector on Thursday or Friday. Ada can unlock the hall only on Friday. Two volunteers are available only on Thursday. Thursday wins three votes to two, but Friday is the only day both essential people can attend. When you [compare names](/groups/availability/), remember those five selections came from four people.
 
+## Which vote should you run first?
+
+If the club has already booked Friday, start with the crew. A missing projectionist could rule out the entire evening before you ask followers to choose a film. If the three films are available on different dates, ask the crew about each of those dates first. Put only the films you can actually show in the feed poll.
+
+If all three films are available every night and the crew can cover several dates, the public vote can run first. Keep the decision clear in the announcement.
+
+> You picked the film with 12 of 30 votes. The crew confirmed Friday, June 12. Doors open at 19:00 at West Hall.
+
 ## If you started with the wrong poll
 
 A crew member who picked Friday in a feed poll cannot add Thursday to a recorded vote. Open a fresh availability poll in the crew chat. Keep the responses separate from the earlier vote because the same person may have answered both.

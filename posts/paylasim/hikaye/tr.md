@@ -30,3 +30,9 @@ Velity hikâyeyi **9:16** oranında dikey bir alana yerleştirir. Giriş kapıs�
 3. Paylaşmak için kaydır. Kendi hikâyeni açıp sonucu kontrol et. Bağlantı kesilirse [bekleyen yayını tamamla](/sharing/story-pending/).
 
 24 saat yayın anında başlar. Eski hikâyelerini [özel arşivinde](/sharing/archive/) bulabilirsin.
+
+## Paylaştıktan sonra giriş değişirse
+
+Saat 17.40’ta doğu girişine bariyer kondu. Eski hikâyeni 17.55’te açan biri hâlâ “Doğu girişi” yazısını okuyacak. Kendi hikâyenden eski kareyi açıp silme seçeneğini kullan. Batı kapısının güncel fotoğrafına **“3. İskele · Yalnızca batı girişi · Bugün 18.00”** yaz. İskele numarasını ilk fotoğrafta göstermiş olsan bile tekrar belirt.
+
+Altı arkadaşına da [yeni buluşma noktasını sohbetten gönder](/messaging/meeting-place/). Her birinden hangi girişe geleceğini doğrulamasını iste. [Düzeltmenin görüntülenme sayısı](/sharing/story-views/) kimlerin hâlâ öteki kapıya yürüdüğünü söylemez.

@@ -25,6 +25,12 @@ Imagine submitting a 40-second rehearsal. You see an estimate of 20–40 seconds
 
 If **Stop publishing** appears, you already have a publication in progress. Use it only when you want to interrupt that publication, for example after noticing a private conversation at the end. Wait for the response and check your profile before assuming it stopped.
 
+## Two videos with the same cover frame
+
+You export a rehearsal twice. One cut ends with applause, the other with a spoken address. While the text field is still editable, play the selected source in your gallery. If you can't match it to a cut with certainty, remove the attachment and [choose the verified file](/sharing/video-format/) before submitting.
+
+After submission, the caption and media controls can be locked while the request finishes. If you try to stop publication and the finished post opens instead, check what actually went live. [Remove the published post](/sharing/delete-post/) if it contains the address. Deleting a local export won't withdraw it.
+
 ## Confirm the outcome
 
 A video prepared before submission can still be sitting in an editable draft. Finish the caption and choose **Share** when ready. If the app instead says the post returned to drafts, [check for failed attachments](/sharing/failed-post/) before confirming again.

@@ -29,3 +29,9 @@ Someone claims to be a club organizer and asks members to send verification code
 ## After you send
 
 Wait for the confirmation. If a countdown appears, let it finish before trying again. Track the result under [My reports](/privacy/my-reports/). For a sequence spread across recent messages, compare the [conversation report](/privacy/report-chat/) scope before choosing.
+
+## How much context fits around the selected message?
+
+Imagine a thread with 40 visible messages, numbered here only to show their order. The request for a code is message 18. Selecting it can include messages 8 through 28, a maximum of 21 in all. Selecting the correction at 31 would start the earlier context at 21 and miss the request.
+
+If the request is only the third message in a new chat, there are just two earlier messages to include. The remaining space does not extend the ten-message limit on the other side. Put any relevant timing or role information in your explanation without copying private details from unrelated messages.

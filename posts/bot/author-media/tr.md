@@ -17,7 +17,7 @@ Bir sınıf projelerini ortak sohbete gönderiyor. Her öğrenci kendi teslimler
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
-## Uygulama
+## Ekleri gönderen kimliğine göre süz
 
 `author-media.mjs`
 
@@ -50,7 +50,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Deneme
+## İki hesabın fotoğraflarını karşılaştır
 
 ```sh
 node author-media.mjs
@@ -67,3 +67,14 @@ Kontrollü denemede `hasMedia` satırını geçici olarak çıkar. Komutun kendi
 ## Öğrenci daha fazla dosya bekliyorsa
 
 Dosyaların birlikte gönderilip gönderilmediğini, kanalı ve sonucun 50’ye ulaşıp ulaşmadığını kontrol et. Ek sayısını istiyorsan satırları saymak yerine [dizi uzunluklarını topla](/bots/recent-messages/). Teslim sayısı bile özel bir bilgiyse sonucu grupta duyurma.
+
+## Belgeleri ekran görüntülerinden ayrı say
+
+Eğitmen raporu dosya olarak istiyor, öğrenciler ayrıca ekran görüntüsü gönderiyor. `hasMedia` ikisini de kapsar. Belge sayısını ayrıca bulmak için `/mine` içindeki son yanıtı değiştir.
+
+```js
+const files = matches.flatMap(m => m.attachments).filter(a => a.kind === 'file')
+return ctx.reply('Files on this page: ' + files.length)
+```
+
+Boş bir sohbette Ada iki ekran görüntüsünü tek mesajda, iki belgeyi de başka bir mesajda birlikte göndersin. Sorgu iki medyalı mesaj bulur, dosya sayısı da ikidir. Bir ekran görüntüsü daha ayrı gönder. Artık üç medyalı mesaj olmasına rağmen belge sayısı iki kalır. Ek türü tek başına raporun içeriğini veya değerlendirildiğini doğrulamaz.

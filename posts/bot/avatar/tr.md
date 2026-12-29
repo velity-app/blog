@@ -17,7 +17,7 @@ Mekân logosu tasarım dosyasında net görünürken sohbet listesinde yazısı 
 
 [Test botunu](/bots/first-bot/) hazırla. Bu örnek olay dinlemeyi başlatmadan API isteği yapar.
 
-## Uygulama
+## PNG dosyasını kontrol edip setAvatar çağır
 
 `avatar.mjs`
 
@@ -35,7 +35,7 @@ if (!png.length || png.length > 5 * 1024 * 1024)
 await bot.setAvatar(png, 'image/png')
 ```
 
-## Deneme
+## Logoyu deneme botunda değiştir
 
 İncelemeden sonra değişikliği uygulamak için POSIX kabuğunda aşağıdaki komutu çalıştır. `UPDATE_AVATAR=yes` olmadan betik API çağrısından önce durur.
 
@@ -54,3 +54,16 @@ Aynı terminalde `node -p "process.cwd()"` çalıştır. Betik başka bir dizind
 ## Herkese açık sonucu kontrol et
 
 Betiği çalıştırmadan önce [botun kullanıcı adını](/bots/bot-username/) doğrula. Güncellemeden sonra hem profili hem küçük sohbet satırını incele. Kenarlar kesiliyorsa kaynak görselde simgenin çevresine boşluk ekleyip tekrar dışa aktar.
+
+## Yanlış uzantılı görseli yüklemeden yakala
+
+`setAvatar` satırından hemen önce bu kontrolü ekle. PNG dosyası sekiz baytlık bir imzayla başlar. Böylece sık yapılan bir dışa aktarma hatasını ağ isteği göndermeden yakalarsın.
+
+```js
+const signature = Buffer.from('89504e470d0a1a0a', 'hex')
+if (!png.subarray(0, 8).equals(signature)) {
+  throw Error('Export the logo as PNG')
+}
+```
+
+Ayrı bir dosyada yalnızca okuma işlemini ve bu kontrolü çalıştır. `avatar.png` adını verdiğin bir JPEG kopyası `Export the logo as PNG` hatasıyla durmalı. Yarım kalmış bir PNG bu kontrolü geçebilir. Dışa aktardığın dosyayı açıp şeffaf köşeleri hem açık hem koyu zeminde incele.

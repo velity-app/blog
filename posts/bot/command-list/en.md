@@ -17,7 +17,7 @@ A new version answers `/help` but a long-standing shortcut has disappeared. Befo
 
 Set up a [test bot](/bots/first-bot/). This script calls the API without starting a receiver.
 
-## Implementation
+## Read live commands with fetchCommands {#implementation}
 
 `command-list.mjs`
 
@@ -32,7 +32,7 @@ console.log([...commands.keys()].sort())
 console.log('Count', commands.size)
 ```
 
-## Try it
+## Check the order of help and ping {#try-it}
 
 ```sh
 node command-list.mjs
@@ -49,3 +49,17 @@ Put all three definitions in the same [registration step](/bots/commands/). Rest
 ## A registered command stays silent
 
 Send a new command and check that the running receiver subscribes to commands and matches the exact name. A successful inventory confirms read access only. If fetching throws, keep that failure separate from a successful empty list. Avoid overwriting definitions in response to a temporary read failure.
+
+## Make a missing command fail a release check
+
+Append this to `command-list.mjs` for the release that should include `venue`. Keep the expected list in the release you are testing. Reading it from the same server as the actual list would always give you a match.
+
+```js
+const expected = new Set(['help', 'ping', 'venue'])
+const missing = [...expected].filter(name => !commands.has(name))
+const unexpected = [...commands.keys()].filter(name => !expected.has(name))
+console.log({ missing, unexpected })
+if (missing.length || unexpected.length) process.exitCode = 1
+```
+
+A server with `help`, `ping` and `room` reports missing `venue` and unexpected `room`, then exits with status 1. Check if that rename was intended before making any changes. Descriptions and option types need a separate check because this comparison reads keys only.

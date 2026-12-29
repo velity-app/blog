@@ -30,3 +30,9 @@ related:
 ## Gönderimden sonra durumu kontrol et
 
 Açıklama boş bırakılamaz. Gönder pasifse alanın yalnızca boşluk içermediğini ve devam eden bir işlem olmadığını kontrol et. Gönderimden sonra **İtiraz inceleniyor** ifadesini ara. Sonrasında kabul veya ret aynı kartta görünebilir. Kendi gönderdiğin şikâyetin sonucu için [Şikâyetlerim](/privacy/my-reports/) bölümüne git.
+
+## Aynı karar için ikinci bir açıklama gönderebilir miyim?
+
+Her karar için bir kez itiraz edebilirsin. Göndermeden önce notunu tekrar oku. İlgilendiğin kararda **İtiraz inceleniyor** yazıyorsa ekrandaki başka bir itiraz düğmesi farklı bir işleme aittir. Kullanmadan önce kategoriyi ve tarihi doğrula.
+
+Bir kuralı alıntıladığın yorum için şöyle yazabilirsin. “Yanıtımda atölyenin reklam mesajlarını yasaklayan kuralını alıntıladım. Alıntıdan sonraki cümlede katılımcılardan yalnızca ders kanalını kullanmalarını istiyorum. Hemen üstteki soruyla birlikte okumanızı rica ediyorum.” Bu açıklama hem tartışılan bölümü hem de bakılması gereken bağlamı gösterir. Yorumla duyuru hakkında ayrı kararlar varsa her birini kendi kartında açıkla.

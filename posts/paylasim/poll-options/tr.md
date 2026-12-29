@@ -24,6 +24,12 @@ related:
 
 Akışta her seçenek 60 karakter alır. Tekrarlanan bilgiyi soruya taşı. “Cumartesi günü saat dokuzdaki tarih yürüyüşüne müzenin ana girişinde başlayalım” yerine “Müze girişi” yaz. Cumartesi ve 09.00 bilgilerini soruya ekle. Uzun bir yanıt yapıştırdıysan son kelimeyi kontrol et.
 
+## Farklı yazılan iki seçenek aynı oyu bölebilir
+
+“Kent parkı” ve “Kuzey kapısı” yazdığında uygulama iki satırı kabul edebilir. Parkın tek girişi varsa iki seçenek aynı yeri tarif eder. Kent parkına 7, kuzey kapısına 6, müzeye 9 oy geldiğinde ilk sıraya müze yerleşir. Oysa 13 kişi parkta buluşmak istemiş olabilir.
+
+Paylaşmadan önce bir arkadaşından seçenekleri haritada göstermesini iste. Aynı noktaya çıkanları birleştir. Parkın iki girişi varsa kapıların açıldığı sokakları yaz. Belirsizliği oylama başladıktan sonra fark edersen oyları kendi yorumuna göre birleştirmek yerine durumu açıklayıp yeniden sor.
+
 ## Gönderinin tamamını gözden geçir
 
 Tamam’a dokunup önizlemenin üstündeki metni tekrar oku. Görünür karakter içermesi gerekir. Oylama ile medya aynı gönderide yer alamaz. Rota haritası gerekiyorsa [ayrı bir gönderi paylaş](/sharing/photo-set/) veya oylamayı kaldır.

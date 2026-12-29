@@ -30,3 +30,11 @@ related:
 Üyelerin oy verebilmesi için grupta mesaj gönderme izni gerekir. Seçimler kayboluyorsa [yazma kuralına](/groups/announcements/) bak. Oy geldikten sonra **Oyları Gör** seçeneği kimin neyi seçtiğini gösterir. Gizli kalması gereken yanıtları böyle toplama.
 
 Soruya “salı öğlen” yazman geri sayım başlatmaz. O saatte anketi gönderen hesapla dönüp [oylamayı kapat](/groups/end-poll/).
+
+## Aynı yeri gösteren iki seçeneği nasıl düzeltirsin?
+
+İki kişi oy verdikten sonra kartta hem “Park Salonu” hem de “Park Salonu · kapalı alan” yazdığını fark ettin. Oyları toplamak sorunu çözmez. Bir konuk kısa adın terası ifade ettiğini sanmış olabilir. Gönderenden ilk anketi kapatmasını, karışıklığı açıklamasını ve seçenekleri ayırarak yeni anket açmasını iste.
+
+> Lütfen bu kartta yeniden oy verin. Park Salonu’nda yalnızca içeride, İskele Kafe’de yalnızca dışarıda oturabiliyoruz. Öğlen bu karttaki sonuçları esas alacağız.
+
+[İlk ankete yanıt vererek](/messaging/reply/) katılımcıları yeni karta yönlendir. İki kez oy kullananların tercihi fazladan sayılmasın diye yalnızca yeni sonuçları kullan.

@@ -28,3 +28,9 @@ If the screen shows 9 April at 15:30, waiting until the evening of 9 April takes
 Check that the normal profile opens again. Simply reaching the recovery screen leaves the request pending. Other devices may require a fresh login.
 
 After recovery, review [active sessions](/privacy/sessions/) and any groups you handed over. Do not count on unsent local messages returning. The deletion request clears them at the start.
+
+## What should I check before reopening a community account?
+
+Imagine you transferred a study group to Ece and then requested deletion. Two days later you recover your profile. Open **Group info** and check the owner badge. The earlier transfer still stands. If Ece wants to return ownership, she can [offer a new transfer](/groups/transfer/) for you to accept.
+
+If your account also owned a reminder bot, check the bot separately. A restored bot profile needs a [fresh key](/bots/rotate-key/) before its receiver can reconnect. Pending events cleared when deletion began won’t be replayed. Confirm the next meeting manually before relying on automated reminders again.

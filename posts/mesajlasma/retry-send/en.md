@@ -25,6 +25,12 @@ You send “Order two boxes” as your train enters a tunnel. Typing the instruc
 
 For a time-sensitive instruction, check whether it is still valid before retrying. A lunch order stuck at 11:30 might reach the kitchen after the service closes. Confirm the deadline before sending that order again.
 
+## Two messages went out, only one failed
+
+At 10:10 you send a delivery address, followed by “Use the side entrance”. On reconnecting you see **Not sent** on the address but **Sent** on the instruction. Retry only the address. The recipient may now see a direction before the place it refers to.
+
+If the order matters, wait until you can see both bubbles, then [reply to the address](/messaging/reply/) with “The side entrance is on River Street.” If both bubbles still say **Waiting to send**, leave them in the queue. Creating new copies while the originals are waiting makes it harder to tell which instructions arrived.
+
 ## If the problem persists
 
 Check for a [pending message request](/messaging/pending/), a group [posting restriction](/groups/announcements/) or an unsupported [document format](/messaging/document/). These require different actions from reconnecting.

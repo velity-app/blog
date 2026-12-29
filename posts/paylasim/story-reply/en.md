@@ -17,6 +17,12 @@ A story reply starts with the frame you are watching. Give the author enough det
 2. Tap **Send a message…**. The story pauses while you type. Write a specific question such as “On the sunset walk, did you start from the station or the north trailhead?”
 3. Send once and look for **Message sent**. Open the conversation to check the message and the story reference together.
 
+## Did your reply go to the trail guide or the next person?
+
+Playback can cross from the last story in one account to the first story in another. If you notice the wrong name before sending, keep the question unsent, clear the field and return to the trail video. Hold the image to pause while you check the name. Release and tap the message field on that frame.
+
+If you've already sent the question, check the recipient in **Messages**. Replying to the right frame a second time won't remove the first message. For details you sent by mistake, check whether [retracting that message](/messaging/retract/) is still available before adding any more information.
+
 ## What if you see an error?
 
 A blank reply or a message made entirely of spaces cannot be sent. Wait while a previous reply is sending. If an attempt fails, your text may reappear when you have not started a follow-up. Check the conversation before repeating the question.

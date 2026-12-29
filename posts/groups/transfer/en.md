@@ -25,6 +25,12 @@ Suppose you offer ownership to Ada at 14:00 on Monday. Ask her to [accept in Gro
 
 Only one offer can be active. Sending a new offer to Deniz replaces Ada’s. If the intended recipient leaves the group, the offer is cleared. Agree on the recipient again before issuing a replacement.
 
+## Another organizer changed the group while you were choosing a successor
+
+You open the member list at 13:55. At 13:57 an admin admits a new student. You confirm the handover at 14:00 using the earlier list. Velity checks whether your copy of the group is still current when you send the offer, so this request may fail.
+
+Reload **Group info**. First check who owns the group and whether an offer is already pending. Ask Ada to check her screen too. If there is no pending offer and you are still the owner, choose Ada from the refreshed list and try once more. A successful offer still needs Ada’s acceptance.
+
 ## Verify the handover
 
 Reopen Members and check that the **Owner** badge has moved. Only then [leave](/groups/leave-group/) or proceed with [account deletion preparations](/privacy/group-handover/). If you still see **Close group**, stop. Closing it ends the group for everyone.

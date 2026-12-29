@@ -30,3 +30,9 @@ Open **Chat settings → Bot permissions** in the group. If there are several bo
 3. Leave the other permissions off. A switch allows an action but cannot teach the bot a new command. If nothing happens, check the implementation with the maintainer.
 
 Disabled switches can indicate insufficient rights, a pending update or an error. When bots are disabled, existing grants may still be switched off while new ones cannot be added.
+
+## What exactly did the bot pin?
+
+The sample `/mark` bot checks the organizer’s account, then pins the command message for a day. If you send `/mark` as a reply to the timetable, the pin in this example still points to **the command**. Open it and read the original before concluding the test succeeded.
+
+If the wrong item is pinned, changing **Read all eligible messages** won’t fix the target. Have an admin [pin the actual timetable](/messaging/pin-message/) and ask the developer which message their command selects. If another member gets no result while the organizer succeeds, check the bot’s caller rules before changing permissions for the group.

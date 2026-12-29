@@ -17,7 +17,7 @@ Bir galeriye son gönderilerden örnek gerekiyor. Duyuruların çoğu yalnızca 
 
 [Test botunu](/bots/first-bot/) hazırla. Bu örnek olay dinlemeyi başlatmadan API isteği yapar.
 
-## Uygulama
+## Aramayı on gönderiyle sınırla
 
 `community-media.mjs`
 
@@ -43,7 +43,7 @@ for await (const post of bot.community.posts.iterate({ limit: 10 })) {
 if (!found) console.log('No attachment in', inspected, 'posts')
 ```
 
-## Deneme
+## Bağlantıyı kaydetmeden ek türünü oku
 
 ```sh
 node community-media.mjs
@@ -60,3 +60,19 @@ Yineleyicide `limit` sayfa boyutunu belirler. Toplam on gönderi sınırını ay
 ## Referans varken erişim başarısızsa
 
 Referansı veren gönderinin kendisini kullan. Hizmet hem görünürlüğü hem ekin o gönderiye ait olduğunu tekrar denetler. Erişim değişirse [topluluk sayfasını](/bots/community/) yenileyip erişilemeyenleri atla. Geçici bağlantıyı saklamak yerine medya türünü ve incelenen kayıt sayısını yaz.
+
+## Fotoğraf galerisinin tarama sınırını sına
+
+Fotoğraf galerisi için önce taranacak gönderileri sınırla, sonra görselleri ara. Bu yerel örnekte onuncu gönderide video var. Fotoğraf ise sınırın hemen dışında.
+
+```js
+import assert from 'node:assert/strict'
+const feed = Array.from({ length: 9 }, () => ({ media: [] }))
+feed.push({ media: [{ kind: 'video' }] }, { media: [{ kind: 'image' }] })
+const pick = posts => posts.slice(0, 10)
+  .flatMap(p => p.media).find(a => a.kind === 'image')
+assert.equal(pick(feed), undefined)
+assert.equal(pick(feed.slice(1)).kind, 'image')
+```
+
+`slice` ile `flatMap` çağrılarının yerini değiştirirsen test başarısız olur. İlk on gönderide az sayıda ek varsa galeri çok daha eski yayınlardan fotoğraf seçebilir. Gerçek döngüde sayacı medya koşulunun dışında tut ve erişim sorgusu için fotoğrafın geldiği gönderiyi koru.

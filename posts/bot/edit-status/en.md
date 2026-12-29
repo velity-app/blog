@@ -19,7 +19,7 @@ A report passes through a queue and a rendering step before it is ready. Three s
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
-## Implementation
+## Edit the same reply through each stage {#implementation}
 
 `edit-status.mjs`
 
@@ -54,7 +54,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Try it
+## Verify that one message reaches Ready {#try-it}
 
 ```sh
 node edit-status.mjs
@@ -71,3 +71,13 @@ The example moves quickly. To see the transition in a test chat, insert `await n
 ## Avoid moving a completed job backwards
 
 After a conflict, check whether another worker already marked the report ready. Discard a late `Working` update. Editing preserves attachments, so publish a new file separately if the report itself changes. For very short waits, a [typing indicator](/bots/typing-indicator/) may be enough.
+
+## Recover when the final edit succeeds but its response is lost
+
+At 10:04 the worker sends `Ready` against revision 2. The connection drops before the response arrives. Retrying with revision 2 could conflict even if the first edit succeeded.
+
+1. Check the job record to confirm rendering finished. Fetch the same message by ID if the bot still has [history access](/bots/cache-hit/).
+2. If the stored text already says `Ready` for this job, record completion without sending another message.
+3. If it says `Cancelled`, investigate who changed the job. Never replace it just because you have a newer revision number.
+
+Keep job IDs separate from message IDs. Two reports can legitimately finish in the same chat.

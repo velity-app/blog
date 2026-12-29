@@ -32,3 +32,9 @@ If you chose the wrong account, use **Make admin** on that person again and veri
 Ordinary members can add people when [invitations are open](/groups/invite-policy/). Restrict that setting separately if needed. Similarly, sending messages remains available to regular members in an unrestricted chat.
 
 If Bora’s badge says **Owner**, ownership must be [transferred](/groups/transfer/) by Bora. Another admin cannot end a fellow administrator’s assignment.
+
+## A second admin is taking over the guest list
+
+At 16:55 Bora has added two vendors and a third is waiting. At 17:00 you remove his admin role. Check **Members** for the first two vendors. Changing Bora’s role leaves their memberships intact. Give the third name to the incoming admin and ask them to [check the account](/groups/add-members/) before inviting anyone.
+
+If you want Bora to discuss returns without admitting more vendors, keep posting open and restrict member additions to admins. Check with another regular member first. This change affects everyone with that role, including the volunteers who were inviting their own teams.

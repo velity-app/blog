@@ -19,6 +19,12 @@ Bir tarifte veya uygulamalı anlatımda aradığın ayrıntı videonun ortasınd
 
 Örneğin aşçı 00:18’de hamuru katlıyor ve açıklamada “kabı çeyrek tur çevir” yazıyor. 00:15’e dön. Katlamadan hemen önce ellerin nerede durduğunu görmek son şekle bakmaktan daha açıklayıcı olabilir.
 
+## Ekran okuyucuyla bir adımı geri sar
+
+Ayarlanabilir **Video ilerlemesi** denetimine odaklan. Geçen süreyi ve toplam uzunluğu duyarsın. Azaltma hareketiyle on saniye geriye, artırma hareketiyle on saniye ileriye gidebilirsin. 40 saniyelik videoda 00:24’ten bir kez geri sarınca katlama hareketinin hemen öncesine, 00:14’e gelirsin. 00:06’dan geri sardığında video başına dönersin.
+
+Çubuğu kaydırmak işe yaramıyorsa klibin süre bilgisinin yüklenmesini bekle. Çubuk üzerinde yatay sürükleyip istediğin noktada parmağını kaldır. Yükleme simgesi dönüyorsa yeni kareler için biraz bekle. Oynatma simgesi görünüyorsa devam edebilirsin.
+
 ## Sesi ayrı kontrol et
 
 Sessiz izlemek için **Sesi Kapat**, anlatımı dinlemek için **Sesi Aç** seçeneğini kullan. Kulaklığı çıkardıktan veya başka uygulama ses çalmaya başladıktan sonra video durursa bağlantıyı kontrol etmeden önce oynatma simgesine bak.

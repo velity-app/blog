@@ -17,7 +17,7 @@ Someone looking through a photo journal asks how many files are attached. The me
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. Subscriptions apply at login.
 
-## Implementation
+## Handle a commentMention event {#implementation}
 
 `comment-reply-bot.mjs`
 
@@ -34,7 +34,7 @@ bot.on('commentMention', (c) =>
 await bot.login(token)
 ```
 
-## Try it
+## Check the attachment count in the reply {#try-it}
 
 ```sh
 node comment-reply-bot.mjs
@@ -51,3 +51,17 @@ If you want to include both the count and a short explanation, compose them befo
 ## A mention arrived but the reply failed
 
 Check whether the original post remains accessible and whether another handler already answered. If visibility changed while the bot was processing, stop there. Do not move the response to an unrelated thread. To read existing discussion separately, use the [community replies example](/bots/community-replies/).
+
+## Answer a narrow question without echoing the comment
+
+A visitor tags the bot under a post with one clip. The current response gives a count without saying what was counted. Replace the listener with this version to distinguish an empty post attachment list from an attached item.
+
+```js
+bot.on('commentMention', c => {
+  const count = c.post.media.length
+  if (!count) return c.send('This post has no media attachments.')
+  return c.send(count === 1 ? 'One media attachment.' : count + ' media attachments.')
+})
+```
+
+Test a text post, a single clip and a two-image post. Expect three different sentences. This needs no media download and repeats none of the visitor’s words. If the real question is about the contents of a picture, the count alone cannot answer it. Describe that limit in the bot’s [public profile](/bots/bot-username/).

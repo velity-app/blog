@@ -11,7 +11,7 @@ related:
 
 Film projen için iki sohbet kullanıyorsun. Birinde günlük çekim talimatları, diğerinde fikirler var. İlkinde sade bir zemin, ikincisinde ayırt edici bir desen kullanmak mesaj yazmadan önce doğru odada olduğunu anlamanı kolaylaştırır.
 
-## Okunaklı bir birleşim seç
+## Metni kolay okuyabileceğin renk ve deseni seç
 
 1. **Sohbet ayarları → Sohbet görünümü** ekranındaki gelen ve giden mesaj örneklerini incele. Renk ve desen sohbette paylaşılır. Bu nedenle bir grupta değişikliği önce diğerleriyle konuş.
 2. Program için **Okyanus** rengini **Sade** zeminle dene. Fikir grubunda **Gün Batımı** ve **Dalgalar** kullan. Seçim önizlemeyi değiştirir ve otomatik kaydedilebilir.
@@ -22,6 +22,12 @@ Film projen için iki sohbet kullanıyorsun. Birinde günlük çekim talimatlar�
 ## Yetkiyi kontrol et
 
 Grupta yalnızca sahip ve yöneticiler görünümü değiştirebilir. Kararlaştırdığınız seçimi [mevcut yöneticiden](/groups/promote/) uygulamasını iste. Özel sohbette [bekleyen istek](/messaging/pending/) seçenekleri kapatabilir. Sistem botunda görünüm değişikliği kullanılamaz.
+
+## Karşı taraf hangi değişiklikleri görür?
+
+Yönetmen fikir grubu için **Dalgalar** desenini seçti. Kaydedildiğinde desen bu sohbeti kullananlara yansır. Kameraman ise kendi cihazında mesaj saatlerinin görünüp görünmeyeceğine ve çift dokununca kalp gönderilip gönderilmeyeceğine kendisi karar verebilir. Bu iki ayar kişiseldir.
+
+Ekip sohbeti ikinci telefonda farklı görünüyorsa önce grup adını ve deseni karşılaştır. Yalnızca saatler farklıysa o telefondaki **Mesaj saatlerini göster** ayarına bak. Yanlışlıkla tepki vermeyi önlemek için ekibin arka planını değiştirmeden [Çift dokunarak beğen](/messaging/double-tap/) seçeneğini düzenleyebilirsin.
 
 ## Önizleme eski haline dönerse
 

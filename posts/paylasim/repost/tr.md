@@ -26,3 +26,9 @@ Herkese açık bir kitabevi etkinlik duyuruyor. Gizli bir kitap kulübü aynı e
 ## Yeniden paylaşımı geri al
 
 Kitabevi etkinliği iptal ederse duyuruyu açıp aynı menüden **Repostu kaldır** seçeneğini kullan. Profilini yeniden kontrol et. Kitabevinin asıl gönderisi silinmez. Duyuruyu sohbete de gönderdiysen güncel bilgiyi oraya ayrıca ilet.
+
+## Yeniden paylaşımı geri alınca profilinde ne kalır?
+
+Kulübün kitabevinin afişini yeniden paylaştı, ardından giriş tarifini ekleyerek afişi ayrı bir gönderide alıntıladı. Mekân değiştiğinde **Repostu kaldır** işlemi ilk kaydı Repost sekmesinden çıkarır. Alıntılı gönderi hâlâ kulübün kendi gönderisidir. Eski tariflerin tümünü kaldırdığını düşünmeden önce açıklamasına bak.
+
+Kendi tarifin yanlışsa [o gönderiyi ayrıca incele](/sharing/delete-post/). Kitabevi yeni bir afiş yayımlarsa tekrar paylaşmadan önce sokak adını ve tarihi eski afişle karşılaştır. Aynı hesabın iki duyurusu birebir aynı kapak fotoğrafını kullanabilir.

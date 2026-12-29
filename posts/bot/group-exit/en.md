@@ -17,7 +17,7 @@ A dashboard counts the groups that invited a bot during a workshop. An organizer
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. Subscriptions apply at login.
 
-## Implementation
+## Clear local state when the bot leaves {#implementation}
 
 `group-exit.mjs`
 
@@ -40,7 +40,7 @@ bot.on('group_removed', (c) => {
 await bot.login(token)
 ```
 
-## Try it
+## Follow the group count back to zero {#try-it}
 
 ```sh
 node group-exit.mjs
@@ -57,3 +57,19 @@ Restart while B is still active. The set starts empty. When B is removed, the lo
 ## Clean up the right room
 
 The SDK clears the group’s message manager and evicts the channel before emitting `group_removed`. Your own timers and scheduled announcements still need cleanup. Index them by `c.id` so removing A cannot stop B’s jobs. Test this independently of the [join announcement](/bots/group-welcome/).
+
+## Cancel a pending timer without sending a farewell
+
+Suppose the dashboard schedules one refresh per group. Keep each handle returned by `setTimeout` in `timers` under that group’s ID. Define the map before registering listeners and call `cancelRefresh(c.id)` inside the removal listener.
+
+```js
+const timers = new Map()
+function cancelRefresh(id) {
+  const timer = timers.get(id)
+  if (timer === undefined) return
+  clearTimeout(timer)
+  timers.delete(id)
+}
+```
+
+Schedule a refresh for both A and B with a short delay. Remove A twice before the delay ends. Only B should refresh. Clearing a timer prevents a pending callback from starting. If it already started, check membership again before acting on the result.

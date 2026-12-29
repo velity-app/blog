@@ -17,7 +17,7 @@ Yoklama sırasında yirmi ayrı “aldım” mesajı ilk yönergeleri görünmez
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
-## Uygulama
+## Komut mesajına onay işareti ekle
 
 `react.mjs`
 
@@ -45,7 +45,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Deneme
+## /seen mesajındaki tepkiyi bul
 
 ```sh
 node react.mjs
@@ -62,3 +62,9 @@ Geri almayı denemek için tepkiden sonra kısa bir bekleme ekleyip `await ctx.m
 ## Onay hangi aşamada verilmeli?
 
 İşaret rezervasyonun tamamlandığı anlamına geliyorsa önce kaydın bitmesini bekle. Yalnızca isteğin alındığını anlatıyorsa nihai sonucun nerede görüneceğini açıkla. [Başkalarının tepkilerini dinlemek](/bots/reaction-events/) ayrı bir abonelik gerektirir. Bu aboneliği eklemek giden tepkinin hatasını çözmez.
+
+## Kaydedilen yoklamayı görünen işaretten ayır
+
+Yoklama kaydı 09.02’de tamamlanıyor ama tepki isteği başarısız oluyor. Katılımcı işareti göremeyince 09.03’te tekrar `/seen` gönderiyor. Komutların mesaj kimlikleri farklı olduğu için yalnızca mesaj kimliğine bakmak iki ziyaret saymana yol açar.
+
+Atölye başına tek yoklama için atölyeyle katılımcıyı birlikte ara. Kayıt varsa ilk saati koru ve yeni komutu işaretle. Ada’dan iki, Bora’dan bir komutla dene. Üç işaretli mesaj ve iki katılımcı görmelisin. Aynı kuralı [tekrarlanan düğme dokunuşlarında](/bots/repeat-tap/) da kullanabilirsin.

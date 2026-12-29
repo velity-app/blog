@@ -27,3 +27,9 @@ Look at the space above **New password**. Velity supports two formats. Use the o
 ## Confirm you can get back in
 
 If **Reset password** stays disabled, check both the pasted text and the password length. After a successful reset Velity returns to Log in. Make sure autofill has not put the old password back. Enter the new one and check the profile that opens. Still signed in elsewhere and know your current password? You can [change it from Settings](/privacy/change-password/) instead.
+
+## The button is dim or the code is rejected. Which step failed?
+
+A disabled button means the form still needs something or a request is in progress. In the long form, selecting 22 characters on one line and 20 on the next leaves you one short. A space between those pieces brings the count to 43 but still fails the character check. Select the original text again. Never paste a reset code into a character-counting website.
+
+If you could tap the button and then got a code error, the format check already passed. Check that you are using the message for this reset and that you have not already completed it. If you reached Log in after a successful reset, use the new password there.

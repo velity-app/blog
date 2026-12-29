@@ -5,6 +5,21 @@ import { collections, features } from './collections.js'
 export const origin = 'https://blog.velity.app'
 export const name = 'Velity Blog'
 
+// Only documentation cited in the article qualifies. Store and navigation links do not.
+const references = [
+  'https://github.com/velity-app/velity-bot-node#',
+  'https://core.telegram.org/bots/api#',
+  'https://docs.discord.com/developers/',
+  'https://support.apple.com/',
+  'https://support.google.com/android/',
+  'https://consumer.ftc.gov/',
+]
+
+function citations(links = []) {
+  const sources = new Set(links.filter((link) => references.some((url) => link.startsWith(url))))
+  if (sources.size) return [...sources].map((url) => ({ '@type': 'CreativeWork', url }))
+}
+
 export function listingMeta(c, lang, n, items) {
   const key = c.topic ?? 'home'
   const copy = collections[key]?.[lang]
@@ -76,6 +91,7 @@ export function seo(page) {
           author: publisher,
           publisher,
           articleSection: page.label,
+          citation: citations(page.links),
           keywords: page.tags,
           hasPart: page.headings
             .filter((h) => h.level === 2)

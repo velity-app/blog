@@ -17,7 +17,7 @@ A rider selects the same stop twice, once as `Park` and once as `park`. Each ans
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
-## Implementation
+## Compare two normalized form values {#implementation}
 
 `two-fields.mjs`
 
@@ -66,7 +66,7 @@ bot.on('interaction', (c) => {
 await bot.login(token)
 ```
 
-## Try it
+## Vary capitalization and surrounding spaces {#try-it}
 
 ```sh
 node two-fields.mjs
@@ -83,3 +83,17 @@ The form uses `from` and `to` to retrieve answers. Translate Start and End freel
 ## Test İzmir on a Turkish route
 
 Compare `İzmir` with `izmir`. Default lowercasing can leave a combining dot. For a Turkish-only list, try `toLocaleLowerCase('tr')` on both values. For a fixed network, [use stop IDs](/bots/single-select/) so two stations with the same display name can still be distinguished.
+
+## Check dotted and dotless I before accepting a route
+
+Save the comparison below as `stops.mjs` and run `node stops.mjs`. The first two checks cover two ways of writing the same name. The third catches a tempting shortcut that converts every dotless ı into i.
+
+```js
+import assert from 'node:assert/strict'
+const key = s => s.normalize('NFC').trim().replace(/\s+/gu, ' ').toLocaleLowerCase('tr')
+assert.equal(key(' İZMİR  Liman '), key('izmir liman'))
+assert.equal(key('IŞIK'), key('ışık'))
+assert.notEqual(key('I'), key('İ'))
+```
+
+Apply `key` to both fields for comparison only. Keep the original names in the confirmation so the passenger can spot a typo. Two different keys still do not prove that either stop exists on the route.

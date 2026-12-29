@@ -26,3 +26,9 @@ At capacity, unselected rows become unavailable. Deselect one person to replace 
 ## Two admins used the last places
 
 At 998 members, selecting two people does not reserve two places. If another admin adds one first, your batch may stop after a partial success. Check [who actually joined](/groups/add-members/), agree on one organizer for the rest, and plan a [second group](/groups/create-group/) if the entire waiting list needs access.
+
+## Plan two groups with the same organizers
+
+You expect 1,006 guests plus four organizers who need access to both rooms. Counting the organizers just once would leave the second room short. Each room can take 996 guests, because the four organizers use four places **in each group**.
+
+A balanced split puts 503 guests and four organizers in each room, for a total of 507 per group. Assign each guest to a single session before you send invitations. Give the [groups distinct names](/groups/group-identity/) such as “Morning · Studio A” and “Afternoon · Studio A” so an organizer can tell where a vacancy opened.

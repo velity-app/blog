@@ -29,3 +29,9 @@ Herkese açık bir program botun ve ayrı bir deneme botun olduğunu düşün. *
 Tek dinleyici çalıştır. Hazır olduğunda kullanıcı adını kontrol et ve veri değiştirmeyen mevcut bir komut gönder. Deneme botunda `/ping` komutuna `pong` gelmeli. Canlı botun komut listesini deneme betiğiyle değiştirme.
 
 Tek seferlik değeri kaybettiysen tekrar yenile. Giriş hâlâ başarısızsa hizmetin hangi sürümü yüklediğini ve [bağlantı olaylarını](/bots/connection-log/) anahtarı yazdırmadan incele.
+
+## Önceki anahtarla çalışan hizmeti bul
+
+Saat 10.00’da dinleyicinin anahtarını değiştirdin. Deneme komutu 10.02’de çalıştı. Saat 11.00’de ise saatlik yayın görevi kimlik doğrulamasında takıldı. Komutun başarısı yalnızca dinleyicinin yeni sürümü aldığını gösterir. Yayın görevinin değeri nereden okuduğunu, ortamını ve sürecin ne zaman başladığını denetle.
+
+Her süreç için botun kullanıcı adını, hizmet adını, gizli değerin **sürüm etiketini** ve son başarılı kontrol saatini kaydet. Görevi güncel sürümle yeniden başlat. Planlı yayını sürdürmeden önce ilk denemenin gönderi oluşturup oluşturmadığına bak ve [ilk yayın anahtarını](/bots/publish-text/) koru. Bu anahtar tek bir gönderimi tanımlar ve erişim anahtarını yenilediğinde değişmez.

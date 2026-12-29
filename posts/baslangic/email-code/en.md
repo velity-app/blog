@@ -28,3 +28,9 @@ Imagine you pass the picture check, open your inbox, then return to five boxes. 
 ## If the message is late
 
 Check spelling, spam and the account selected in your mail app. Choose **Resend code** once. A successful resend clears the boxes. Use the message for that request, even if your inbox groups several replies under the same subject. If Continue stays dim, check for a missing digit. If the address is already in use, switch to [account recovery](/getting-started/existing-user/).
+
+## Why did the boxes empty after I tapped Resend?
+
+Velity clears the old entry when a new request succeeds. Empty boxes tell you the app is ready for another code. Delivery to your inbox is a separate step.
+
+Say you asked at 09:02 and again at 09:05. Your mail app now shows one conversation containing two messages. Expand both, check the recipient and find the message sent for the 09:05 request. Copy just the digits. In a five-box example, `04172` fills all five. Typing `4172` leaves the last one empty. If all boxes fill but you see an expiry message, check the request time again before asking for a replacement.

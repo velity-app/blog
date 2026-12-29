@@ -24,6 +24,12 @@ Bir fırıncının ekmeği kalıptan çıkarışını göstereceğini düşün. 
 2. Fırıncı kalıbı ters çevirirken parmağını kaldırma. Velity ekranda açık kalsın. Kayıt sırasında başka bir uygulamaya geçmek çekimi kesebilir.
 3. Ekmek tele yerleşince düğmeyi bırak. Hikâye kamerası **60 saniyede** durur. Uzun bir işlemin en önemli anını ayrı çekebilirsin.
 
+## Fotoğraf çekebiliyorum ama basılı tutunca kayıt başlamıyor
+
+Kamerayla mikrofonu ayrı ayrı dene. Bir fotoğraf çek, hikâye kamerasına dön ve kayıt noktasının yanında geçen süreyi görene kadar deklanşöre basılı tut. Fotoğraf çekildiği hâlde sayaç hiç görünmüyorsa cihaz ayarlarından Velity’nin **mikrofon** iznine bak. Kamera görüntüsünün gelmesi mikrofonun hazır olduğunu göstermez.
+
+**Flaş** düğmesinin soluk görünmesinin nedeni farklı olabilir. Velity ön kamerada ve çekim sırasında bu düğmeyi kapatır. Kaydı bitir, arka kameraya geç ve ışığı değiştirmeden önce görüntünün gelmesini bekle. Tekrar çekmeden önce parlak tepsilerde yansıma olup olmadığına bak.
+
 ## Kamera görüntü vermiyorsa
 
 İzin ekranı çıkarsa cihaz ayarlarından Velity’nin kamera erişimini incele. Kamera başlatılamadıysa **Tekrar dene** veya **Fotoğraf veya video seç** ile mevcut bir klibi kullan.

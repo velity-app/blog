@@ -24,6 +24,12 @@ Suppose the question is “Where should the walking tour begin?” The rows read
 
 A feed choice allows 60 characters. Move repeated context into the question. Replace “Start the Saturday history walk outside the main museum entrance at nine” with “Museum entrance” and put Saturday and 09:00 in the question. Review the last word after pasting long labels.
 
+## Two different labels can still split one vote
+
+“City park” and “North gate” can both pass the text check. If the park has only one entrance, those answers describe the same meeting place. With 7 votes for City park, 6 for North gate and 9 for Museum, the museum leads even though 13 people may have intended to meet at the park.
+
+Before posting, ask someone to point to each option on a map. Combine answers that lead to the same pin. If the park has two entrances, name both streets. If you spot the ambiguity after voting starts, explain it and ask again before treating either count as decisive.
+
 ## Check the final post
 
 Tap Done and read the text above the preview again. It must contain visible characters. A poll and media attachments cannot share this post. To include a route map, [post the map separately](/sharing/photo-set/) or remove the poll.

@@ -26,3 +26,13 @@ Cihaz dilini seçtiğinde Velity ön plana her dönüşünde telefonun diline ye
 Tekrar telefona uyması için cihaz dili seçeneğini seç. Normal tarayıcıdaki blog kendi tercihini hatırlar, orada dünya menüsünü ayrıca kullan.
 
 Belirli bir ayarı bulmaya çalışıyorsan [Gönder butonunu gizle](/getting-started/keyboard-send/) ve **Hide send button** gibi başka bir etiket çiftini karşılaştır.
+
+## Menüler Türkçeyken İngilizce rehberi nasıl izlerim?
+
+Önce ekranın, sonra işlemin adını eşleştir. Sık kullanılan birkaç yolu iki dilde de tanıyabilirsin.
+
+- **Edit profile → Bio**, **Profili düzenle → Biyografi** yoluna karşılık gelir. [Biyografine](/getting-started/bio/) yazdığın cümle aynı kalır.
+- **Settings → Switch account**, **Ayarlar → Hesap değiştir** demektir. Birine [profil değiştirirken](/getting-started/add-account/) yardımcı oluyorsan iki ekrandaki kullanıcı adlarını karşılaştır.
+- **Settings → Data saver**, **Ayarlar → Veri tasarrufu** yoludur. Dokunmadan önce anahtarın konumuna bak. Yalnızca arayüz dilini değiştirince [oynatma tercihin](/getting-started/data-saver/) korunur.
+
+Arkadaşının gönderdiği rehber İngilizce açılırsa blogdaki dil menüsünden **Türkçe** seçeneğine dokun. İki dil de aynı sayfa adresini kullanır.

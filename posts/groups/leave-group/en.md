@@ -30,3 +30,9 @@ A short note can prevent missed work. “I’m leaving the rehearsal chat today.
 ## If you need to come back
 
 Arrange a new invitation with someone allowed to [add members](/groups/add-members/). Group capacity and your personal invitation settings still matter. If an ownership offer was addressed to you, leaving clears it. Rejoining alone will not restore the old offer.
+
+## What changes when you rejoin the rehearsal chat?
+
+Imagine leaving in May and returning in August for a single performance. An organizer adds you back. Start by checking the [pinned notice](/messaging/pin-message/) and asking which rehearsal schedule is current. An older script may still be available in the conversation even when there’s no unread count beside it.
+
+Recheck your own inbox settings too. Rejoining clears the previous mute and inbox pin. If the cast exchanges messages all night, set a fresh mute period. If you’re still managing props, [pin the chat](/messaging/pin-chat/) again so you can find it before curtain time.

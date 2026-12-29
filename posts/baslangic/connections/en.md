@@ -30,3 +30,9 @@ Suppose your [notes](/privacy/note-audience/) are set to Followers and your [gro
 ## When a list is unavailable
 
 A private profile can restrict its own connection lists. Return to your profile and clear any leftover search text. A [pending request](/getting-started/follow-request/) is different from an accepted follow. Check the profile button before relying on that relationship.
+
+## Which list should change when I follow back?
+
+Arda starts in your Followers tab. You open his private profile and tap **Follow back**. While the request is pending, his row in Followers stays put. Once he approves, you should also find him in Following. If you later unfollow him, check Following for the change.
+
+On long lists, pause after typing. Velity can search your own list on the server, while a search on another person’s profile can filter entries as they load. Wait for loading to finish before interpreting an empty result. To check your connection with Arda, the two tabs on your own account are the shortest route.

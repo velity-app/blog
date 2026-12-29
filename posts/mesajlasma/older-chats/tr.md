@@ -21,7 +21,13 @@ Geçen ay bir iş arkadaşın tedarikçi listesini gönderdi. Gelen kutusuna “
 
 ## Daha eski sohbetleri yükle
 
-Aramanın bitmesini bekle. Sohbet sonuçlarının yanında kişi sonuçları da çıkabilir. Eski mesajları bulmak için mevcut konuşma satırını seç. Ekran **yüklenen sohbetlerden** söz ediyorsa aramayı temizle. Gelen kutusunda aşağı kaydırarak eski satırları yükle ve adın ayırt edici kısmıyla tekrar dene.
+Aramanın bitmesini bekle. Sohbet sonuçlarının yanında kişi sonuçları da çıkabilir. Eski mesajları bulmak için mevcut konuşma satırını seç. **Taranan sohbetlerde sonuç yok** yazıyorsa daha eski konuşmalarda aramak için yukarı kaydır. Sonuçların yenilenmesini bekle. Gerekirse aramayı temizleyip adın ayırt edici kısmıyla tekrar dene.
+
+## Kullanıcı adını değiştiren birini bul
+
+Deniz artık `@studio_deniz` adını kullanıyor olsun. Yüklü sohbetlerde `@den` araması bu hesabı atlar çünkü kullanıcı adı “stu” ile başlıyor. Kullanıcı adının ortasında geçen kısmı bulmak için @ işaretini kaldırıp `deniz` yaz. Yeni başlangıcı hatırlıyorsan `@stu` da işe yarar. “Deniz Fotoğrafçılık” adlı bir grup da `deniz` aramasına uyabilir. Sonucu açmadan önce sohbet başlığına bak.
+
+Bazı satırlar göründüğü hâlde aradığın yoksa listenin sonunda yukarı kaydırarak eski sohbetlere bak. **Kişiler** bölümünde doğru hesabı bulsan bile asıl yazışma bir grupta geçmiş olabilir.
 
 ## Konuşmanın içine bak
 

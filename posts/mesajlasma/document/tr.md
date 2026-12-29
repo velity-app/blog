@@ -23,6 +23,16 @@ Aynı sohbette “son.xlsx” adlı üç dosya var. Ekibin ihtiyacı, ulaşım g
 2. Doğru sohbette **Dosya ekle → Belge** seçeneğine dokun. Telefonun dosya seçicisinde dikkatli ol. Belgeyi seçmek yüklemeyi doğrudan başlatabilir.
 3. Karttaki dosya adına bak. “Haziran için butce-haziran-v2.xlsx dosyasını kullanın. Ulaşım artık dönüşü de kapsıyor.” yaz. Alıcıdan ilgili satırı kontrol etmesini iste.
 
+## Bütçeyi göndermeden önce tek satırla dene
+
+Gidiş ve dönüş ücretinin her biri 12,50 lira. Düzeltilmiş toplam **25,00 lira** olmalı. Dışa aktardığın dosyayı açıp ulaşım satırını bul ve üç ayrıntıyı çalışma kitabıyla karşılaştır.
+
+- “İskele, gidiş dönüş” açıklaması hâlâ tek sütunda mı? Hatalı oluşturulan bir CSV’de açıklamadaki virgül metni iki hücreye bölebilir.
+- Tutar sayı olarak mı okunuyor? Alıcının programı ondalık nokta bekliyorsa tüm dosyayı toplamadan önce içe aktarma ayarlarını bu satırla dene.
+- PDF’te tutar ile para birimi aynı sayfada mı?
+
+Ekip yol ücretini değiştirip toplamı yeniden hesaplayacaksa çalışma kitabını gönder. Yanına PDF de ekliyorsan hangi sürümün çıktısı olduğunu belirt.
+
 ## Ek gönderilemiyorsa
 
 Mobilde belge başına sınır **100 MB**. Büyük raporları aylara böl veya gereksiz gömülü görselleri çıkar. Biçim uyarısında desteklenen Office, PDF, metin, CSV veya ZIP biçiminde çıktı al. Yalnızca uzantıyı değiştirmek içeriği dönüştürmez.

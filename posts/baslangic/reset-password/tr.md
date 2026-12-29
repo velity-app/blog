@@ -27,3 +27,9 @@ Onay ekranı hangi adresle kaydolduğunu göstermez. İleti gelmezse tekrar dene
 ## Yeniden giriş yapabildiğini doğrula
 
 **Parolayı sıfırla** düğmesi pasifse hem yapıştırdığın metni hem de parola uzunluğunu kontrol et. İşlem başarılı olduğunda Velity giriş ekranına döner. Otomatik doldurmanın eski parolayı getirmediğinden emin ol. Yeni parolanı girip açılan profili incele. Başka bir cihazda oturumun açıksa ve mevcut parolanı biliyorsan [Ayarlardan değiştirebilirsin](/privacy/change-password/).
+
+## Düğme mi kapalı, yoksa gönderdiğin kod mu reddediliyor?
+
+Düğme pasifse formda eksik olabilir veya istek hâlâ sürüyordur. Uzun kodun ilk satırından 22, ikincisinden 20 karakter seçersen bir karakter eksik kalır. Aradaki boşluk sayıyı 43’e çıkarsa da boşluk geçerli bir karakter değildir. Kodu iletiden tekrar seç. Karakter sayan bir siteye yapıştırma.
+
+Düğmeye dokunduktan sonra kod hatası aldıysan biçim kontrolünü geçtin. İletinin bu sıfırlama isteğine ait olduğuna ve işlemi daha önce tamamlamadığına bak. Başarıyla sıfırlayıp giriş ekranına döndüysen artık yeni parolanı kullan.

@@ -18,7 +18,7 @@ A group keeps the current meeting link pinned. Hundreds of later messages can pu
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
-## Implementation
+## Fetch the pinned messages in a chat {#implementation}
 
 `pins.mjs`
 
@@ -51,7 +51,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Try it
+## Compare results before and after unpinning {#try-it}
 
 ```sh
 node pins.mjs
@@ -68,3 +68,13 @@ Filtering a [recent page](/bots/recent-messages/) locally would miss the schedul
 ## Reading and changing pins
 
 Although `fetchPinned()` returns an array, a conversation has one current pin. [Pin a correction](/messaging/pin-message/) while the schedule is pinned. The count stays at one. Compare the message ID to verify the replacement. A rejected request is a separate outcome from an empty list. To make the bot [pin a triggering message](/bots/moderator-pin/), check the moderation grant separately.
+
+## Distinguish a replacement from an edit
+
+At 09:00 the meeting notice has ID A and revision 1. At 09:15 you read one pin again. Save the ID and revision as plain values at each successful read.
+
+- A, revision 2 means the same message has a newer revision. Recheck its details before sharing the old time.
+- B, revision 1 means a different message is pinned. Comparing revisions alone misses the change.
+- An empty list means this read returned no visible pin. If the call throws, keep the last successful check marked as stale.
+
+Use a separate record per channel. Keeping the whole [cached message object](/bots/cache-hit/) can make yesterday’s record change underneath you.

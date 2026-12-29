@@ -11,7 +11,7 @@ related:
   - groups/change-vote
 ---
 
-Salı seansı %50 görünüyor ama yanıtlayan dört kişiden üçü Salı’yı işaretledi. İki sonuç da doğru. Çubuk, o seçeneğin toplam oy içindeki payını gösterir. Katılım planı için farklı kişileri saymak gerekir.
+Salı seansı %50 görünüyor ama yanıtlayan dört kişiden üçü o günü işaretledi. İki sonuç da doğru. Çubuk, o seçeneğin toplam oy içindeki payını gösterir. Katılım planı için farklı kişileri saymak gerekir.
 
 ## Oyları yeniden hesapla
 
@@ -30,3 +30,9 @@ Her yüzde ayrı yuvarlanır. Üç eşit seçenek tam üçte bir pay aldığı h
 ## Yer ayırtmadan önce kontrol et
 
 [Çoklu cevaplarda](/groups/availability/) bir kişi birkaç listede görünebilir. Tek seçimli ankette her mevcut oy bir hesaba karşılık gelir. Gönderen [anketi bitirene](/groups/end-poll/) kadar yetkisi olanlar [oylarını değiştirebilir](/groups/change-vote/). Bilet almadan önce seçilen seansın son isim listesine bak.
+
+## İki seansla herkes katılabilir mi?
+
+Aynı sonuçlarda pazartesi ile salıyı topladığında beş seçim var. Ada iki kez göründüğünden en az bir seansa dört kişi katılabilir. Salı ile çarşambayı topladığında dört seçim çıkar ama Can iki kez görünür. Bu ikili yalnızca Ada, Can ve Mel’e uyar. Efe açıkta kalır.
+
+Her seansta iki koltuk varsa pazartesiye Efe ile Ada’yı, salıya Can ile Mel’i yaz. Rezervasyondan önce Ada’nın pazartesiyi onaylamasını iste. Ada salıyı seçerse dört kişi için de uygun bir tarih bulunur ama salı günü **üç koltuk** gerekir. Oy çubukları bu kapasite sorununu göstermez.

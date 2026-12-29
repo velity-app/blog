@@ -29,3 +29,9 @@ Atölye sorumlusundan mesaj bekliyorsun ve aynı adla iki kişi sana yazıyor. B
 ## Düğmeleri göremiyorsan
 
 **İsteğin bekliyor** ifadesi isteği [senin gönderdiğini](/messaging/pending/) gösterir. Yalnızca alıcı kabul edebilir. Zaten normal şekilde yazabiliyorsan ikinci bir onay aramadan önce sohbet geçmişine bak. Gelecek iletişimler için [kimlerin istek gönderebileceğini](/privacy/requests/) gözden geçir.
+
+## Gönderen, isteği yoksaydığını anlayabilir mi?
+
+İsteği yoksaydığında gönderen hâlâ bekleyen bir istek görür. Yalnızca bu durumdan mesajı açıp açmadığını, kararsız kaldığını veya isteği yoksaydığını anlayamaz. Yanlış kişiye yazdığını söylemek için isteği kabul etmek zorunda değilsin.
+
+İki kişi de cumartesi günkü atölyenin tarihini biliyor olsun. Elindeki kayıt e-postasından iletişim bilgisini doğrula. Malzemeyi teslim almak için konuşmak istiyorsan bilgileri eşleşen hesabı kabul et. Diğer kişi kendini organizatör gibi tanıtıyorsa ne yapacağına karar vermeden önce [sohbeti şikâyet etme seçeneklerine](/privacy/report-chat/) bak.

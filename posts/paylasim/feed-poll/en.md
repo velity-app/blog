@@ -24,6 +24,12 @@ Use a feed poll when each reader can give one answer. A book club deciding which
 3. Choose **1 hour**, **24 hours** or **7 days**. The initial selection is 24 hours. Tap **Done** to return to the draft.
 4. Read the question above the choices. Tap an answer in the draft to edit the poll. Once the list and duration are right, tap **Share**.
 
+## Who gets to decide what the club reads?
+
+A public reading recommendation and an order for twelve paid copies have different audiences. For a recommendation, let readers of the post pick the title. For an order, [ask the club in its group](/groups/feed-or-group-poll/) and confirm quantities separately. Five votes for Jane Eyre tell you which book five voters prefer. They don't tell you how many need a copy.
+
+For a close contest, add the rule to the question itself. “If two books finish level, we’ll hold a one-hour runoff between them tomorrow at 18:00.” Allow enough time for that second poll before placing the order.
+
 ## If the chart button is missing or disabled
 
 A disabled control can mean photos are attached or a submission is underway. Finish that operation first. Polls must also be available for the composer to show the control. Keep book covers in a separate post.

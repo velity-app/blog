@@ -24,6 +24,12 @@ Bir gönderiyi belirli kişilere ulaştırmak için **Sohbete gönder** seçene�
 
 Listede mesaj gönderebildiğin mevcut konuşmalar yer alır. Sistem botları ve harici botlarla birebir sohbetler bu listede gösterilmez. Aradığın konuşma yoksa yazımı, hesabını ve oraya normal mesaj gönderebildiğini kontrol et. **Diğer Seçenekler** uygulama dışı paylaşımı açar.
 
+## Seçimini kaybetmeden eski bir sohbeti bul
+
+Gezi grubunu işaretledin. Şimdi en son mayısta yazıştığın rehbere de göndereceksin. Arama, paylaşım ekranına yüklenmiş konuşmaları süzer. Rehberin adı sonuç vermiyorsa aramayı temizle, listenin sonuna doğru kaydır ve yeni satırların yüklenmesini bekle. Kullanıcı adının bir kısmını tekrar ara.
+
+Arama metnini temizlemek işaretli satırları kaldırmaz. On sohbet seçtiysen başka bir satıra dokunmak on birinci sohbeti eklemez. Önce birini seçimden çıkar. Özellikle geçen yılki gezi ve bu yılki yolculuk için ayrı gruplar varsa göndermeden önce grup adını tekrar kontrol et.
+
 ## Kısmi başarısızlığı düzelt
 
 Gönderi gezi grubuna ve arkadaşına ulaştı ama üçüncü sohbete gitmedi. Velity ayrı sonuçlar aldığında başarısız hedefler işaretli kalır. Tekrar denemeden seçime bak. Sonuç gelmeden bağlantı kesildiyse önce konuşmaları tek tek incele.

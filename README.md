@@ -20,6 +20,9 @@ Each collection has an ordered reading list. Use **Jump to section** to reach a 
 - [Check call privacy](posts/gizlilik/call-privacy/en.md) explains why an accepted chat can still have a call restriction.
 - [Choose a bot in a group](posts/groups/choose-command/en.md) shows how to address a command shared by two bots.
 - [Test commands offline](posts/bot/test-commands/en.md) uses the SDK parser and Node’s test runner without connecting to a bot.
+- [Compare pagination in Velity and Discord](posts/bot/older-page/en.md) explains why a fixed page size can drop messages.
+- [Handle repeated deliveries](posts/bot/retry-key/en.md) distinguishes a Telegram update offset from a Velity acknowledgement.
+- [Test two uploads offline](posts/bot/two-files/en.md) simulates a failed second upload and checks that the bot never sends a partial kit.
 
 ## Search and navigation
 
@@ -81,17 +84,21 @@ important: false
 
 Start with a task a reader can reproduce. Give the exact screen or command, a worked example, the expected result and a second case where the outcome changes. Link to the next decision in the text. Write a distinct search description in each language. Keep the publication date when revising an existing guide and set the same `updated` date in both files.
 
-Keep executable snippets identical across translations. The [quoted arguments example](posts/bot/quoted-options/en.md) includes a separate `check.mjs` that runs against the installed SDK without a bot key. For examples that change public content, explain the effect before the command and require an explicit switch such as `PUBLISH=yes`.
+Keep executable snippets identical across translations. The tests compare JavaScript, TypeScript and shell blocks in both languages in order. The [quoted arguments example](posts/bot/quoted-options/en.md) includes a separate `check.mjs` that runs against the installed SDK without a bot key. For examples that change public content, explain the effect before the command and require an explicit switch such as `PUBLISH=yes`.
 
 ## Languages and links
 
 Add `tr.md` alongside `en.md` with the same publication date, order and heading hierarchy. Translated headings use the English section IDs in document order. For example, [English](posts/bot/ilk-bot/en.md) and [Turkish](posts/bot/ilk-bot/tr.md) both use [the same installation link](https://blog.velity.app/bots/first-bot/#install-the-package).
+
+When renaming an English section, preserve its published link by adding the old ID to the heading. For example, `## Open the checklist {#try-it}` keeps links ending in `#try-it` working in both languages. Use a unique lowercase slug and omit the marker from the translation. The visible heading also names the section in the article’s structured data.
 
 The [page template](src/site.js) embeds the translation in the English HTML. The [language selector](src/language.js) switches content in place and remembers the choice on this browser. The sitemap, canonical metadata and social previews use the English page. The [redirect list](src/redirects.json) preserves previously published paths and section links. New translations need no redirects.
 
 ## Search and sharing
 
 [Page metadata](src/seo.js) gives each article and listing its own title, description and canonical URL. Write a title, a short introduction with Markdown links and a standalone search description for each language in [collections](src/collections.js). The home description also appears in the corresponding RSS channel. The build checks introduction links and rejects missing article descriptions and duplicate descriptions within a language.
+
+Link directly to the relevant section of a primary source when comparing APIs or describing platform-specific behavior. The article graph includes citations for documentation linked from the article body on the reference list in [seo.js](src/seo.js). Check both the link and the claim when adding a new source.
 
 For a paginated listing, add an optional feature under the collection key using the article folder ID. Its summary and cover appear only when that article is on the page. Without a matching feature, the listing uses the collection label and the first article’s description and cover. Each article includes its cover in the sitemap and uses the publication or revision date for `lastmod`.
 

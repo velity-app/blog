@@ -28,3 +28,9 @@ Sohbetten gönderenin profilini aç. Varsa ekip rozetinin uygulamadaki açıklam
 ## Şikâyeti ilgili mesaja odakla
 
 Kod isteyen [mesajı şikâyet et](/privacy/report-message/). “Destek ekibinden olduğunu söyleyip giriş kodumu iletmemi istedi” açıklaması, kodu tekrarlamadan durumu anlatır. Paylaştıysan vakit kaybetmeden [açık oturumlarını](/privacy/sessions/) kontrol et. Parolanı da verdiysen [değiştir](/privacy/change-password/).
+
+## Gönderen yalnızca ekran görüntüsü isterse ne yapmalıyım?
+
+[Giriş iletisinin](/getting-started/login-code/) ekran görüntüsü kodu yazarak göndermekle aynı bilgiyi açığa çıkarabilir. “Sadece e-postanın geldiğini göster” isteği de aynı sonuca yol açabilir. Posta kutunu ve kodu konuşmanın dışında tut.
+
+Şikâyetine örneğin “Saat 11.20’de kodu vermeyi reddedince bu hesap doğrulama e-postamın ekran görüntüsünü istedi” yazabilirsin. İsteğin yer aldığı mesajı şikâyet ederek olayı e-postayı iletmeden anlatabilirsin. [ABD Federal Ticaret Komisyonunun doğrulama kodu dolandırıcılığı yazısı](https://consumer.ftc.gov/consumer-alerts/2024/03/whats-verification-code-why-would-someone-ask-me-it) da karşı taraf ne kadar inandırıcı görünürse görünsün kodu neden paylaşmaman gerektiğini açıklıyor.

@@ -30,3 +30,9 @@ Kısa bir not görevlerin aksamasını önleyebilir. “Bugün prova grubundan a
 ## Dönmek istersen
 
 [Üye ekleyebilen](/groups/add-members/) biriyle yeniden davet için anlaş. Gruptaki boş yer sayısı ve kişisel davet ayarların hâlâ geçerli. Sana bir sahiplik teklifi gönderilmişse ayrılınca teklif silinir. Geri dönmek eski teklifi canlandırmaz.
+
+## Prova sohbetine yeniden katılınca neler değişir?
+
+Mayısta ayrıldın, ağustosta tek gösteri için bir görevli seni yeniden gruba ekledi. Önce [sabit duyuruya bak](/messaging/pin-message/) ve hangi prova programının güncel olduğunu sor. Okunmamış mesaj sayısı görünmese bile önceki bir senaryo metni hâlâ sohbette karşına çıkabilir.
+
+Kendi sohbet listendeki ayarları da kontrol et. Yeniden katıldığında önceki sessize alma ve sohbeti sabitleme tercihlerin sıfırlanır. Ekip gece boyunca yazışıyorsa yeni bir sessizlik süresi seç. Sahne eşyalarından hâlâ sen sorumluysan perde açılmadan kolayca bulmak için [sohbeti tekrar sabitle](/messaging/pin-chat/).

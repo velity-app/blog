@@ -19,6 +19,12 @@ The print shop sends one proof a week while your project group sends a hundred m
 2. Hold the row and choose **Pin conversation**. If you already have the chat open, enable **Chat settings → Pin conversation** instead.
 3. Return to Messages and clear any search filter. Look for the thread among pinned conversations. Hold it again to check that **Unpin chat** is available.
 
+## Swipe left to pin or unpin
+
+In the conversation list, drag the shop row to the left until **Pin** appears and release once the action is engaged. On a pinned row the same gesture becomes **Unpin**. If the row simply slides back, use the press-and-hold menu to check the current state. Avoid swiping in the other direction. A long right swipe can [remove a chat from your list](/messaging/hide-chat/) immediately.
+
+If you have ten pins and want to replace the print shop with a new supplier, unpin the shop **before** hiding its row. Hiding a conversation can leave its pin counted against your limit.
+
 ## What if the next pin fails?
 
 An account can pin up to **ten conversations**. If you already have ten, unpin an older project first. Wait for the list to refresh before adding a replacement. A muted chat can still occupy a pinned place. Muting only changes notifications.

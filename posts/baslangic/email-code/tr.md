@@ -28,3 +28,9 @@ Görsel soruyu çözüp gelen kutunu açtın. Geri döndüğünde karşında be�
 ## İleti geciktiğinde
 
 Adresin yazımını, istenmeyen posta klasörünü ve posta uygulamasında açık olan hesabı kontrol et. **Yeniden gönder** seçeneğine bir kez dokun. Gönderim başarılı olunca kutular temizlenir. Aynı başlıkta birden fazla ileti olsa bile son isteğinle geleni aç. Devam hâlâ pasifse eksik hane olup olmadığına bak. Adres zaten kayıtlıysa [mevcut hesaba dönüş](/getting-started/existing-user/) adımlarını izle.
+
+## Yeniden gönder’e dokununca kutular neden boşaldı?
+
+Velity yeni kod isteğini başarıyla ilettiğinde yazdığın rakamları temizler. Boş kutular uygulamanın yeni kodu beklediğini gösterir. E-postanın gelen kutuna ulaşması biraz daha sürebilir.
+
+Saat 09.02’de ve 09.05’te kod istediğini düşün. Posta uygulaması iki iletiyi tek satırda gösterebilir. İkisini de aç, alıcı adresine bak ve 09.05’teki isteğe ait iletiden yalnızca rakamları kopyala. Örneğin beş kutuya `04172` yazdığında hepsi dolar. `4172` yazarsan son kutu boş kalır. Hepsi dolduğu hâlde süre uyarısı alıyorsan tekrar kod istemeden önce hangi iletinin zamanına baktığını kontrol et.

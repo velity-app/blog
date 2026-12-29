@@ -30,3 +30,14 @@ Check three separate questions before changing policy for the whole class.
 ## Opening the next intake
 
 If students can invite classmates next term, switch off the invitation restriction only. Individual [privacy choices](/privacy/group-invites/) still apply. Check existing members separately when the term ends. A new invitation rule does not remove past participants.
+
+## Can students add classmates to a read-only group?
+
+Yes, if you restrict posting alone. For a class timetable, choose the combination by asking what a regular student should be able to do.
+
+- **Post and add classmates** — leave both restrictions off.
+- **Post without adding classmates** — restrict member additions only. This suits a private study group.
+- **Add classmates without posting** — restrict posting only. This can work for an open lecture schedule.
+- **Read announcements only** — enable both restrictions for a closed course.
+
+These choices describe students’ access. If a teaching assistant can still do both, check whether they have the [admin role](/groups/promote/) before changing the switches again.

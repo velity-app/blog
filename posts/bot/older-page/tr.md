@@ -18,7 +18,7 @@ Vardiya devir özeti için son beş mesajdan önceki beş mesaj gerekiyor. Arada
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
-## Uygulama
+## En eski kimliği sonraki sayfanın sınırı yap
 
 `older-page.mjs`
 
@@ -50,7 +50,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Deneme
+## Sayfaların çakışmadığını doğrula
 
 ```sh
 node older-page.mjs
@@ -71,3 +71,9 @@ Görünür satırları gönderim sırasıyla 1’den 12’ye kadar numaralandır
 ## Yeni sayfa istemeyi ne zaman bırakmalı?
 
 `No history` ilk sayfanın boş olduğunu söyler. `Earlier messages: 0` ise sınır bulunduğu hâlde daha eski görünür satır gelmediğini gösterir. Ekranda sırayı ters çevireceksen önce sınırı kaydet. Birçok sayfa için [sınırlı taramayı](/bots/history-iterator/) dene.
+
+## Discord’daki 100 mesajlık sorguyu Velity’ye taşı
+
+[Discord’un Get Channel Messages uç noktası](https://docs.discord.com/developers/resources/message#get-channel-messages) istekte en fazla 100 satır verir, varsayılanı 50’dir. [Velity SDK](https://github.com/velity-app/velity-bot-node#commands-and-resources) geçmiş sayfası başına en fazla 50, varsayılan olarak 20 satır alır. Yüzden az satır gelince duran bir döngü Velity’de ilk dolu sayfada durur.
+
+Yüz satırlık döküm için önce 50 mesaj iste. Son kimliği saklayıp bu kimlikten önceki en fazla 50 mesajı al. Görünür 73 mesaj varsa 50 ve 23 satırlık iki sayfa bekle. Dökümü oluşturmadan önce benzersiz kimlik sayısını iki sayfanın toplamıyla karşılaştır. Fark varsa sayfa sınırı tekrarlanmış olabilir. Her hizmetin mesaj kimliklerini kendi kanalında kullan.

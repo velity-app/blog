@@ -32,3 +32,11 @@ Kayıp eşya için “Saat 10.00’daki dersten sonra yeşil bir defter buldum. 
 ## Kabulden sonra
 
 Aynı konuşmaya dön. Mesaj alanı açıldığında eksik bilgiyi ekle. İkinci hesap açmak veya başkasından tanıtımını tekrar tekrar iletmesini istemek ilk isteğin onaylanmasını sağlamaz.
+
+## Ertesi gün istek neden hâlâ bekliyor?
+
+Karşı taraf isteği yanıtsız bıraktığında da yoksaydığında da gönderen aynı bekleme durumunu görür. Bir gün boyunca değişiklik olmaması hangi seçeneği kullandığını ya da ne zaman çevrimiçi olduğunu göstermez. Bağlandığın ağı değiştirmen de isteğin kabul edilmesini sağlamaz.
+
+Örneğin cuma gününe kadar tasarımcıyla anlaşman gerekiyor. Son tarih geldiğinde kabul gelmediyse başka bir çözüm bul. Selin pazartesi kabul ederse fiyat sormadan önce güncel durumu anlat.
+
+> Dönüşün için teşekkürler. Haziran davetiyesi için anlaştık. Sonbahar sergisi yaklaşınca sana yazmamı ister misin?

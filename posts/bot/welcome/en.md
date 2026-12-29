@@ -19,7 +19,7 @@ A workshop assistant should explain where to request access when someone first o
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. Subscriptions apply at login.
 
-## Implementation
+## Handle the first chat event {#implementation}
 
 `welcome.mjs`
 
@@ -36,7 +36,7 @@ bot.on('chatStarted', (c) =>
 await bot.login(token)
 ```
 
-## Try it
+## Check whether ordinary messages repeat the greeting {#try-it}
 
 ```sh
 node welcome.mjs
@@ -53,3 +53,22 @@ Avoid using `once` for this listener. It would remove the handler after the firs
 ## When the first message never appears
 
 Confirm that the receiver was connected before the test and subscribed to `Intents.Chats`. Separate “the handler ran” from “the send succeeded” with a temporary counter at entry. Return the send promise so delivery failures reach the SDK. A group invitation follows the [groupAdded path](/bots/group-welcome/).
+
+## Tell a missing event from a failed welcome
+
+Replace the original listener with this one during the trial. Keep the counters local to the process. They measure attempts and completed sends without recording anyone’s messages.
+
+```js
+let started = 0, sent = 0
+bot.on('chatStarted', async c => {
+  started++
+  try {
+    await c.send('Welcome. Ask the organizer for access.')
+    sent++
+  } finally {
+    console.log({ started, sent })
+  }
+})
+```
+
+Two new conversations should leave both totals at two if each starts once and both sends succeed. If you see `started: 2` and `sent: 1`, one send has yet to finish or has failed. Check pending sends and errors before changing the subscription. If the counters stay equal but the same person gets two greetings, check for [multiple listeners](/bots/listeners/). These counts cannot identify unique visitors.

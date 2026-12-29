@@ -17,7 +17,7 @@ A gallery needs a sample from the most recent posts. Many bulletins are text onl
 
 Set up a [test bot](/bots/first-bot/). This script calls the API without starting a receiver.
 
-## Implementation
+## Limit the search to ten posts {#implementation}
 
 `community-media.mjs`
 
@@ -43,7 +43,7 @@ for await (const post of bot.community.posts.iterate({ limit: 10 })) {
 if (!found) console.log('No attachment in', inspected, 'posts')
 ```
 
-## Try it
+## Read the attachment kind without logging its URL {#try-it}
 
 ```sh
 node community-media.mjs
@@ -60,3 +60,19 @@ The iterator’s `limit` controls the page size. The explicit counter enforces t
 ## A reference exists but access fails
 
 Use the exact post that supplied the reference. The service checks both visibility and attachment ownership again. If access changes, refresh the [community page](/bots/community/) and skip unavailable items. Log the media kind and inspected count instead of retaining the temporary link.
+
+## Test an image-only gallery at the cutoff
+
+For a photo gallery, apply the post limit before looking for an image. This local fixture puts a video at position ten and a photo just outside the window.
+
+```js
+import assert from 'node:assert/strict'
+const feed = Array.from({ length: 9 }, () => ({ media: [] }))
+feed.push({ media: [{ kind: 'video' }] }, { media: [{ kind: 'image' }] })
+const pick = posts => posts.slice(0, 10)
+  .flatMap(p => p.media).find(a => a.kind === 'image')
+assert.equal(pick(feed), undefined)
+assert.equal(pick(feed.slice(1)).kind, 'image')
+```
+
+Swap the `slice` and `flatMap` calls and the test fails. Ten posts with little media could cause the gallery to select a photo from much older publications. In the live loop keep the inspection counter outside the media condition and preserve the selected photo’s parent post for the lookup.

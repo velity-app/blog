@@ -19,7 +19,7 @@ A workshop bulletin has a question from a visitor and a reply from a bot. A broa
 
 Set up a [test bot](/bots/first-bot/). This script calls the API without starting a receiver.
 
-## Implementation
+## Fetch comments for the latest visible post {#implementation}
 
 `community-replies.mjs`
 
@@ -39,7 +39,7 @@ if (post) {
 } else console.log('No posts')
 ```
 
-## Try it
+## Interpret the number of visible replies {#try-it}
 
 ```sh
 node community-replies.mjs
@@ -56,3 +56,15 @@ The script selects the latest visible post at run time. If another bot publishes
 ## No posts or zero replies?
 
 `No posts` means the second query never ran. A printed zero means a post was selected and that page returned no visible comments. For more pages preserve `postId` alongside the cursor. To answer an actual mention, use [commentMention](/bots/comment-reply-bot/) during delivery.
+
+## Count visitor comments and direct replies separately
+
+Inside the `if (post)` block, after fetching `replies`, add two counts. The `bot` flag describes the author. The `replyToId` field describes the position in the discussion.
+
+```js
+const visitorComments = replies.items.filter(c => !c.bot).length
+const nested = replies.items.filter(c => c.replyToId !== null).length
+console.log({ visitorComments, nested })
+```
+
+Imagine a visitor asks about parking, the bot replies, and the visitor asks a follow-up under the bot’s answer. With exactly those three records, expect `visitorComments: 2` and `nested: 2`. The follow-up appears in both counts. They cannot be added to obtain the number of people or even the number of comments.

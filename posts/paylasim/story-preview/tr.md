@@ -27,6 +27,12 @@ Yazıyı biraz yukarı taşı. Eski konumu görmek için **Geri al**, değişikl
 
 Düzenleyiciden çıkma uyarısı gelirse devam etmek için iptal et. **Düzenlemeleri bırak** çalışmayı siler. Sadece son işlemi kaldırmak için Geri al’ı kullan.
 
+## Fotoğrafı değiştirince yerleşimi yeniden gözden geçir
+
+Adres ve çıkartma hazırken mağaza sahibi yeni bir fotoğraf gönderdi. **Medya seçenekleri** bölümünden **Fotoğrafı veya videoyu değiştir** seçeneğine dokun. Velity eklediğin katmanları korur ama yeni ana görseli başlangıç konumuna yerleştirir. Sağdaki fiyat etiketi artık eski yazının arkasında kalabilir.
+
+Kapıdaki numarayı yazdığın adresle tekrar karşılaştır. Biri görünmüyorsa çıkartmayı küçültmeden önce [fotoğrafın tamamını sığdırmayı](/sharing/fit-or-fill/) dene. Telefonu kol mesafesinde tutup son kez bak. Mağazanın adı, tarih ve adres tek bakışta okunabilmeli.
+
 ## Yayını hangi hareket başlatır?
 
-Ana fotoğrafla ek görsellerin yüklenmesini bekle. Paylaşma çubuğunu bırakma uyarısı görünene kadar kaydır. Hazırsan bırak. Hazırlama, yükleme ve paylaşma biraz sürebilir. Onay yarıda kalırsa baştan başlamadan [bekleyen hikâyeyi tekrar dene](/sharing/story-pending/).
+Ana fotoğrafla ek görsellerin yüklenmesini bekle. Çubuğu **Bırak ve paylaş** yazısı görünene kadar kaydır. Hazırsan bırak. Hazırlama, yükleme ve paylaşma biraz sürebilir. Onay yarıda kalırsa baştan başlamadan [bekleyen hikâyeyi tekrar dene](/sharing/story-pending/).

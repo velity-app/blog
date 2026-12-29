@@ -28,3 +28,9 @@ Follow the update button to the store listing for Velity. Allow installation to 
 Look for a label identifying the **current version**. An unlabeled version badge can show the required minimum. Record it exactly as displayed. You can also read the version at the bottom of Settings once inside.
 
 For example, “Android, 08:15. Google Play shows Open. Opening it returns to Update Required. Retry gives the same message.” Add the version labels you saw. This separates an installation problem from a [sign-in problem](/getting-started/login-code/) without sharing your login details.
+
+## How can two phones show the same number but behave differently?
+
+Imagine the phone that opens normally shows 2.4.0 in Settings. The second phone is stuck on a screen with a plain 2.4.0 badge. Those two readings can describe different things. The first is the installed version. The second may be the version Velity is asking for. You still need the installed version of the second phone to compare them.
+
+Record what changes on that phone after installation. If the next screen asks for your email, you got past the update check. If the store download stopped halfway, resolve that download first. Requesting a password reset cannot complete an installation.

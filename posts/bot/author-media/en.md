@@ -17,7 +17,7 @@ A class submits project files to a shared conversation. Each student wants to ch
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
-## Implementation
+## Filter attachments with the sender ID {#implementation}
 
 `author-media.mjs`
 
@@ -50,7 +50,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Try it
+## Compare photos from two accounts {#try-it}
 
 ```sh
 node author-media.mjs
@@ -67,3 +67,14 @@ Temporarily omit `hasMedia` in a controlled test. Text rows can now appear, incl
 ## When a student expects more files
 
 Check whether files were bundled together, whether they were sent in this channel and whether the result hit 50. For a count of attachments, [sum the arrays](/bots/recent-messages/) instead of counting rows. If even the number of submissions is sensitive, avoid announcing it in the group.
+
+## Count documents separately from screenshots
+
+A tutor accepts a report as a file, but students also send screenshots of their work. `hasMedia` admits both. For a document-only subtotal, replace the final reply inside `/mine`.
+
+```js
+const files = matches.flatMap(m => m.attachments).filter(a => a.kind === 'file')
+return ctx.reply('Files on this page: ' + files.length)
+```
+
+Start with an empty chat. Ask Ada to send two screenshots in one message and two documents together in another. The query returns two media messages and the subtotal is two files. Add a third screenshot separately. The page now contains three media messages but the file count stays at two. The attachment kind alone cannot verify a report’s contents or mark it as graded.

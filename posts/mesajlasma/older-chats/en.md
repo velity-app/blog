@@ -21,7 +21,13 @@ Open **Messages → Search people or chats**. Try these searches one at a time.
 
 ## Load more conversations
 
-Wait for search to finish. People can appear alongside matching conversations. Prefer the existing conversation row if you need old messages. If the screen mentions **loaded chats**, clear the search, scroll down the inbox to load older rows and repeat with the most distinctive part of the name.
+Wait for search to finish. People can appear alongside matching conversations. Prefer the existing conversation row if you need old messages. If you see **No matches in loaded chats**, swipe up to search older conversations. Wait for the results to refresh. If needed, clear the search and try again with the most distinctive part of the name.
+
+## Find a person whose username changed
+
+Suppose Deniz now uses `@studio_deniz`. In the loaded conversations, `@den` skips that username because the first letters are “stu”. Remove the @ and try `deniz` to match the middle of the handle, or use `@stu` if you remember the new prefix. A group called “Deniz Photography” can match `deniz` too, so look at the conversation title before opening a result.
+
+If some rows match but the one you want is still missing, swipe up at the bottom of the results to check older chats. A person listed under **People** might have a matching profile even if the original discussion happened in a group.
 
 ## Check the conversation itself
 

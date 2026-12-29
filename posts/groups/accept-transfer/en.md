@@ -28,3 +28,9 @@ Compare the group name, description and members with the handover plan. A race-d
 - **New recipient.** A later offer to someone else replaces yours. Leaving the group also clears an offer addressed to you.
 
 If acceptance appeared to fail on a poor connection, check the owner badge first. A missing offer can also mean the transfer already succeeded.
+
+## The first ride after you take over
+
+If you were already an admin, the ability to change the group photo or send a route announcement tells you little. Both were possible before the handover. Look for **Owner** beside your name. At the bottom of **Group info**, you should now see **Close group** where you used to see **Leave group**. You can check the label without tapping it.
+
+Now review [who can add riders](/groups/invite-policy/). If the former owner still needs to manage registration, check their current role and agree on the access they need before the next ride.

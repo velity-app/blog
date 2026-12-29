@@ -17,7 +17,7 @@ Bir teslim botunun kapak fotoğrafından sonra gelen belgeyi bulması gerekiyor.
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Abonelikler girişte uygulanır.
 
-## Uygulama
+## Mesaj işlenirken dosyaya eriş
 
 `incoming-file.mjs`
 
@@ -37,7 +37,7 @@ bot.on('message', async (m) => {
 await bot.login(token)
 ```
 
-## Deneme
+## Gelen belgenin türünü kontrol et
 
 ```sh
 node incoming-file.mjs
@@ -54,3 +54,21 @@ Yalnızca fotoğraf gönder. İşleyici medya istemeden döner. Fotoğrafın ark
 ## Arka plan işi neden erişimi kaybeder?
 
 SDK teslim sırasında özgün `m.event` nesnesini teslim bilgisiyle eşleştirir. `{ ...m.event }` gibi bir kopya bu bağı taşımaz. Zamanlayıcı da dinleyici bittikten sonra çalışabilir. Dosyayı etkin işleyicide çözümle. Herkese açık gönderi için ayrı [gönderi medyası sorgusunu](/bots/community-media/) kullan.
+
+## Erişim istemeden önce belgeleri say
+
+Bir burs başvurusunda tek belge istendiğini düşün. Hangi belgenin geçerli olduğuna botun karar vermemesi için dinleyiciyi aşağıdakiyle değiştir.
+
+```js
+bot.on('message', async m => {
+  const docs = m.attachments.filter(a => a.kind === 'file')
+  if (docs.length !== 1) {
+    console.log('Document count', docs.length)
+    return
+  }
+  const media = await bot.getMedia(m.event, docs[0])
+  console.log('Received', media.kind)
+})
+```
+
+Bir fotoğraf ve iki form geldiğinde ekranda `2` görürsün, medya isteği yapılmaz. Fotoğrafın yanında tek form varsa sorguya geçilir. Tür kontrolünden yalnızca ekin bir belge olduğunu öğrenirsin. Başvuru için PDF gerekiyorsa kaydı tamamlamadan önce dosyanın kendisini doğrula.

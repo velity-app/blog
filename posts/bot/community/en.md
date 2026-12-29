@@ -19,7 +19,7 @@ A curator wants a quick inventory of recent bot publications before deciding how
 
 Set up a [test bot](/bots/first-bot/). This script calls the API without starting a receiver.
 
-## Implementation
+## Request ten recent bot posts {#implementation}
 
 `community.mjs`
 
@@ -33,7 +33,7 @@ const page = await bot.community.posts.fetch({ limit: 10 })
 console.log('Items', page.items.length, 'More', Boolean(page.nextCursor))
 ```
 
-## Try it
+## Read the page size and continuation flag {#try-it}
 
 ```sh
 node community.mjs
@@ -52,3 +52,16 @@ The feed is newest first. Use `authorId` to focus on a particular bot and keep t
 ## Which feed did you read?
 
 This manager returns public bot publications visible to the requesting account. A personal feed can contain different authors. Compare a known public bot post before investigating a missing item. With `receive: false` the first API request exercises the credential. For a conversation beneath a post, query [comments by post ID](/bots/community-replies/) separately.
+
+## Choose posts that can accept questions
+
+For a weekly Q&A, count recent posts with comments turned on. Add the following after the fetch. This reads the existing page without issuing a request for each discussion.
+
+```js
+const open = page.items.filter(post => post.commentsEnabled)
+const illustrated = open.filter(post => post.media.length > 0)
+console.log({ sampled: page.items.length, open: open.length,
+  withMedia: illustrated.length })
+```
+
+If seven of ten posts qualify but only two include media, report “2 of the 7 open discussions have attachments.” Saying “2 of all bot posts” would overstate the sample. A post with comments enabled may have no replies yet. Fetch comments separately if the selection requires an actual question.

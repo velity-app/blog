@@ -16,8 +16,14 @@ Two people on the volunteer list are called Ada. One volunteered for registratio
 ## Find the intended account
 
 1. Open the conversation and choose **Group info → Add member**. Wait for the existing members to load. A missing control can reflect the [invitation policy](/groups/invite-policy/).
-2. The empty search starts with accounts you follow. Enter the username and pause for the list to refresh. Compare the handle with the one Ada sent you.
+2. With the search box empty, suggestions can include people you follow and previous direct contacts. Enter the username and pause for the list to refresh. Compare the handle with the one Ada sent you.
 3. Select the person. Check the selected accounts at the top after each search. Remove any mistaken selection **before dismissing the picker**. Closing it can submit the remaining selections.
+
+## How to leave without adding anyone
+
+Suppose you need to check whether three volunteers are available in search, but registration is still open. Search one username at a time without tapping a result. If you did select someone, clear **every** selected account, including names from earlier searches, before you go back. An empty search box says nothing about how many people are selected.
+
+When you are ready, select the approved accounts and tap **Confirm**. In an existing group this starts adding them. In the [new group form](/groups/create-group/) you have another chance to review the list before creating the chat.
 
 ## Recover a partial addition
 

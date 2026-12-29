@@ -23,6 +23,12 @@ Check whether someone seeing the wall for the first time could locate the detail
 
 If you replace the base later, check the overlay positions again. A patch of sky in one shot may be a face in another.
 
+## What if the detail moves behind the sticker?
+
+For a video of the same wall, pause to consider the camera movement. The sky may occupy the top third at the start. As the camera tilts down, the signature may pass directly behind the enlarged photo. Watch the whole move in the editor, especially the last second.
+
+If every corner hides part of the mural, keep the moving shot clear. Use a second still story for the close-up and [add the artist’s name](/sharing/story-type/) there. For details that viewers need to compare at their own pace, use an [ordered photo post](/sharing/photo-set/) instead.
+
 ## Why the add option disappears
 
 The editor supports up to **six photo stickers** in addition to the base. At that limit, remove an unnecessary sticker before adding another. If you just added the wrong picture, use Undo.

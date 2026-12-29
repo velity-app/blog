@@ -21,6 +21,12 @@ Grupta eski bir adresi ararken yanlışlıkla kalp gönderdin. Yapabileceğin ik
 
 **Sohbet ayarları → Çift dokunarak beğen** anahtarını kapat. Konuşmaya dönüp ayarlar ekranını yeniden ziyaret et. Anahtarın kapalı kaldığını doğrula. Tercih cihazda ilgili hesap ve konuşma için saklanır. Başka bir cihazda hareket hâlâ etkinse orada da kapat.
 
+## İkinci bir tepki eklemeden kalbi değiştir
+
+Önerilen teslimat saatine başparmakla onay vermek istemiştin. Yazabildiğin bir sohbette o mesaja basılı tutarak emoji seçeneklerini aç. Başparmağı bir kez seçtiğinde kalbin yerini alır. Mevcut tepkini yeniden seçersen kaldırılır.
+
+Örneğin iki kişi kalp gönderdiyse ve sen kalbini başparmakla değiştirdiysen balonda toplam iki tepki ve iki farklı emoji görünebilir. Kimin neyi seçtiğini **Tepkiler** bölümünden kontrol et. Çift dokunma hareketini kapatsan bile basılı tutarak emoji seçebilirsin.
+
 ## Eski mesajlara daha az dokunarak ulaş
 
 Adres için sokak adını [Sohbette ara](/messaging/search-a-chat/) alanına yaz. Mesaj balonlarına tekrar tekrar dokunmak yerine sonraki eşleşme düğmesini kullan. Sık bakılan bir talimat için grup yöneticisinden [mesajı sabitlemesini](/messaging/pin-message/) iste.

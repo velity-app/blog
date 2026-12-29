@@ -17,7 +17,7 @@ Atölye asistanı hangi oturumu seçtiğini soruyor. İlk yanıtını onaylayıp
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
-## Uygulama
+## Komutu gönderen kişiden tek mesaj al
 
 `one-answer.mjs`
 
@@ -54,7 +54,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Deneme
+## Otuz saniye içinde yanıtla
 
 ```sh
 node one-answer.mjs
@@ -71,3 +71,16 @@ Kanal konuşmayı, `m.author?.id` katılımcıyı seçer. Aynı kişinin fotoğr
 ## İki soru aynı yanıtı alırsa
 
 `/ask` iki kez gönderilirse iki etkin toplayıcı kalabilir. Güncel toplayıcıyı kanal ve kullanıcıya göre sakla, yenisini kurmadan önce `stop()` çağır. Süre dolduğunda bildirim vermek için komutun beklediği işin dışında [bitiş nedenini incele](/bots/collector-timeout/).
+
+## Araya giren “teşekkürler” mesajı tek hakkı tüketmesin
+
+Yalnızca cumartesi ve pazar geçerliyse soruda iki günü de belirt. Bu işlevi komutun içinde, toplayıcıyı oluşturmadan önce tanımla. Toplayıcının filtre satırını `filter: acceptsDay,` olarak değiştir. Kenar boşluklarını temizleyip harfleri küçülttükten sonra Türkçe ve İngilizce gün adlarını kabul eder.
+
+```js
+const acceptsDay = m => m.author?.id === ctx.user.id &&
+  ['saturday', 'sunday', 'cumartesi', 'pazar'].includes(
+    m.content.trim().toLowerCase().replace(/i\u0307/g, 'i')
+  )
+```
+
+Sırayla `teşekkürler`, ` PAZAR ` ve `Saturday` gönder. Yalnızca ikinci mesajda onay bekle. İlki filtreden geçmez, üçüncüsü sınıra ulaştıktan sonra gelir. Her hatalı yanıtta açıklama gerekiyorsa geçerli günleri baştan gösteren [tek seçimli menüyü](/bots/single-select/) kullanabilirsin.

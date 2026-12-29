@@ -26,6 +26,12 @@ Ardından gelen “Üç olsun” yanıtı kopyalandığında belirsiz kalır. Ed
 - [Konum kartı](/messaging/directions/) haritadaki hedefi gösterir. Adresi yazmadan önce iğneyi ve sokağı doğrula.
 - [Belge](/messaging/document/) dosya adı ve ek içerir. Mesaj kopyalamak dosyanın içindeki satırları çıkarmaz.
 
+## Kopyaladığın koddaki ilk sıfırları koru
+
+İkinci bir siparişte “Dolap 0042 · Çanta 07” yazıyor. Önce boş bir taslağa yapıştır. Yalnızca sayıları bir hesap tablosuna aktarırsan tablo `0042` değerini `42`, `07` değerini de `7` olarak gösterebilir. Yapıştırmadan önce hedef hücrelerin biçimini metin olarak ayarla veya “Dolap” ve “Çanta” sözcüklerini sayıların yanında bırak.
+
+Son kaydı ilk mesajla karşılaştır. Taslakta sıfırlar duruyor ama sipariş listesinde kayboluyorsa önce tablodaki hücre biçimini düzelt. Biçimi değiştirmeden tekrar kopyalarsan aynı sorunla karşılaşabilirsin.
+
 ## Sohbetle bağlantıyı koru
 
 Amacın siparişi Eda’ya doğrulatmaksa [doğrudan yanıtla](/messaging/reply/). Böylece ilgili mesaja dönebilir. Panodan eski bir metin gelirse doğru balonu yeniden kopyala ve göndermeden önce özel bir alanda kontrol et.

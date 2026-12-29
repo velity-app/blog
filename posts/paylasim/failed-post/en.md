@@ -19,6 +19,12 @@ A lost connection after pressing **Share** leaves two questions. Did Velity rece
 
 **Processing.** The operation is still running. [Check its progress](/sharing/processing/) before changing anything.
 
+## Why can’t I change the caption on a retry?
+
+You tapped Share on “Orders close Friday” just before the train entered a tunnel. Now you want to change Friday to Thursday. The retry checks the submission that said **Friday**. Velity keeps its text and attachments together while the result is unknown, even if you reopen the composer.
+
+Once you're back online, follow the result to the post or draft. If the Friday notice went live, check whether you need to [withdraw it](/sharing/delete-post/) and inform anyone who saw it. If it returned to editing, change the day in both the text and the attached price list before approving it again.
+
 ## Repair a three-photo post
 
 Suppose you are posting a recipe with photos of ingredients, dough and the baked loaf. The middle preview has a warning.

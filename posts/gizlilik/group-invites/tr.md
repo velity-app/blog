@@ -26,3 +26,9 @@ Leyla bir kurs grubuna katılmak istiyor. Eğitmen Barış’ı takip ediyor. As
 ## Uyarıda isim yazmıyorsa
 
 Birden fazla kişiyi seçtiysen güncel üye listesini eklemek istediğin isimlerle karşılaştır. Üç kişiden ikisi katıldıysa yalnızca eksik kalan kişiyle özelden konuş. Tekrar denemeden [grupta yer olup olmadığını](/groups/member-limit/) kontrol et. Tek uyarı nedeniyle herkesten ayar değiştirmesini isteme.
+
+## Yeni grup kurmakla sonradan üye eklemek aynı mı?
+
+Grubu kurarken Velity seçtiğin kişileri birlikte denetler. Tek bir davet uygun olmadığında grubun tamamı kurulamayabilir. Mevcut grupta ise daha önce başarıyla eklediğin biri, sonraki ekleme başarısız olduğunda üye olarak kalır.
+
+Melis’in üç öğrenci için [grup kurmayı](/groups/create-group/) denediğini düşün. Gizlilik uyarısından sonra karşılamayı yazmadan önce yeni bir sohbetin gerçekten oluşup oluşmadığına bak. Öğrencilerin katılmak istediklerini özelden doğrula ve daveti kimin göndereceğini birlikte belirleyin. Uyarı hangi kişinin eklenemediğini ya da bir hesabı engelleyip engellemediğini açıklamaz. Katılmak istemeyen kişinin kararına saygı duy.

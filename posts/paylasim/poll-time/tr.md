@@ -26,6 +26,14 @@ Matbaa afiş rengini cuma saat 15.00’e kadar istiyor. Perşembe 10.00’da 24 
 
 Bu durumda çarşamba yayımlamayı hedefle veya ekip çevrimiçiyken daha kısa bir süre seç. İnceleme sürüyorsa kesin kapanış saatini duyurmak için bekle.
 
+## Baskı dosyasını hazırlamak için süre ayır
+
+Matbaa dosyayı cuma 15.00’te bekliyor. Tasarımcıya seçilen rengi uygulaması için 45 dakika, matbaaya dosyayı kontrol etmesi için 15 dakika gerekiyor. Böylece oylamanın en geç **cuma 14.00’te** kapanması gerekir.
+
+- 24 saatlik anket en geç perşembe 14.00’te yayına girmeli. Perşembe 14.10’da bu plan için geç kalmış olursun.
+- Cuma 12.30’da yayımlanan bir saatlik anket 13.30’da biter. Tasarımcı işe başlamadan önce yarım saatin kalır.
+- 13.30’da iki renk eşit çıkarsa bir saatlik ikinci oylama yetişmez. Eşitlik hâlinde kararı kimin vereceğini [soruyu yazarken belirle](/sharing/feed-poll/).
+
 ## Seçimi ve kapanışı doğrula
 
 Taslakta seçeneklerin yanındaki süreye bak. Değiştirmek için paylaşmadan önce **Oylamayı düzenle** seçeneğini kullan. Oylama başlayınca son saati tarih ve saat dilimiyle duyur. Matbaaya kararı iletmeden önce [Oylama sona erdi](/sharing/poll-results/) yazısını bekle. Kart güncellenmiyorsa bağlantın varken gönderiyi tekrar aç.

@@ -29,3 +29,9 @@ Imagine you run a public schedule bot and a separate test bot. In **Settings →
 Run one receiver. Check the username after it becomes ready and send an existing read-only command. On the test bot, `/ping` should return `pong`. Avoid replacing a production command list with the test script.
 
 If the one-time value was lost, rotate again. If authentication still fails, inspect which secret version the running service loaded and review [connection events](/bots/connection-log/) without logging the token.
+
+## Find a service still using the previous key
+
+At 10:00 you replace the receiver’s credential. A test command succeeds at 10:02. At 11:00 an hourly publication job fails authentication. The command proves only that the receiver loaded the new version. Check the publication job’s secret reference, its environment and the time its process started.
+
+Record the bot username, deployment name, secret **version label** and last successful check for each process. Reload the job with the current version. Before resuming a scheduled publication, check whether the previous attempt already produced a post and keep the [original publication key](/bots/publish-text/). That key identifies one submission and stays the same when you rotate the credential.

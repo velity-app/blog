@@ -134,7 +134,16 @@ export function parsePost(file, source, config = {}, english) {
   for (const [i, token] of tokens.entries()) {
     if (token.type === 'heading_open') {
       const level = Number(token.tag.slice(1))
-      const title = plain(tokens[i + 1])
+      const inline = tokens[i + 1]
+      const last = inline.children.at(-1)
+      const anchor = last?.type === 'text' && last.content.match(/\s+\{#([^{}]*)\}$/)
+      if (anchor) {
+        if (lang !== 'en' || !slug.test(anchor[1]) || ids.has(anchor[1]))
+          throw Error('Geçersiz veya yinelenen İngilizce bölüm kimliği')
+        last.content = last.content.slice(0, -anchor[0].length)
+        inline.content = inline.content.slice(0, -anchor[0].length)
+      }
+      const title = plain(inline)
       if (!title || level === 1 || level > previousLevel + 1)
         throw Error('Başlık sırasını kontrol et')
       previousLevel = level
@@ -144,7 +153,7 @@ export function parsePost(file, source, config = {}, english) {
           .replace(/^-|-$/g, '') || 'section'
       const original = english?.headings[headings.length]
       if (english && original?.level !== level) throw Error('İngilizce bölüm sırasını kontrol et')
-      let id = original?.id ?? base,
+      let id = original?.id ?? (anchor ? anchor[1] : base),
         count = 1
       while (ids.has(id)) id = base + '-' + ++count
       ids.add(id)

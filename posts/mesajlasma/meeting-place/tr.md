@@ -26,3 +26,9 @@ Evden yarınki kahvaltıyı planlıyorsun. Kafenin biri iskeleye yakın, diğeri
 ## Girişi bulmayı kolaylaştır
 
 “İskele şubesi, vapur karşısındaki sokak girişi, 09.30” gibi bir not gönder. Arkadaşından [yol tarifini açıp](/messaging/directions/) sokak adını karşılaştırmasını iste. Yanlış şubeyi seçtiysen mümkünse [kartı geri al](/messaging/retract/) ve yenisini gönder. Konum kartları normal metin gibi düzenlenemez.
+
+## İşletme doğru ama iğne arka kapıyı gösteriyorsa
+
+Kafenin servis girişi Pazar Sokak’ta, müşteri girişi İskele Caddesi’nde olabilir. Arama sonucu binanın ortasını gösterebilir. Yürüyerek gelecek kişiler için dükkânın cephesini haritadaki yolla karşılaştır. Haritayı müşteri girişine kaydırırsan Velity işletme seçimini kaldırır ve iğnenin yeni koordinatlarını kullanır. Paylaşmadan önce adresin güncellenmesini bekle.
+
+Sokağı inceledikten sonra şubeyi adıyla göndermek için işletmeyi tekrar seç ve düğmedeki adı doğrula. “İskele Caddesi’ndeki kapıyı kullanın” bilgisini ayrıca mesaj olarak yaz. Böylece sonradan [sohbette cadde adını bulmak](/messaging/search-a-chat/) kolaylaşır.

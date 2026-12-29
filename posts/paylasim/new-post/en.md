@@ -17,11 +17,20 @@ Someone reading on the bus should be able to act on the first sentence. Write th
 
 Compare “Important update about Saturday, please read” with this version.
 
-> Saturday 9 May’s 14:00 print workshop has moved to Room 4 in the library.
-> Use the east entrance. The original tickets still work.
+> The print workshop at 14:00 on Saturday 9 May has moved to Room 4 in the library.\
+> Use the east entrance. The original tickets still work.\
 > If you need step-free access, meet the host by the lift at 13:50.
 
 The opening settles the location. The second line answers the most likely follow-up. The last one gives a concrete meeting point. Someone reading the announcement two days later can still identify the event, even if they missed the original invitation.
+
+## What if only one session moved?
+
+The same library runs a morning class and an afternoon class. “Our workshop has moved” sends both groups to Room 4. Give each group a line they can forward on its own.
+
+- **9 May, 10:00 print workshop** — The studio on King Street is still open for this session.
+- **9 May, 14:00 print workshop** — Go to Room 4 at the library. Allow ten minutes to walk from the studio.
+
+If the old announcement is circulating, [quote the original post](/sharing/quote/) and put the corrected time and location in your own text. Read the correction with the original covered. Could a late arrival find the right room if the old post became unavailable?
 
 ## Check the draft before sharing
 

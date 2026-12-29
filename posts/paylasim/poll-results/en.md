@@ -24,6 +24,12 @@ Imagine six votes split equally between three films. Each film has two votes. Tw
 
 With one more vote for the first film, the counts become 3, 2 and 2. You may now see 43%, 29% and 29%, totaling 101%. Use the counts and total to report close results. Three votes out of seven put the first film ahead without giving it a majority.
 
+## Can two 50% bars have different vote counts?
+
+Yes. Imagine 201 people vote on two screening times. The early show gets 101 votes and the late show gets 100. Their shares are about 50.25% and 49.75%. Both round to **50%** in Velity. Read the numbers beside the bars before calling a tie.
+
+The line below the options also matters. **Vote recorded** confirms your own selection. **You can vote too** means you can see totals and still choose. Only **Poll closed** tells you that voting is over. Once it closes, report “Early show won 101 to 100” so readers can reconcile the announcement with the matching bars.
+
 ## Check that voting has ended
 
 Wait for **Poll closed**. If the deadline has just passed and the card still looks open, reload the post. For a new decision, [choose a voting window](/sharing/poll-time/) that leaves time to handle a tie.

@@ -19,7 +19,7 @@ A bot stores a message object, reads history again and discovers that its “old
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
-## Implementation
+## Look up a fetched message in the cache {#implementation}
 
 `cache-hit.mjs`
 
@@ -51,7 +51,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Try it
+## Check object identity with /cache {#try-it}
 
 ```sh
 node cache-hit.mjs
@@ -68,3 +68,20 @@ Holding `const previous = item` would only preserve another reference. For chang
 ## A local object with no content
 
 `get(id)` can create a partial reference without contacting the server. Check `partial` before interpreting empty content. Use `fetch(id)` when current visibility matters and respect a rejected request even if a previous object remains reachable.
+
+## Reproduce a misleading comparison offline
+
+A plain JavaScript object is enough to isolate the problem. Save this as `revision.mjs` and run `node revision.mjs`. It models an in-place update without contacting Velity.
+
+```js
+import assert from 'node:assert/strict'
+const row = { id: 'A', revision: 2 }
+const alias = row
+const snapshot = { id: row.id, revision: row.revision }
+row.revision = 3
+assert.equal(alias.revision, 3)
+assert.equal(snapshot.revision, 2)
+assert.equal(snapshot.id, row.id)
+```
+
+All three checks should pass. If you want to track whether an edit happened without storing chat content, keep the channel ID, message ID and last observed revision. Compare only revisions of the same message. After eviction, a different object can represent the same message, so object inequality by itself cannot prove an edit.

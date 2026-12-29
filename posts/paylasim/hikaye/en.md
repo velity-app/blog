@@ -30,3 +30,9 @@ Velity arranges the story on a vertical **9:16** canvas. Try **Fit** if the wide
 3. Slide to share. Open your own story to check the published frame. If the connection drops, [resume the pending publication](/sharing/story-pending/).
 
 The 24 hours start at publication. Look for older stories in your [private archive](/sharing/archive/).
+
+## The entrance changes after you share
+
+At 17:40 a barrier closes the east entrance. Someone who opens the original story at 17:55 will still read “East entrance.” If it's your story, open the outdated frame and use its delete action. Post a fresh view of the west gate with **“Pier 3 · West entrance only · Today at 18:00”**. Include the pier number even if it appeared in the earlier photo.
+
+Send the [new meeting point in chat](/messaging/meeting-place/) to the six friends. Ask each to confirm the new entrance. The [viewer count on the correction](/sharing/story-views/) can't tell you who is already walking toward the other gate.

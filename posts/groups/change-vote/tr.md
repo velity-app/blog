@@ -26,3 +26,9 @@ En az bir oy olduğunda [Oyları Gör](/groups/vote-count/) ile isim listelerini
 ## İşaret geri dönüyorsa
 
 Art arda dokunmak yaptığın değişikliği geri alabilir. Bağlantı düzelince sohbeti açıp yeniden denemeden önce seçimine bak. [Kapalı anket](/groups/end-poll/) değişiklik kabul etmez. Yalnızca yöneticiler yazabiliyorsa normal üyenin oyu da kaydedilmeyebilir. Hangi vardiyaya gelebileceğini görevliye doğrudan ilet.
+
+## Görevli değişikliği gördü mü?
+
+Sabah beş, öğleden sonra üç oy aldıysa ve o sırada başka kimse oy kullanmadıysa tek seçimini değiştirince iki vardiyanın da dörder oyu olur. Beşe dört görüyorsan çok cevaplı ankette iki vardiyayı da işaretlemiş olabilirsin. Başka biri o anda sabahı da seçmiş olabilir. Yalnız toplamdan hangisinin olduğunu anlayamazsın.
+
+Sırayla **Sabah** ve **Öğleden sonra** listelerini aç. Hesabının yalnızca öğleden sonra listesinde göründüğünü kontrol et. Vardiya çizelgesi yayımlandıysa değişikliği [çizelgeye yanıt vererek](/messaging/reply/) de bildir. Oyunu değiştirmen görevlinin yazdığı mesajı güncellemez.

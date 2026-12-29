@@ -19,7 +19,7 @@ tags:
 
 [Test botunu](/bots/first-bot/) hazırla. Bu örnek olay dinlemeyi başlatmadan API isteği yapar.
 
-## Uygulama
+## Yoruma kapalı bir duyuru hazırla
 
 `publish-text.mjs`
 
@@ -40,7 +40,7 @@ console.log(
 )
 ```
 
-## Deneme
+## Onayladığın metni yayımla ve durumu oku
 
 İncelemeden sonra değişikliği uygulamak için POSIX kabuğunda aşağıdaki komutu çalıştır. `PUBLISH=yes` olmadan betik API çağrısından önce durur.
 
@@ -59,3 +59,17 @@ Pazartesi duyurusunun tam metnini, yorum ayarını ve `workshop_bulletin_v1` ana
 ## Sıradaki yayını zamanla
 
 İncelemedekiler dahil gönderimlerin arasını `post.publicationIntervalSeconds` ile ayarla. Aynı biçime getirildiğinde tekrarlanan metin için ayrıca 15 dakika beklenir. 429 alırsan milisaniye cinsinden `retryAfterMs` değerine uy. [Görsel eklerken](/bots/publish-image/) yükleme referansını da kaydettiğin isteğe dahil et.
+
+## Yeniden deneme saatini hesapla
+
+İlk duyuru 09.30.00’da kabul edilsin ve yayın aralığı 60 saniye olsun. Farklı bir duyuru için 09.30.50’de `retryAfterMs = 25000` içeren bir 429 yanıtı aldın. Yayın aralığı 09.31.00’da dolar, ancak yanıtın belirttiği bekleme süresi 09.31.15’te biter. İki sınırdan daha geç olanı bekle.
+
+```js
+import assert from 'node:assert/strict'
+const accepted = Date.parse('2026-06-01T09:30:00Z')
+const rejected = accepted + 50_000
+const earliest = Math.max(accepted + 60 * 1000, rejected + 25_000)
+assert.equal(new Date(earliest).toISOString(), '2026-06-01T09:31:15.000Z')
+```
+
+Aynı metnin tekrarına ilişkin kısıtlama ayrıca geçerli olabilir. Durumu öğrenene kadar bekleyen kaydı koru. [SDK yayın kuralları](https://github.com/velity-app/velity-bot-node#publish-posts-and-reels) aynı hesaptan yayımlanan Reels videolarını da kapsar.

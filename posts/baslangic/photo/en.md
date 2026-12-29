@@ -25,3 +25,9 @@ Tap the photo control and choose a local picture. Center the face or logo with s
 Check the result at chat size. If a wordmark disappears, try just its emblem. For a missing picker, check photo access in device settings.
 
 If the picture appears in the picker but there is no framing screen, prepare a square copy first. If you see upload progress, wait for it to finish and check Profile again before retrying. The photo upload runs separately from edits to your [name](/getting-started/name/) and [bio](/getting-started/bio/). Save those changes too.
+
+## Will the logo still be legible beside a message?
+
+Make a small preview before uploading several versions. Reduce a copy of the square design from 1024 to 32 pixels across. At that scale a 32-pixel stroke in the original becomes just one pixel wide. An eight-pixel outline may all but disappear. The 32-pixel preview is a way to test the design at home.
+
+Compare the full club seal with a version showing only the central bird. If the seal looks like a dark dot but the bird is recognizable, use the bird for the photo and put the full club name in the profile text. Check the result against a darker background too.

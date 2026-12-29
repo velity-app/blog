@@ -23,6 +23,12 @@ Arkadaşın üniversitenin batı girişini gönderdi. Yakındaki kafeye bakmak i
 
 Örneğin harita doğudan kısa bir yol öneriyor ama ziyaretçiler yalnızca batı kapısından alınacaksa gönderen kişiye en yakın kavşağı sor. Kavşağın konumunu önerilen rotanın son dönüşüyle karşılaştır.
 
+## Haritayı kaydırdığına rağmen başlıkta hâlâ Batı Kapısı yazıyorsa
+
+Koordinatlar değiştiğinde yer adı aynı kalabilir. Kartı açıp haritayı incelemeden önce koordinatlara bak. Haritayı kütüphaneye doğru sürükle. Koordinatlar değiştiyse **Yol Tarifi Al** artık yeni noktayı kullanır. Yalnızca tanıdık bir başlık görmen rotanın nerede biteceğini doğrulamaz.
+
+Harita bağlantısını ikinci bir ziyaretçiye iletmeden önce haritayı yeniden ortala ve koordinatları ilk değerlerle karşılaştır. Emin değilsen görüntüleyiciyi kapatıp mesajı tekrar aç. Bağlantının yanına “Okul Caddesi’ndeki batı kapısı, eczanenin karşısı” gibi kısa bir tarif ekle.
+
 ## Önizleme açılmıyorsa
 
 Haritayı açma seçeneğini dene ve hedefi yeniden kontrol et. Gönderen yol üzerindeyken [kendi konumunu](/messaging/gps/) paylaştıysa [asıl buluşma yerini](/messaging/meeting-place/) iste. [Kartı yanıtlayarak](/messaging/reply/) “Okul Caddesi’ndeki batı kapısı mı, ana otopark mı?” diye sor. Böylece hangi noktadan söz ettiğin anlaşılır.

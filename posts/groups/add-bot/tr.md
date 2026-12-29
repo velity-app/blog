@@ -25,6 +25,14 @@ Mesaj alanına **/** yaz. Botun program komutu varsa listeden seç, kullanıcı 
 
 Ardından normal bir “Ne zaman buluşuyoruz?” mesajıyla karşılaştır. Varsayılan erişim bota yöneltilen komutları, etiketleri ve yanıtları kapsar. Genel sohbette sessiz kalması bu yüzden olağandır. Hangi mesaja cevap vereceğini geliştiricinin yazdığı kod da belirler.
 
+## İlk kulüp buluşmasından önce üç kontrol
+
+Botu hazırlayan kişi örnek `/next` komutunun “Perşembe · 18.30 · Kort 2” yanıtını vermesi gerektiğini söyledi.
+
+1. **Bilginin kaynağına bak.** Yanıtı ders programıyla karşılaştır. Bot geçen haftanın kortunu gösteriyorsa sorumlusundan takvimi güncellemesini iste. Erişim ayarları veriyi düzeltmez.
+2. **Alıcıyı doğrula.** İki bot aynı kısayolu sunuyorsa [takvim botunu kullanıcı adına göre seç](/groups/choose-command/). Aynı metinle yeniden sor.
+3. **Yanıtın kime ulaştığını kontrol et.** Programı bota bırakmadan önce bir üyeden grupta cevabı bulmasını iste. Kesinleşen programı [duyuru olarak sabitle](/messaging/pin-message/). Böylece doğru kortu bulmak için kimsenin komut çalıştırması gerekmez.
+
 ## Komut çalışmazsa
 
 Önce üyeliğe, yazma kuralına ve seçtiğin komuta bak. Botu yöneten kişiden botun çalıştığını ve komutun kayıtlı olduğunu doğrulamasını iste. [Bot izinlerini](/groups/bot-permissions/) yalnızca belirli bir iş için ek erişim gerektiğinde değiştir.

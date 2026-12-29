@@ -18,7 +18,7 @@ A handover summary needs the five messages just before the latest five. Fetching
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
-## Implementation
+## Use the oldest ID as the next boundary {#implementation}
 
 `older-page.mjs`
 
@@ -50,7 +50,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Try it
+## Verify that pages do not overlap {#try-it}
 
 ```sh
 node older-page.mjs
@@ -71,3 +71,9 @@ Using row 12 for the second request repeats rows 11 through 8.
 ## When to stop requesting pages
 
 `No history` means the first page was empty. `Earlier messages: 0` means a boundary existed but no older visible row followed. If you reverse a page for display, save the cursor first. For multiple pages, try the [bounded iterator](/bots/history-iterator/).
+
+## Port a 100-message Discord history request
+
+[Discord’s Get Channel Messages](https://docs.discord.com/developers/resources/message#get-channel-messages) supports up to 100 rows per request and defaults to 50. [Velity’s SDK](https://github.com/velity-app/velity-bot-node#commands-and-resources) accepts up to 50 per history page and defaults to 20. A loop that stops when fewer than 100 rows arrive would stop after the first full Velity page.
+
+For a 100-row export, request 50, keep the last ID and request up to 50 more before it. With 73 visible messages, expect pages of 50 and 23. Compare the distinct IDs with the combined length before exporting. A mismatch suggests that the page boundary repeated. Keep each service’s IDs with its own channel.

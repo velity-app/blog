@@ -25,6 +25,12 @@ Tren tünele girerken “İki kutu sipariş ver” yazıyorsun. Telefon tekrar �
 
 Zamana bağlı bir talimatı yeniden denemeden önce hâlâ geçerli olup olmadığını kontrol et. Saat 11.30’da takılan öğle yemeği siparişi mutfağa servis kapandıktan sonra ulaşabilir. Siparişi tekrar göndermeden önce son saati teyit et.
 
+## İki mesajdan yalnızca biri gitmediyse
+
+10.10’da teslimat adresini, ardından “Yan girişi kullanın” mesajını gönderdin. Yeniden bağlandığında adreste **Gönderilemedi**, giriş tarifinde **Gönderildi** yazıyor. Yalnızca adresi yeniden dene. Alıcı tarifi adresten önce görmüş olabilir.
+
+Sıra önemliyse iki balonu da görene kadar bekle ve [adres mesajını yanıtlayarak](/messaging/reply/) “Yan giriş Nehir Caddesi tarafında” yaz. İki balonda da **Gönderim bekliyor** yazıyorsa sırada kalmalarına izin ver. İlk mesajlar beklerken yeni kopyalar oluşturmak hangi talimatın ulaştığını anlamayı zorlaştırır.
+
 ## Sorun sürüyorsa
 
 [Bekleyen istek](/messaging/pending/), grupta [yazma kısıtı](/groups/announcements/) veya desteklenmeyen [belge biçimi](/messaging/document/) uyarısı var mı bak. Bunlar bağlantıyı yenilemekle çözülemez.

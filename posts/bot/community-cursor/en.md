@@ -17,7 +17,7 @@ A digest needs the next five publications after the initial preview. Repeating t
 
 Set up a [test bot](/bots/first-bot/). This script calls the API without starting a receiver.
 
-## Implementation
+## Pass nextCursor to the second request {#implementation}
 
 `community-cursor.mjs`
 
@@ -35,7 +35,7 @@ if (first.nextCursor) {
 } else console.log('End')
 ```
 
-## Try it
+## Detect the end of the feed {#try-it}
 
 ```sh
 node community-cursor.mjs
@@ -52,3 +52,22 @@ Keep a checkpoint only after processing the items on that page. If you switch `a
 ## Budget the follow-up requests
 
 Two post pages and one [comment page](/bots/community-replies/) for each of seven posts cost nine page requests. Seven such runs in one minute would need 63, above the shared 60-page allowance. Fetch replies only for the posts selected for the digest. Recheck visibility before including an older result.
+
+## Resume after a crash halfway through a page
+
+Suppose the digest stores F and then exits before storing G. If you saved the second page’s outgoing cursor first, the next run might think the job finished. Keep the cursor that led to F until both writes succeed. When replaying a page, update the entry for each post ID rather than appending a second copy.
+
+```js
+import assert from 'node:assert/strict'
+const digest = new Map()
+function save(post) {
+  const old = digest.get(post.id)
+  if (!old || old.revision < post.revision) digest.set(post.id, post)
+}
+save({ id: 'F', revision: 1 })
+for (const id of ['F', 'G']) save({ id, revision: 2 })
+assert.equal(digest.size, 2)
+assert.equal(digest.get('F').revision, 2)
+```
+
+Run this example on its own. The second pass contains a corrected revision of F. The digest ends with two entries and the newer F. A real restart needs persistent storage. Save the entries and the next checkpoint together, and distinguish “never started” from “finished” even though neither has a cursor.

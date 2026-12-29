@@ -17,7 +17,7 @@ Bir destek kuyruğu son soruları işaretliyor. Gönderen mesajı geri çektiği
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Abonelikler girişte uygulanır.
 
-## Uygulama
+## Destek taleplerini mesaj kimliğiyle izle
 
 `message-delete.mjs`
 
@@ -42,7 +42,7 @@ bot.on('message_delete', (m) => {
 await bot.login(token)
 ```
 
-## Deneme
+## Deneme talebini geri çekip kuyruğu incele
 
 ```sh
 node message-delete.mjs
@@ -59,3 +59,19 @@ SDK dinleyiciyi çağırmadan önce silinen mesajı kendi önbelleğinden çıka
 ## Sayı değişmiyorsa
 
 201. farklı mesaj tüm sohbetler arasındaki en eski işareti çıkarır. O eski mesajı daha sonra silmek sayıyı tekrar düşürmez. Nedenini görmek için `recent.delete(key)` sonucundaki mantıksal değeri incele. Destek aracında aynı anahtara bağlı hatırlatmayı da iptal et. Düzeltilen sorunun sırasını korumak için [düzenlemeleri](/bots/message-edit/) ayrı işle.
+
+## SDK ilk metni unutunca silme işlemini sına
+
+İki önbelleğin sınırı farklı. Yüzlerce mesaj göndermek yerine farkı çevrimdışı dene. `delete.mjs` dosyasında SDK’nın yoğun bir kanaldaki en eski mesajı unuttuğunu ama uygulamanın işareti hâlâ tuttuğunu varsay.
+
+```js
+import assert from 'node:assert/strict'
+const key = (room, id) => JSON.stringify([room, id])
+const open = new Set([key('A', '42'), key('B', '42')])
+assert.equal(open.delete(key('A', '42')), true)
+assert.equal(open.delete(key('A', '42')), false)
+assert.equal(open.size, 1)
+assert.ok(open.has(key('B', '42')))
+```
+
+`node delete.mjs` çalıştır. İlk silme, metin bulunmasa da başarılı olur. İkincisi hiçbir şeyi değiştirmez. Son sayı A’nın işaretini temizlerken B’nin korunduğunu gösterir. Gerçek grupta silme olayını beklemeden önce [okuma iznini](/groups/bot-permissions/) denetle.

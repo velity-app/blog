@@ -24,6 +24,12 @@ Faturayla ilgili mesaj hâlâ görünüyor ama belgenin üzerine dokununca açı
 
 Kartta kaldırma gerekçesi olmadan geçici yükleme hatası görünüyorsa bağlantıyı düzelt ve mevcut eki bir kez dene. Aynı sohbetteki yeni bir dosyayla karşılaştır. İkisi de açılmıyorsa yeniden yükleme istemeden önce bağlantıyı kontrol et.
 
+## 30 günlük sabitleme varken dosya neden 15 günde kayboluyor?
+
+1 Mayıs’ta bir arkadaşın rapor yükleyip [mesajı 30 günlüğüne sabitledi](/messaging/pin-message/). Rapora ilk kez 20 Mayıs’ta bakıyorsun. Sabit mesaj seni hâlâ yazışmaya götürse de dosyanın saklama süresi dolmuş olabilir. 15 gün, medyanın hizmete yüklendiği andan itibaren hesaplanır. Sohbeti açmak veya sabitlemeyi yenilemek bu süreyi baştan başlatmaz.
+
+İnceleme toplantınız 20 Mayıs’taysa raporu yüklerken nerede saklayacağınıza da karar verin. İlgili kişi sonradan doğru kopyayı ayırt edebilsin diye sabit metne dosya adını ve sürümünü yaz.
+
 ## Doğru kopyayı iste
 
 [Konuşmada fatura yazışmalarını ara](/messaging/search-a-chat/), sonraki sürümlere bak ve [ilk mesaja yanıt ver](/messaging/reply/). Gönderenin doğru kopyayı bulabilmesi için gerekli ayrıntıları yaz.

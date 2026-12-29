@@ -17,6 +17,12 @@ Open **New post** on the same device and account. If you see the draft media exp
 
 Find the source files before removing previews. For example, a market announcement might contain a poster selected last week, a map added yesterday and a caption listing both. Open the poster full size in your gallery. If only a cloud preview loads, [download the original](/sharing/local-copy/).
 
+## Why did yesterday’s edit still leave an expired file?
+
+The age of each upload matters. Say you added a poster on 2 June, changed the opening hours in the text on 7 June and attached the map on 8 June. By 10 June the poster has passed seven days. The map is only two days old. Editing the hours doesn't upload the poster again.
+
+Compare the details on the replacement with the caption **and** the map. If the organizer has moved the market since 2 June, a map that uploads perfectly may still send people to the old address. Replace it for that reason even if Velity accepts the file.
+
 ## Replace one attachment at a time
 
 1. Remove the expired poster from the draft. Leave the map in place. If the warning doesn't identify a picture, start with the oldest upload you can replace.

@@ -29,6 +29,12 @@ Yanlış hesabı seçtiysen aynı kişide **Yönetici yap** seçeneğini kullan.
 
 ## Bora neden hâlâ üye ekleyebiliyor?
 
-[Davetler açıksa](/groups/invite-policy/) sıradan üyeler de katılımcı ekleyebilir. Gerekirse bu ayarı ayrıca sınırla. Aynı şekilde yazma kuralı açık olan sohbetlerde normal üyeler de mesaj gönderebilir.
+[Davetler açıksa](/groups/invite-policy/) normal üyeler de katılımcı ekleyebilir. Gerekirse bu ayarı ayrıca sınırla. Aynı şekilde yazma kuralı açık olan sohbetlerde normal üyeler de mesaj gönderebilir.
 
 Bora’da **Sahip** yazıyorsa [devri](/groups/transfer/) Bora’nın başlatması gerekir. İki yöneticiden biri diğerinin görevine son veremez.
+
+## Üye listesini başka bir yönetici devralıyorsa
+
+Saat 16.55’te Bora iki satıcıyı eklemiş, üçüncüsü bekliyor. 17.00’de Bora’nın yöneticiliğini kaldırdın. **Üyeler** bölümünde ilk iki satıcıya bak. Bora’nın rolü değişse de ikisi grupta kalır. Üçüncü adı yeni sorumluya iletip eklemeden önce [hesabı kontrol etmesini](/groups/add-members/) iste.
+
+Bora malzeme iadesi hakkında yazabilsin ama yeni satıcı ekleyemesin istiyorsan yazışmayı açık tut, yalnızca yöneticilerin üye eklemesine izin ver. Önce ekipten biriyle bu değişikliğin etkisini konuş. Kendi ekip arkadaşlarını davet eden gönüllüler dâhil tüm normal üyeler aynı kısıta tabi olur.

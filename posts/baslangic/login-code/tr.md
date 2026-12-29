@@ -28,3 +28,9 @@ Saat 14.00’te parolanı sıfırladın, 14.03’te giriş yapıyorsun. Uygulama
 ## Yeniden gönderme düğmesi neden kapalı?
 
 Parolayla girişte **Giriş kodunu yeniden gönder** düğmesinin açılması için 30 saniye bekle. Yeni istekle önceki giriş alanı temizlenir. [Apple veya Google ile girişte](/getting-started/social-signup/) bu düğme görünmeyebilir. Hiç giriş denemesi yapmadıysan kodu paylaşma ve kendi cihazından [açık oturumlarına](/privacy/sessions/) bak.
+
+## İki cihazdan giriş başlattıysan hangi kodu kullanmalısın?
+
+Her giriş denemesinin kendi doğrulama isteği var. İki iletide de aynı alıcıyı görebilirsin. Önce tablette, sonra telefonda giriş başlattıysan tabletteki beş kutu hâlâ oradaki isteğe ait. Kutuların dolması yalnızca doğru sayıda rakam girdiğini gösterir.
+
+Önce kullanacağın cihazı seç. Diğer ekranda yeni istek başlatma. Telefonda yeniden gönderme düğmesi açılınca yeni bir kod iste ve o iletiyi telefonda kullan. Giriş tamamlanıp kullanıcı adını kontrol ettikten sonra tablette ayrı bir giriş başlatabilirsin.

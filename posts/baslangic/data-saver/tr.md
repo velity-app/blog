@@ -26,3 +26,9 @@ Akışta bu ayar videonun otomatik başlamasını engeller. [Reels](/sharing/ree
 3. Sayaç artık 435 MB gösteriyorsa fark 15 MB. Beşe böldüğünde dakikada ortalama 3 MB bulursun. Benzer bir 20 dakikalık yolculukta yaklaşık 60 MB kullanabilirsin.
 
 Bunlar hesabı göstermek için seçilmiş sayılar. Önbellekte kalan videolar karşılaştırmayı yanıltabileceğinden yeni gönderilerle tekrar dene. Kotan azsa kablosuz ağdan uzaktayken hangisini kullanacağına karar vermeden önce akışı ve Reels’i ayrı ölç.
+
+## 300 MB ile ne kadar izleyebilirsin?
+
+Beş yolculuk için 300 MB kaldığını düşün. Mesajlar, haritalar ve diğer uygulamalara 100 MB ayır. Geriye 200 MB, yani yolculuk başına 40 MB kalır. Örnekteki dakikada 3 MB tüketimle her yolculukta yaklaşık 13 dakika benzer içerik izleyebilirsin.
+
+Şimdi Reels’te aynı ölçümü yap. Sayaç beş dakikada 40 MB artarsa tek yolculuk için ayırdığın payın tamamı biter. Kalan sürede kablosuz ağa geçene kadar video izlemeye ara ver. Veri tasarrufu videoların ne zaman yüklendiğini değiştirir. Belirlediğin sınır dolunca oynatmayı durdurmaz.

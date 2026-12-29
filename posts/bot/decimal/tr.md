@@ -17,7 +17,7 @@ Bir yürüyüş kulübü rotalarını kilometreyle yayımlıyor ve isteyenlere m
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
-## Uygulama
+## NUMBER seçeneğiyle kilometreyi mile çevir
 
 `decimal.mjs`
 
@@ -50,7 +50,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Deneme
+## Ondalık ayırıcı olarak nokta ve virgülü dene
 
 ```sh
 node decimal.mjs
@@ -67,6 +67,23 @@ Etapları toplarken kilometreleri önce topla, sonucu bir kez yuvarla. 0,01 km�
 ## Virgül desteğini açıkça tanımla
 
 `NUMBER` kullanırken `2,5` için okunacak sayı oluşmaz. İki ayırıcıyı da desteklemen gerekiyorsa [metin seçeneği](/bots/arguments/) al. Tek ondalık ayırıcılı, binlik gruplamasız bir biçim tanımla. Virgülü değiştirmeden önce biçimi doğrula. `1,200.5` gibi karışık girdileri reddet. `toFixed` metin döndürdüğü için hesaplamalarda asıl sayıyı sakla.
+
+## Telefon klavyesinden gelen virgülü işle
+
+Kulüp kısa yürüyüşler için tam kısımdan sonra en fazla iki ondalık basamak kabul etsin. Aşağıdaki alternatifi `check.mjs` dosyasında döngünün altına ekle. Komutu değiştirirsen bu işlevi başındaki ve sonundaki boşlukları temizlediğin `STRING` değerine uygula.
+
+```js
+function distance(raw) {
+  if (!/^[0-9]{1,3}([.,][0-9]{1,2})?$/.test(raw)) return undefined
+  return Number(raw.replace(',', '.'))
+}
+assert.equal(distance('2,5'), 2.5)
+assert.equal(distance('0.00'), 0)
+assert.equal(distance('1,500'), undefined)
+assert.equal(distance('1,200.5'), undefined)
+```
+
+Bu kural hem `1,500` hem `1.500` girdisini bilerek reddeder. Yazan kişiye göre ikisi de bir buçuk ya da bin beş yüz anlamına gelebilir. Dönüşümden önce okuduğun kilometre değerini gösterirsen yürüyüşçü yanlış yere koyduğu ayırıcıyı fark edebilir.
 
 ## Giriş yapmadan ayrıştırıcıyı sına
 

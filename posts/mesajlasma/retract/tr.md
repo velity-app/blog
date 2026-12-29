@@ -28,3 +28,9 @@ Taslak fiyat listesini ekip arkadaşın yerine müşteriye gönderdin. Müşteri
 ## Geri almanın sınırları
 
 Alıcı bildirimi görmüş veya dosyayı kaydetmiş olabilir. Bağlantı verdiğin belgenin erişimini ayrıca gözden geçir. Doğru kişiye giden küçük bir yazım hatası için [düzenleme](/messaging/edit-message/) yeterli olabilir. Grup yöneticileri de mesaj kaldırabildiğinden yönetici silme uyarısı farklı bir işlemi belirtir.
+
+## Sabitlenmiş mesajı geri alınca sabitleme de kalkar mı?
+
+Evet. O anda sabit olan mesajı geri alırsan sabitleme de kalkar. Diyelim ki 09.10’da bir fiyat listesi taslağı, 09.40’ta ayrı bir onay mesajı gönderdin. Taslağı geri almadan önce hangisinin sabit olduğuna bak. Sabitleme 09.40’taki onay mesajını gösteriyorsa 09.10’daki taslağı geri aldığında yerinde kalır.
+
+Geriye “Yukarıdaki dosyayı kullanın” gibi bir mesaj kaldıysa yeniden oku. Taslak kalkınca bu talimat okuyucuyu bambaşka bir eke yönlendirebilir. Onaylı kopyayı ayırt edici bir [dosya adıyla](/messaging/document/) paylaş ve gerekirse [güncel talimatı sabitle](/messaging/pin-message/).

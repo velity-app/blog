@@ -75,3 +75,15 @@ Now imagine two workshops, one on Friday and one on Saturday. Both cards use `ti
 ## The card appears but a tap does nothing
 
 Check `Intents.Interactions` and restart after changing subscriptions. Compare the exact ID with the handler and send a fresh card. Editing or retracting a card disables its actions. Keep each ID unique within the card and use 1–48 ASCII letters, digits, hyphens or underscores. For sign-ups, [handle a second tap](/bots/repeat-tap/) before adding an attendee.
+
+## What should a Friday button say on Saturday?
+
+A participant scrolls back to Friday’s card after Saturday’s session starts. Showing Saturday’s time could send them to the wrong room. Give each card its own time button and replace the old `time` branch with these cases.
+
+```js
+if (ctx.custom_id === 'fri_time') return ctx.reply('Friday has ended')
+if (ctx.custom_id === 'sat_time') return ctx.reply('Saturday · 11:00')
+if (ctx.custom_id === 'time') return ctx.reply('Send /agenda for the current day')
+```
+
+Use `fri_time` on Friday’s card and `sat_time` on Saturday’s. Test in reverse order. Tapping Saturday, Friday and then Saturday should produce two identical Saturday replies with a closure notice between them. The final branch handles active cards from the first version, which carry no date.

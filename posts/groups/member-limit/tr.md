@@ -26,3 +26,9 @@ Sınır dolunca işaretlenmemiş satırlar seçime kapanır. Bir kişiyi değiş
 ## Son yerleri iki yönetici doldurduysa
 
 998 üyede iki kişi seçmek iki kişilik yer ayırmaz. Başka bir yönetici önce birini eklerse senin listenin yalnızca bir kısmı katılabilir. [Kimlerin eklendiğini doğrula](/groups/add-members/), kalan davetleri tek kişiye bırak ve herkesin katılması gerekiyorsa [ikinci bir grup](/groups/create-group/) planla.
+
+## Aynı görevliler iki gruba da girecekse
+
+1.006 konuk bekliyorsun. Dört görevlinin de her iki sohbete erişmesi gerekiyor. Görevlileri tek listenin hesabına katarsan ikinci grubun kapasitesini fazla hesaplarsın. Dört görevli **her grupta** dört yer tuttuğu için bir gruba en fazla 996 konuk ekleyebilirsin.
+
+Konukları eşit bölersen her grupta 503 konuk ve dört görevli, toplam 507 kişi olur. Davetleri göndermeden önce her konuğu tek oturuma yaz. [Gruplara farklı adlar ver](/groups/group-identity/). “Sabah · A Atölyesi” ve “Öğleden sonra · A Atölyesi” gibi adlar, yer açıldığında hangi oturuma katılımcı alabileceğini gösterir.

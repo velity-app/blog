@@ -31,3 +31,9 @@ Sen bir nota yanıt verirken gönderenin adına bak. “Yanıt sohbetine gönder
 Kendi **Notun** alanını aç. Yalnızca bir kişi kesinleştirdiyse sayıyı bire indirip **Güncelle** seçeneğine dokun. Yeni not paylaşır gibi ikinci bir davet hazırlamana gerek yok. İkinci kişi de onayladığında **Notu sil** seçeneğini kullan veya metni “Salı maçı için kadro tamam” olarak değiştir.
 
 Notlar 24 saat görünür. Örneğin salı 15.00’te paylaştığın ilk davet, dokunmazsan maç bittikten sonra da görülebilir. Süreyi not ekranından kontrol et. Kesinleşen iki oyuncuya buluşma bilgisini sohbetten ilet ki not kalkınca da adresi bulabilsinler.
+
+## Notun kalktıktan sonra bir yanıtı bul
+
+Maçtan önce bir oyuncu “Yedek fileyi getirebilirim” yazdı. İki gün sonra fileyi geri vermen gerekiyor. Oyuncuyla bire bir konuşmanı açıp [sohbette](/messaging/search-a-chat/) `yedek file` ifadesini ara. İlk davette malzemeden hiç söz etmesen bile yanıttaki sözcükleri bulabilirsin. `2 oyuncu` araması yanıtı getirmeyebilir çünkü bu ifade kendi notunda geçiyordu.
+
+Başkasının davetini yanıtlarken sonradan arayabileceğin bir ayrıntı ekle. “Salı günü fileyi Moda 3A’ya getiririm” mesajını bulmak “Olur” yanıtını bulmaktan daha kolaydır.

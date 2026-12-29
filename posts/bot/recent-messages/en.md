@@ -19,7 +19,7 @@ A photo club wants to know how much of the last conversation contained media. A 
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
-## Implementation
+## Count messages that contain attachments {#implementation}
 
 `recent-messages.mjs`
 
@@ -52,7 +52,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Try it
+## Compare the count after a photo arrives {#try-it}
 
 ```sh
 node recent-messages.mjs
@@ -69,3 +69,16 @@ Use `items.length` for the denominator. Ten is the requested maximum. Guard agai
 ## Repeated runs change the fraction
 
 Each new command and reply can push an older photo out of the window. For a stable comparison, use the same [exclusive before cursor](/bots/older-page/) in both requests. If the question is about one photographer, [filter by author](/bots/author-media/) at query time.
+
+## Exclude the command without shrinking the sample
+
+If the club wants ten messages **before** the request, use the command itself as the boundary. Replace the fetch line with this call.
+
+```js
+const items = await ctx.channel.fetchMessages({
+  before: ctx.message.id,
+  limit: 10,
+})
+```
+
+Suppose the ten preceding messages include three photos in separate messages and the oldest is a photo. Fetching the latest ten including the command would yield two media rows. Removing the command locally would give two out of nine. Asking for the preceding ten yields three out of ten. An empty result means no earlier rows were returned. A denied request must be reported separately.

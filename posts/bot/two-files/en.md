@@ -17,7 +17,7 @@ A guest needs a room assignment and an opening time. Sending two messages create
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
-## Implementation
+## Upload both files before sending the kit {#implementation}
 
 `two-files.mjs`
 
@@ -54,7 +54,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Try it
+## Check the two documents in one message {#try-it}
 
 ```sh
 node two-files.mjs
@@ -71,3 +71,32 @@ Avoid `forEach(async ...)` for this loop. It can reach the send call before the 
 ## Simulate a missing second upload
 
 In a local test, make the second upload reject. The send function should never run. Distinguish this from a lost response after sending both files. For that case keep both references and the [original operation key](/bots/retry-key/) together.
+
+## Prove that a partial kit never reaches send
+
+Save this as `kit.test.mjs` and run `node --test kit.test.mjs`. The fake uploader fails on the second file. The counter detects an accidental send even if the upload still throws.
+
+```js
+import assert from 'node:assert/strict'
+import test from 'node:test'
+
+async function deliver(upload, send) {
+  const files = []
+  for (const line of ['Studio B', 'Doors at 18:00']) {
+    files.push(await upload(line))
+  }
+  return send(files)
+}
+
+test('a missing time blocks the entire kit', async () => {
+  let sends = 0
+  const upload = async line => {
+    if (line === 'Doors at 18:00') throw Error('offline')
+    return { id: 'room' }
+  }
+  await assert.rejects(deliver(upload, () => sends++), /offline/)
+  assert.equal(sends, 0)
+})
+```
+
+To reuse the tested function inside the command, pass a function that uploads each line as above and `media => ctx.send('Venue and time', { media })`. Await `deliver`. The first upload may have completed even though the guest sees nothing.

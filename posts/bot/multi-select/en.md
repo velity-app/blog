@@ -17,7 +17,7 @@ A workshop has room for two sessions per attendee. Three tracks are available. I
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
-## Implementation
+## Set both menu limits to two {#implementation}
 
 `multi-select.mjs`
 
@@ -64,7 +64,7 @@ bot.on('interaction', (c) => {
 await bot.login(token)
 ```
 
-## Try it
+## Submit a pair of topics {#try-it}
 
 ```sh
 node multi-select.mjs
@@ -81,3 +81,18 @@ To allow one or two tracks, lower only `minValues` to 1. A single selection now 
 ## Count the same combination once
 
 For a popularity report, derive a key with `[...c.values.choices].sort().join('+')`. Both orders of code and art yield `art+code` without mutating the interaction. This groups equivalent pairs. To stop one person voting twice, also [track submissions per person](/bots/repeat-tap/). Decide whether a new choice replaces the previous pair.
+
+## Two valid choices can still clash
+
+Art and design both start at 10. Code starts at 11. The menu enforces a count, so all three pairs pass that check. To prevent a timetable clash, put this inside the interaction listener in place of its existing body.
+
+```js
+if (c.type !== 'select' || c.custom_id !== 'pair') return
+const picks = c.values.choices
+if (picks.includes('art') && picks.includes('design')) {
+  return c.reply('Both start at 10. Swap one for code at 11.')
+}
+return c.reply('Preview · ' + picks.join(' + '))
+```
+
+Select design and art in either order. Expect a prompt to swap one track. Select code with art and expect a schedule preview. The word “preview” matters because the handler has checked the times but never reserved a seat.

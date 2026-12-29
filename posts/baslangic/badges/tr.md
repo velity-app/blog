@@ -30,3 +30,9 @@ Yerel bir festivale benzer adlar kullanan üç hesaptan iş birliği teklifi gel
 Varsa doğrulama gerekçesine ve bitiş tarihine bak. Profilde kişi adı yazsa bile Bot etiketi mesajlara yazılımın cevap verebileceğini gösterir.
 
 Tam kullanıcı adını kurumun duyurduğu adla karşılaştır. Örneğin [biyografisinde](/getting-started/bio/) “Basın masası” yazan profil kişisel abonelikle doğrulanmış olabilir. Bilgiler uyuşmuyorsa teklifi önceden bildiğin bir iletişim kanalından sor.
+
+## Ekran görüntüsündeki rozeti profilde bulamazsam neye bakmalıyım?
+
+İletilen ekran görüntüsü eski bir kullanıcı adını veya geçmiş bir doğrulama dönemini gösterebilir. Fotoğrafa eklenmiş bir simge de rozete benzeyebilir. Özgün mesajdan gönderenin güncel profilini aç. Velity içinde ayrıntılarına dokunabildiğin rozetlere bak.
+
+Örneğin görüntüde doğrulanmış bir dergi var ama mesaj ayrı bir yazar hesabından geliyor. İki hesapta da rozet olsa bile yazarın profilindeki gerekçeyi oku. Görevlendirmeyi teyit etmek için derginin yayımladığı editör adresine yaz. Editörün talebi bulabilmesi için gönderenin tam kullanıcı adını, önerilen yazı başlığını ve etkinliğin tarihini belirt.

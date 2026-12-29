@@ -17,7 +17,7 @@ A host says the bot process has run since breakfast, but `/uptime` reports only 
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
-## Implementation
+## Read the bot’s uptime in a command {#implementation}
 
 `uptime.mjs`
 
@@ -45,7 +45,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Try it
+## Compare two samples a few seconds apart {#try-it}
 
 ```sh
 node uptime.mjs
@@ -62,3 +62,16 @@ At 999 milliseconds a ready bot can legitimately show `0 s`. The separate `isRea
 ## Investigate a drop
 
 Compare the two commands with [disconnect and reconnect events](/bots/connection-log/). Record `bot.readyAt` alongside the process start time in a local diagnostic log. A new ready time with the same process start points to a new connection window. A successful reply alone cannot measure the availability of the whole service.
+
+## Compare the two clocks in one sample
+
+Add this diagnostic inside the command handler after checking the name. Keep process details in your terminal.
+
+```js
+console.log({
+  processSeconds: Math.floor(process.uptime()),
+  readySeconds: bot.isReady() ? Math.floor(bot.uptime / 1000) : null,
+})
+```
+
+Imagine seeing `processSeconds: 7200` and `readySeconds: 18`. The process has run for two hours while this ready period spans eighteen seconds. A minute later, look for roughly 7260 and 78. If both readings fall to single digits, check for a process restart. If only the second falls, investigate the connection. Neither sample tells you how many events were handled in between.

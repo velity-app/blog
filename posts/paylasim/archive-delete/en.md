@@ -26,6 +26,12 @@ Imagine two rehearsal clips with identical opening frames. One has a false start
 2. Play each clip through the point where they differ. Check the date. Keep an independent copy of anything you need before going further.
 3. Open **Memory options → Delete** on the unwanted item. Read the permanent deletion prompt. If you cannot distinguish the two clips, cancel.
 
+## What does the calendar shortcut target?
+
+You posted a ten-second rehearsal at noon and the complete performance at 19:00. With **All** selected, holding that date opens the newest memory’s options. In this example that’s the recording you want to keep. The confirmation asks about a single memory but doesn’t describe which take you chose.
+
+Cancel and tap the date briefly. Play the noon clip, return to the grid and open options on that individual story. If the recording has become [unavailable in the archive](/sharing/archive-state/) and you cannot tell the two entries apart, leave both records in place.
+
 ## Check the result
 
 After confirming, refresh the same month with status set to **All**. Open the remaining recording to verify it. If a deletion error appears, refresh before trying again. An item can move in the grid after an update, so never repeat the action based on its position alone.

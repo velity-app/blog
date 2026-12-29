@@ -29,3 +29,9 @@ Parmağını kaldırdıktan sonra sayacın ilerleyip ilerlemediğine bak. Sayaç
 ## Kısa bir cümleyle dene
 
 Denemeden önce arkadaşına haber ver. “Raf talimatlarını kontrol ediyorum” deyip kaydı kilitle, ardından sil. İkinci kaydı hazır olduğunda gönder. Kilit yalnızca elini serbest bırakır. Mikrofon kayda devam eder. [Beş dakika sonunda otomatik gönderim](/messaging/voice/) hâlâ geçerli olduğundan istemediğin kaydı beklemeden sil.
+
+## Kilitli kaydı duraklatabilir misin?
+
+Kilitlemek mikrofonu durdurmaz. Yarıda kalıp rafın etiketine bakman gerekiyorsa şimdiye kadar anlattıklarının tek başına anlamlı olup olmadığına karar ver. İlk adım tamamlandıysa **Gönder** düğmesine dokun ve sonrakini kaydetmeden önce yüklemenin bitmesini bekle. Parçanın adını yanlış söylediysen kaydı silip baştan başla.
+
+Süre sınırına yaklaşırken sayaca bak. Sayaç 04:45’i gösterdiğinde rengi değişir ve 15 saniyen kalır. Hangi vidaları kullanacağını henüz anlatmadıysan elindeki adımı bitir, ardından vida ölçülerini [ayrı bir mesajla](/messaging/reply/) yaz.

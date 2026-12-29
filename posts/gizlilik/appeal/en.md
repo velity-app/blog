@@ -30,3 +30,9 @@ Imagine two entries in [Account status](/privacy/account-status/), a Tuesday dec
 ## Check the state after sending
 
 The explanation cannot be empty. If Send stays disabled, check for a blank field or a request still in progress. Once submitted, look for **Appeal under review**. The same card can later show acceptance or denial. For an appeal on something you reported, use [My reports](/privacy/my-reports/) instead.
+
+## Can I send a second explanation for the same decision?
+
+The form accepts one appeal per decision. Read your note once more before sending. If the decision you want already says **Appeal under review**, another open button belongs to a different action. Check the category and date before using it.
+
+For a comment that quoted a rule, an explanation might say “My reply quoted the workshop’s ban on promotional messages. The sentence after the quotation asks participants to use the course channel only. Please read it with the question immediately above.” That identifies both the disputed passage and the context to check. If the comment and the announcement each have a decision, explain each on its own card.

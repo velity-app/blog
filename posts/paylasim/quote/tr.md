@@ -25,6 +25,12 @@ Bir yarışın yol tarifini hazırlıyorsun. Başlangıç çizgisinin fotoğraf�
 
 “Kayıtlar artık 08.15’te açılıyor. Fotoğrafımdaki giriş istasyonun karşısında.” Böylece okur neyin değiştiğini ve hangi fotoğrafın sana ait olduğunu öğrenir. Kaynak kartı varken de gönderi alanında görünür metin bırak.
 
+## Kaynakta dört fotoğraf varsa okur hangilerini görür?
+
+Taslakta küçük alıntı kartı, kaynak metnin en fazla iki satırını ve ilk eki gösterir. Daha büyük kartta metnin üç satırı ve ilk iki ek görünebilir. Karttaki sayı, asıl gönderide kaç ek bulunduğunu belirtir.
+
+Üçüncü fotoğrafta basamaksız güzergâh, dördüncüde emanet noktası olsun. Alıntı kartını açıp ikisini de kontrol et. “Basamaksız giriş için organizatörün gönderisindeki üçüncü fotoğrafa bakın. Emanet noktası dördüncü fotoğrafta” yazabilirsin. Kartta yalnızca yarış logosu görünürken “Aşağıdaki haritaya bakın” demek okuru yanlış yönlendirir.
+
 ## Yanlış kaynağı seçtiysen
 
 Taslakta **Alıntıyı kaldır** seçeneğini kullanıp kalan yazıyı gözden geçir. Kaynağa yayımdan önce erişilemezse paylaşım engellenebilir. Erişilemeyen alıntıyı kaldır, bilgileri tekrar doğrula ve eksik karta bağlı cümleleri yeniden yaz.

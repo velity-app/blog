@@ -29,3 +29,9 @@ Ders aralarında gelen mesajları okuyor, yanıtlarını akşam yazıyorsun. Çe
 Bekleyen mesaj isteğinin ayrı görünürlük kuralları vardır. Kabul ettiğinde ek kısıtlama kalkacağı için tercihlerini önceden incele.
 
 Bir arkadaşınla kontrol etmek için daha önce kabul edilmiş bir sohbet seç. [Kararını bekleyen](/messaging/accept-request/) biri zaten bu bilgileri sınırlı görür. Bu örnek, kabulden sonra aynı kişinin ne göreceğini anlamak için yeterli olmaz.
+
+## Aktiflik göstergesi ne kadar güncel?
+
+Velity son kaydedilen etkinlikten itibaren 15 dakikalık bir süreye bakar. Bu bilginin görünmesi için iki hesabın da aktifliğini paylaşması gerekir. Kendi paylaşımını kapattığında başkalarının aktifliğini de göremezsin.
+
+Örneğin kişi telefonu 14.03’te bırakmış olsa bile 14.02’de kaydedilen etkinlik 14.12’de hâlâ geçerli olabilir. Yeni bir etkinlik olmazsa 14.17’de süre dolar. Gösterge, bir sohbetin açık olduğunu veya kişinin aramaya uygun olduğunu göstermez. Zamanlama önemliyse “Şimdi beş dakika konuşmaya uygun musun?” diye sor.

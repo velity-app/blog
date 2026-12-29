@@ -1,6 +1,6 @@
 ---
 title: "Who can close a group poll in Velity?"
-description: "Only the person who sent the poll can end it. Check for the closed badge and count each guest once, even if they voted for both venues."
+description: "In the Velity app, only the poll author sees End poll. Check the closed badge and count each guest once, even if they voted for both venues."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1173
@@ -20,8 +20,14 @@ If the two venues are tied at the deadline, follow the rule you announced before
 ## Close the original card
 
 1. Open the chat with the account that sent the poll. Find the card by its exact question and date.
-2. Choose **End poll** when you are ready. Only the author sees this control on an open poll. Group administrator status alone does not provide it.
+2. Choose **End poll** when you are ready. The mobile app shows this button only to the author of an open poll. If you manage the group but another member posted the poll, ask them to close it.
 3. Wait for **Poll Closed**. If your connection failed, reopen the conversation and check that the badge remains. Read the totals again because a vote may have arrived just before closing.
+
+## Eight terrace votes, fifteen selections, twelve seats
+
+Three of the eight people who chose the terrace also chose the hall. Count those three once. Eight plus seven minus three gives **12 respondents**. Of those, four chose only the hall. Before booking the terrace, ask those four whether they can sit outside.
+
+If two decline and nobody brings a guest, reserve ten seats. If all four confirm, you can use the twelve-seat announcement below. If two people have yet to reply, give the restaurant a confirmed count and ask how long they can hold the extra seats. Closing the poll freezes the preferences, not the guest list.
 
 ## Share the booking separately
 

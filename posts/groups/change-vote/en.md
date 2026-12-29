@@ -26,3 +26,9 @@ Use [View votes](/groups/vote-count/) to check the named lists once there is at 
 ## If the highlight changes back
 
 Repeated taps can undo your own change. Reopen the chat after reconnecting and inspect the selection before trying again. A [closed poll](/groups/end-poll/) no longer accepts changes. If only admins can post, a regular member’s vote may also fail. Tell the organizer which shift you can cover directly.
+
+## Did the organizer see the change?
+
+In a group with five morning votes and three afternoon votes, moving your single choice should leave four on each side if nobody else votes. A result of five and four could mean you kept both choices in a multiple-answer poll, or another person just chose Morning. Totals alone can’t distinguish those cases.
+
+Open the **Morning** and **Afternoon** voter lists in turn. Look for your account only under Afternoon. If the schedule was already posted, also [reply to that schedule](/messaging/reply/) with the correction. A changed vote won’t rewrite the organizer’s message.

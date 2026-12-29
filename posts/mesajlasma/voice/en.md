@@ -25,6 +25,16 @@ A useful rhythm is to name the task, give the action and finish with a way to ch
 
 At **five minutes**, recording stops and sending begins automatically. Finish well before that point. For example, send “Select HDMI 2 with the input button” as the first clip. Send “If the picture appears without sound, check the laptop’s audio output” separately.
 
+## A recording failed just before the presentation
+
+Suppose the first clip explains which cable to use and the second describes the input button. The second clip arrived, but the first shows a retry prompt. Check whether the listener already connected the cable before retrying. If the first step is still needed, retry that bubble once and wait until its upload finishes.
+
+Send a short text index in the same conversation.
+
+> Studio B · 10:00. Connect the cable first, then choose HDMI 2. If you see the blue slide, you’re ready.
+
+The listener can now follow the steps even if the clips arrive out of order. If they still need help, ask which step worked before starting a [voice call](/messaging/call-permissions/).
+
 ## If no audio appears
 
 A hold-to-record reminder means you may have released too soon. For a permission error, [check microphone access](/messaging/call-permissions/). If an audio bubble already shows **Not sent**, [retry the original](/messaging/retry-send/) before recording again. Send important numbers in a [searchable message](/messaging/search-a-chat/).

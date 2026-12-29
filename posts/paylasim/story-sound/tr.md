@@ -24,6 +24,12 @@ Alt kısmında mekân ve saat bulunan bir afiş paylaştığını düşün. Büy
 
 Sesli bir daveti eklediğin parçayla birlikte dinle. Adres anlaşılmıyorsa **Müziği Kaldır** seçeneğini kullan. Videonun kendi ses düğmesini kontrol edip tekrar dinle. Müziği kaldırmak mikrofonun kaydettiği konuşmayı silmez.
 
+## Beklemediğin sesin kaynağını bul
+
+Sokak pazarı videosunun ilk saniyelerinde arkadan bir konuşma duyduğunu düşün. Önce asıl videoyu galeride oynat. Sesler orada da duyuluyorsa müzik çıkartmasını gizlemek işe yaramaz. Düzenleyicide videonun kendi sesini kapatıp tekrar dinle. Özel bir konuşma söz konusuysa ve sonuçtan emin değilsen konuşmanın olmadığı bir kayıt kullan.
+
+Asıl kayıt sessizse sonradan eklediğin sesi incele. Ses Aralığı bölümünde **Başa al** seçimi parçanın başlangıcına döndürür. **Müziği Kaldır** parçayı hikâyeden çıkarır. Hikâyeyi sessiz paylaşacaksan tezgâh numarasını [görselin üzerine yaz](/sharing/story-type/).
+
 ## Parça önizlemede çalmıyorsa
 
 Geçici bir yükleme sorunu mu yoksa ses erişimi uyarısı mı gördüğüne bak. İstenirse bir kez daha dene. Erişim yoksa farklı bir parça seç veya müziksiz paylaş. [Hikâyenin tamamını](/sharing/story-preview/) ses kapalıyken de kontrol et. Afiş tek başına etkinlik bilgilerini aktarabilmeli.

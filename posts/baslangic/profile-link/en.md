@@ -28,3 +28,9 @@ Imagine your [bio](/getting-started/bio/) says “See the ceramic collection”.
 Check the destination shown before continuing. Test it signed out of your portfolio service too. A page that only opens for its editor is a common cause of broken visitor links.
 
 Fix access on the portfolio service or replace the address with a public landing page. To take the link down, clear the field, save and open Profile again. Remove any invitation pointing to the missing link in your bio.
+
+## Why can a working address fail to save?
+
+Velity checks both the destination and the label it builds from it. The destination must use HTTPS. The label can contain up to 40 characters. A working page with a long path can exceed that second limit.
+
+For example, `https://www.example.org/ceramics/handmade-stoneware/spring-exhibition/` would display as `example.org/ceramics/handmade-stoneware/spring-exhibition`. The label is too long even after the prefix disappears. Use a shorter published address on your site, such as `https://example.org/spring/`, and test that it reaches the same exhibition. Cutting the long address off after 40 characters could send visitors to a missing page.

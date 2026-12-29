@@ -27,3 +27,9 @@ If the first offer is now 45 messages back, [search for it](/messaging/search-a-
 Choose the closest reason. A useful detail might read “I declined the first offer on Tuesday. Two more copies arrived after I asked the sender to stop.” Use only the facts you can identify in the conversation. If you choose Other, an explanation is required.
 
 Send once and wait for confirmation. A conversation report does not offer the individual block checkbox. To stop direct contact, review [blocking](/privacy/block/) from the chat separately. Follow the decision in [My reports](/privacy/my-reports/).
+
+## Whose messages can be included in a group report?
+
+The recent window can contain messages from several members, including your own replies. Messages you have hidden, retracted messages and view-once media are excluded from the review excerpt. Count the eligible messages you can see when deciding whether the sequence still fits.
+
+In a workshop group, four different people may reply between two promotions from the same sender. Explain who repeated the offer and which reply asked them to stop. “The instructor asked for course questions only, then the same seller posted the offer again” locates the issue more clearly than “Everyone is spamming.” If one particular reply is the entire concern, select that message directly.

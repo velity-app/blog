@@ -23,6 +23,12 @@ A friend sends the west entrance of a university. You tap a nearby café to see 
 
 For example, if the map suggests a short approach from the east but the west gate is the only visitor entrance, ask the sender for the nearest intersection. Compare that intersection with the last turn of the proposed route.
 
+## The label still says West Gate after you moved the map
+
+The place name can stay the same while the coordinates change. Try opening the card and noting the coordinates before exploring. Drag the map toward the library. If the coordinates change, **Get Directions** now uses that point. A familiar title alone won’t confirm where the route ends.
+
+Before passing the map link to a second visitor, recenter the map and compare the coordinates with the original. If you’re unsure, close the viewer and open the message again. Send a short instruction alongside the link, such as “West Gate on College Street, opposite the pharmacy.”
+
 ## If the preview is unavailable
 
 Try the available map action and check the destination again. If the sender shared [their current point](/messaging/gps/) while moving, ask for the [actual meeting place](/messaging/meeting-place/). [Reply to the card](/messaging/reply/) with “West gate on College Street or the main car park?” so the sender knows which pin you mean.

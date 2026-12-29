@@ -25,6 +25,16 @@ Bir arkadaşın projeksiyon cihazını nasıl kuracağını soruyor. İhtiyaç d
 
 **Beş dakika** dolduğunda kayıt durur ve gönderim otomatik başlar. Süre dolmadan bitir. Örneğin “Giriş düğmesiyle HDMI 2’yi seç” talimatını ilk kayıtta gönder. “Görüntü var ama ses yoksa bilgisayarın ses çıkışına bak” açıklamasını ayrı kaydet.
 
+## Sunumdan hemen önce kayıt gönderilemediyse
+
+İlk kayıtta hangi kablonun kullanılacağını, ikincisinde giriş düğmesini anlattın. İkinci kayıt ulaştı ama ilkinde tekrar deneme uyarısı var. Yeniden göndermeden önce arkadaşının kabloyu bağlayıp bağlamadığını öğren. İlk adıma hâlâ ihtiyaç varsa o balon üzerinden bir kez daha dene ve yüklemenin bitmesini bekle.
+
+Aynı sohbete adımların sırasını da yaz.
+
+> B Stüdyosu · 10.00. Önce kabloyu bağla, sonra HDMI 2’yi seç. Mavi slaydı görüyorsan hazırsın.
+
+Böylece kayıtlar farklı sırada ulaşsa bile arkadaşın adımları takip edebilir. Hâlâ yardıma ihtiyacı varsa [sesli aramaya](/messaging/call-permissions/) geçmeden önce hangi adımı tamamlayabildiğini sor.
+
 ## Ses balonu görünmüyorsa
 
 Basılı tutma uyarısı parmağını erken kaldırdığını gösterebilir. İzin hatası alırsan [mikrofon erişimine bak](/messaging/call-permissions/). Ses balonunda **Gönderilemedi** yazıyorsa yeniden kaydetmeden önce [aynı kaydı tekrar dene](/messaging/retry-send/). Önemli numaraları [aranabilir bir mesajda](/messaging/search-a-chat/) paylaş.

@@ -30,3 +30,9 @@ Farklı şehirlerden katılım varsa yanıta saat dilimini ekle. “Kapılar 18 
 ## Saatin göstermediği bilgiler
 
 Mesaj saati gönderim anını gösterir. [Düzenlendi etiketi](/messaging/edit-message/) sonradan yapılan değişikliği belirtir. İkisi de alıcının düzeltmeyi gördüğünü kanıtlamaz. [Okundu bilgisi ayarlarına](/privacy/read-receipts/) ayrıca bak.
+
+## Düzenleme için 15 dakika doldu mu?
+
+23.55’te gönderilen bir mesaj ertesi gün 00.05’te hâlâ düzenlenebilir. Aradan on dakika geçmiştir. Saat 00.11’de ise on altı dakika geçtiği için normal düzenleme süresi dolmuştur. Gece yarısında sayaç sıfırlanmaz.
+
+Bir ziyaretçi 00.02’de A kapısını kullanacağını yazdıysa etkinliğin tarihini ve düzeltmenin kimleri ilgilendirdiğini belirten yeni bir mesaj da gönder. “18 Mayıs’ta ziyaretçiler 09.00’da B kapısından girecek” yazarsan eski yanıtında önceki girişten söz etse bile nereye gideceğini bilir.

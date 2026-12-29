@@ -40,3 +40,11 @@ Küçük bir kitleye sesleniyorsan önce [gizlilik ayarlarına](/privacy/account
 ## Duyuruyu okuyucunun gözünden kontrol et
 
 Profilinden gönderiyi aç. Fotoğrafın yayımlanan hâlinde hangi kapı olduğu anlaşılıyor mu? Bir katılımcıdan kullanıcı adını aramasını, gönderiyi açmasını ve nereye geleceğini söylemesini iste. Profili buluyor ama gönderiyi göremiyorsa aynı duyuruyu ikinci kez yayımlamadan önce [bekleyen takip isteklerine](/getting-started/follow-alerts/) bak.
+
+## Buluşma yeri değişirse ne paylaşmalısın?
+
+Cuma günü doğu kapısı onarıma kapandı. İlk fotoğrafı telefonuna kaydeden biri cumartesi hâlâ oraya gidebilir. Eski duyuruyu hiç görmeyen birinin de anlayacağı bir düzeltme yaz.
+
+> 14 Haziran Cumartesi yürüyüşü, 09.00 · Doğu kapısı kapalı. Çam Sokak’taki kütüphane girişinde buluşuyoruz. Saat değişmedi.
+
+Hikâye o gün uygulamayı açanların dikkatini çekebilir. Değişikliği üyelerin programı takip ettiği yerde de paylaş. Katılımcılar belliyse [grup kurup](/groups/create-group/) yeni adresi oraya gönder. İlk duyuruyu gören birine hangi kapıya kaçta geleceğini sor. “Hangi cumartesi?” yanıtını alırsan sonraki duyurularda da tarihi açıkça yaz.

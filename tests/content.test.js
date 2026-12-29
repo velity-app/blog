@@ -1,6 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs'
+import MarkdownIt from 'markdown-it'
+import { mkdirSync, readFileSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { connect, loadPosts, normalize, parsePost } from '../src/content.js'
@@ -157,4 +158,44 @@ test('Eski bölüm adresleri her iki dilde geçerli kalır', async () => {
         )
     }
   }
+})
+
+test('Executable snippets match across translations', () => {
+  const md = new MarkdownIt()
+  const examples = (id, lang) => {
+    const source = readFileSync('posts/' + id + '/' + lang + '.md', 'utf8')
+    return md.parse(source, {})
+      .filter((token) => token.type === 'fence' && /^(js|ts|sh)\b/.test(token.info))
+      .map(({ info, content }) => [info, content])
+  }
+  for (const { id, lang } of loadPosts()) {
+    if (lang === 'tr') assert.deepEqual(examples(id, 'tr'), examples(id, 'en'), id)
+  }
+})
+
+test('Renamed sections retain shared links without leaking anchor syntax into search or HTML', () => {
+  const en = post('bot/demo/en.md', '# Demo\n\nIntro\n\n## Test `ping` {#try-it}')
+  const tr = parsePost('bot/demo/tr.md', '---\ndate: 2026-12-28\n---\n# Demo\n\nÖzet\n\n## Komutu dene', {}, en)
+  assert.deepEqual(en.headings, [{ title: 'Test ping', level: 2, id: 'try-it' }])
+  assert.equal(tr.headings[0].id, 'try-it')
+  assert.match(en.html, /<h2 id="try-it">Test <code>ping<\/code><\/h2>/)
+  assert.doesNotMatch(en.search, /try-it/)
+  for (const id of ['main', 'demo', 'bad id', 'A', '']) {
+    assert.throws(() => post('bot/demo/en.md', '# Test\n\nIntro\n\n## Demo\n\n## Test {#' + id + '}'), /bölüm kimliği/)
+  }
+  assert.throws(() => post('bot/demo/tr.md', '# A\n\nB\n\n## C {#test}'), /bölüm kimliği/)
+})
+
+test('The article graph links to visible sections and cites each reference once', async () => {
+  const { seo } = await import('../src/seo.js')
+  const url = 'https://core.telegram.org/bots/api#getupdates'
+  const doc = post('bot/demo/en.md', '# Demo\n\n[Guide](' + url + ') and [API](' + url +
+    ')\n\n## Compare retries {#try-it}\n\n[Store](https://apps.apple.com/app/id6840405539)')
+  const graph = (page) => JSON.parse(seo(page).match(/<script[^>]*>(.*)<\/script>/)[1])['@graph']
+    .find((item) => item['@type'] === 'BlogPosting')
+  assert.deepEqual(graph(doc).citation, [{ '@type': 'CreativeWork', url }])
+  assert.deepEqual(graph(doc).hasPart, [{
+    '@type': 'WebPageElement', name: 'Compare retries', url: 'https://blog.velity.app/bots/demo/#try-it',
+  }])
+  assert.equal(graph({ ...doc, links: ['/bots/'] }).citation, undefined)
 })

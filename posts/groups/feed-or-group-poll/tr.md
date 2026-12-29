@@ -31,6 +31,14 @@ Grup sohbetinde **Dosya ekle → Anket** yoluyla üç tarih yaz ve **Birden fazl
 
 Projeksiyon görevlisi Deniz hem perşembe hem cuma, salon sorumlusu Ada yalnızca cuma, iki gönüllü de yalnızca perşembe gelebiliyor. Perşembe üç oy, cuma iki oy alır. İki görevlinin de bulunduğu tek gün cumadır. [İsimleri karşılaştırırken](/groups/availability/) beş işaretin dört kişiden geldiğini unutma.
 
+## Önce hangi oylamayı yapmalısın?
+
+Kulüp cuma akşamı için salonu ayırdıysa ekipten başla. Projeksiyon görevlisi gelemiyorsa takipçilerden film seçmelerini istemeden önce o geceyi elemen gerekebilir. Üç film farklı günlerde gösterilebiliyorsa önce ekibe o tarihleri sor. Akış anketine yalnızca gerçekten gösterebileceğin filmleri koy.
+
+Üç filmi de her akşam gösterebiliyorsan ve ekip birkaç tarihte uygunsa önce takipçilere sorabilirsin. Son duyuruda hangi kararı kimin verdiğini açıkça yaz.
+
+> Filmimizi 30 oyun 12’siyle siz seçtiniz. Ekip 12 Haziran Cuma akşamını onayladı. Batı Salonu’nda kapılar 19.00’da açılacak.
+
 ## Oylama yanlış yerde başladıysa
 
 Akışta cuma gününü seçmiş bir üye perşembe de gelebileceğini söylüyorsa ilk oyu ikinci bir tarih ekleyerek düzeltemez. Ekip sohbetinde yeni bir uygunluk anketi aç. Eski oylamayla yeni yanıtları toplama. Aynı kişi her ikisine de katılmış olabilir.

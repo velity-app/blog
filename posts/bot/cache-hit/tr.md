@@ -19,7 +19,7 @@ Bot bir mesaj nesnesini saklıyor. Geçmişi tekrar okuduğunda “eski” kopya
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
-## Uygulama
+## Getirdiğin mesajı önbellekte bul
 
 `cache-hit.mjs`
 
@@ -51,7 +51,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Deneme
+## /cache ile nesne kimliğini doğrula
 
 ```sh
 node cache-hit.mjs
@@ -68,3 +68,20 @@ Geçmiş izniyle `/cache` çalıştır. Getirdikten hemen sonra true bekle. Kana
 ## İçeriği olmayan yerel nesne
 
 `get(id)` sunucuya bağlanmadan kısmi bir başvuru oluşturabilir. Boş içeriği yorumlamadan önce `partial` alanına bak. Güncel görünürlük önemliyse `fetch(id)` kullan. Eski nesneye ulaşabiliyor olsan bile reddedilen isteği dikkate al.
+
+## Yanıltıcı karşılaştırmayı çevrimdışı canlandır
+
+Sorunu görmek için sıradan bir JavaScript nesnesi yeterli. Aşağıdaki dosyayı `revision.mjs` adıyla kaydet ve `node revision.mjs` çalıştır. Kod Velity’ye bağlanmadan aynı nesnenin güncellenmesini canlandırır.
+
+```js
+import assert from 'node:assert/strict'
+const row = { id: 'A', revision: 2 }
+const alias = row
+const snapshot = { id: row.id, revision: row.revision }
+row.revision = 3
+assert.equal(alias.revision, 3)
+assert.equal(snapshot.revision, 2)
+assert.equal(snapshot.id, row.id)
+```
+
+Üç kontrol de geçmeli. Sohbet içeriğini saklamadan düzenleme takibi yapmak istiyorsan kanal kimliği, mesaj kimliği ve son görülen sürümü tut. Yalnızca aynı mesajın sürümlerini karşılaştır. Önbellekten çıkarılan mesajı daha sonra başka bir nesne temsil edebileceği için iki nesnenin farklı olması tek başına düzenleme kanıtı sayılmaz.

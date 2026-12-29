@@ -30,3 +30,9 @@ Küçük bir kitapçı açıyorsun. Müşteriler yorumlarda soru soruyor, gönü
 Tek bir grup çok hareketliyse o sohbeti ayrıca sessize al. Mesajları kapatmak tüm sohbetlerin kategorisini etkiler.
 
 Örneğin teslimat sohbetini açık tutarken [kitap kulübünü sessize al](/messaging/mute/). Velity arka plandayken özel mesajla dene. Etkinlik bitince kapattığın kategorileri aç ve sessize aldığın grubu ayrıca kontrol et.
+
+## Sessizdeki gruptan yine de bildirim gelir mi?
+
+Evet. Sessize almak sıradan grup mesajlarının bildirimlerini azaltır. Yazdığın bir mesaja yanıt verilirse veya senden kullanıcı adınla bahsedilirse yine uyarı gelebilir. Mesajlar ve Sohbetler anahtarı hem grupları hem de bire bir yazışmaları kapsar. Bu satırda yalnızca özel mesajları seçemezsin.
+
+Sessizdeki kitap kulübüne yazılan “Kitaplar geldi” ile aynı gruptaki “@deniz anahtarlar nerede?” farklı sonuç verebilir. Sürücüden acil konularda özelden yazmasını iste. Denemeyi yeni bir mesajla yap. Önceki mesaja bırakılan tepkinin bildirimi [Etkileşimler ayarına](/getting-started/interaction-alerts/) bağlıdır.

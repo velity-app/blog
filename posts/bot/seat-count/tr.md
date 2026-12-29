@@ -17,7 +17,7 @@ Her masa iki kişilik. Görevli kaç masa hazırlayacağını öğrenmek istiyor
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
-## Uygulama
+## Koltuk sayısını INTEGER ile sınırla
 
 `seat-count.mjs`
 
@@ -55,7 +55,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Deneme
+## İki sınırı ve kesirli bir değeri dene
 
 ```sh
 node seat-count.mjs
@@ -74,6 +74,20 @@ Dört kişilik masalarda böleni dört yap. Önce dört sonra beş konuk dene. S
 ## 3.0 neden reddedilirken 007 okunuyor?
 
 `INTEGER` dönüşümden önce girdinin tamamına bakar. Baştaki sıfırlar bu kontrolden geçer, ondalık nokta geçmez. `parseInt('3sandalye', 10)` gibi bir kestirme sessizce 3 kabul eder. Biçim ile kapasite sorununu ayırmak için aralık kontrolünden önce [hatalı alanları göster](/bots/option-errors/). Gerçek rezervasyonda ayrıca boş masa sayısını doğrula.
+
+## İki grubun kişi sayılarını önce toplayabilir misin?
+
+Üç kişilik bir grup ve tek başına gelen bir konuk aynı anda kapıda. Ayrı oturacaklarsa ilk gruba iki, diğer konuğa bir masa gerekir. Dört kişiyi baştan toplarsan yalnızca iki masa çıkar. Böylece konukların masa paylaşacağını varsaymış olursun.
+
+Ayrı rezervasyonları denemek için aşağıdaki kontrolleri `check.mjs` içindeki döngünün sonrasına ekle. Dosyayı yeniden çalıştır. İki sonuç da iki çıkarsa yuvarlamayı hangi aşamada yaptığını denetle.
+
+```js
+const tables = guests => Math.ceil(guests / 2)
+assert.equal(tables(3) + tables(1), 3)
+assert.equal(tables(3 + 1), 2)
+```
+
+[Çevrimdışı komut testi](/bots/test-commands/) bir adım daha ileri giderek görevlinin göreceği yanıtı da denetler.
 
 ## Giriş yapmadan ayrıştırıcıyı sına
 

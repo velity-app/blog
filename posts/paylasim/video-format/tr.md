@@ -22,6 +22,14 @@ Telefonun bir videoyu oynatabildiği hâlde yüklemeye hazırlarken zorlanabilir
 
 Kısa kopya çalışıyorsa paylaşacağın bölümü aynı ayarlarla dışa aktar. [Hikâye](/sharing/first-story/) için 60 saniyeyi aşma. On saniyelik örneğin çalışması, tüm kaydın uygulamanın gösterdiği boyut ve süre sınırlarına sığacağını garanti etmez.
 
+## On saniyelik örnek çalışıyor ama tam klip hata veriyor
+
+Yeni denemeyi sorunun başladığı bölümde yap. Örneğin 52 saniyelik bir okul gösterisinde başlangıç düzgün ama 00:42’de ses kayboluyor. İlk denemeyle aynı ayarları kullanarak 00:38–00:48 arasını dışa aktar. O aralığı hem asıl kayıtta hem de yeni kopyada dinle.
+
+- İkisinde de aynı anda sessizlik oluyorsa yeniden dönüştürmeden önce asıl kaydı ve düzenleyicideki ses kanallarını kontrol et.
+- Yalnızca dışa aktardığın kopyada konuşma kayboluyorsa ilgili bölümün ses ayarlarına bak.
+- İkisi de cihazda düzgün çalıyor ama Velity’de yalnızca tam kayıt hata veriyorsa dosya boyutu uyarısına ve [geçici dosyalar için boş alana](/sharing/storage/) bak. Daha kısa bir bölüm denerken diğer ayarları aynı tut.
+
 ## Yeniden dönüştürmek ne zaman işe yaramaz?
 
 Donanım kodlayıcısının eksikliği veya desteklenmeyen işletim sistemi cihazla ilgilidir. Uyarı [depolama veya bellek](/sharing/storage/) hakkındaysa önce onu çöz. Dosya yüklendiyse ve [İşleniyor](/sharing/processing/) yazıyorsa yeniden dönüştürmeden önce mevcut yayını kontrol et.

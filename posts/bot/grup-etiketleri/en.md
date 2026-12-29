@@ -71,3 +71,18 @@ Repeat the last test with a second bot offering the same command. An explicit ta
 ## When only one path works
 
 If mentions work, [inspect registration](/bots/command-list/) before requesting more permissions. If commands work, check the username and `Intents.Mentions` at login. For no replies at all, verify [group membership](/groups/add-bot/) and the active receiver. Full read access is unnecessary for this design. Keep the directions in the group. A person who wants a private reply must start their own bot conversation.
+
+## Move the same bot into a second venue
+
+The photography group meets in Studio B. The radio club meets downstairs. With the current code both groups get Studio B because the handler never checks which group asked. For a two-group trial, replace the command listener with this version. Keep the mention listener.
+
+```js
+const venues = new Map([['photo-id', 'Studio B'], ['radio-id', 'Ground floor']])
+
+bot.on('command', ctx => {
+  if (ctx.name !== 'room') return
+  return ctx.reply(venues.get(ctx.channel.id) ?? 'No room assigned here')
+})
+```
+
+Use the actual channel IDs as keys. Test a third group with no entry. A missing venue should produce a clear fallback, even if the new group copied an existing group’s display name. The [group command picker](/groups/choose-command/) resolves which bot receives the request. Your code still has to resolve the venue.

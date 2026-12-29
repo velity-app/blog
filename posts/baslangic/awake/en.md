@@ -34,3 +34,9 @@ Check the device timeout first. With a five-minute timeout, both one-minute test
 An external recipe opened through a [profile link](/getting-started/profile-link/) may be in your browser. Return to the actual post in Velity before testing again. This preference is stored on the device. If you move from a phone to a tablet, check the tablet’s Appearance settings separately.
 
 Turn the setting back off when finished to save battery. Lock the phone yourself before setting it down with private messages open.
+
+## What happens if I switch profiles on the same phone?
+
+The screen setting applies across profiles on that installation. Suppose you leave a rehearsal schedule open under your band account, then [switch to your personal profile](/getting-started/add-account/) to read a message. The display can stay awake there too. Switching back and forth won’t restore your usual timeout.
+
+For a shared rehearsal room, open the schedule, turn the setting on and leave only that post visible. When rehearsal ends, turn it off while the schedule is still on screen. Then open your inbox or hand the phone back. This order avoids leaving a conversation on display while you check the setting.

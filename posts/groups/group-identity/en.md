@@ -27,3 +27,9 @@ A recognizable photo gives a second clue. Try a tool case for the crew and the e
 ## Check what the name promises
 
 Calling a group “News” leaves permissions unchanged. Set [posting restrictions](/groups/announcements/) for a bulletin and review [who can add people](/groups/invite-policy/) before sharing a private roster. If you leave with an unsaved-changes warning, return to the editor and save the text before checking either setting.
+
+## The photo changed but the old name is still there
+
+In an existing group, choosing a new photo starts a separate upload. The **Save** button applies to the two text fields. If you picked a new entrance photo and then discarded a draft name, reopen **Group info** and check each change separately. You may see the new picture beside the old title.
+
+Suppose the fair moves from June 8 to June 15. Keep “Crew” at the front of the name, update the date in the description and save. Then [check the pinned message](/messaging/pin-message/) for last week’s delivery plan. Renaming a conversation won’t correct a date inside a message.

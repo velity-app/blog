@@ -27,6 +27,12 @@ Ada “Malzemeler kursa dâhil mi?” diye soruyor. Bora altına “Kendi makas�
 
 Yanlış ad görünüyorsa yanıt çubuğunu kapatıp doğru yorumda Yanıtla’yı seç. Taslağının ilk kelimelerini yeniden oku. Hedef değiştiğinde baştaki etiket değişebilir. Yanlışlıkla geri gidersen gönderilmeyen yorum uyarısında **Yazmaya devam et** seçeneğini kullan.
 
+## Aynı kişi iki farklı soru sorduysa
+
+Bora, Ada’nın sorusunun altında makası sorup ayrı bir yorumda da giriş kapısını sormuş olsun. İki Yanıtla düğmesi de kutuya aynı kullanıcı adını getirir. Cevabının hangi konuşmaya ekleneceğini dokunduğun yorum belirler. Metindeki adı değiştirmek cevabı diğer konuşmaya taşımaz.
+
+Makas sorusuna dönüp oradaki Yanıtla’ya dokun. Giriş tarifini sınıfın tamamı bilmeliyse kapı sorusuna ayrı cevap ver. “Saat 10.00’daki ders için avlu kapısını kullanın” ifadesi yalnız o konuşmayı okuyan birine de yeter. Daha sonra [Yorumlarım](/sharing/comment-history/) bölümünden iki yanıta ayrı ayrı dönebilirsin.
+
 ## Gönder düğmesi nerede?
 
 [Gönder butonunu gizle](/getting-started/keyboard-send/) açıksa klavyedeki Gönder tuşunu kullan. Gönderinin yorumları kapalıysa yazma alanı görünmez. Aynı cevabı yeniden göndermeden önce yanıtları açıp yerini kontrol et.

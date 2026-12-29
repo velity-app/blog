@@ -22,6 +22,12 @@ The first character changes what Velity looks for. Start with a plain word when 
 
 Imagine you saw a weekend ceramics market in İzmir. Try “ceramics” or the venue name before typing a long description. Open one promising post and inspect its hashtags. If it includes a more specific event label, tap that label to compare other posts about the same market.
 
+## Why do I see two posts when there might be dozens?
+
+A short keyword search can preview **up to two posts** among the account results. Scrolling past them continues the people list. Tap **More posts** under the last preview to browse the post results. If you change the wording afterward, check whether account suggestions have returned.
+
+For the market example, try the name of the neighborhood, then open More posts. Compare the organizer’s username and the year printed on each poster. A recurring event can reuse the same hashtag every spring. [Save the current announcement](/sharing/saved/) once you have checked the dates.
+
 ## Check where you saw the words
 
 The empty search screen can show popular tags alongside [recent searches](/sharing/search-history/). A suggested tag is not proof that you searched for it. If a friend sent the market address privately, use [search inside the conversation](/messaging/search-a-chat/) instead.

@@ -30,3 +30,9 @@ A classmate shares a private sketchbook as `@ada_ciziyor`. You find the account,
 A private profile may still appear in search. Reopen it after acceptance to see its posts. An empty posts tab can also mean nothing has been published.
 
 Check whether you are looking at Reels or Reposts instead of Posts. If you use [two accounts](/getting-started/add-account/), confirm which one requested access. Approval for your personal account does not grant your club profile access too.
+
+## Why did Requested change back to Follow?
+
+On a private profile, Velity can show **Requested** immediately while it sends the request. If the connection drops and the operation fails, the app restores the previous button. A brief change by itself tells you very little about the owner’s decision.
+
+Suppose you tapped Follow in a lift and saw an error as the doors closed. Once back online, reopen the exact profile. Leave **Requested** alone. If the button still says **Follow** after the error, you can try once more. On a public profile a successful follow can go straight to **Following**, with no approval step.

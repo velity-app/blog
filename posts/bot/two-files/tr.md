@@ -17,7 +17,7 @@ Bir konuğun salon adına ve kapı açılış saatine ihtiyacı var. Belgeleri a
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
-## Uygulama
+## Paketi göndermeden önce iki dosyayı da yükle
 
 `two-files.mjs`
 
@@ -54,7 +54,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Deneme
+## Aynı mesajdaki iki belgeyi kontrol et
 
 ```sh
 node two-files.mjs
@@ -71,3 +71,32 @@ Döngüde `forEach(async ...)` kullanırsan yüklemeler bitmeden gönderime geç
 ## İkinci yüklemenin eksik kaldığı durumu dene
 
 Yerel denemede ikinci yüklemeyi başarısız kıl. Gönderim fonksiyonu hiç çalışmamalı. Bu durumla iki belge gönderildikten sonra yanıtın kaybolmasını ayır. İkinci durumda iki referansı ve [ilk işlem anahtarını](/bots/retry-key/) birlikte tut.
+
+## Eksik paketin gönderilmediğini kanıtla
+
+Aşağıdaki kodu `kit.test.mjs` olarak kaydet ve `node --test kit.test.mjs` çalıştır. Deneme işlevi ikinci yüklemede hata verir. Sayaç, yükleme hatası yine oluşsa bile araya yanlışlıkla giren bir gönderimi yakalar.
+
+```js
+import assert from 'node:assert/strict'
+import test from 'node:test'
+
+async function deliver(upload, send) {
+  const files = []
+  for (const line of ['Studio B', 'Doors at 18:00']) {
+    files.push(await upload(line))
+  }
+  return send(files)
+}
+
+test('a missing time blocks the entire kit', async () => {
+  let sends = 0
+  const upload = async line => {
+    if (line === 'Doors at 18:00') throw Error('offline')
+    return { id: 'room' }
+  }
+  await assert.rejects(deliver(upload, () => sends++), /offline/)
+  assert.equal(sends, 0)
+})
+```
+
+Komutta aynı `deliver` işlevini kullanmak için ilk argüman olarak yukarıdaki gibi her satırı yükleyen bir işlev, ikinci argüman olarak `media => ctx.send('Venue and time', { media })` ver. `deliver` çağrısını `await` ile bekle. Konuğa mesaj gitmemiş olsa bile ilk dosya yüklenmiş olabilir.

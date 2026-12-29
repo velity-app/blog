@@ -29,3 +29,9 @@ Provada not alıyorsun. Işık ekibine her işaret gönderdiğinde telefon ses �
 Kilitli telefondan gelen ses cihaz bildirimine aittir. Bu durumda sistem izinlerini ve ses ayarlarını ayrıca kontrol et.
 
 Her harfte tekrarlanan tık sesi klavye geri bildiriminden kaynaklanabilir. Yalnızca bir gruptan gelen uyarılar için [sohbeti sessize al](/messaging/mute/). Arka planda hiç bildirim görünmüyorsa efektleri yeniden değiştirmeden önce [bildirim izinlerini](/getting-started/missing-alerts/) incele.
+
+## Sesler kapalıyken neden hâlâ titreşim hissediyorum?
+
+Velity bir mesaja tepki verdiğinde sesi ve kısa titreşimi ayrı yönetir. **Uygulama İçi Sesler** kapalıyken destekleyen telefonlarda titreşimi hissedebilirsin. Ahşap masadaki telefonun kısa titreşimi bile belirgin bir ses çıkarabilir.
+
+Denemeyi telefonu elinde tutarak tekrarla. Velity art arda gelen efektlerden bazılarını atlayabildiği için tepkiler arasında biraz bekle. İşlemin gerçekleştiğini mesajda görünen tepkiden doğrula. Telefon elindeyken sessiz kalıyor ama masada ses çıkarıyorsa sohbet bildirim kategorilerini değiştirmek pek işe yaramaz. Cihazın titreşim ayarlarına bak.

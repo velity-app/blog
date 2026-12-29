@@ -28,3 +28,9 @@ Geçişten sonra profili aç. Özellikle iki fotoğraf birbirine benziyorsa payl
 ## Geçiş tamamlanmazsa
 
 “Yeniden giriş yap” uyarısında Velity belirtilen hesap için oturum istiyor. Hazır gelen kullanıcı adını kontrol et ve o profilin [doğrulamasını](/getting-started/login-code/) tamamla. Genel bir geçiş hatasında tekrar dene, mesaj göndermeden önce etkin hesaba yeniden bak. Ödünç cihazdaysan işin bitince kendi hesabından [çıkış yap](/getting-started/logout/).
+
+## Hesap değişmeden liste neden kapandı?
+
+Etkin olarak işaretli satıra dokununca liste kapanır. Başka bir satır yüklenirken **Hesap ekle** dahil diğer seçenekler kısa süreliğine devre dışı kalır. İkinci bir seçim yapmadan önce ilk işlemin bitmesini bekle.
+
+Örneğin Deniz kişisel bir sohbetteyken rezervasyon isteği fark etti. Kafe hesabına geçince Mesajlar’da müşterinin kullanıcı adını arayabilir. Sohbet yoksa önce etkin hesap işaretine, sonra kafenin [mesaj isteklerine](/privacy/requests/) bakmalı. Kişisel hesabından yeni bir sohbet başlatırsa müşterinin daha önce görmediği bir kullanıcı adını paylaşmış olur.

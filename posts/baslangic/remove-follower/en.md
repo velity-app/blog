@@ -30,3 +30,13 @@ The guest has disappeared from Followers but can still see your public announcem
 If you followed the guest before the workshop, their updates can still appear in your feed. The two lists answer different questions. **Followers** shows who follows you. **Following** shows which accounts you chose to follow.
 
 To review new follow requests, [make your account private](/privacy/account/). If the issue is unwanted direct messages, review [blocking](/privacy/block/). To stop following the guest yourself, open [Following](/getting-started/connections/). These decisions affect different parts of your relationship.
+
+## Why is Remove missing even though I see the right person?
+
+The same guest can appear in three places. The list you opened determines the actions available on the row.
+
+- On **the guest’s Followers** list you are looking at people who follow the guest. Return to your own profile.
+- In **your Following** list you control whose updates you follow. Move to Followers before holding the row.
+- In **your project’s Followers** list you can remove the guest from the project. If the guest also follows your personal profile, that relationship stays in place.
+
+If you manage several profiles, [switch accounts](/getting-started/add-account/) before searching. Check the owner of the list as carefully as the name in the confirmation.

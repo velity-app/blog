@@ -24,6 +24,12 @@ An archive record tells you that a share existed. Opening a photo also requires 
 
 You shared a bakery video in the morning and deleted a second take that evening. Select **Stories → All** and find the date. Check the status of both records. The expired morning story might still play while the deleted evening take has only its date. Don't delete either record to troubleshoot playback.
 
+## Three ways an archive can look empty
+
+- **No memories here yet** for an entire month. Return to **All**, clear the selected day and check both Stories and Posts. An empty result describes that particular search.
+- **The media for this older item is no longer available.** You have found the record. Search your photo library for the date you filmed it, which can be earlier than the date on the [archive calendar](/sharing/archive-calendar/).
+- **This content was deleted and its media was removed from your archive.** You can stop changing filters. If you need the file, look for a separate copy made before deletion.
+
 ## Decide what to try next
 
 If several recent previews fail at once, check the connection and reload. If only an older item says its media is no longer available, look for the original in your device library or backup. [Sharing the archive entry](/sharing/archive-share/) cannot recreate a missing file.

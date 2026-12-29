@@ -23,6 +23,12 @@ Duvarı ilk kez gören biri ayrıntının yerini bulabilir mi? “Sağ alt köş
 
 Ana fotoğrafı sonradan değiştirirsen çıkartmanın konumuna tekrar bak. İlk karede gökyüzü olan yerde ikinci karede bir yüz olabilir.
 
+## Ayrıntı videoda çıkartmanın arkasında kalıyorsa
+
+Aynı duvarın videosunu kullanırken kameranın hareketine dikkat et. Başlangıçta ekranın üst üçte birini gökyüzü kaplıyor olabilir. Kamera aşağı döndükçe duvardaki imza tam da büyüttüğün fotoğrafın arkasından geçebilir. Düzenleyicide hareketin tamamını, özellikle de son saniyeyi izle.
+
+Her köşede duvar resminin bir bölümü kapanıyorsa videoyu çıkartmasız bırak. Yakın planı ikinci bir fotoğraflı hikâyede gösterip [sanatçının adını oraya yaz](/sharing/story-type/). İzleyicinin ayrıntıları kendi hızında karşılaştırması gerekiyorsa [sıralı fotoğraf gönderisi](/sharing/photo-set/) kullan.
+
 ## Ekleme seçeneği neden kaybolur?
 
 Ana görsele ek olarak en fazla **altı fotoğraf çıkartması** kullanabilirsin. Sınıra geldiğinde yenisini eklemeden önce gereksiz birini kaldır. Yanlış fotoğrafı henüz eklediysen Geri al’ı kullan.

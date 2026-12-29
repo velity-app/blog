@@ -29,3 +29,9 @@ Biri kulüp yöneticisi olduğunu söyleyip üyelerden doğrulama kodlarını g�
 ## Gönderdikten sonra
 
 Onayı bekle. Geri sayım çıkarsa yeniden denemeden önce bitmesini bekle. Sonucu [Şikâyetlerim](/privacy/my-reports/) bölümünden izle. Sorun son mesajlara yayılmış bir davranışsa seçim yapmadan önce [sohbet şikâyetinin](/privacy/report-chat/) kapsamını karşılaştır.
+
+## Seçtiğin mesajın çevresinden ne kadar bilgi gider?
+
+Sıralamayı anlatmak için 40 görünür mesaja numara verdiğimizi düşün. Kod isteyen mesaj 18. sırada. Onu seçersen 8. mesajdan 28. mesaja kadar en fazla 21 ileti incelemeye girebilir. 31. sıradaki düzeltmeyi seçersen önceki mesajlar 21. sıraya kadar uzanır ve asıl istek dışarıda kalır.
+
+Yeni bir sohbette istek üçüncü mesajdaysa öncesinde yalnızca iki ileti vardır. Kullanılmayan yer sonraki on mesajlık sınırı büyütmez. Önemli zaman veya görev bilgilerini açıklamana ekle. İlgisiz yazışmalardaki özel ayrıntıları kopyalama.

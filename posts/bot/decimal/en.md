@@ -17,7 +17,7 @@ A walking club publishes its routes in kilometres and wants a miles preview. Som
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
-## Implementation
+## Convert kilometres with a NUMBER option {#implementation}
 
 `decimal.mjs`
 
@@ -50,7 +50,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Try it
+## Compare a decimal point with a comma {#try-it}
 
 ```sh
 node decimal.mjs
@@ -67,6 +67,23 @@ When adding several legs, sum the original kilometres and round once. Two 0.01 k
 ## Support a comma deliberately
 
 With `NUMBER` the getter has no usable number for `2,5`. If both separators must work, accept a [text option](/bots/arguments/), define a format with one decimal separator and no grouping, and validate before replacing a comma. Reject ambiguous mixed input such as `1,200.5`. Keep the numeric value for calculations because `toFixed` returns text.
+
+## Parse a phone keyboard’s comma safely
+
+For short walks, the club accepts a whole number followed by at most two decimal places. Add this alternative to `check.mjs` below the loop. Use it on the trimmed `STRING` input if you change the command.
+
+```js
+function distance(raw) {
+  if (!/^[0-9]{1,3}([.,][0-9]{1,2})?$/.test(raw)) return undefined
+  return Number(raw.replace(',', '.'))
+}
+assert.equal(distance('2,5'), 2.5)
+assert.equal(distance('0.00'), 0)
+assert.equal(distance('1,500'), undefined)
+assert.equal(distance('1,200.5'), undefined)
+```
+
+This deliberately rejects both `1,500` and `1.500`. Either could mean one and a half or fifteen hundred depending on the writer. Display the accepted distance in kilometres before converting, so the walker can spot a misplaced separator.
 
 ## Check the parser without signing in
 

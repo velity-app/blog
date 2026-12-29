@@ -17,6 +17,12 @@ You are waiting outside a stadium with two entrances 40 metres apart. Your phone
 2. Allow location access if you want to share your position. Wait for the map and address to load. Look for the accuracy value beside your GPS location.
 3. If you explored nearby places or moved the map, choose **Use GPS** to return to your own point. Check that the pin is back on the expected street.
 
+## Use GPS or refresh the location?
+
+**Use GPS** brings the map back to the position already obtained when you were checking nearby places. **Refresh location** asks the phone for a new position. If you opened the map at the tram stop and then walked to the stadium, refresh when you reach the gate. Returning to the previous reading could put your friend back at the stop.
+
+Dragging the map also changes the point you can send. Even if the button still says **Share Current Location**, compare the pin with the street and wait for the address to catch up. Refresh if you meant to send where you are standing.
+
 ## Decide whether the pin is precise enough
 
 Try **Refresh location**. If the estimate improves to ±8 m, compare the pin with the stadium outline again. Accuracy is an estimate. Use **Share Current Location** and add “East gate, beside the blue ticket booth.” The card sends a point, so send an update if you move to the other gate.

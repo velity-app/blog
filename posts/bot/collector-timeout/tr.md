@@ -17,7 +17,7 @@ Yürüyüş grubu başlangıç ve varış yerlerini iki ayrı mesajda istiyor. S
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
-## Uygulama
+## Toplayıcının bitiş nedenini izle
 
 `collector-timeout.mjs`
 
@@ -52,7 +52,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Deneme
+## Yanıtsız kalan ve zamanında yanıtlanan soruları karşılaştır
 
 ```sh
 node collector-timeout.mjs
@@ -71,3 +71,9 @@ node collector-timeout.mjs
 ## Eksik alanla devam et
 
 `time 1` durumunda eksik durağı bildir ve [tek yanıt daha al](/bots/one-answer/). İki durağın farklı olduğunu doğrula. İnsanlar tüm rotayı tek seferde yapıştırıyorsa [iki alanlı form](/bots/two-fields/) durakların sınırını belirginleştirir ve zamanlamaya bağımlılığı kaldırır.
+
+## Yürüyüşçüye on beş saniyenin tamamını tanı
+
+Sorunun gönderimi dört saniye sürsün. İlk durak altıncı saniyede ulaşsın. Gönderim tamamlandıktan on iki saniye sonra gelen varış noktası, toplayıcının başlangıcından itibaren on altıncı saniyeye denk gelir. Yürüyüşçü hızlı davransa bile günlükte `time 1` görebilirsin.
+
+`await ctx.send(...)` satırını `const run` öncesine taşı ve alttaki eski gönderimi kaldır. Varsayılan sıralı alıcıyı koru. `run.done.then(...)` eklenince işleyiciden çık. Artık sayaç gönderim isteği tamamlanınca başlar. Yine de ölçümün başlangıcı kişinin ekranı okuduğu an değil, API’nin yanıt verdiği andır. Denemeleri karşılaştırırken bir toplayıcı bitmeden yenisini başlatma.

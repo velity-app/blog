@@ -26,3 +26,11 @@ Tek duyuru için Ece’nin metnini sen de gönderebilirsin. Her hafta maç varsa
 ## Menü farklı görünüyorsa
 
 **Yöneticilikten çıkar** yazıyorsa rol zaten etkin. Mevcut bir yönetici başka bir üyeye yöneticilik veremez. Seçtiğin hesap botsa [bot izinlerini](/groups/bot-permissions/) kullan. Son maçtan sonra Ece’yi takımdan çıkarmadan [görevi bitirebilirsin](/groups/demote/).
+
+## Maç günü için görevleri netleştir
+
+Ece’nin mesaj gönderebilmesi yönetici olduğunu göstermez. Yazışmaya açık grupta tüm oyuncular bunu yapabilir. Ona yönetici yetkisi gerektiren bir görev ver ve sınırlarını önceden konuş.
+
+> Saat 09.00’da yağmur nedeniyle alınan karara bak. Salona geçersek [yeni sahayı ve başlama saatini](/messaging/pin-message/) bir günlüğüne sabitle. Yalnızca bugünkü listedeki iki yedeği ekle. Grubun davet kuralı aynı kalsın.
+
+Pazar günü program değiştiğinde sabitleme süresi dolmuş olsa bile Ece yönetici kalır. Rolü gözden geçirmek için takvimine ayrıca hatırlatıcı koy. Sabitlerken seçtiğin süre yalnızca o mesaj için geçerlidir.

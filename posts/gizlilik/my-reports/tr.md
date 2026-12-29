@@ -29,3 +29,9 @@ Pazartesi [bir mesajı](/privacy/report-message/), salı [bir sohbeti](/privacy/
 Uygun bir şikâyet kaydında doğrudan itiraz seçeneği bulunabilir. Düğmeye dokunmak talebi gönderir. Önce tarihi ve türü doğrula. [Kendi hesabındaki karara itiraz](/privacy/appeal/) için açıklama alanı olan farklı bir form kullanılır.
 
 Liste boşsa şikâyeti hangi profilin gönderdiğine bak. Kendi hesabını etkileyen kararları hesap durumunda bulabilirsin.
+
+## Sonuçlanan bir şikâyetten ne öğrenebilirim?
+
+Karar, o karttaki içeriğin inceleme sonucunu gösterir. Karşı tarafın tüm hesap durumunu açıklamaz. Tek mesaj karara bağlandığında sohbetin incelemesi hâlâ sürebilir. Kapattığın bildirimin senin gönderdiğin şikâyetle mi, kendi içeriğine uygulanan işlemle mi ilgili olduğunu da kontrol et.
+
+Örneğin mesaj kartında **İhlal tespit edildi** yazmasına rağmen göndereni ortak grupta görüyorsun. Sonucu okuyup [özel iletişimi engellemek](/privacy/block/) isteyip istemediğine ayrıca karar verebilirsin. Bildirim senin gönderilerine uygulanan bir kısıtlamayla ilgiliyse tarihleri [Hesap Durumu](/privacy/account-status/) bölümünden oku.

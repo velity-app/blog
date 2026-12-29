@@ -30,3 +30,9 @@ Kendi profilinde `@arda` ifadesini ara ve sonuçların gelmesini bekle. Kullanı
 ## Liste açılmıyorsa
 
 Gizli bir profil kendi bağlantı listelerine erişimi sınırlayabilir. Kendi profiline dön ve önceki aramadan kalan metni temizle. [Bekleyen istek](/getting-started/follow-request/) henüz onaylanmış takip sayılmaz. Bu ilişkiye güvenmeden önce profildeki düğmeye bak.
+
+## Sen de takip et’e dokununca hangi liste değişir?
+
+Arda başlangıçta Takipçiler listende. Gizli profilini açıp **Sen de takip et** düğmesine dokundun. İstek beklerken Arda takipçilerin arasında kalır. Onayladığında onu takip ettiklerin arasında da bulabilirsin. Daha sonra takibi bırakırsan değişikliği takip ettiklerinde ara.
+
+Uzun bir listede yazmayı bitirince biraz bekle. Velity kendi listende sunucuda arama yapabilir. Başkasının profilinde ise kayıtlar yüklendikçe süzülebilir. Boş sonucu yorumlamadan önce yüklemenin bitmesini bekle. Arda’yla arandaki ilişkiyi kontrol etmenin en kısa yolu kendi hesabındaki iki sekmedir.

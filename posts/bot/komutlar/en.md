@@ -66,3 +66,18 @@ When translating the menu, change the description. Keeping the name stable lets 
 Compare [the server list](/bots/command-list/) to the local array before changing the handler. An absent entry suggests a failed or later replacement. A registered command that stays silent points to routing or delivery. In a group, explicitly [target your bot](/bots/group-mentions/).
 
 Use a lowercase ASCII letter first, then lowercase ASCII letters, digits or underscores. Limit names to 32 characters and descriptions to one nonempty line of at most 100 code points. Check duplicate names when combining modules. Never send an empty array as a fallback for a configuration error. It clears the menu.
+
+## Catch duplicate commands before replacing the menu
+
+Two modules both export a command called `help`. If you silently keep the last one, a user may see “List rooms” in the menu while the first handler prints general help. Insert this check after building `commands`, before registering the ready listener.
+
+```js
+const seen = new Set()
+for (const { name } of commands) {
+  if (seen.has(name)) throw Error('Duplicate command: ' + name)
+  seen.add(name)
+}
+if (seen.size === 0) throw Error('No commands loaded')
+```
+
+Temporarily copy the `help` entry into the array. The script should stop before login, leaving the current menu untouched. Remove the duplicate and retest. This check covers the names you assembled locally. A second deployment could still replace them later.

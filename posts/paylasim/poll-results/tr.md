@@ -24,6 +24,12 @@ Altı oyun üç filme eşit dağıldığını düşün. Her filmin iki oyu var. 
 
 İlk filme bir oy daha gelirse sayılar 3, 2 ve 2 olur. Bu kez %43, %29 ve %29 görebilirsin. Toplam %101 eder. Yakın sonuçları açıklarken oy sayılarını ve toplamı kullan. Yedi oyun üçünü alan film ilk sıradadır ama salt çoğunluğu elde edememiştir.
 
+## İki çubuk da %50 gösterirken biri önde olabilir mi?
+
+Evet. İki seans arasında 201 kişi oy kullanmış olsun. Erken seans 101, geç seans 100 oy alırsa oranlar yaklaşık %50,25 ve %49,75 çıkar. Velity ikisini de **%50** olarak gösterir. Beraberlik ilan etmeden önce çubukların yanındaki oy sayılarına bak.
+
+Seçeneklerin altındaki satır da önemli. **Oy verildi** kendi tercihin için onaydır. **Sen de oy verebilirsin** yazısı sonuçları görsen de hâlâ seçim yapabileceğini belirtir. Oylamanın bittiğini **Oylama sona erdi** yazısından anlarsın. Kapanıştan sonra “Erken seans 101, geç seans 100 oy aldı” diye yazarsan iki çubuğun neden eşit göründüğü anlaşılır.
+
 ## Oylamanın bittiğini doğrula
 
 **Oylama sona erdi** yazısını bekle. Süre yeni dolduysa ve kart açık görünüyorsa gönderiyi yenile. Yeni bir karar için [oylama süresini](/sharing/poll-time/) seçerken eşitlik durumunu çözmeye yetecek zaman bırak.

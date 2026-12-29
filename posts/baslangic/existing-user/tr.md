@@ -30,3 +30,9 @@ Yönettiğin kulüp için yeni telefonuna Velity’yi yüklediğini düşün. Kl
 Adresi hatırlıyor fakat parolayı bilmiyorsan aynı ekrandan sıfırlamayı başlat. Genelde kullanıcı adıyla giriş yapsan da sıfırlama için kayıtlı e-posta gerekir.
 
 Kendi posta kutularında eski Velity iletilerini ara. Eşleşen adresle uygulamadan [parola sıfırlamayı](/getting-started/reset-password/) başlat. Giriş yaptıktan sonra üyelere döndüğünü duyurmadan önce kullanıcı adını ve eski bir duyuruyu kontrol et. Karşına yepyeni, boş bir profil çıkarsa hangi hesabı seçtiğine tekrar bak.
+
+## Aynı kulüp adını taşıyan iki profilden hangisi benim?
+
+İki profilde de “Kıyı Koşu Kulübü” yazıyor ve aynı mavi logo var. Son yarış afişinde `@kiyi_kosu`, eski telefonunda ise `@kiyi_gencler` görünüyor. Yönettiğin takıma özgü bir paylaşım ara. Örneğin gençler takımının yarış programı hangi hesapta? Birisi [kullanıcı adını değiştirdiyse](/getting-started/rename-user/) eski afiş tek başına yanıltabilir.
+
+Doğru hesabı bulunca yeni telefonda giriş yapana kadar bu oturumu açık tut. İki telefonda da aynı kullanıcı adını ve programı gördükten sonra eski cihazı başkasına vereceksen [oturumu kapat](/getting-started/logout/).

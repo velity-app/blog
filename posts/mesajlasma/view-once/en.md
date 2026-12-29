@@ -28,3 +28,9 @@ If the card still shows an opening error, check the connection and read its curr
 ## When a second look matters
 
 For instructions, send a [regular document](/messaging/document/) or a text summary. A single opening limits replay inside Velity. Share only material you are comfortable showing to the recipient, since the mode cannot guarantee nobody retains a copy.
+
+## Does the first person to open a group photo use everyone’s turn?
+
+Velity records each recipient’s opening separately. Imagine sending a picture of the jacket to a group with Ada and Efe. Ada opens it at 09:00. That uses Ada’s turn. Efe can still open it later if the media remains available. Ada cannot get a second turn by switching phones with the same account.
+
+As the sender, keep the original if you want to compare colours later. You can’t use the recipient’s opening action to check your own photo. If only Ada should see the jacket, choose her direct chat before sending. View Once doesn’t narrow a group’s audience to one person.

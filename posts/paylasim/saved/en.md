@@ -23,6 +23,12 @@ If you see a sign-in prompt, sign in to the account where you want the checklist
 2. Scroll through the post cards. The first set contains up to 20 saved posts. Pause near the bottom for older entries to load.
 3. Open the checklist. Look for updates in the [comment thread](/sharing/comment-thread/) before relying on last season's list. Once packed, remove the bookmark if you no longer need it.
 
+## You saved a video in Reels. Where does it go?
+
+A bookmark on a [Reel](/sharing/reels/) points to the same post as the bookmark below its feed card. Try it with a short packing demonstration. Save it while watching, then open Saved under the same profile. Match the author and the opening shot. If you see **Remove from saved** when you open the post, it’s already on the list.
+
+If the connection drops before the icon changes, reconnect and check Saved first. Pressing the bookmark a second time after the first request succeeded would remove the reference you wanted to keep.
+
 ## Check the right collection
 
 A heart puts a post in [Posts I liked](/sharing/likes/). Your own past shares are in [Archive](/sharing/archive/). Articles bookmarked on this blog are kept in your browser.

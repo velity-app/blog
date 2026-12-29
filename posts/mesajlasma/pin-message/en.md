@@ -28,3 +28,9 @@ Add a [location card](/messaging/meeting-place/) nearby. Each conversation has o
 ## Replace a stale plan
 
 If the gate changes, publish and pin a dated correction. Check which message is pinned before choosing **Unpin message**, since it clears the conversation’s current pin. To move the entire thread up in your own inbox, use [Pin conversation](/messaging/pin-chat/).
+
+## Why did the pin disappear before the trip?
+
+Suppose you pinned a Saturday itinerary for seven days on Monday. On Friday a second admin pins a packing list for one day. The packing list takes over the single pin. When that day ends, the itinerary won’t automatically return. [Search the chat](/messaging/search-a-chat/) for the original meeting point and check whether the plan is still valid.
+
+If the itinerary and equipment list both matter, post one summary and pin it through the trip. If the original message was [retracted](/messaging/retract/), its pin is removed too. Ask the organizer for a fresh announcement instead of pointing people to a missing message.

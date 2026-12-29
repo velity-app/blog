@@ -19,7 +19,7 @@ tags:
 
 [Test botunu](/bots/first-bot/) hazırla. Bu örnek olay dinlemeyi başlatmadan API isteği yapar.
 
-## Uygulama
+## Fotoğrafı gönderi için yükle
 
 `publish-image.mjs`
 
@@ -46,7 +46,7 @@ const result = await bot.publishPost({
 console.log(result.status)
 ```
 
-## Deneme
+## Yayımlamadan önce güvenlik kontrolünü sına
 
 Yayımlamadan önce kontrolü dene. `Review the public post first` hatasını bekle.
 
@@ -67,3 +67,15 @@ Bir gönderiye en fazla dört görsel veya video eklenebilir. Her birini yayın 
 ## Betiği tekrar çalıştırmak neden çakışma yaratır?
 
 Her tam çalıştırmada yeniden yükleme yapılır. İlk yüklemeden sonra yayın zaman aşımına uğrarsa yalnızca `publishPost` çağrısını ilk referansla ve aynı verilerle tekrarla. Yeni ek kimliği eski anahtarla 409 üretebilir. Bekleme ve inceleme kuralları için [metin duyurularına](/bots/publish-text/) bak.
+
+## Yanıtı kaybolan gönderiyle yeni albümü ayır
+
+Giriş ve sahne fotoğraflarından oluşan bir albüm düşün. İlk çağrıdan önce ek referanslarını sırasıyla kaydet. Tekrar gönderim istendiğinde yeni isteği bu kayıtla karşılaştır.
+
+| Önerilen değişiklik | İzlenecek yol |
+| --- | --- |
+| İstek aynı, yanıt kayıp | Kayıtlı gönderiyi ilk anahtarıyla yeniden dene. |
+| Fotoğraflar ters sırada, açıklama değişti | Yeni yayın olarak değerlendir. Sıralamayı değiştirmek aynı medya için 15 dakikalık beklemeyi kaldırmaz. |
+| Sahne yerine düzeltilmiş kroki geldi | Krokiyi ve yeni sırayı kontrol et, değişen isteğe yeni anahtar ver. |
+
+Bekleme kuralı medya dosyalarının kümesini, yeniden deneme kontrolü ise isteğin kendisini karşılaştırır. Bu yüzden yeni bir anahtar aynı albümü hemen tekrar yayımlamaya yetmez. [Yayın sınırlarını incele](https://github.com/velity-app/velity-bot-node#publish-posts-and-reels).

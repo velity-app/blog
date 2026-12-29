@@ -28,3 +28,9 @@ Bir fotoğrafçı portre serisinde sana teşekkür etmek istiyor. Kişisel profi
 Yalnızca uyarıları azaltmak istiyorsan bahsetme iznini koruyup bildirimlerde etkileşimlere bak. Bu anahtar beğenileri ve yorumları da kapsar.
 
 [Etkileşimleri](/getting-started/interaction-alerts/) ve [sistem bildirim izinlerini](/getting-started/missing-alerts/) kontrol et. Özellikle yakın zamanda [kullanıcı adını değiştirdiysen](/getting-started/rename-user/) yayımlanmış gönderiyi aç ve etiketin amaçlanan profile gittiğini doğrula.
+
+## Kullanıcı adını @ ile yazmak etiketlemek için yeterli mi?
+
+Velity bir etiketi kaydetmese bile kullanıcı adı açıklamada metin olarak kalabilir. Normal açıklama metninde tam kullanıcı adlarını arar, izinleri denetler ve en fazla on farklı uygun hesabı birer kez sayar. Aynı adı tekrarlamak ikinci bir etiket oluşturmaz.
+
+`Fotoğraf @ada_art` ile `fotoğraf@ada_art` yazımlarını karşılaştır. İlkinde ad ayrı yazılmış. İkincisinde @ işaretinin hemen önündeki harf etiketin algılanmasını engeller. Yazarken önerilerden doğru hesabı seç. Birisi adının geçmesini istemiyorsa yazıdan da kullanıcı adını çıkar. Gizlilik tercihi, senin yazdığın açıklamayı değiştiremez.

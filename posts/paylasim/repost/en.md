@@ -26,3 +26,9 @@ If **Repost options** doesn't offer a repost, check the source account and audie
 ## Undo a repost
 
 If the bookstore cancels, open the reposted announcement and choose **Undo repost** from the same menu. Check your profile again. This removes your repost without deleting the bookstore's original. If you also sent it into a chat, send the cancellation there so readers have current information.
+
+## What stays on your profile after undoing a repost?
+
+Suppose your club reposted the bookstore’s flyer, then published a separate quote with directions to the entrance. When the venue changes, **Undo repost** removes the first item from Reposts. The quote is still a post you wrote. Check its caption before assuming you’ve removed every old direction.
+
+If your own directions are wrong, [review that post separately](/sharing/delete-post/). If the bookstore publishes a new flyer, compare the street and date with the old one before reposting. Two announcements from the same account can use exactly the same cover photo.

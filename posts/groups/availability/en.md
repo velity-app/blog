@@ -29,6 +29,12 @@ Imagine these results from four musicians. Ada plays piano and Efe sings.
 
 Open **View votes** and switch between options. Six [votes across the rows](/groups/vote-count/) came from four people. For a duet, choose May 8 at 18:00. For a full rehearsal, none works. Offer new times instead of announcing a winner.
 
+## Find a backup when nobody can make every slot
+
+If the room is available for only 30 minutes on May 8 at 18:00, Ada and Efe’s original answers still tell you when to ask about a shorter duet rehearsal. They tell you nothing about who can arrive at 17:30. Check that time separately.
+
+For a full rehearsal, start with the people missing from the best slot. Ask Can and Mel for two alternatives each. Narrow those down against the venue calendar, then [send a fresh poll](/groups/create-poll/) listing only bookable times. Give “None of these” its own row and ask people to select it alone if needed.
+
 ## Separate availability from commitment
 
 [Close the poll](/groups/end-poll/) and confirm one date, venue and arrival time. Ask for a final reply before paying for a room. A missing vote could mean the person simply missed the question.

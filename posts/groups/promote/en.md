@@ -26,3 +26,11 @@ For a one-off update you can publish Ece’s text yourself. For weekly fixtures,
 ## When the menu looks different
 
 **Remove admin** means the role is already active. A fellow admin cannot promote another member. If you selected a bot, use [bot permissions](/groups/bot-permissions/) instead. After the final game, [end the assignment](/groups/demote/) without removing Ece from the team.
+
+## Give a substitute a match-day brief
+
+Being able to post doesn’t tell you whether Ece has admin access. In an open chat, all the players can do that. Give her a task that actually uses the role, with a clear limit.
+
+> At 09:00 check the rain decision. If we move indoors, [pin the new court and start time](/messaging/pin-message/) for one day. Add only the two substitutes on today’s sheet. Leave the group invitation rule as it is.
+
+If the schedule changes on Sunday, the pin can expire while Ece is still an admin. Put the role review on your own calendar. The duration selected for a pin applies to that message alone.

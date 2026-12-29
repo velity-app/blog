@@ -19,7 +19,7 @@ Bir stüdyo çalışma saatlerini `hours` kelimesiyle paylaşıyor. “I worked 
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Abonelikler girişte uygulanır.
 
-## Uygulama
+## Özel mesajın kenar boşluklarını temizleyip eşleştir
 
 `keyword.mjs`
 
@@ -37,7 +37,7 @@ bot.on('message', (m) => {
 await bot.login(token)
 ```
 
-## Deneme
+## Tek sözcükle tam cümleyi karşılaştır
 
 ```sh
 node keyword.mjs
@@ -56,3 +56,22 @@ Soru işaretini de kabul etmek istiyorsan dinleyicinin dışında `new Set(['hou
 ## İki dilde kısayol
 
 `hours` ve `saatler` anahtarlarına ayrı yanıtlar bağla. Ziyaretçiler uzaktaysa şehri veya saat dilimini ekle. Hafta içi saatleri tek başına tatil günlerindeki değişiklikleri açıklamaz. Grup içinde çalışma saatleri hakkında sohbeti bölmemek için [doğrudan etiketlemeyi](/bots/group-mentions/) tercih et.
+
+## Kısayolun dilinde yanıt ver
+
+İlk dinleyiciyi bu iki dilli sürümle değiştir. Yanıtın dilini ziyaretçinin yazdığı kelimeden seçebilirsin. Profil sorgulaman gerekmez.
+
+```js
+const hours = new Map([
+  ['hours', 'Mon–Fri · 10:00–17:00 · Istanbul'],
+  ['saatler', 'Pazartesi–Cuma · 10.00–17.00 · İstanbul'],
+])
+bot.on('message', m => {
+  if (m.channel.isGroup) return
+  const key = m.content.trim().toLowerCase().replace(/\?$/, '')
+  const answer = hours.get(key)
+  if (answer) return m.reply(answer)
+})
+```
+
+`SAATLER?`, `hours` ve `hours??` gönder. İlk ikisi aynı çalışma saatlerini farklı dillerde alır. Sonuncusu yanıtsız kalır çünkü ifade yalnızca sondaki tek soru işaretini siler. İnsanların kısayolları bir listeden bulmasını istiyorsan [komut menüsüne ekleyebilirsin](/bots/commands/).

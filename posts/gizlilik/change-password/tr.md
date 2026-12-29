@@ -30,3 +30,9 @@ Her gün telefonunu, provalarda da tabletini kullandığını düşün. Parolay�
 Parola güncellendi onayını bekle. Kullandığın diğer cihazlarda tekrar giriş yapmadan önce açık oturumlara bak.
 
 Tablette yeni parolanla oturum aç. İstenirse [giriş kodunu](/getting-started/login-code/) tamamla. Telefondan [Açık oturumlara](/privacy/sessions/) dönüp tabletin son etkinlik zamanını bu girişle karşılaştır.
+
+## Parola değişince önceki giriş kodu çalışır mı?
+
+Parola değiştiğinde o hesap için bekleyen giriş doğrulamaları sona erer. Kullanılmamış sıfırlama kodları da geçersiz olur. İki cihazda birden işlem yapıyorsan iletinin geliş saati yanıltabilir.
+
+Saat 18.05’te tabletin giriş kodu istedi. 18.07’de telefonunda parolanı başarıyla değiştirdin. Tablet için beklediğin ileti 18.08’de geldi. Gelen kutuna yeni düşse de o kod önceki denemeye ait. Tablette giriş ekranına dönüp yeni parolanla baştan giriş yap. Kod istenirse bu yeni girişe ait olanı yaz. Bu sırada telefondaki oturumun açık kalabilir.

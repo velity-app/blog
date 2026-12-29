@@ -32,3 +32,11 @@ For a lost item, an opening such as “I found a green notebook after the 10:00 
 ## After acceptance
 
 Return to the same conversation. Once sending is available, add the missing context. Avoid opening a second account or asking someone to keep resending your introduction. Neither can approve the original request.
+
+## Why does the request still say pending the next day?
+
+The sender sees the same pending state if the recipient leaves the request unanswered or dismisses it. A day with no change tells you neither which happened nor when the person was online. Switching networks won’t make the decision for them.
+
+For example, you need to book a designer by Friday. If there is still no acceptance at your deadline, arrange another option. If Selin accepts on Monday, update the context before asking for a quote.
+
+> Thanks for getting back to me. The June invitation is covered now. Would you like me to contact you about our autumn exhibition?

@@ -17,7 +17,7 @@ Yolcu North Pier’dan City Park’a gitmek istiyor. Dört kelime de geliyor, ik
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
-## Uygulama
+## İki yer adından oluşan rotayı ayrıştır
 
 `quoted-options.mjs`
 
@@ -62,7 +62,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Deneme
+## Tırnaklı ve tırnaksız yer adlarını karşılaştır
 
 ```sh
 node quoted-options.mjs
@@ -82,6 +82,19 @@ Düz çift tırnak kullan. Biçimlendirilmiş bir belgeden kopyalanan kıvrıml�
 
 Sona saat alanı eklersen `end` artık son sırada olmaz. Her iki adı da tırnak içine al veya zorunlu saati başa koy. Telefonda sık rota giriliyorsa [iki alanlı form](/bots/two-fields/) sayesinde yolcular noktalama işareti yazmadan adları ayırabilir.
 
+## Doğrulamayı geçen boş kalkış noktasını yakala
+
+Aşağıdaki ayrıştırıcıya komut adını eklemeden `"   " City Park` ver. İlk değer boşluk içerdiği için zorunlu metin alanı dolu sayılır. Sonuçta okun solunda hiçbir yer görünmez. Geçerlilik kontrolünden sonra mevcut yanıt satırını şu kodla değiştir.
+
+```js
+const start = ctx.options.getString('start')?.trim()
+const end = ctx.options.getString('end')?.trim()
+if (!start || !end) return ctx.reply('Enter two stop names')
+return ctx.reply(start + ' → ' + end)
+```
+
+Aşağıdaki `cases` dizisinin son satırı, üç boşluktan oluşan kalkış noktasını sınar. Boş hata dizisi, ek kontrolün neden komutu işleyen kodda olması gerektiğini gösterir. `Hall  B` gibi bir adın içindeki boşlukları koru.
+
 ## Giriş yapmadan ayrıştırıcıyı sına
 
 Örneğin yanına `check.mjs` dosyasını kaydet. Aynı SDK kurulu dizinde `node check.mjs` çalıştır. Satırlarda sırasıyla ham girdi, beklenen değerler ve hatalı alanlar var. Bir sonuç değişirse hata iletisinde girdiyi görürsün. Çıktı yoksa tüm kontroller geçti.
@@ -94,6 +107,7 @@ const cases = [
   ['"North Pier" City Park', { start: 'North Pier', end: 'City Park' }, []],
   ['North Pier City Park', { start: 'North', end: 'Pier City Park' }, []],
   ['Pier', { start: 'Pier' }, ['end']],
+  ['"   " City Park', { start: '   ', end: 'City Park' }, []],
 ]
 for (const [text, values, errors] of cases) {
   const parsed = new CommandOptions(

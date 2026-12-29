@@ -14,7 +14,7 @@ Arşiv kaydı daha önce bir paylaşım yaptığını gösterir. Fotoğrafı aç
 
 ## Önce duruma bak
 
-**Paylaşılmış** içeriğin hâlâ yayında işaretlendiğini gösterir. Yalnızca metin içeren gönderide fotoğraf olmayabilir. Video hatırlıyorsan önce tarihi ve paylaşım yaptığın hesabı kontrol et.
+**Paylaşılmış** içeriğin hâlâ yayında göründüğünü gösterir. Yalnızca metin içeren gönderide fotoğraf olmayabilir. Video hatırlıyorsan önce tarihi ve paylaşım yaptığın hesabı kontrol et.
 
 **Süresi dolmuş** izleme süresi biten hikâyeler için kullanılır. Hikâye aktif listeden çıktığı hâlde özel arşivinde oynatılabilir. [Hikâyeler bölümünü](/sharing/archive/) açıp doğru kaydı dene.
 
@@ -23,6 +23,12 @@ Arşiv kaydı daha önce bir paylaşım yaptığını gösterir. Fotoğrafı aç
 ## Benzer iki kaydı karşılaştır
 
 Sabah fırından bir video paylaştın, akşam ikinci çekimi paylaşıp sildin. **Hikâyeler → Tümü** seçeneğiyle o tarihi bul. İki kaydın da durumuna bak. Sabahki süresi dolmuş hikâye oynatılabilirken akşam sildiğin çekimin yalnızca tarihi kalmış olabilir. Oynatma sorununu çözmek için kayıtları silme.
+
+## Arşivin boş görünmesinin üç farklı nedeni
+
+- Bütün ay için **Burada henüz bir anı yok** yazıyorsa **Tümü** seçeneğine dön. Seçili günü kaldırıp hem Hikâyeler’e hem Gönderiler’e bak. Bu sonuç yalnızca seçtiğin aralık ve filtre için geçerlidir.
+- **Bu eski içeriğin medyası artık mevcut değil** yazıyorsa kaydı buldun. Galeride çekim tarihini ara. Bu tarih [arşiv takvimindeki](/sharing/archive-calendar/) tarihten daha erken olabilir.
+- **Bu içerik silindiği için medyası arşivden kaldırıldı** yazıyorsa filtreleri değiştirmene gerek kalmadı. Dosya gerekiyorsa silme işleminden önce aldığın ayrı bir kopyayı ara.
 
 ## Sonraki adımı belirle
 

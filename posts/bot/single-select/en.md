@@ -17,7 +17,7 @@ Two groups meet at the waterfront on Saturday. Photographers need the east gate 
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
-## Implementation
+## Map a single choice to directions {#implementation}
 
 `single-select.mjs`
 
@@ -63,7 +63,7 @@ bot.on('interaction', (c) => {
 await bot.login(token)
 ```
 
-## Try it
+## Check the entrance for Park {#try-it}
 
 ```sh
 node single-select.mjs
@@ -80,3 +80,17 @@ Add a third option `{ id: 'cafe', label: 'Café' }` and a corresponding conditio
 ## One row works and another stays silent
 
 A working row already demonstrates that interactions reach the bot. Compare the failing option’s ID, including case, with the branch in the receiver. Add a fallback asking the person to reopen `/venue` if an old ID has been retired. For two destinations use [multiple choices](/bots/multi-select/).
+
+## Keep the menu and directions in sync
+
+A volunteer adds Café to the options but forgets the reply. Keep both in one list above the listeners. Use `places.map(({ id, label }) => ({ id, label }))` as the component’s `options`. Send only the two fields the menu needs.
+
+```js
+const places = [
+  { id: 'park', label: 'Park', directions: 'East gate' },
+  { id: 'pier', label: 'Pier', directions: 'Dock 2' },
+  { id: 'cafe', label: 'Café', directions: 'Terrace entrance' },
+]
+```
+
+After checking the interaction type and ID, look up `const stop = places.find(p => p.id === c.values.choice)` and return `c.reply(stop?.directions ?? 'Open /venue again')`. Remove Café from the list and try the earlier card again. Its old ID now leads back to a fresh menu.

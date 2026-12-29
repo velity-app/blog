@@ -17,7 +17,7 @@ tags:
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Abonelikler girişte uygulanır.
 
-## Uygulama
+## Tek bir emojinin değişimlerini dinle
 
 `reaction-events.mjs`
 
@@ -34,7 +34,7 @@ bot.on('reaction_update', (r) => {
 await bot.login(token)
 ```
 
-## Deneme
+## Başparmak tepkisi ekle ve kaldır
 
 ```sh
 node reaction-events.mjs
@@ -51,3 +51,19 @@ B mesajında tekrarla. Sayım A ile B’yi karıştırıyorsa liste anahtarını
 ## Tekrarlanan olaylarda sayıyı koru
 
 Her hedef için tepki eklendiğinde `r.user.id` değerini kümeye ekle, kaldırıldığında sil. Aynı işlemi tekrarlamak üyeleri değiştirmez. Tartışmanın ortasında boş kümeyle başlarsan önceki tepkileri kaçırırsın. Botun kendisi de [tepki gönderebilir](/bots/react/).
+
+## Yinelenen teslimi ve geç gelen kaldırmayı dene
+
+Bu akışı `roll-call.mjs` dosyasına yazıp `node roll-call.mjs` çalıştır. Her ikili, emoji kontrolünden geçen tek bir mesaj için kullanıcı kimliğini ve `added` değerini gösteriyor.
+
+```js
+import assert from 'node:assert/strict'
+const present = new Set()
+for (const [id, added] of [['Ada', true], ['Ada', true], ['Bora', true], ['Ada', false]]) {
+  if (added) present.add(id)
+  else present.delete(id)
+}
+assert.deepEqual([...present], ['Bora'])
+```
+
+Her olayda bir ekleyip çıkaran sayaç ikiyle biter. Kümede ise sadece Bora vardır. Şimdi Ada’nın son iki **farklı** işleminin sırasını değiştir. Tepkisini kaldırıp yeniden eklerse Ada listede kalmalı. Küme aynı işlemin tekrarını tolere eder ama yanlış olay sırasını düzeltemez. [Eşzamanlı çalışırken](https://github.com/velity-app/velity-bot-node#delivery-and-recovery) aynı listeyi etkileyen değişiklikleri sırayla uygula.

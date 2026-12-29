@@ -28,3 +28,9 @@ Bu ortalama hangi kişilerin tekrar baktığını göstermez. Erişim sıfırsa 
 ## Grafikle toplamlar neden farklı olabilir?
 
 Daha uzun bir dönem için 30 veya 90 günü seç. Günlük grafikte en fazla son 14 kayıt görünür. Noktaları toplamla karşılaştırmadan önce grafiğin kapsadığı gün sayısını oku. Tek bir duyuruyu değerlendirmek için [gönderi istatistiklerini](/sharing/post-insights/) aç ve aynı dönemi karşılaştır.
+
+## Üç ziyaret üç gösterim sayılır mı?
+
+Velity aynı kişinin bir profildeki geçerli görüntülemelerini sabit yarım saatlik aralıklar içinde birleştirir. Kendi profiline bakman sayılmaz. Bir görüntülemenin sayılabilmesi için profilin en az yarısının en az bir saniye görünür olması gerekir.
+
+Bir ziyaretçi profilini 10.05, 10.18 ve 10.32’de açtı. Üç görüntüleme de koşulları sağlayıp aynı saatlerde kayda girerse ilk ikisi aynı aralığa, üçüncüsü sonraki aralığa düşer. Sonuç **iki gösterim ve bir benzersiz hesap** olur. 10.35’te başka bir ziyaretçi gelirse toplam üç gösterime ve iki hesaba çıkar. Bu yaklaşık sayılardan kimin takibe geçtiğini anlayamazsın.

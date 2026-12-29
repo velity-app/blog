@@ -17,6 +17,12 @@ Aralarında 40 metre bulunan iki kapılı bir stadyumun önündesin. Telefon ±6
 2. Bulunduğun noktayı paylaşmak istiyorsan konum erişimine izin ver. Harita ve adres yüklenince GPS konumunun yanındaki doğruluk değerine bak.
 3. Yakındaki yerleri incelediysen veya haritayı kaydırdıysan **GPS’e Dön** ile kendi noktanı yeniden seç. İğnenin beklediğin sokakta olduğunu kontrol et.
 
+## GPS’e dönmekle konumu yenilemek arasında ne fark var?
+
+**GPS’e Dön**, yakınlardaki yerleri incelerken haritayı daha önce alınmış konuma taşır. **Konumu yenile** ise telefondan yeni bir konum ister. Haritayı tramvay durağında açıp stadyuma kadar yürüdüysen kapıya varınca konumu yenile. İlk ölçüme dönersen arkadaşını tekrar durağa yönlendirebilirsin.
+
+Haritayı sürüklemek de göndereceğin noktayı değiştirir. Düğmede hâlâ **Mevcut Konumumu Paylaş** yazsa bile iğneyi sokakla karşılaştır ve adresin güncellenmesini bekle. Durduğun yeri göndermek istiyorsan konumu yenile.
+
 ## İğne yeterince hassas mı?
 
 **Konumu yenile** seçeneğini dene. Tahmin ±8 m olursa iğneyi stadyumun şekliyle yeniden karşılaştır. Doğruluk değeri bir tahmindir. **Mevcut Konumumu Paylaş** düğmesini kullan ve “Doğu kapısı, mavi bilet gişesinin yanı” yaz. Kart tek bir nokta gönderir. Diğer kapıya geçersen yeni bilgi ver.

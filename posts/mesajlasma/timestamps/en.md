@@ -30,3 +30,9 @@ For a cross-city event, put the time zone in your reply. “Doors open at 09:00 
 ## What the time cannot tell you
 
 A message clock reflects when it was sent. The [edited label](/messaging/edit-message/) indicates a later change. Neither proves the recipient saw the revision. Check [read receipt settings](/privacy/read-receipts/) separately.
+
+## Was the edit still within 15 minutes?
+
+A message sent at 23:55 can still be eligible for editing at 00:05 the next day. Ten minutes have passed. At 00:11, sixteen minutes have passed and the usual editing window is over. Midnight doesn’t reset the timer.
+
+If a visitor already replied at 00:02 to confirm door A, also send a fresh correction that mentions the event date and audience. “May 18 visitors should use door B at 09:00” gives them a complete instruction even if their older reply still refers to the previous entrance.

@@ -17,7 +17,7 @@ A workshop assistant asks which session you prefer. It should acknowledge the fi
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
-## Implementation
+## Collect one message from the person who asked {#implementation}
 
 `one-answer.mjs`
 
@@ -54,7 +54,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Try it
+## Answer within thirty seconds {#try-it}
 
 ```sh
 node one-answer.mjs
@@ -71,3 +71,16 @@ The channel selects the conversation and `m.author?.id` checks the participant. 
 ## Two prompts share one answer
 
 Sending `/ask` twice can leave two active collectors. Store the current collector per channel and user, and call `stop()` before replacing it. For an explicit expiry notice, [inspect the end reason](/bots/collector-timeout/) outside the command’s awaited work.
+
+## Reject a stray “thanks” before it consumes the only slot
+
+If only Saturday and Sunday are valid, name both in the prompt. Declare this function inside the command before creating the collector. Replace its existing filter line with `filter: acceptsDay,`. It accepts English and Turkish day names after trimming and lowercasing.
+
+```js
+const acceptsDay = m => m.author?.id === ctx.user.id &&
+  ['saturday', 'sunday', 'cumartesi', 'pazar'].includes(
+    m.content.trim().toLowerCase().replace(/i\u0307/g, 'i')
+  )
+```
+
+Send `thanks`, then ` PAZAR `, then `Saturday`. Expect exactly one confirmation on the second message. The first fails the filter and the third arrives after the limit. If a visitor needs feedback on every invalid answer, offer a [single-choice menu](/bots/single-select/) so the allowed days are visible up front.

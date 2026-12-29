@@ -17,7 +17,7 @@ A facilitator wants a quick timer preview for a study break. Participants type m
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
-## Implementation
+## Validate the time field on submission {#implementation}
 
 `form.mjs`
 
@@ -64,7 +64,7 @@ bot.on('interaction', (c) => {
 await bot.login(token)
 ```
 
-## Try it
+## Try zero, whole minutes and scientific notation {#try-it}
 
 ```sh
 node form.mjs
@@ -81,3 +81,17 @@ Compare ` 5 `, `05` and `5.0`. The first becomes `5 min`. Both other inputs retu
 ## Before turning the preview into a reminder
 
 Make the confirmation explicit about when a reminder will fire. Thirty minutes is `30 * 60 * 1000` milliseconds. Save an absolute due time if jobs must survive restarts. Guard against [repeated submissions](/bots/repeat-tap/) before scheduling work. A preview alone creates no job.
+
+## Calculate a deadline that crosses midnight
+
+A participant asks for a 20-minute break at 23:50 UTC. Storing just “00:10” loses the day. Try this isolated calculation in `deadline.mjs` with `node deadline.mjs`.
+
+```js
+import assert from 'node:assert/strict'
+const start = Date.parse('2026-12-31T23:50:00Z')
+const due = start + 20 * 60_000
+assert.equal(new Date(due).toISOString(), '2027-01-01T00:10:00.000Z')
+assert.equal(due - Date.parse('2027-01-01T00:08:00Z'), 120_000)
+```
+
+The expected date is January 1. A process that resumes at 00:08 has two minutes left. Calculate that from the stored deadline and the current clock. Starting a fresh twenty-minute delay would push the reminder to 00:28. Decide separately how to handle a reminder that has already expired.

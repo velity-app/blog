@@ -28,3 +28,9 @@ Fotoğraf, anket veya belgede önizleme içerik türünü ya da dosya adını g�
 ## Yanlış anlaşılmayı gider
 
 Yazım hatasını süresi içinde [metni düzenleyerek](/messaging/edit-message/) düzelt. Alıntı yanlış soruya aitse doğru mesaja bağlı yeni bir yanıt gönder. Gerekirse “Prova 18.00’de başlıyor. Salon 21.00’de kapanıyor.” diye iki saati birden yaz.
+
+## Alıntılı yanıtı grubun geri kalanı görebilir mi?
+
+Gruba yazdığın yanıt aynı sohbette kalır. Alıntı hangi soruyu yanıtladığını gösterir. Mira’yla özel konuşma başlatmaz. Mira arabaya kimin ihtiyacı olduğunu sorarsa prova grubuna “İki kişilik boş yerim var” diye yanıt verebilir, ev adresini bire bir sohbette konuşabilirsin.
+
+Birisi [ilk mesajı geri alırsa](/messaging/retract/) veya mesaj artık açılmıyorsa tek başına “Evet” yanıtından plan anlaşılmaz. Gruptakilerin görebileceği bir ayrıntıyı kullanarak yeniden teyit iste. Örneğin “B Stüdyosu’nu 18.00’de hâlâ kullanabiliyor muyuz?” diye sor.

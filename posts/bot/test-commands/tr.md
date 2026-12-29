@@ -94,3 +94,20 @@ bot.on('command', preview)
 ```
 
 Bu parça önceki örnekteki `commands` dizisinin ve `bot` istemcisinin hazır olduğunu varsayar. Mevcut setCommands çağrısı menüyü yenilemeden önce tanımı yalnızca bir kez ekle. Önce `/preview 3 North Club`, ardından `/help` gönder. Bir masa hesabı ve normal yardım yanıtı gelmeli. İkisi de gelmezse hesaplama kodunu değiştirmeden önce [kayıtlı komut adlarına](/bots/command-list/) bak.
+
+## Yanıt gönderilemediğinde hatanın iletildiğini doğrula
+
+Her zaman başarılı olan bir taklit, eksik `return` ifadesini gizleyebilir. `preview.test.mjs` dosyasına aşağıdaki bağımsız testi ekle. Burada sohbet gönderimi reddediyor. Test, aynı hatanın çağıran koda ulaşmasını bekliyor.
+
+```js
+test('propagates the send failure', async () => {
+  const failure = new Error('chat unavailable')
+  await assert.rejects(preview({
+    name: 'preview',
+    options: new CommandOptions(options, '2 Ada'),
+    reply: async () => { throw failure },
+  }), error => error === failure)
+})
+```
+
+`node --test preview.test.mjs` komutunu tekrar çalıştır. Başlangıçtaki sekiz satırla birlikte artık dokuz test geçmeli. İşleyici hatayı yakalayıp normal biçimde dönerse kontrol başarısız olur. Bu ayrım önemli çünkü [alıcı tamamlanan işlemi onaylar](/bots/retry-key/). Gizlenen bir hata konuğun yanıtsız kalmasına yol açabilir.

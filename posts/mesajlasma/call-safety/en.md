@@ -26,3 +26,9 @@ Use **End Call** if you only want to hang up. If the call is in a small floating
 **Report** opens the review flow for the caller. If a specific chat message matters, [report that message](/privacy/report-message/) so the relevant item is clear. Blocking by itself does not submit a report.
 
 Shared groups may still show that person’s messages. Verify the chat title before assuming the block failed. If you accidentally blocked a namesake, [check the username before unblocking](/privacy/unblock/).
+
+## If you opened Report and the call is still active
+
+**Report** takes you to a form for the caller’s account. Opening that form doesn’t hang up. If you want to stop the conversation immediately, return to the call controls and end it. You can decide what to report once the call has ended.
+
+For repeated calls, note the dates, approximate times and what happened. A precise account might read “Two calls on Tuesday around 19:15, followed by another at 19:40 after I asked the caller to stop.” Leave out unrelated details about other people. After submitting, check [My reports](/privacy/my-reports/) under the account you used. Check the block list separately.

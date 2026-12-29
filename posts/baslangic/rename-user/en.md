@@ -29,3 +29,9 @@ Imagine a newsletter moving from `@eda` to `@eda_reads`. On Monday you save `@ed
 Copy the new spelling from your saved profile and update any links you control. A temporary spelling costs a change too.
 
 Start with the newsletter footer, website and any event posters. Ask a reader to search the new handle and confirm the profile photo and bio. Test each external link from its published page before sending a new issue.
+
+## Can I switch straight back to my old username?
+
+Velity reserves the spelling you give up for 30 days. That reservation also applies when you try to take it back. The two-change limit looks at a separate, rolling 14-day window.
+
+If Eda makes just one change on 1 June, she still has room for another change on 2 June. She could choose an available third name, but she cannot immediately return to `@eda`. Even on 20 June, when the first change has dropped out of the 14-day count, the original spelling is still reserved. Check availability again after the reservation expires. Avoid promising the old handle to another account in the meantime.

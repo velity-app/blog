@@ -26,3 +26,11 @@ You meant to block a promotional account called Atlas but chose a colleague who 
 If the list is empty, verify which account is active. Check follow status separately before assuming a private profile is accessible again.
 
 A private profile can require a [new follow request](/getting-started/follow-request/). An incoming message still depends on [request settings](/privacy/requests/). You can undo your own block while the other person’s choices remain in effect.
+
+## Which connections need to be rebuilt?
+
+Suppose you and the illustrator followed each other before the mistake. Blocking removed both links. Removing the block clears your restriction, with neither follow restored automatically.
+
+1. Check [Following and Followers](/getting-started/connections/) separately. If you want to see the illustrator’s work, open the correct profile and follow it again.
+2. If you see **Requested**, wait for their decision. Tapping that button again withdraws your request.
+3. If the illustrator also wants to see your private posts, they can send their own request. Look in [Follow requests](/getting-started/follow-alerts/) before assuming that approving one direction covered both.

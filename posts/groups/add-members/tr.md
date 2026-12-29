@@ -16,8 +16,14 @@ Kayıt masasında görevli Ada ile fotoğrafçı Ada aynı adı kullanıyor. Kay
 ## Doğru hesabı bul
 
 1. Sohbetten **Grup bilgisi → Üye ekle** yolunu izle. Mevcut üyelerin yüklenmesini bekle. Ekleme seçeneği yoksa [davet kuralına](/groups/invite-policy/) bak.
-2. Arama boşken takip ettiğin hesaplar görünür. Kullanıcı adını yazıp listenin yenilenmesini bekle. Çıkan adı Ada’nın ilettiği kullanıcı adıyla karşılaştır.
+2. Arama kutusu boşken takip ettiğin hesapları ve özelden yazıştığın kişileri görebilirsin. Kullanıcı adını yazıp listenin yenilenmesini bekle. Çıkan adı Ada’nın ilettiği kullanıcı adıyla karşılaştır.
 3. Kişiyi seç. Her aramadan sonra üstteki seçili hesapları kontrol et. Hatalı seçimi **ekrandan ayrılmadan önce** kaldır. Seçim ekranını kapatmak kalan hesapların eklenmesini başlatabilir.
+
+## Kimseyi eklemeden seçim ekranından nasıl çıkılır?
+
+Kayıtlar sürerken üç gönüllüyü aramada bulup bulamadığını kontrol etmek istiyorsun. Kullanıcı adlarını sırayla ara, sonuçlara dokunma. Yanlışlıkla birini seçtiysen geri dönmeden önce önceki aramalardakiler dâhil **tüm seçimleri** kaldır. Arama kutusunu boşaltmış olman seçili kimse kalmadığı anlamına gelmez.
+
+Ekleme zamanı geldiğinde onaylanan kişileri işaretleyip **Onayla** düğmesine dokun. Mevcut grupta ekleme işlemi başlar. [Yeni grup kurarken](/groups/create-group/) sohbeti açmadan önce listeyi bir kez daha gözden geçirebilirsin.
 
 ## Ekleme yarıda kaldıysa
 
@@ -25,4 +31,4 @@ Ada, Efe ve Mel’i seçtiğini düşün. Her üye ayrı ayrı eklenir. Efe ekle
 
 ## Bir kişi hiç görünmüyorsa
 
-Sen ve mevcut üyeler arama sonuçlarından çıkarılırsınız. Kişinin [grup daveti tercihi](/privacy/group-invites/) de görünmesini engelleyebilir. Katılmak isteyip istemediğini özelden sor. Ada yeni bir kullanıcı adıyla zaten gruptaysa ayar değişikliği istemeden önce profili doğrula.
+Kendi hesabın ve mevcut üyeler sonuçlarda görünmez. Kişinin [grup daveti tercihi](/privacy/group-invites/) de görünmesini engelleyebilir. Katılmak isteyip istemediğini özelden sor. Ada yeni bir kullanıcı adıyla zaten gruptaysa ayar değişikliği istemeden önce profili doğrula.

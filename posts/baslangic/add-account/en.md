@@ -28,3 +28,9 @@ You run `@cafe_stage` but usually read messages as `@deniz`. Both accounts use t
 ## If the switch fails
 
 “Sign in again” means Velity needs a session for the named account. Check the prefilled username and complete [verification](/getting-started/login-code/) for that profile. For a general switch error, retry and read the active account again before sending anything. On a borrowed device, [log out](/getting-started/logout/) of your account when finished.
+
+## Why did the account list close without switching?
+
+Tapping the row marked as current just closes the list. While another row is loading, Velity temporarily disables the other choices, including **Add account**. Wait for the selected row to finish before making a second choice.
+
+For example, Deniz sees a booking request while checking a personal conversation. After selecting the café, Deniz can open Messages and find the customer by username. If that conversation is missing, first check the account marker again. Then check the café’s [message requests](/privacy/requests/). Starting a new chat from the personal account could expose a handle the customer has never seen.

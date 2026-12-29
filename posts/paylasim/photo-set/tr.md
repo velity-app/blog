@@ -26,6 +26,12 @@ related:
 
 Önizlemedeki sağ ve sol oklar fotoğrafı birer sıra taşır. Sonuç karesi ikinci sıradaysa iki kez sağa taşı. Açıklamaya “1. Kırık kulp · 2. Kırık yüzey · 3. Hizalama · 4. Onarılmış fincan” yazıp numaraları karelerle karşılaştır.
 
+## Beş fotoğraftan hangisini çıkarmalısın?
+
+İlk denemede parçalar arasında kalan ince boşluğu da fotoğrafladığını düşün. Amacın parçaların yanlış oturduğunu göstermekse bu ayrıntıyı ve düzeltilmiş hâlini art arda yerleştir. Ayrı duran kulpun fotoğrafını çıkar. Onarımın nerede yapıldığı anlaşılsın diye sondaki genel görüntüyü koru.
+
+İki yakın plan arasındaki farkı yaz. “İkinci karede üst kenarda koyu bir boşluk var. Üçüncü karede iki mavi çizgi birleşiyor.” Küçük ekranda önizlemeler birbirine benzese de okur nereye bakacağını anlar. Asıl anlatmak istediğin kulpu hangi açıyla çevirdiğinse hareketi göstermek için [video kullan](/sharing/video-format/).
+
 ## Seçim kabul edilmezse
 
 Aynı dosyayı iki kez seçmek işlemi engelleyebilir. Tekrarı kaldırıp eksik fotoğrafı tek başına ekle. Galeride açıldığı hâlde yüklenmiyorsa [cihazdaki kopyayı kontrol et](/sharing/local-copy/). Taslakta oylama varsa fotoğraf ekleyemezsin.

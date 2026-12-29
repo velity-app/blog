@@ -17,6 +17,12 @@ Yatay bir fotoğrafla dikey bir hikâyenin en boy oranı farklıdır. Yakınlaş
 
 Oyuncuların yan yana durduğu 16:9 oranındaki fotoğrafı düşün. Döndürmeden 9:16 alanı kaplayacak kadar büyüttüğünde bir seferde asıl genişliğin yaklaşık **%32’sini** görebilirsin. Soldaki oyuncuyu göstermek için sürüklediğinde sağdaki kaybolur. Fotoğrafı yeniden yüklemek bu oranı değiştirmez.
 
+## Afiş tasarlamadan önce görünür alanı hesapla
+
+1920 × 1080 piksel fotoğrafı 9:16 hikâyeye doldurduğunda yüksekliğin tamamı ve genişliğin yaklaşık **608 pikseli** görünür (1080 × 9 ÷ 16). Kırpmayı ortalarsan her iki yandan yaklaşık 656’şar piksel kesilir. Sol kenardan 200 piksel içerideki sponsor logosu kadrajın dışında kalır.
+
+Kare afişte kayıp daha azdır ama iki kenar yine kesilir. 1080 × 1080 piksel karede görünür genişlik yine 608 pikseldir. Bu, genişliğin yaklaşık %56’sı eder. Tarih ve mekân karşı köşelerdeyse önce afişi sığdır, sonra bilgileri üstüne veya altına yaz.
+
 ## Tüm takımı göster
 
 1. **Hikâye ekle** ekranında fotoğrafı seç. Kenarlar kesiliyorsa **Sığdır** seçeneğini kullan. Düğmede zaten **Doldur** yazıyorsa fotoğrafın tamamının görünüp görünmediğine bak.

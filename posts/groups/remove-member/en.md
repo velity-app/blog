@@ -30,3 +30,9 @@ If you removed the wrong person, contact them directly and ask whether they want
 Removal ends membership. It cannot undo what somebody has already read or copied. If a shared file link still grants access elsewhere, review its permissions at the source.
 
 Someone could invite the same person again. Check [who can add people](/groups/invite-policy/) and give the two groups [distinct names](/groups/group-identity/) before asking a colleague to add the photographer to the correct one.
+
+## What if the wrong member also had an ownership offer?
+
+Suppose two photographers share a name. The owner sent the handover offer to the first one, then removed that account before it accepted. Removing the intended recipient clears the pending offer. Adding the right photographer won’t move the old offer to their account.
+
+Check **Owner** again. If you still hold that role and a handover really is part of the plan, verify the new member’s profile and [send a fresh offer](/groups/transfer/). If the photographer was only supposed to upload publicity photos, stop after correcting the membership. No transfer is needed.

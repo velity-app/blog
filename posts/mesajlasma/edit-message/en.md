@@ -25,6 +25,12 @@ A second edit at 14:12 still shares the original 14:20 deadline. If you open the
 
 You can only edit eligible text you sent. Someone else’s message, a poll, a location, a document card, a note reply and [view-once media](/messaging/view-once/) do not offer this text edit. A message you already retracted cannot be restored through editing.
 
+## Correct two details when the original changes elsewhere
+
+You open a message on your phone to fix the time. Meanwhile, on another device you already changed the entrance from south to north. Saving the older draft can fail because it no longer matches the current version. Reopen the bubble, read both details and start the edit from the latest text if time remains.
+
+Compare “South gate, 16:30” with “North gate, 16:30”. Pasting the first draft with only the time fixed would bring the wrong gate back. Your final check should read **North gate, 16:00**. If the original was [pinned](/messaging/pin-message/), open the pin and verify that instruction too.
+
 ## If the time limit passes
 
 [Reply to the original](/messaging/reply/) with “Correction · Pickup is at 16:00, half an hour earlier.” This is also useful when someone may already have acted on the old notice. If an edit briefly appears then disappears, check the latest text after reconnecting before sending another correction.

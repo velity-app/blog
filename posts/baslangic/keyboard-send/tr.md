@@ -27,3 +27,9 @@ related:
 [Dosya eklediğin](/messaging/document/) bir sohbette normalde klavyeyi kullansan da gönderme düğmesi görünebilir. Ses kaydının da kendine özgü kontrolleri var. İki ekranı karşılaştırırken hem sohbette hem yorumda düz yazıyla başla.
 
 Ayar açıkken klavye tuşu yorumu gönderebilir. Amacın alt satıra geçmekse basmadan önce tuşun üzerindeki yazıya bak.
+
+## Hesap değiştirince alt satır tuşu geri gelir mi?
+
+Bu tercih cihazdaki uygulamaya aittir. Kişisel hesabında klavyeden göndermeyi açtıktan sonra aynı telefonda [kulüp hesabına geçersen](/getting-started/add-account/) uzun bir duyuru yazmadan önce tuşa bak. Başka bir telefonda ayar farklı olabilir.
+
+İlk satırında alıntı, altında yanıtın olan herkese açık bir [yorum yanıtı](/sharing/comment-reply/) yazacaksan önce **Gönder butonunu gizle** seçeneğini kapat. Normal bir taslakta klavyenin alt satıra geçtiğini doğrula. Gönderiye döndüğünde hangi yorumu yanıtladığını bir kez daha kontrol et.

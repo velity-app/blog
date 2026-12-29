@@ -30,3 +30,9 @@ A small bookstore is opening. Customers ask questions in comments, volunteers co
 For a single busy group, mute that conversation separately. Turning off Messages silences the category across chats.
 
 For example, [mute the book club](/messaging/mute/) while leaving deliveries active. Test a direct message with Velity in the background. After the event, restore the categories you paused and review the group you muted separately.
+
+## Can a muted group still send an alert?
+
+Yes. Muting cuts down on ordinary group traffic, but a reply to a message you sent or a direct mention of your username can still trigger an alert. The Messages and Chats switch covers both group and direct messages, so there is no separate direct-only choice in that row.
+
+For the bookstore, “Stock has arrived” in the muted book club and “@deniz where are the keys?” in that same group may have different results. Tell the driver to use the direct chat for time-sensitive instructions. Test with a new message, since a reaction to an older message uses the [Interactions setting](/getting-started/interaction-alerts/).

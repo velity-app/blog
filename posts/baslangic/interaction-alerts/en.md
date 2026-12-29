@@ -29,3 +29,13 @@ A concert poster is attracting likes while musicians are tagging you in timetabl
 Ask a musician to send one trial correction in the group before stepping away. If you see it only after opening the app, check whether you [muted the group](/messaging/mute/).
 
 If mentions matter during the event, keep this category on. Restore the setting afterwards if you muted it temporarily.
+
+## Why did a chat reply alert me but a reaction didn’t?
+
+In an unmuted chat, a new text reply uses **Messages and Chats**. An emoji reaction attached to your existing message uses **Interactions**. The same musician can acknowledge a correction in either way.
+
+1. You write “Sound check moved to 17:30” and put Velity in the background.
+2. The drummer adds a thumbs-up reaction. With Interactions off you may see it only when you return to the conversation.
+3. The drummer writes “I’ll be there at 17:30” as a new message. With Messages and Chats enabled, that reply can alert you.
+
+For changes that need an explicit answer, ask for the new time in writing.

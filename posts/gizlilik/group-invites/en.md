@@ -26,3 +26,9 @@ Leyla wants to join a course group. She follows the tutor, Barış. The assistan
 ## When the warning names no one
 
 After a multi-person selection, compare the current member list with the intended names. If two of three people joined, follow up privately with the missing person. Check [available places](/groups/member-limit/) before retrying. Avoid asking everyone to change privacy settings because of one warning.
+
+## Does creating a group work like adding someone later?
+
+When you create a group, Velity checks the selected people together. One unavailable invitation can prevent the whole group from being created. On an existing group, a member added successfully earlier stays on the roster if a later addition fails.
+
+Suppose Melis tries to [create a group](/groups/create-group/) for three students. After a privacy warning, check whether a new conversation actually exists before sending a welcome message. Confirm interest privately with the students and agree who should invite them. The warning does not identify the person or tell you whether they blocked an account. Respect anyone who declines.

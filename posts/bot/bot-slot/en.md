@@ -28,3 +28,9 @@ Imagine you have `studio_test_bot` and `studio_events_bot`. Verify which usernam
 ## Wait for capacity to return
 
 Leave the list open while it refreshes or reopen the manager later. **Deleting** means cleanup is underway. Check that the old row has disappeared and the used count has dropped before [creating another bot](/bots/bot-username/). Do not delete a second bot just to speed up the first removal.
+
+## What if you need a slot for a new version?
+
+Suppose the studio plans to replace a timetable command on Friday. If the audience, public profile and bot identity stay the same, stage the new command logic with [offline command tests](/bots/test-commands/). Schedule a receiver restart and keep the previous build available. That update does not require a second public profile.
+
+A second branch with its own identity is a different case. Plan the launch around the displayed capacity. If an old bot is being deleted, wait until the manager shows a free slot before promising a new username. An offline receiver alone tells you nothing about capacity.

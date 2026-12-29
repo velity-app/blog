@@ -9,7 +9,7 @@ related:
   - groups/demote
 ---
 
-Fotoğrafçıyı tanıtım grubu yerine bütçe grubuna eklediniz. Hesabı doğrulayıp üyeliği düzeltene kadar bütçe dosyalarını paylaşmaya ara verin. Fotoğrafçı aynı zamanda yöneticiyse çıkarma işlemini grup sahibinin yapması gerekir.
+Fotoğrafçıyı tanıtım grubu yerine bütçe grubuna ekledin. Hesabı doğrulayıp üyeliği düzeltene kadar bütçe dosyalarını paylaşmaya ara ver. Fotoğrafçı aynı zamanda yöneticiyse çıkarma işlemini grup sahibinin yapması gerekir.
 
 ## Kim kimi çıkarabilir?
 
@@ -30,3 +30,9 @@ Yanlış kişiyi çıkardıysan doğrudan kendisine ulaşıp geri dönmek isteyi
 Çıkarma işlemi üyeliği sonlandırır. Daha önce görülmüş veya kopyalanmış bilgiyi geri alamazsın. Paylaşılan dosya bağlantısı başka bir hizmette erişim sağlıyorsa oradaki izinleri de incele.
 
 Birisi aynı kişiyi yeniden davet edebilir. Fotoğrafçıyı doğru gruba ekletmeden önce [davet yetkilerini](/groups/invite-policy/) gözden geçir ve iki gruba [ayırt edici adlar](/groups/group-identity/) ver.
+
+## Yanlış üyeye sahiplik teklifi de gittiyse
+
+İki fotoğrafçının adaş olduğunu düşün. Grup sahibi ilkine devir teklifi gönderdi, sonra o kişi kabul etmeden hesabı gruptan çıkardı. Teklif gönderilen kişi gruptan çıkarılınca bekleyen teklif silinir. Doğru fotoğrafçıyı eklemek eski teklifi onun hesabına taşımaz.
+
+**Sahip** etiketine tekrar bak. Hâlâ sendeyse ve gerçekten devir planlıyorsan yeni üyenin profilini doğrulayıp [yeni teklif gönder](/groups/transfer/). Fotoğrafçının tek görevi tanıtım fotoğraflarını paylaşmaksa üyeliği düzeltmek yeterli. Sahipliği devretmen gerekmez.

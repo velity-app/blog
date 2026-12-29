@@ -26,3 +26,11 @@ Atlas adlı bir tanıtım hesabını engellemek isterken aynı adı kullanan iş
 Liste boşsa etkin hesabını doğrula. Gizli profile tekrar erişebildiğini varsaymadan önce takip durumuna ayrıca bak.
 
 Gizli profil için [yeni takip isteği](/getting-started/follow-request/) gerekebilir. Gelecek mesajlar için [istek ayarları](/privacy/requests/) hâlâ önemlidir. Kendi engelini kaldırdığında karşı tarafın tercihleri yürürlükte kalır.
+
+## Hangi bağlantıları yeniden kurmak gerekir?
+
+Yanlışlıkla engellemeden önce çizerle birbirinizi takip ettiğinizi düşün. Engelleme iki bağlantıyı da kaldırdı. Engeli kaldırınca senin koyduğun kısıtlama kalkar. İki takip de kendiliğinden geri gelmez.
+
+1. [Takip ve Takipçi listelerine](/getting-started/connections/) ayrı bak. Çizerin çalışmalarını görmek istiyorsan doğru profili açıp yeniden takip et.
+2. **İstek gönderildi** yazıyorsa kararını bekle. Düğmeye tekrar dokunursan isteğini geri çekersin.
+3. Çizer de gizli gönderilerini görmek istiyorsa kendi isteğini gönderebilir. Tek yöndeki onayın ikiniz için de yeterli olduğunu varsaymadan önce [Takip isteklerine](/getting-started/follow-alerts/) bak.

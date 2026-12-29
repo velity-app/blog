@@ -17,7 +17,7 @@ At a busy event, some people only want the start time. Others need directions. A
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
-## Implementation
+## Read an optional BOOLEAN value {#implementation}
 
 `switch.mjs`
 
@@ -60,7 +60,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Try it
+## Compare omission with false and true {#try-it}
 
 ```sh
 node switch.mjs
@@ -78,6 +78,20 @@ Compare `/details`, `/details false` and `/details true`. A missing value select
 ## Why a short reply keeps expanding
 
 Suppose `savedVerbose` is true. With `flag || savedVerbose`, JavaScript falls back even when the caller chose false. Use `flag ?? savedVerbose` after validation. Repeat the false case with a true preference to catch the bug. Keep the explicit undefined branch if you need to tell the reader when the default was used. For multiple validation failures, [report each field](/bots/option-errors/).
+
+## Does a one-time override change the next reply?
+
+Give two regulars opposite preferences. Ada normally wants directions and Bora usually wants only the time. Add this to the end of `check.mjs`.
+
+```js
+const choose = (flag, saved) => flag ?? saved
+const ada = true
+const bora = false
+assert.deepEqual([choose(false, ada), choose(undefined, ada)], [false, true])
+assert.deepEqual([choose(true, bora), choose(undefined, bora)], [true, false])
+```
+
+Each pair simulates an explicit request followed by a bare `/details`. If Ada gets two short replies, look for an assignment to the saved preference in the request handler. For a permanent change, give the user a separate command that confirms the new setting.
 
 ## Check the parser without signing in
 

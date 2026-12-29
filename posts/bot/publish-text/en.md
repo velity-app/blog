@@ -19,7 +19,7 @@ tags:
 
 Set up a [test bot](/bots/first-bot/). This script calls the API without starting a receiver.
 
-## Implementation
+## Prepare a bulletin with comments disabled {#implementation}
 
 `publish-text.mjs`
 
@@ -40,7 +40,7 @@ console.log(
 )
 ```
 
-## Try it
+## Publish the reviewed text and read the status {#try-it}
 
 After review, run the following in a POSIX shell to apply the change. Without `PUBLISH=yes` the script stops before calling the API.
 
@@ -59,3 +59,17 @@ For Monday’s bulletin, store the exact text, comment setting and `workshop_bul
 ## Schedule the next publication
 
 Use `post.publicationIntervalSeconds` to space submissions, including those under review. Duplicate normalized text has a separate 15-minute cooldown. On 429 respect `retryAfterMs` in milliseconds. Before [adding a picture](/bots/publish-image/), include its upload reference in the saved request too.
+
+## Calculate the earliest retry time
+
+Suppose the first bulletin was accepted at 09:30:00 with a 60-second interval. A second, distinct announcement gets a 429 at 09:30:50 with `retryAfterMs = 25000`. The interval ends at 09:31:00, but the retry window ends at 09:31:15. Wait for the later time.
+
+```js
+import assert from 'node:assert/strict'
+const accepted = Date.parse('2026-06-01T09:30:00Z')
+const rejected = accepted + 50_000
+const earliest = Math.max(accepted + 60 * 1000, rejected + 25_000)
+assert.equal(new Date(earliest).toISOString(), '2026-06-01T09:31:15.000Z')
+```
+
+A duplicate text restriction can still apply. Keep the pending entry until you know its status. The [SDK publication rules](https://github.com/velity-app/velity-bot-node#publish-posts-and-reels) also cover Reels from the same account.

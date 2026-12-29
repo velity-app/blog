@@ -29,3 +29,9 @@ Değişecek alanı belirle. İmzan değiştiyse Ad alanını düzenle. Yeni bir 
 Kaydettiğin profilden yeni yazımı kontrol et ve yönettiğin bağlantıları güncelle. Geçici bir yazım da değişiklik hakkı kullanır.
 
 Bültenin alt bilgisinden, internet sitenden ve etkinlik afişlerinden başla. Bir okurdan yeni kullanıcı adını arayıp fotoğrafı ve biyografiyi doğrulamasını iste. Yeni sayıyı göndermeden önce dış bağlantıları yayımlandıkları sayfadan açıp dene.
+
+## Eski kullanıcı adıma hemen dönebilir miyim?
+
+Velity bıraktığın kullanıcı adını 30 gün boyunca ayırır. Bu süre içinde eski adına kendin dönmek istediğinde de aynı kısıtlama geçerlidir. İki değişiklik sınırı ise son 14 güne bakılarak ayrı hesaplanır.
+
+Eda 1 Haziran’da tek bir değişiklik yaparsa 2 Haziran’da bir hakkı daha vardır. Boşta olan üçüncü bir adı seçebilir ama hemen `@eda` adına dönemez. 20 Haziran’da ilk değişikliği 14 günlük hesaptan düşmüş olsa bile eski adı hâlâ ayrılmıştır. Süre dolunca adı tekrar kontrol et. Bu arada eski adını başka bir hesaba devredebileceğine söz verme.

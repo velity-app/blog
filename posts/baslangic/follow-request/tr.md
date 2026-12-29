@@ -30,3 +30,9 @@ Bir sınıf arkadaşın çizim defterini gizli `@ada_ciziyor` hesabında paylaş
 Gizli profil aramada görünebilir. Kabulden sonra gönderiler için profili yeniden aç. Boş gönderi sekmesi henüz paylaşım yapılmadığı anlamına da gelebilir.
 
 Gönderi yerine Reels veya Repost sekmesine bakıyor olabilirsin. [İki hesap](/getting-started/add-account/) kullanıyorsan isteği hangi hesabından gönderdiğine bak. Kişisel hesabına verilen onay kulüp profiline de erişim sağlamaz.
+
+## İstek gönderildi yazısı neden tekrar Takip et’e döndü?
+
+Gizli profilde Velity isteği iletirken düğme hemen **İstek gönderildi** durumuna geçebilir. Bağlantı kopar ve işlem başarısız olursa önceki yazı geri gelir. Bu kısa değişiklikten hesap sahibinin kararını çıkaramazsın.
+
+Asansörde Takip et’e dokunduğunu ve kapılar kapanırken hata aldığını düşün. Bağlantı geri geldiğinde aynı profili yeniden aç. **İstek gönderildi** yazıyorsa bekle. Hatadan sonra hâlâ **Takip et** yazıyorsa bir kez daha deneyebilirsin. Herkese açık bir profilde ise işlem başarılı olunca onay adımı olmadan doğrudan **Takip ediliyor** yazabilir.

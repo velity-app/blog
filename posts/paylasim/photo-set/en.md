@@ -26,6 +26,12 @@ Open **New post → Add photos or videos**. Choose up to four different photos, 
 
 Use the left and right arrows on a preview to move it one position. If the result landed second, move it right twice. Now write “1. Broken handle · 2. Fracture · 3. Alignment · 4. Finished cup” and compare the numbers with the actual order.
 
+## Which picture should you cut if you have five?
+
+Suppose you also photographed a hairline gap after the first attempt. If the lesson is how to spot a poor fit, put that close-up beside the corrected joint. Drop the photo of the loose handle and keep the final wide shot so readers can locate the repair.
+
+Write what changes between the two close-ups. “In photo 2 you can see the dark gap at the top. In photo 3 the two blue lines meet.” That description still works on a small screen where both thumbnails look alike. If the angle of rotation is the point of the lesson, [use a video](/sharing/video-format/) so the viewer can follow the movement.
+
 ## When a selection fails
 
 Selecting the same source twice can invalidate the selection. Remove the duplicate and try the missing picture alone. If it opens in the gallery but won't load, [check the local file](/sharing/local-copy/). A poll in the draft also prevents adding pictures.

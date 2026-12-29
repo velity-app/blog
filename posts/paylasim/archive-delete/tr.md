@@ -26,6 +26,12 @@ Akıştaki bir duyuruyu kaldırmak istiyorsan [gönderinin silme seçeneklerini]
 2. İki klibi de farkın ortaya çıktığı ana kadar oynat. Tarihe bak. Devam etmeden önce ihtiyacın olan içeriğin ayrı bir kopyasını sakla.
 3. İstemediğin kayıtta **Anı seçenekleri → Sil** yolunu izle. Kalıcı silme uyarısını oku. İki klibi ayırt edemiyorsan iptal et.
 
+## Takvimdeki kısayol hangi kaydı seçer?
+
+Öğlen on saniyelik bir prova, 19.00’da da performansın tamamını paylaştın. **Tümü** seçiliyken o güne basılı tutarsan en yeni anının seçenekleri açılır. Bu örnekte o anı saklamak istediğin kayıttır. Onay ekranı tek bir anıyı silmeyi sorar ama hangi çekimi seçtiğini tarif etmez.
+
+İptal edip tarihe kısaca dokun. Öğlenki klibi izle, ızgaraya dön ve yalnız o hikâyenin seçeneklerini aç. Görüntüye [arşivden ulaşılamıyorsa](/sharing/archive-state/) ve iki kaydı ayırt edemiyorsan ikisini de olduğu gibi bırak.
+
 ## Sonucu kontrol et
 
 Onaydan sonra aynı ayı **Tümü** filtresiyle yenile. Kalan klibi açıp doğrula. Hata görürsen tekrar denemeden önce listeyi yenile. Güncellemeden sonra kutucukların yeri değişebileceği için yalnızca konuma bakarak işlemi tekrarlama.

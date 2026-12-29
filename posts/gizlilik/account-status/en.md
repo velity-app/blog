@@ -28,3 +28,9 @@ A photo fails to publish and you remember seeing a warning last week. Open the c
 For a decision recorded on 2 May with a restriction ending on 5 May, 2 May identifies the action and starts the 30-day appeal period. 5 May describes the restriction. Use the actual deadline printed beside [Appeal](/privacy/appeal/) to plan a response. A later decision has its own dates.
 
 Expand the status explanation to check the rules. Look at pending appeals on the summary and read each decision’s result separately. An overturned decision no longer counts toward your status.
+
+## Why did Restricted change to At risk?
+
+When no closure or active restriction takes precedence, Velity counts decisions still in force from the past 30 days. Zero gives **Good standing**, one gives **Warning**, and two or more give **At risk**. A pending appeal alone doesn’t remove a decision from this count.
+
+Suppose two decisions were recorded on 4 and 10 April, and the second restriction ended on 12 April. On 13 April both decisions are still recent, so the account can show At risk. If the first decision is overturned on 15 April, only one remains. With no other restriction, the summary can now show Warning. You can check the decision cards to see which change explains the result.

@@ -30,3 +30,9 @@ A participant in a class group sends you repeated private advertisements. You st
 If the issue involves group posts, speak to the group administrator or report the specific message. Blocking alone leaves shared group messages visible.
 
 Check the conversation title before concluding the block failed. A new contribution in the class group is consistent with the warning. If you blocked a namesake, [unblock that account](/privacy/unblock/) and compare the original sender’s handle again.
+
+## What happens if we already follow each other?
+
+Blocking removes the follow relationship in both directions. It also clears a pending follow request between the accounts. Unblocking later won’t put either account back on the other’s list.
+
+Imagine you still want a visiting instructor’s public lessons in your feed but you no longer want them following your private class page. [Remove the instructor as a follower](/getting-started/remove-follower/) to change just that direction. If they are contacting you against your wishes and you need private contact to stop, choose Block. Use the blocked list to confirm the result without sending another message.

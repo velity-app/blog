@@ -28,3 +28,9 @@ Duraklatılmış botun profili kalır ve kontenjan kullanır. Kısa kesinti içi
 ## Yer açılmasını bekle
 
 Listeyi yenilenirken açık bırak veya yönetim ekranını sonra yeniden aç. **Siliniyor** işlemin sürdüğünü gösterir. [Başka bir bot oluşturmadan](/bots/bot-username/) önce eski satırın kaybolduğunu ve sayacın düştüğünü doğrula. İlk işlemi hızlandırmak için ikinci bir bot silme.
+
+## Yeni sürüm için ayrı bir yer gerekir mi?
+
+Atölye cuma günü program komutunu değiştirecek olsun. Kullanıcı kitlesi, profil ve bot kimliği aynı kalıyorsa yeni komut mantığını [çevrimdışı komut testleriyle](/bots/test-commands/) hazırla. Dinleyiciyi yeniden başlatacağın saati belirle ve önceki sürümü hazır tut. Bu güncelleme için ikinci bir profil açman gerekmez.
+
+Kendi kimliğiyle çalışacak ikinci bir şube içinse açılışı ekranda görünen kontenjana göre planla. Eski bot siliniyorsa yeni bir kullanıcı adı duyurmadan önce yönetim ekranında yer açıldığını gör. Dinleyicinin çevrimdışı olması tek başına kontenjan hakkında bilgi vermez.

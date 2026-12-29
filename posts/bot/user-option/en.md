@@ -19,7 +19,7 @@ Ada wants to welcome Atlas to a study group. In `/greet @atlas` the sender is Ad
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
-## Implementation
+## Extract a username with getUser {#implementation}
 
 `user-option.mjs`
 
@@ -56,7 +56,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Try it
+## Inspect what happens to the @ sign {#try-it}
 
 ```sh
 node user-option.mjs
@@ -73,6 +73,16 @@ A second sign in `@@atlas` or the dot in `@a.b` leads to the usage hint. Returni
 ## Keep attendance tied to the sender
 
 Have two people greet the same handle. The replies match even though the requests came from different people. If you add sign-ups, let each participant [confirm with a button](/bots/repeat-tap/) and record the ID on that interaction. A name typed by a friend cannot confirm attendance.
+
+## Two @ signs can have different jobs
+
+Suppose two bots offer `greet`. Ada writes `/greet@host @atlas` in the group. Read the line in three parts.
+
+- `host` selects the receiving bot through [group command routing](/bots/group-mentions/).
+- `ctx.name` is `greet`. Only `@atlas` belongs in the offline parser’s input.
+- `ctx.user.id` identifies Ada. The output says `Welcome, atlas` in the group.
+
+Now swap just the argument to `@deniz`. The greeting changes, while the sender and bot stay the same. If your test returns `greet@host` or rejects the slash, check that you passed only the argument string to `CommandOptions`.
 
 ## Check the parser without signing in
 

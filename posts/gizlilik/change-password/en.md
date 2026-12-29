@@ -30,3 +30,9 @@ Suppose you use a phone every day and a tablet at rehearsals. Change the passwor
 Wait for the password update confirmation. Check Active sessions before signing back in on devices you still use.
 
 Open the tablet and sign in using the new password. Complete any [login code](/getting-started/login-code/) prompt. Return to [Active sessions](/privacy/sessions/) on the phone and compare the tablet’s last activity with that sign-in.
+
+## Will an earlier login code work after the password change?
+
+Changing your password ends outstanding login challenges and makes unused reset codes for that account invalid. This matters when two screens are open at once.
+
+At 18:05 the tablet asks you for a login code. At 18:07 you successfully change the password on your phone. The email for the tablet arrives at 18:08. Even though it just reached your inbox, it belongs to the earlier attempt. Return to Log in on the tablet and start again with the new password. If prompted, enter the code for this fresh sign-in. You can leave the phone signed in throughout.

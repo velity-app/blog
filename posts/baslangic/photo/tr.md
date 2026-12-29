@@ -25,3 +25,9 @@ Fotoğraf denetimine dokunup cihazdan bir resim seç. Yuvarlak kesim için köş
 Sonucu sohbet boyutunda incele. Yazılı logo kayboluyorsa yalnızca amblemi dene. Seçici açılmıyorsa cihaz ayarlarından fotoğraf erişimine bak.
 
 Fotoğrafı seçebiliyor ama kadraj ekranını göremiyorsan önce kare bir kopya hazırla. Yükleme ilerlemesi görünüyorsa bitmesini bekle ve yeniden denemeden önce profili aç. Fotoğraf yükleme işlemi [ad](/getting-started/name/) ve [biyografi](/getting-started/bio/) düzenlemelerinden ayrı yürür. Metin değişikliklerini de kaydet.
+
+## Mesajın yanındaki logo hâlâ okunacak mı?
+
+Birkaç sürüm yüklemeden önce küçük bir önizleme hazırla. Kare tasarımın bir kopyasını 1024 pikselden 32 piksele küçült. Bu ölçekte orijinaldeki 32 piksellik çizgi tek piksele iner. Sekiz piksellik bir dış çizgi neredeyse kaybolabilir. Bu boyutu tasarımı kendin sınamak için kullanabilirsin.
+
+Kulübün armasını, yalnızca ortadaki kuşu gösteren sürümle yan yana koy. Arma koyu bir noktaya dönüşürken kuş seçilebiliyorsa fotoğrafta kuşu kullan, kulübün tam adını profil metnine yaz. Sonuca koyu bir zemin üzerinde de bak.

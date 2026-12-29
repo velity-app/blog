@@ -22,6 +22,12 @@ Wait until the call is connected. Agree in the chat to say two different words. 
 2. If you cannot hear Bora and see **Participant’s microphone is muted**, ask him in chat to unmute. Your microphone button affects your voice only.
 3. On the listening phone, switch once between **Earpiece** and **Speaker**. Check the in-call volume and whether a connected headset is carrying sound.
 
+## Both words arrive, but one person hears an echo
+
+If you hear your own “orange” a second time, ask Bora to lower his speaker volume or switch to the earpiece for one test. His microphone may be picking up the sound coming out of his phone. Keep your own settings unchanged and repeat the word. If the echo fades, try the quieter output for the rest of the call.
+
+If Bora hears “blue” twice instead, reverse the test. If the phones are in the same room, move them apart first. A useful report after the test is “Both voices were clear on the earpiece. My echo returned when Bora turned on the speaker.”
+
 ## When to try another call
 
 If neither direction works and the call remains on Connecting, check both connections. End the call and try a short voice call when agreed. Review [microphone access](/messaging/call-permissions/) if prompted. A short [voice message](/messaging/voice/) can help test recording separately, though it does not test live call delivery.

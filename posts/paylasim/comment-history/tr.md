@@ -25,6 +25,12 @@ Aynı hafta iki konser duyurusuna “Kapıda kayıt olabilir miyim?” yazdığ�
 
 Sorunun altındaki [yanıtları genişlet](/sharing/comment-thread/). Tekrar sormadan önce sonraki gelişmeleri oku. Düzenleyen kişi son kayıt tarihini yazmış olabilir.
 
+## Yanıtımın altında kimin adı görünüyor?
+
+Bir mekânın duyurusunda Ece adlı gönüllüye yanıt verdin. Yorumlarım’da kendi sözlerinin altındaki bilgiler asıl **gönderiye** aittir. Ece’yle konuşmuş olsan da orada mekânın profilini ara. Yorumunun yanındaki zaman bilgisi konuşmaya ne zaman katıldığını gösterir. Mekân duyuruyu birkaç gün önce yayımlamış olabilir.
+
+Kartı açıp çevredeki yanıtlarda Ece’nin sorusunu bul. Kısa önizlemede yalnızca “Yaz konserleri” yazıyorsa [yeni bir soru sormadan](/sharing/comment-reply/) önce tam gönderiden konser tarihini doğrula.
+
 ## Geçmişte neleri bulamazsın?
 
 Yazıp vazgeçtiğin yorum gönderilmediği için burada görünmez. Yalnızca kalbe dokunduysan [Beğendiğim gönderiler](/sharing/likes/) bölümüne bak. Erişilemeyen bir gönderi veya silinen yanıt doğrudan ilgili satıra gitmeni engelleyebilir. Yorumlar kapatıldıysa kalan konuşmayı okuyabilirsin ama yeni yanıt alanı görünmez.

@@ -23,3 +23,9 @@ Open **Settings → Security → Change password**. Some accounts created throug
 ## If the email is late
 
 Check spam and the selected mailbox while the 60-second resend timer runs. If you request a replacement, use the matching email. The change signs out other devices. Check [active sessions](/privacy/sessions/) and sign back in only on the devices you use.
+
+## Why is the button still disabled after I paste the code?
+
+The form checks the code format and both password fields before you can submit. For example, a password manager might fill **New password** and leave the confirmation empty. There may be no mismatch warning yet. Complete the confirmation with the same value, then check the length hint.
+
+If you asked for the code inside Settings, finish there on the account whose email you checked. That session can stay signed in when setup succeeds. A [reset from the login screen](/getting-started/reset-password/) starts outside your account and can end all existing sessions. Keep access to the inbox until you have confirmed the new sign-in.

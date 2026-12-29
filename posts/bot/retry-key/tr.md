@@ -19,7 +19,7 @@ Alıcı durmadan hemen önce destek kaydının onayı sohbete ulaşıyor. İşle
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
-## Uygulama
+## Talep yanıtına sabit bir anahtar ver
 
 `retry-key.mjs`
 
@@ -51,7 +51,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Deneme
+## İki komutla aynı olayın tekrarını ayır
 
 ```sh
 node retry-key.mjs
@@ -68,3 +68,9 @@ Aynı olay ayrıca ayrı bir makbuz gönderiyorsa o işleme farklı bir ön ek v
 ## Destek kaydını da koru
 
 Gönderim anahtarı onay mesajını kapsar. Olay kimliğini destek kaydıyla birlikte benzersizlik kısıtı altında sakla. Yeniden başlatınca saklanan talep numarasını kullan. Bir katılım kartındaki iki dokunuş ayrı olaylar taşıdığı için [rezervasyon anahtarı](/bots/repeat-tap/) kullan.
+
+## Telegram’dan geçerken olay onayını nasıl ele almalısın?
+
+[Telegram’ın getUpdates akışında](https://core.telegram.org/bots/api#getupdates) bir olayın kimliğini geçen `offset` değeri o olayı onaylar. [Velity Node SDK](https://github.com/velity-app/velity-bot-node#delivery-and-recovery) her teslimin onayını ayrı yönetir. İşleyicin başarıyla tamamlansa bile ardından onay başarısız olabilir. Yeni bir sıra değeri hesaplamak yerine olay kimliğini olduğu gibi sakla.
+
+A olayı 417 numaralı talebi oluştursun ve onay kaybolsun. Olay tekrar geldiğinde ilk olay kimliğiyle 417’yi bul ve aynı yanıtı hazırla. Aynı müşterinin yeni B komutu 418’i oluşturur. Kurtarma denemesinde A, A, B sırasından sonra iki talep bulunduğunu ve ilk iki denemenin de 417’ye bağlandığını doğrula.

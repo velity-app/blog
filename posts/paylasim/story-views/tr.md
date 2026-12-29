@@ -21,9 +21,15 @@ related:
 
 ## Kareler arasındaki düşüşü yorumla
 
-Davet 48, harita 31, düzeltme 12 görüntüleme almış olsun. Düzeltmenin 12 görüntüleme aldığını söyleyebilirsin. 48’den 12’yi çıkarmak hangi 36 kişinin düzeltmeyi kaçırdığını göstermez. Düzeltme daha geç yayımlanmış olabilir ve izleyenler farklılaşabilir.
+Davet 48, harita 31, düzeltme 12 görüntüleme almış olsun. Düzeltmenin 12 görüntüleme aldığını söyleyebilirsin. 48’den 12’yi çıkarmak ilk izleyicilerden kaçının düzeltmeyi kaçırdığını göstermez. Düzeltme daha geç yayımlanmış olabilir ve izleyenler farklılaşabilir.
 
 Beğeniyle görüntüleme farklı tepkilerdir. İkisi de kişinin değişikliği anladığını doğrulamaz. Kritik bir yol tarifini etkilenen kişilere mesajla gönderip teyit iste.
+
+## İki izleyici listesi nasıl karşılaştırılır?
+
+Diyelim ki daveti Ada, Mina ve Can gördü. Düzeltmeyi ise Mina ve Efe gördü. Görüntüleme sayısı üçten ikiye indi ama ilk listedeki **iki** kişi ikinci listede yok. Efe yalnızca düzeltmeyi gördü.
+
+Küçük bir ekipte her aktif kareyi ayrı ayrı aç. Davete dönmek için sol kenara, düzeltmeye ilerlemek için sağ kenara dokun. Kullanıcı adlarını ulaşmak istediğin kişilerle karşılaştır. Ada ve Can’dan giriş kapısını sohbetten teyit etmelerini iste. Başlangıç saati yalnızca davette yazdığı için Efe’ye saati de bildir.
 
 ## Liste neden görünmüyor?
 

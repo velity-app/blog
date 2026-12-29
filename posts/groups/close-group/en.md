@@ -25,6 +25,12 @@ An exhibition has ended, but artists still need pickup times for their work. Clo
 
 If you ask for replies, check the posting rule. Give members another contact route when replies are restricted.
 
+## Does announcing a time schedule the closure?
+
+Writing “Friday at 17:00” in a message won’t close the group at that time. Set a reminder for the owner. At 16:45, compare the pickup list with the latest replies and check whether anyone still expects an answer.
+
+For example, if one artist can only collect on Monday, give the artist a confirmed contact and arrange the pickup before closing. If several people are waiting, [pin a revised notice](/messaging/pin-message/) covering the new deadline and leave the group open. A previous message saying “all pieces collected” can mislead people who only saw the first announcement.
+
 ## Check the permanent action
 
 1. Under **Group info → Members**, verify the group and your **Owner** role. An admin will see [Leave group](/groups/leave-group/) for their own membership.

@@ -15,7 +15,13 @@ A landscape photo and a vertical story have different proportions. Decide which 
 
 ## See what the crop costs
 
-Take a 16:9 image of a team standing shoulder to shoulder. If you enlarge it to cover a 9:16 canvas without rotating it, only about **32% of the original width** fits at once. Dragging to reveal the player on the left will hide someone on the right. That's a geometry problem, not an upload failure.
+Take a 16:9 image of a team standing shoulder to shoulder. If you enlarge it to cover a 9:16 canvas without rotating it, only about **32% of the original width** fits at once. Dragging to reveal the player on the left will hide someone on the right. Uploading the same photograph again won’t change those proportions.
+
+## Calculate the visible area before designing a poster
+
+For a 1920 × 1080 photo, filling a 9:16 story uses the full height and about **608 pixels** of width (1080 × 9 ÷ 16). With the crop centered, roughly 656 pixels disappear from *each* side. A sponsor logo 200 pixels from the left edge will be outside the frame.
+
+A square poster fares better but still loses both edges. A 1080 × 1080 square leaves the same 608 pixels visible across, about 56% of its width. If a date and venue sit in opposite corners, fit the poster first and add the details as text above or below it.
 
 ## Keep the whole team in view
 

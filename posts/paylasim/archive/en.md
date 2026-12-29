@@ -27,6 +27,14 @@ Clear the status filter. An item you removed early may appear under **Deleted** 
 
 A visible record with no playable image has a different cause. [Read the archive status](/sharing/archive-state/) before trying to share it. Keep the original file somewhere you control if you need it for a future edit.
 
+## I have the photo in chat. Which archive should I check?
+
+You sent a concert picture to a friend, then posted it as a story from the band account. The gallery has one picture, but only the band account has a story to archive. A message attachment on your personal account won't create a Stories entry there.
+
+- For the band’s published version, switch to that profile and check **Stories → All**.
+- For the picture you sent, open the chat and look near the messages about the concert.
+- For a photographer’s post you bookmarked after the show, open [Saved](/sharing/saved/) under the account that tapped the bookmark.
+
 ## Will opening it make it public?
 
 Browsing a memory doesn't start a fresh 24-hour story. [Sharing a memory](/sharing/archive-share/) is a separate action that lets you review what leaves the archive.

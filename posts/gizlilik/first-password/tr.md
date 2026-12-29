@@ -23,3 +23,9 @@ related:
 ## E-posta gecikirse
 
 60 saniyelik yeniden gönderme sayacı çalışırken istenmeyen postaları ve açık olan posta kutusunu kontrol et. Yeniden kod istersen o isteğin iletisini kullan. Parola güncellemesi diğer cihazlardaki oturumları kapatır. [Açık oturumları](/privacy/sessions/) incele ve yalnızca kullandığın cihazlarda tekrar giriş yap.
+
+## Kodu yapıştırdığım hâlde düğme neden kapalı?
+
+Form, kod biçimiyle birlikte iki parola alanını da denetler. Örneğin parola yöneticisi **Yeni parola** alanını doldurup doğrulamayı boş bırakmış olabilir. Bu durumda henüz uyuşmazlık uyarısı görmeyebilirsin. Doğrulama alanına aynı değeri gir ve uzunluk uyarısını kontrol et.
+
+Kodu Ayarlar içinden istediysen işlemi adresini kontrol ettiğin hesapta tamamla. Başarılı olduğunda bu oturum açık kalabilir. [Giriş ekranından sıfırlama](/getting-started/reset-password/) ise hesabın dışında başlar ve mevcut tüm oturumları kapatabilir. Yeni girişini doğrulayana kadar posta kutuna erişimini koru.

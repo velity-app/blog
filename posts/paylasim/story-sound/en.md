@@ -24,6 +24,12 @@ Imagine sharing a poster with the venue and time across the bottom. A large musi
 
 For a spoken invitation, play the clip with the added track. If the address is hard to understand, choose **Remove Music**. Check the video's own mute control, then listen again. Removing the added layer won't remove a conversation already captured by the microphone.
 
+## Find the source of a sound you didn’t expect
+
+Suppose you hear a conversation under the opening seconds of a street market video. Play the original in your gallery first. If the voices are there, hiding the music sticker won't help. Mute the original clip in the editor and preview it again. For a private conversation, use a clean recording if you have any doubt about the result.
+
+If the original is quiet, inspect the added audio. **Restart** in Audio Range takes the selection back to the start of the track. **Remove Music** takes the track out of the story. Use [on-screen text](/sharing/story-type/) for the stall number if the final story will be silent.
+
 ## If a track won’t preview
 
 Check whether the app reports a temporary loading problem or unavailable audio. Retry once if prompted. If access is unavailable, choose a different track or publish without music. [Review the complete story](/sharing/story-preview/) with sound off as well. The poster should still communicate the event details.

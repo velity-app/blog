@@ -17,7 +17,7 @@ Someone taps Join on a slow connection. Before the confirmation arrives, they ta
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
-## Implementation
+## Track sign-ups for each card {#implementation}
 
 `repeat-tap.mjs`
 
@@ -57,7 +57,7 @@ bot.on('interaction', (c) => {
 await bot.login(token)
 ```
 
-## Try it
+## Tap Join twice and try another card {#try-it}
 
 ```sh
 node repeat-tap.mjs
@@ -76,3 +76,13 @@ The check and insert run before the first network wait. Moving a slow lookup bet
 ## Choose the right reservation boundary
 
 The 501st distinct key evicts the oldest. For a real meetup, map every card to a stable event ID. Enforce uniqueness on event and user together in storage. Commit the reservation and seat change together, then send confirmation. If the [reply needs a retry](/bots/retry-key/), read the saved reservation before touching capacity again.
+
+## What if two people claim the last seat?
+
+A unique event and user pair solves Ada tapping twice. It still permits both Ada and Bora to insert a row for the last seat. Test capacity separately with one remaining seat and two different users.
+
+1. In one transaction, check for an existing reservation and claim a seat only while the remaining count is positive. If the reservation insert fails, roll back the seat change too.
+2. Run both requests together. Expect one confirmed reservation, one full response and zero remaining seats.
+3. Replay the winner’s request after the room fills. They should see their existing confirmation. Checking capacity before looking up that reservation would incorrectly tell them the room is full.
+
+Use the stored outcome to build the reply. A failed chat send should never release a confirmed seat automatically.

@@ -17,7 +17,7 @@ A walking group requests two separate messages, a starting point and a destinati
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. This script replaces the bot’s command list.
 
-## Implementation
+## Track the collector’s end reason {#implementation}
 
 `collector-timeout.mjs`
 
@@ -52,7 +52,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Try it
+## Compare silence with a reply in time {#try-it}
 
 ```sh
 node collector-timeout.mjs
@@ -71,3 +71,9 @@ One message containing two lines still counts as one message. The collector star
 ## Resume with the missing field
 
 For `time 1`, tell the person which stop is missing and [collect one more answer](/bots/one-answer/). Verify that both stops differ. If people often paste the full route in one step, a [two-field form](/bots/two-fields/) makes the boundary explicit and removes the timing dependency.
+
+## Give the walker the whole fifteen seconds
+
+Suppose the prompt takes four seconds to send. The first stop arrives at second six. The destination arrives twelve seconds after the send completes, at second sixteen. The log may say `time 1` even though the walker was quick.
+
+Move `await ctx.send(...)` above `const run` and remove the original send below it. Keep the default sequential receiver and return after attaching `run.done.then(...)`. Now the timer starts after the send promise resolves. This still measures from the API response, not from the moment someone reads their phone. For a fair comparison, wait for each collector to finish before starting another trial.

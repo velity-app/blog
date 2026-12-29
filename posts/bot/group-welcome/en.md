@@ -19,7 +19,7 @@ Imagine adding an assistant to three workshop groups. Each group needs a short i
 
 Set up a [test bot](/bots/first-bot/). Stop the previous receiver. Subscriptions apply at login.
 
-## Implementation
+## Greet the group when the bot joins {#implementation}
 
 `group-welcome.mjs`
 
@@ -38,7 +38,7 @@ bot.on('groupAdded', (c) =>
 await bot.login(token)
 ```
 
-## Try it
+## Compare adding the bot with adding a member {#try-it}
 
 ```sh
 node group-welcome.mjs
@@ -55,3 +55,13 @@ Start with an empty test group. Add the bot, then a teammate, then add the bot t
 ## The bot joined but nobody saw a message
 
 Check whether the join handler ran before changing [group permissions](/groups/bot-permissions/). If it ran, inspect the send failure. Reading ordinary group conversation is unnecessary for this greeting. Keep the introduction accurate by mentioning only actions the installed bot actually supports.
+
+## Trace a removal and a second invitation
+
+A coordinator accidentally removes the bot during setup and adds it back. Two introductions in the same group may now be correct. To see why, count the transitions during a short trial.
+
+- One addition followed by three welcomes suggests that several aliases send the same announcement.
+- Addition, removal and another addition should produce two welcomes with the current listener.
+- Removing the bot and inviting a person instead should produce no second welcome.
+
+If the organizer wants one introduction per workshop, keep a record for the workshop and group together. Reusing that room next month should still allow a fresh introduction. [A delivery retry](/bots/retry-key/) is a separate case from a new invitation.

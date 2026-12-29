@@ -28,3 +28,9 @@ Gönüllü grubunun vardiya hatırlatmaları için bot kullandığını düşün
 ## Grubunda ne değişir?
 
 Özel mesajları durdurmak botun seninle iletişimini etkiler. [Grup izinlerini](/groups/bot-permissions/) yönetici ayrıca düzenler. Botu durdurduktan sonra grupta başka bir kişiye yanıt verdiğini görürsen ayarları yeniden değiştirmeden hangi sohbete baktığını kontrol et.
+
+## Botu yeniden başlatmadan iznin kapalı kaldığını doğrula
+
+Özel hatırlatmaları kapattın, ardından bot adıyla bir bildirim geldi. Bildirimi açıp sohbet başlığına bak. **Cumartesi gönüllüleri** içindeki mesaj gruba aittir. Başlıkta botun adı varsa mesajın gönderim saatini ve hangi hesaba ulaştığını kontrol et.
+
+Özel sohbet ayarlarını yeniden açıp deneme mesajı göndermeden **Mesaj izni** satırını incele. Durdurduğun botun cevap verip vermediğini anlamak için komut göndermek, kontrol etmek istediğin izni yeniden açabilir. İki hesap kullanıyorsan bildirimi alan hesaptan kontrolü tekrarla.

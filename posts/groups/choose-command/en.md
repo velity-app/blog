@@ -25,6 +25,12 @@ If Velity asks you to pick a bot after you’ve typed `/room` and some details, 
 
 Seeing `/room` and `/rooms` together is a different case. These are two distinct commands. The menu matches the beginning of the name as you type. A space after the full command tells the app you’re ready to enter its arguments.
 
+## The schedule bot gives you a floor instead of a session
+
+Compare what you asked with the kind of answer you received. “Second floor” suggests the venue lookup ran. “No session named Studio B” suggests you gave a room name to the schedule bot. Both replies can be correct for the bot that received the message.
+
+Start a fresh message and make the two steps explicit. For this example, send `/room@program Photography workshop` first. Use the returned name exactly in `/room@venue Studio B`. If the schedule bot returns two rooms for a repeated workshop, check the start time with the organizer before looking up directions.
+
 ## If the menu is missing
 
 - Editing a message or composing a photo caption? Keep that draft and try the command in a separate text message.

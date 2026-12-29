@@ -28,3 +28,13 @@ Kesintiyi kısa tut. Teslim denemelerinin ömrü en fazla 15 dakikadır. Onaylan
 [Anahtarı yenile](/bots/rotate-key/), hizmet ayarlarını güncelle ve yeni bir dinleyici başlat. Veri değiştirmeyen yeni bir komut gönderip tek yanıt geldiğini doğrula. Kayıt listesini gönderilmiş onaylarla karşılaştır. Eksik talep varsa mevcut rezervasyon olmadığını doğruladıktan sonra kişiden tekrar göndermesini iste.
 
 Yalnızca kişisel hesabına mesaj gelmesini durdurmak istiyorsan [Mesaj izni](/bots/bot-contact/) bölümünü kullan.
+
+## Son üç rezervasyonu karşılaştır
+
+Saat 17.00’de masadaki üç talep farklı durumda. Kayıtları açmadan önce rezervasyon sistemini konuklara ulaşan onaylarla karşılaştır.
+
+- **Aylin’in kaydı ve onayı var.** İkisini de koru. Talebi tekrarlamak ikinci bir koltuğu doldurabilir.
+- **Deniz’in kaydı var, yanıt gelmemiş.** Mevcut rezervasyon numarasını kararlaştırdığınız iletişim kanalından doğrula. Yeni kayıt açmadan önce yanıtın gönderiminde hata olup olmadığına bak.
+- **Ekin talep göndermiş ama kaydı yok.** Önce henüz tamamlanmamış kayıtları ve boş yerleri kontrol et. Eski işlem sonuçlanmadıysa dinleyici çalışmaya başladığında bir kez yeniden başvurmasını iste.
+
+Başarılı bir ping o anki dinleyiciyi sınar. Önceki taleplerden hangilerinin veritabanına ulaştığını göstermez. Olağan yeniden başlatmalarda yeni kayıt almadan önce [tekrarlanan teslimleri işle](/bots/retry-key/).

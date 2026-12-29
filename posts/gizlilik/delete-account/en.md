@@ -29,3 +29,9 @@ You are retiring a community account after the summer season. If the new organiz
 Your account is hidden immediately. Note the recovery deadline on the device. Permanent deletion begins after seven days, so do not wait until the last moment to cancel.
 
 For example, a request on Monday at 16:00 does not give you until midnight the following Monday. Use the exact deadline shown. If you change your mind, cancel promptly and verify the profile reopens. Groups still owned at the end of recovery will close.
+
+## What happens to a bot I own?
+
+An account deletion request also interrupts bots owned by that account. Velity invalidates their credentials and clears pending deliveries when you request deletion. Waiting seven days to tell users about the interruption would be too late.
+
+Suppose a club bot takes workshop bookings. Before confirming, check the reservations already recorded in your own system, finish any outstanding confirmations and tell the group where to send new requests. Transferring group ownership to a colleague leaves bot ownership separate. Even if you cancel account deletion, the old key won’t start the receiver again. Plan for a [new API key](/bots/rotate-key/) and a fresh command test.

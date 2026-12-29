@@ -30,3 +30,9 @@ Bir sınıf grubunun üyesi sana tekrar tekrar özelden reklam gönderiyor. Orta
 Sorun grup yazışmalarıyla ilgiliyse yöneticiyle konuş veya ilgili mesajı bildir. Engelleme sonrasında ortak grup mesajları görünür kalır.
 
 Engellemenin başarısız olduğunu düşünmeden önce konuşmanın başlığına bak. Sınıf grubundaki yeni bir yazı uyarıda tarif edilen durumla uyumlu. Adaşını engellediysen [o hesabın engelini kaldır](/privacy/unblock/) ve ilk gönderenin kullanıcı adını tekrar karşılaştır.
+
+## Birbirimizi zaten takip ediyorsak engelleyince ne olur?
+
+Engelleme iki yöndeki takip ilişkisini de kaldırır. Aranızda bekleyen bir takip isteği varsa o da silinir. Sonradan engeli kaldırmak hesapları birbirinin listesine geri eklemez.
+
+Konuk eğitmenin herkese açık derslerini akışında görmek istiyorsun ama onun gizli sınıf sayfanı takip etmesini artık istemiyorsun. Yalnızca bu yönü değiştirmek için [eğitmeni takipçilerinden çıkar](/getting-started/remove-follower/). İstemediğin hâlde sana yazmaya devam ediyorsa ve özel iletişimi kesmek istiyorsan Engelle’yi seç. Sonucu tekrar mesaj göndermeden engellenenler listesinden doğrulayabilirsin.

@@ -17,7 +17,7 @@ Sunucuda bot süreci sabahtan beri açık görünüyor ama `/uptime` yalnızca 1
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
-## Uygulama
+## Komutla botun çalışma süresini oku
 
 `uptime.mjs`
 
@@ -45,7 +45,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Deneme
+## Birkaç saniye arayla iki ölçümü karşılaştır
 
 ```sh
 node uptime.mjs
@@ -62,3 +62,16 @@ Birkaç saniye arayla iki kez `/uptime` çalıştır. Farkı geçen saniyeyle ka
 ## Süre geriye giderse
 
 İki komutun zamanını [kopma ve yeniden bağlanma olaylarıyla](/bots/connection-log/) karşılaştır. Yerel tanılama kaydına süreç başlangıcıyla birlikte `bot.readyAt` yaz. Süreç başlangıcı aynıyken hazır olma zamanı değiştiyse yeni bir bağlantı dönemi başlamıştır. Tek başarılı yanıt tüm hizmetin erişilebilirliğini ölçemez.
+
+## İki sayacı aynı anda karşılaştır
+
+Komut adını kontrol ettikten sonra işleyiciye bu ölçümü ekle. Sürece ait bilgileri yalnızca terminalde göster.
+
+```js
+console.log({
+  processSeconds: Math.floor(process.uptime()),
+  readySeconds: bot.isReady() ? Math.floor(bot.uptime / 1000) : null,
+})
+```
+
+`processSeconds: 7200` ve `readySeconds: 18` gördüğünü düşün. Süreç iki saattir açık, mevcut hazır olma süresi ise on sekiz saniye. Bir dakika sonra yaklaşık 7260 ve 78 bekle. İkisi de tek basamağa düşerse sürecin yeniden başlatılıp başlatılmadığına bak. Yalnızca ikincisi düştüyse bağlantıyı incele. Bu ölçümler arada kaç olay işlendiğini göstermez.

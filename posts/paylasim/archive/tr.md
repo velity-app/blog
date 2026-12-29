@@ -27,6 +27,14 @@ Durum filtresini kaldır. Erken kaldırdığın bir hikâye **Silinmiş** bölü
 
 Kayıt görünüyor ama fotoğraf açılmıyorsa paylaşmayı denemeden [arşiv durumuna bak](/sharing/archive-state/). Sonradan düzenleyeceğin dosyanın aslını ayrıca sakla.
 
+## Fotoğraf sohbette duruyor. Hangi arşive bakmalıyım?
+
+Konser fotoğrafını arkadaşına gönderip daha sonra müzik grubunun hesabından hikâye olarak paylaştın. Galeride tek fotoğraf var ama arşivlenecek hikâye yalnızca müzik grubunun hesabında. Kişisel hesabından gönderdiğin mesaj eki o hesabın Hikâyeler bölümünde kayıt oluşturmaz.
+
+- Grubun yayımladığı sürüm için grubun profiline geçip **Hikâyeler → Tümü** seçeneğine bak.
+- Gönderdiğin fotoğraf için arkadaşınla sohbetini açıp konser hakkında konuştuğunuz mesajlara dön.
+- Konserden sonra fotoğrafçının gönderisine yer imi eklediysen işlemi yaptığın hesapta [Kaydedilenler](/sharing/saved/) bölümünü aç.
+
 ## Açınca tekrar yayımlanır mı?
 
 Bir anıya bakmak yeni bir 24 saatlik hikâye başlatmaz. [Anıyı paylaşma](/sharing/archive-share/) ayrı bir işlemdir. Arşivden çıkacak içeriği göndermeden önce kontrol edebilirsin.

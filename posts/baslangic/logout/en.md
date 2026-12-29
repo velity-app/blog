@@ -30,3 +30,9 @@ Suppose you borrowed a teammate’s phone to check both your personal account an
 Already returned the phone? Open **Security → Active sessions** on your own device and identify the borrowed phone by label and last activity.
 
 Review [active sessions](/privacy/sessions/) for each account you used. For a handoff at 16:30, compare the activity around that time with the phone model. If the label is ambiguous, review what [revoking other sessions](/privacy/lost-phone/) will do to your other devices before confirming.
+
+## Why did another feed open after logout?
+
+Velity removes the account you signed out of from the saved list on that device. If another saved account has a usable session, the app can open it automatically. For example, seeing your own feed after signing out of the club account is expected on a phone you use for both. Repeating Log out immediately would sign you out of your personal profile too.
+
+If the phone lost its connection during logout, clearing the account on that phone and ending the session on the server can finish separately. Once online, check the club’s session list from a trusted device and close the borrowed phone’s session there if it remains.

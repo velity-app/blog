@@ -16,7 +16,7 @@ Saat 23.00 ve maç tartışması sürüyor. Uyurken aileden gelebilecek özel me
 ## Yalnızca hareketli sohbeti seç
 
 1. **Mesajlar** bölümünde maç grubunu basılı tutup **Sessize al** seç. Alternatif olarak grubun **Sohbet ayarları → Sessize al** anahtarını aç.
-2. **8 saat** seç. Saat 23.00’te başlatırsan yaklaşık 07.00’ye kadar sessiz kalır. Süre seçimi uyguladığın andan itibaren işler.
+2. **8 saat** seç. Saat 23.00’te başlatırsan normal mesajların bildirimleri yaklaşık 07.00’ye kadar sessiz kalır. Süre, seçimi uyguladığın anda başlar.
 3. Grubu yeniden basılı tut. **Bildirimleri aç** seçeneği sessize almanın etkin olduğunu gösterir. Süreyi korumak için bu seçeneğe dokunmadan çık.
 
 ## Süreyi ihtiyacına göre belirle
@@ -28,8 +28,14 @@ Saat 23.00 ve maç tartışması sürüyor. Uyurken aileden gelebilecek özel me
 
 18.00’den gece yarısına kadar sessizlik istiyorsan sekiz saat seçeneği ertesi günün ilk iki saatini de kapsar. Daha uzun süreyi seçip erken dönersen bildirimleri elle açabilirsin.
 
+## Sessize aldığım gruptan neden bildirim geldi?
+
+Sessize alma sıradan yazışmaları kapsar. Geri almadığın bir mesajına doğrudan yanıt verilirse, tam `@kullanıcıadın` ile etiketlenirsen veya koşulları sağlayan bir [toplu duyuru](/groups/announcements/) gönderilirse diğer ayarların izin verdiği sürece bildirim alabilirsin.
+
+Örneğin 23.15’te grup oyuncu değişikliğini tartışıyor. 23.20’de kaptan, yarınki maçın saati hakkında sorduğun soruyu doğrudan yanıtlıyor. Grubun menüsünde **Bildirimleri aç** yazarken bile ikinci bildirim gelebilir. Süreyi yeniden başlatmadan önce mesajı açıp bir [alıntılı yanıt](/messaging/reply/) veya etiket olup olmadığına bak.
+
 ## Sessizken ne değişir?
 
-Üyeler yazmaya devam edebilir. Bildirimler sessizken okunmamış mesaj sayısı artabilir. [Okundu olarak işaretlemeden](/messaging/mark-read/) önce yazılanlara bak. Görsel hatırlatma için [grubu sabitleyebilirsin](/messaging/pin-chat/).
+Üyeler yazmaya devam edebilir. Yeni mesajlar gelse bile listende okunmamış sayısı yerine üstü çizili bir zil görebilirsin. [Okundu olarak işaretlemeden](/messaging/mark-read/) önce yazılanlara bak. Görsel hatırlatma için [grubu sabitleyebilirsin](/messaging/pin-chat/).
 
 Bildirimleri açtıktan sonra tüm sohbetler sessizse başka gruplara dokunmadan önce [mesaj bildirimlerini](/getting-started/messages-only/) ve [telefonun bildirim ayarlarını](/getting-started/missing-alerts/) kontrol et.

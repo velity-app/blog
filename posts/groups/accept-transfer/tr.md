@@ -28,3 +28,9 @@ Grup adını, açıklamasını ve üyeleri devir planıyla karşılaştır. Yar�
 - **Alıcı değişti.** Bir başkasına yapılan yeni teklif eskisinin yerini alır. Gruptan ayrıldığında da sana gelen teklif silinir.
 
 Bağlantı kesildiğinde önce sahip etiketine bak. Teklifin kaybolması, devrin zaten başarıyla tamamlandığı anlamına da gelebilir.
+
+## Devraldıktan sonraki ilk sürüş
+
+Önceden yöneticiysen grup fotoğrafını değiştirebilmen veya rota duyurusu gönderebilmen devrin tamamlandığını göstermez. İkisini de zaten yapabiliyordun. Adının yanında **Sahip** etiketini ara. **Grup bilgisi** ekranının altında eskiden **Gruptan ayrıl** yazan yerde artık **Grubu kapat** görmelisin. Kontrol için düğmeye dokunmana gerek yok.
+
+Şimdi [yeni bisikletçileri kimlerin ekleyebildiğine](/groups/invite-policy/) bak. Eski sahip kayıtları yönetmeye devam edecekse güncel rolünü kontrol edin ve bir sonraki sürüşten önce hangi yetkilere ihtiyaç duyacağını konuşun.

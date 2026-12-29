@@ -32,3 +32,9 @@ Imagine you published two flyers for the same class. The first says **Tuesday at
 Your [private archive](/sharing/archive-state/) can retain a record of a deleted item, even when the picture is unavailable. Its presence alone doesn't establish that followers can still see the post. Don't rely on that record to recover the file.
 
 If people already received the incorrect time in chat, send the correction there too. Removing the feed entry cannot update a screenshot or a copied schedule.
+
+## What if the wrong date is in a quote?
+
+Trace the sentence back to its author. Say the studio’s original announcement correctly lists Wednesday, but your club added “See you Tuesday” above it. Delete the club’s commentary from the club account. The studio can keep its correct announcement.
+
+Now reverse the mistake. Your club’s caption is accurate but the studio’s flyer still says Tuesday. Removing your quote won’t fix their flyer. Contact the studio and share a [self-contained correction](/sharing/new-post/) with the date, time and room. If you publish a second quote later, open the source first to make sure you picked the replacement flyer.

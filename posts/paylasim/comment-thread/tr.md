@@ -25,6 +25,12 @@ Müze ücretsiz giriş duyuruyor. Bir ziyaretçi akşam sergisinin dâhil olup o
 
 Ayrıntı gerekirse [müzenin düzeltmesini yanıtla](/sharing/comment-reply/) ve serginin adını belirt. Yeni bir yoruma “Bu da sayılır mı?” yazarsan bağlam kaybolur.
 
+## Arkadaşımın telefonunda yanıtlar neden farklı sırada?
+
+Velity açtığın konuşmada kendi yanıtlarını öne alabilir. Müzeye saat 15.00’te sorduğun ikinci soru, görevlinin 14.00’te yazdığı cevabın üstünde görünebilir. Arkadaşının ekranında ise önce onun yazdığı çıkabilir. “Yukarıdan ikinci yanıta bak” tarifi bu yüzden yanıltabilir.
+
+Arkadaşına ilk soruyu ve “sürekli koleksiyon” gibi ayırt edici bir ifadeyi söyle. Her etiketin hangi soruya karşılık geldiğine bak. Görevlinin yanıtı akşam sergisiyle ilgili sorundan önce yazılmışsa hâlâ teyit alman gerekir.
+
 ## Ayrıldıktan sonra geri dön
 
 Konuşmaya katıldıysan [Yorumlarım](/sharing/comment-history/) bölümünden kendi yazını bul. Katılmadıysan gönderiyi kaydet. Ana yorumun silinmesi veya yorumların kapanması döndüğünde görebileceğin içeriği değiştirebilir.

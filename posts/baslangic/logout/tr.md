@@ -30,3 +30,9 @@ Bir ekip arkadaşının telefonunu ödünç aldın. Hem kişisel hesabını hem 
 Telefonu geri verdiysen kendi cihazında **Güvenlik → Açık oturumlar** bölümüne gir. Ödünç telefonu cihaz adı ve son kullanım zamanından bul.
 
 Kullandığın her hesap için [açık oturumları](/privacy/sessions/) incele. Telefonu 16.30’da teslim ettiysen o saatlerdeki etkinlikleri telefonun modeliyle birlikte değerlendir. Cihaz adı belirsizse onaylamadan önce [diğer oturumları kapatmanın](/privacy/lost-phone/) kendi cihazlarını nasıl etkileyeceğine bak.
+
+## Çıkıştan sonra neden başka bir akış açıldı?
+
+Velity çıkış yaptığın hesabı o cihazdaki kayıtlı hesaplardan kaldırır. Oturumu geçerli başka bir hesap varsa onu kendiliğinden açabilir. Örneğin iki hesabı da kullandığın telefonda kulüp hesabından çıkınca kişisel akışını görmen normal. Hemen tekrar çıkış yaparsan bu kez kişisel oturumunu kapatırsın.
+
+İşlem sırasında bağlantı koptuysa hesabın telefondan kaldırılmasıyla sunucudaki oturumun kapanması farklı zamanlarda sonuçlanabilir. İnternet geldiğinde güvendiğin cihazdan kulüp hesabının oturum listesine bak. Ödünç cihazın oturumu hâlâ açıksa oradan kapat.

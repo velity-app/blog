@@ -25,6 +25,12 @@ Imagine you are drafting directions to a race. You already attached a photo of t
 
 Try “Check-in now opens at 08:15. The entrance in my photo is opposite the station.” A reader learns what changed and which photo belongs to you. Keep enough visible text in the composer even if the source card is present.
 
+## The source contains four photos. Which ones will readers see?
+
+In the composer, the compact quote shows up to two lines of source text and the first attachment. The larger quote card can show up to three lines and the first two attachments. A count indicates that the original has more to explore.
+
+Suppose photo 3 is the accessible route and photo 4 is the bag drop. Open the embedded card, check both and write “For step-free access, open photo 3 in the organizer’s post. The bag drop is in photo 4.” Avoid “see the map below” when the only visible image might be the race logo.
+
 ## If you picked the wrong source
 
 Use **Remove quote** in the draft and review your remaining text. If the original becomes unavailable before publication, the composer may block sharing. Remove the inaccessible reference, check the facts again and rewrite any sentence that depends on the missing card.

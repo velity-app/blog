@@ -17,7 +17,7 @@ Kalabalık bir etkinlikte kimi yalnızca saati görmek ister, kimi de salonu ara
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
-## Uygulama
+## İsteğe bağlı BOOLEAN değerini oku
 
 `switch.mjs`
 
@@ -60,7 +60,7 @@ bot.on('command', async (ctx) => {
 await bot.login(token)
 ```
 
-## Deneme
+## Boş bırakmayı false ve true ile karşılaştır
 
 ```sh
 node switch.mjs
@@ -78,6 +78,20 @@ node switch.mjs
 ## Kısa yanıt neden hep ayrıntılı geliyor?
 
 `savedVerbose` değerinin true olduğunu düşün. `flag || savedVerbose` ifadesi kullanıcı false seçtiğinde bile kayıtlı tercihe döner. Doğrulamadan sonra `flag ?? savedVerbose` kullan. Hatayı yakalamak için kayıtlı tercih açıkken false gönder. Varsayılana dönüldüğünü kullanıcıya bildireceksen undefined koşulunu ayrı tut. Birden çok hata için [alanları tek tek bildir](/bots/option-errors/).
+
+## Tek seferlik seçim sonraki yanıtı etkiler mi?
+
+İki müdavimin tercihleri farklı olsun. Ada normalde yol tarifi, Bora yalnızca saat istiyor. `check.mjs` dosyasının sonuna şu deneyi ekle.
+
+```js
+const choose = (flag, saved) => flag ?? saved
+const ada = true
+const bora = false
+assert.deepEqual([choose(false, ada), choose(undefined, ada)], [false, true])
+assert.deepEqual([choose(true, bora), choose(undefined, bora)], [true, false])
+```
+
+Her ikili önce açıkça bir seçim yapmayı, ardından yalnızca `/details` göndermeyi temsil eder. Ada iki kez kısa yanıt alıyorsa komutu işlerken kayıtlı tercihin üzerine yazıp yazmadığına bak. Kalıcı değişiklik için kullanıcıya yeni ayarı onaylayan ayrı bir komut sun.
 
 ## Giriş yapmadan ayrıştırıcıyı sına
 

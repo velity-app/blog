@@ -25,6 +25,12 @@ Pazartesi 14.00’te Ada’ya teklif gönderdiğini düşün. Salı 14.00’ten 
 
 Aynı anda tek teklif etkin olabilir. Deniz’e yeni teklif gönderirsen Ada’nın teklifi geçersiz olur. Alıcı gruptan ayrılırsa teklif silinir. Yeni tekliften önce kimin devralacağını kesinleştirin.
 
+## Sen yeni sahibi seçerken başka biri grupta değişiklik yaptıysa
+
+13.55’te üye listesini açtın. 13.57’de bir yönetici yeni bir öğrenci ekledi. 14.00’te eski liste üzerinden devri onayladın. Velity, teklifi gönderirken ekrandaki grup bilgilerinin güncelliğini denetler. Bu durumda işlem başarısız olabilir.
+
+**Grup bilgisi** ekranını yenile. Önce kimin sahip olduğuna ve bekleyen teklif bulunup bulunmadığına bak. Ada’dan da kendi ekranını kontrol etmesini iste. Bekleyen teklif yoksa ve hâlâ sahipsen güncel listeden Ada’yı seçip bir kez daha dene. Teklifin ulaşmasının ardından Ada’nın kabulü de gerekir.
+
 ## Devri doğrula
 
 Üyeleri yeniden aç ve **Sahip** etiketinin taşındığını kontrol et. Ancak bundan sonra [gruptan ayrıl](/groups/leave-group/) veya [hesap silme hazırlığına](/privacy/group-handover/) devam et. Hâlâ **Grubu kapat** görüyorsan dur. Kapatmak grubu herkes için sonlandırır.

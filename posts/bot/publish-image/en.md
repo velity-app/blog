@@ -19,7 +19,7 @@ tags:
 
 Set up a [test bot](/bots/first-bot/). This script calls the API without starting a receiver.
 
-## Implementation
+## Upload a photo for a post {#implementation}
 
 `publish-image.mjs`
 
@@ -46,7 +46,7 @@ const result = await bot.publishPost({
 console.log(result.status)
 ```
 
-## Try it
+## Test the safety switch without publishing {#try-it}
 
 Check the guard without publishing. Expect `Review the public post first`.
 
@@ -67,3 +67,15 @@ A post accepts up to four images or videos. Each must be prepared for publicatio
 ## Why rerunning the script can cause a conflict
 
 Every full run uploads again. If publication times out after the first upload, retry just `publishPost` with the original reference and unchanged data. A new attachment ID can cause a 409 with the existing key. For review and cooldown rules, see [text bulletins](/bots/publish-text/).
+
+## Separate a lost response from a second photo set
+
+Imagine a carousel with the entrance and the stage. Record the ordered references before the first call. When someone proposes a second run, compare the request with that record.
+
+| Proposed change | What to do |
+| --- | --- |
+| No change, response lost | Retry the saved publication with its original key. |
+| Same images in reverse order with a new caption | Review as a new editorial decision. Reordering does not clear the 15-minute duplicate media cooldown. |
+| Replace the stage photo with a corrected map | Check the map and the new order, then assign a new key for the changed request. |
+
+The cooldown compares the set of media files. The retry check compares the request. These checks answer different questions, so even a fresh key cannot make an immediate duplicate eligible. See the [publication limits](https://github.com/velity-app/velity-bot-node#publish-posts-and-reels).

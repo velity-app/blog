@@ -17,7 +17,7 @@ Bir atölyede üç dal var ve herkes iki oturuma katılabiliyor. Bot tek yanıt 
 
 [Test botunu](/bots/first-bot/) hazırla. Önceki dinleyiciyi durdur. Bu örnek botun komut listesini değiştirir.
 
-## Uygulama
+## Menünün iki sınırını da ikiye ayarla
 
 `multi-select.mjs`
 
@@ -64,7 +64,7 @@ bot.on('interaction', (c) => {
 await bot.login(token)
 ```
 
-## Deneme
+## İki konu seçip gönder
 
 ```sh
 node multi-select.mjs
@@ -81,3 +81,18 @@ Bir veya iki oturuma izin vermek için yalnızca `minValues` değerini 1 yap. Te
 ## Aynı birleşimi tek grupta say
 
 Popülerlik raporunda anahtarı `[...c.values.choices].sort().join('+')` ile üret. Art ve code hangi sırayla gelirse gelsin özgün dizi değişmeden `art+code` elde edilir. Böylece aynı ikililer gruplanır. Bir kişinin iki kez oy vermesini önlemek için ayrıca [kişi bazında kayıt tut](/bots/repeat-tap/). Yeni seçimin eski ikilinin yerini alıp almayacağını belirle.
+
+## İki geçerli seçim yine de çakışabilir
+
+Sanat ve tasarım saat 10’da, kodlama 11’de başlıyor. Menü seçim sayısını denetlediğinden üç ikili de bu kontrolden geçer. Çakışmayı önlemek için etkileşim dinleyicisinin gövdesini şu kodla değiştir.
+
+```js
+if (c.type !== 'select' || c.custom_id !== 'pair') return
+const picks = c.values.choices
+if (picks.includes('art') && picks.includes('design')) {
+  return c.reply('Both start at 10. Swap one for code at 11.')
+}
+return c.reply('Preview · ' + picks.join(' + '))
+```
+
+Tasarım ve sanatı iki farklı sırayla seç. İkisinde de bir oturumu değiştirmen istenmeli. Kodlama ile sanatı seçtiğinde program önizlemesi gelmeli. “Önizleme” ifadesi önemli çünkü kod saatleri kontrol etse de yer ayırmıyor.

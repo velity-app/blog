@@ -30,3 +30,9 @@ Grubun **Sohbet ayarları → Bot izinleri** bölümünü aç. Birkaç bot varsa
 3. Diğer izinleri kapalı bırak. Bir izin işlemi mümkün kılar ama bota yeni komut öğretmez. Sonuç alamazsan botu yazan kişiyle komutun işleyişini kontrol et.
 
 Düğmelerin kapalı olması yetki eksikliğine, süren bir güncellemeye veya hataya işaret edebilir. Botlar devre dışı kaldığında yeni izin açılamasa bile mevcut izinler geri alınabilir.
+
+## Bot tam olarak neyi sabitledi?
+
+Örnekteki `/mark` botu düzenleyenin hesabını kontrol eder, ardından komut mesajını bir günlüğüne sabitler. `/mark` komutunu takvime yanıt olarak göndersen bile bu örnekte sabitlenen öğe **komutun kendisi** olur. Denemenin başarılı olduğuna karar vermeden önce sabit öğeyi açıp asıl metni oku.
+
+Yanlış öğe sabitlendiyse **Tüm uygun mesajları oku** ayarı hedefi düzeltmez. Bir yöneticiden [takvimin kendisini sabitlemesini](/messaging/pin-message/) iste ve geliştiriciye komutun hangi mesajı seçtiğini sor. Komut yalnızca düzenleyende çalışıyorsa grubun izinlerini değiştirmeden önce botun komutu kimlerden kabul ettiğini öğren.

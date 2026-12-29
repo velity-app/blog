@@ -19,6 +19,12 @@ Paylaşma çubuğunu kaydırdıktan sonra bağlantı kesildiğinde dosya Velity�
 
 Örneğin ilk hikâyen konser afişi, ikincisi ses provasıysa afişi görmen provanın yayımlandığını doğrulamaz. Bir sonraki kareye de bak.
 
+## Tekrar denediğimde düzenleyici neden açılmıyor?
+
+Afişte “Kapılar 19.00’da açılıyor” yazıyor. Yükleme sırasında mekân saati 19.30’a aldı. Bekleyen yayın ekranı **daha önce yüklenen sürümle** ilgilidir. Tekrar dene seçeneği o sürümü yayımlama isteğini gönderir. Galerideki dosyayı değiştirmek yüklenen afişi güncellemez.
+
+Eski saat insanları yanıltacaksa önce Hikâyen bölümünde nelerin görünür olduğunu kontrol et. Yanlış saatin yazdığı kare yayındaysa o kareyi açıp kaldır. Güncel saati katılımcılara doğrudan ilet. Düzelttiğin afişi yayımlamak için eski yayının tekrar deneme düğmesini kullanma.
+
 ## Daha erken bir aşamadaki hatayı bul
 
 **Fotoğraf açılamadı** uyarısı düzenleyicinin okuyabileceği bir dosyaya ihtiyaç duyduğunu gösterir. Galeriden açıp [cihaza indir](/sharing/local-copy/). Tamamen yüklendikten sonra tekrar seç.

@@ -28,3 +28,9 @@ Use the provider button available on your device. If Velity asks you to complete
 Set a separate Velity password and review the terms. Expecting an existing profile? Go back and verify which Google or Apple identity you selected before completing a new profile.
 
 Use at least eight characters for the new password. If the button stays dim, check the [username result](/getting-started/handle/), the name for unsupported symbols and the [confirmed birthday](/getting-started/birthday/). Read the agreement and mark it only if you accept. Save the provider choice alongside your new handle so you can find it on another device.
+
+## Check what the suggested username reveals
+
+When the provider supplies an email, Velity can suggest a handle based on the part before the @ sign. For instance, `mina.studio42@example.com` can produce `mina_studio42`. A department name, graduation year or employee number in your address could end up in a handle you share publicly.
+
+Read the suggestion before saving. Mina might choose `mina_draws` and use “Mina Studio” as her [display name](/getting-started/name/). Wait for the availability result on the edited spelling. If she later sees `mina_studio42` on another registration form, the suggestion alone tells her nothing about whether she has signed in to `mina_draws`.

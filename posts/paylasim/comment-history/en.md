@@ -25,6 +25,12 @@ Suppose you asked “Can I register at the door?” on two concert announcements
 
 [Expand the replies](/sharing/comment-thread/) under your question. Read later updates before asking again. The host may already have added a deadline.
 
+## Whose name appears below my reply?
+
+You reply to a volunteer called Ece under a venue’s announcement. In Your comments, the text under your own words identifies the original **post**. Look for the venue’s profile there, even though you were talking to Ece. The time on your comment marks when you joined the conversation. It can be days after the venue published the announcement.
+
+Open the card and look for Ece’s question in the surrounding replies. If the excerpt only says “Summer concerts,” check the full post for the precise date before [writing a follow-up](/sharing/comment-reply/).
+
 ## What history can’t recover
 
 If you typed a comment and discarded it, there is no submitted comment to find. If you only tapped a heart, check [Posts I liked](/sharing/likes/). An unavailable post or deleted reply can prevent a direct jump. If comments are now closed, use the remaining discussion as a reference without expecting a new reply field.
