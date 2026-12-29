@@ -1,6 +1,6 @@
 ---
-title: Count messages since midnight UTC
-description: "Count Velity messages in a UTC calendar day with inclusive since and exclusive until. Test midnight boundaries and understand the 50+ result."
+title: "Count daily chat messages without double-counting midnight"
+description: "Set since and until for one UTC day. Check which day owns a message sent at midnight and why a full first page is reported as 50+."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1335

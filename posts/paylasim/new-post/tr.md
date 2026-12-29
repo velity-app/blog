@@ -1,6 +1,6 @@
 ---
-title: "Velity’de metin gönderisi nasıl paylaşılır?"
-description: "Bir etkinlik duyurusunu örnek üzerinden yaz, 3.000 karakter sınırını kontrol et ve bağlantı kesilirse gönderinin durumunu doğrula."
+title: "Fotoğraf eklemeden duyuru nasıl paylaşılır?"
+description: "Velity’de bir etkinliği duyururken tarihi ve yeni adresi ilk cümlede ver. Duyuruyu 3.000 karaktere sığdırıp profilinde yayımlandığını kontrol et."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1004

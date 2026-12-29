@@ -1,6 +1,6 @@
 ---
-title: Limit invitations without limiting replies
-description: "Restrict Velity group invitations to admins while keeping replies open. Distinguish the group’s policy from a person’s privacy preferences."
+title: "Who can add members to a Velity group?"
+description: "Keep a class chat open for questions while only admins can add students. If an admin still can’t invite someone, check who that person follows."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1053

@@ -1,6 +1,6 @@
 ---
-title: Velity doğum tarihini neden kabul etmiyor?
-description: "Velity kaydında geçersiz doğum tarihini düzelt. Artık yıl, ay sonu ve 13 yaş sınırının tarih seçimine etkisini örneklerle incele."
+title: "Velity’ye kayıt için yaş sınırı kaç?"
+description: "Velity’ye 13 yaşını doldurduğun gün kaydolabilirsin. Uygulama yaşı UTC tarihine göre hesapladığından gece yarısı hâlâ 12 yaşında görünebilirsin."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1030

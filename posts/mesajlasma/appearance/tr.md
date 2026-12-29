@@ -1,6 +1,6 @@
 ---
-title: Sohbet renklerini ve desenini değiştir
-description: "Velity sohbetinde ortak rengi ve arka plan desenini değiştir, iki mesaj balonunu önizle ve grupta görünüm seçenekleri kapalıysa nedenini kontrol et."
+title: "Sohbet rengini ve arka plan desenini kim değiştirebilir?"
+description: "Renk ve desen değişikliğini sohbetteki herkes görür. Gelen ve giden mesajları önizle. Grup görünümünü yalnızca grup sahibi ve yöneticiler değiştirebilir."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1162

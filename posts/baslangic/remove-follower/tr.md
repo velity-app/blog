@@ -1,6 +1,6 @@
 ---
-title: Tek bir takipçiyi çıkar
-description: "Velity’de takipçinin satırına basılı tutarak kişiyi çıkar. Doğru hesabı doğrula, takipçi çıkarma ile hesap gizleme ve engelleme arasındaki farkı gör."
+title: "Birini engellemeden takipçi listenden nasıl çıkarırsın?"
+description: "Velity’de takipçi listende kişinin adına basılı tutup “Çıkar” seçeneğine dokun. Çıkardığın kişi herkese açık gönderilerini görmeye devam edebilir."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1180

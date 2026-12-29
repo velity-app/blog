@@ -1,6 +1,6 @@
 ---
-title: "How to hide the music sticker or remove music from a Velity story"
-description: "Keep a track playing behind a photo, change its on-screen label or remove the track and check the original video sound separately."
+title: "Can I hide the music sticker on a Velity story?"
+description: "Choose Hidden to keep the track playing without covering your photo. Remove Music takes out the added track and leaves the video’s recorded sound intact."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1194

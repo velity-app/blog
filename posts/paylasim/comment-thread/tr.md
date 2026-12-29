@@ -1,6 +1,6 @@
 ---
-title: "Velity’de uzun bir yorum dizisi nasıl takip edilir?"
-description: "Tek sorunun altındaki diğer yanıtları yükle, konuşma içindeki etiketleri takip et ve tartışmayı kaybetmeden başka yorumlara dön."
+title: "Velity’de bir yorumun diğer yanıtları nasıl açılır?"
+description: "İlk sorunun altında “Daha fazla yanıt gör” seçeneğiyle sonraki açıklamaları oku. “Daha fazla yorum yükle” düğmesi ise ana listeyi genişletir."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1294

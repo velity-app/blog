@@ -1,6 +1,6 @@
 ---
-title: Özel sohbeti listenden kaldır
-description: "Velity’de özel sohbeti kendi mesaj listenden kaldır. Onay metnini inceleyerek yanlışlıkla gruptan ayrılmayı önle ve yeni mesaj geldiğinde ne olacağını öğren."
+title: "Sohbeti silince karşı taraftan da silinir mi?"
+description: "Özel sohbeti listenden kaldırdığında karşı tarafın kopyası kalır. Yeni bir mesajla sohbet yeniden görünse bile eski yazışmaların geri gelmeyebilir."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1132

@@ -1,6 +1,6 @@
 ---
-title: Grubu kapatmadan ayrıl
-description: "Velity grubunu başkalarına kapatmadan gruptan ayrıl. Bekleyen sahiplik devrini kontrol et ve kısa molalarda sessize alma seçeneğini değerlendir."
+title: "Grubu kapatmadan nasıl ayrılırsın?"
+description: "Grup sahibiysen ayrılmadan önce devrin kabul edilmesini bekle. Bir süre bildirim almak istemiyorsan üyeliğini koruyup sohbeti bir haftalığına sessize al."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1113

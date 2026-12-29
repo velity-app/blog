@@ -1,6 +1,6 @@
 ---
-title: İş bitince yazıyor işaretini temizle
-description: "Velity botu yanıt hazırlarken yazıyor göstergesini aç. Başarılı gönderimde, sorgu hatasında ve başarısız yanıtta göstergenin nasıl kapandığını izle."
+title: "Botun “yazıyor” göstergesi neden açık kalıyor?"
+description: "Sefer bilgisi hazırlanırken yazıyor göstergesini aç. Gönderim hata verse bile finally içinde stopTyping çağır ve aynı sohbette çakışan istekleri incele."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1255

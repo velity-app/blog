@@ -1,6 +1,6 @@
 ---
-title: "How to record a video with the Velity story camera"
-description: "Switch lenses, handle the microphone prompt and capture up to 60 seconds without accidentally taking a still photo."
+title: "Recording a 60-second video for a Velity story"
+description: "Tap the shutter for a photo or hold it to record video. If the microphone prompt interrupts your shot, grant access and hold the shutter again."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1114

@@ -1,6 +1,6 @@
 ---
-title: "How to send a Velity post to one or more chats"
-description: "Select up to ten conversations, verify a group or username and retry only the destinations that failed when sharing a post."
+title: "Sharing a post with several chats at once"
+description: "Send a Velity post to as many as ten chats without reposting on your profile. If only some messages arrive, check which chats to retry."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1324

@@ -1,6 +1,6 @@
 ---
-title: Görünen ilk açık eki çözümle
-description: "Görünür on Velity bot gönderisinde ilk eki bul. Gönderi ile referansını birlikte tut, kısa veya boş akışta sonucu doğru bildir."
+title: "Bot gönderilerindeki ilk medya dosyasını bulma"
+description: "Son on gönderiyi tararken yalnızca metin içerenleri atla. İlk eki getPostMedia ile aç ve geçici bağlantı çalışmazsa gönderinin görünürlüğünü kontrol et."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1545

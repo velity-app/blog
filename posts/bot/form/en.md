@@ -1,6 +1,6 @@
 ---
-title: Validate a duration from a form
-description: "Validate a minutes field in a Velity bot form. Reject exponents, leading zeros and values outside 1–120 before previewing a timer."
+title: "Validate minutes in a Node.js bot form"
+description: "A timer preview should accept 100 but reject 1e2. Check the typed text before converting it to a number and enforce a 120-minute limit."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1145

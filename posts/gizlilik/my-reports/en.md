@@ -1,6 +1,6 @@
 ---
-title: Find the result of a report in Velity
-description: "Find Velity reports by date and content type, read the outcome after a review and distinguish a submitted report from an account decision."
+title: "How to check the outcome of a Velity report"
+description: "Find the report by date and type in My reports. Resolved means the review is over. Read the decision below it to see whether reviewers found a violation."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1161

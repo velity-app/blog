@@ -1,6 +1,6 @@
 ---
-title: Remove local markers when messages disappear
-description: "Clear a Velity bot’s local message markers on deletion. Test repeated removals, cache misses and the 200-entry memory limit."
+title: "Remove retracted messages from a bot’s support queue"
+description: "Use message_delete to clear the right queue entry by ID, even when the text is gone. Keep edited questions in place and cancel obsolete reminders."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1225

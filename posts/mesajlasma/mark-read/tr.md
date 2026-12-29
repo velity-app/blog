@@ -1,6 +1,6 @@
 ---
-title: Bir sohbetin okunmamış sayısını temizle
-description: "Velity’de bir sohbeti okundu olarak işaretle, işlemin hangi mesajları kapsadığını öğren ve okunmamış sayacının neden geri geldiğini kontrol et."
+title: "“Okundu olarak işaretle” hangi mesajları kapsar?"
+description: "Bu seçenek, bildirimde tek satır görsen bile sohbette o ana kadar gelen tüm mesajları okundu olarak işaretler. Sayaç geri gelirse son mesajın saatine bak."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1122

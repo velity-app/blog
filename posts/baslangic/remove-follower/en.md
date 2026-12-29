@@ -1,6 +1,6 @@
 ---
-title: Remove one follower
-description: "Remove a Velity follower by long-pressing their row, verify the right account and choose between removal, a private profile and blocking."
+title: "How to remove a follower without blocking them"
+description: "Press and hold a name in your Velity Followers list to remove that account. Public posts remain visible, and you may still follow the person yourself."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1180

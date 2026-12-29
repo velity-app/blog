@@ -1,6 +1,6 @@
 ---
-title: Velity kayıt kodu gelmediğinde ne yapmalısın?
-description: "Velity kaydında görseldeki rakamları ve e-postadaki kodu doğru alanlara gir. Devam düğmesi açılmıyorsa veya kodun süresi dolduysa ne yapacağını öğren."
+title: "Velity kayıt kodu gelmiyorsa ne yapabilirsin?"
+description: "Kayıt adresini ve spam klasörünü kontrol edip yeni kod iste. Devam düğmesi hâlâ kapalıysa son e-postadaki kodun başında sıfır olup olmadığına bak."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1010

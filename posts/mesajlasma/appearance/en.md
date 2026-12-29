@@ -1,6 +1,6 @@
 ---
-title: Change a chat’s colors and pattern
-description: "Change a Velity chat’s shared color and background pattern, preview both message bubbles and troubleshoot unavailable group appearance controls."
+title: "Who can change a chat’s color and background pattern?"
+description: "Chat colors and patterns are visible to everyone in the conversation. Only owners and admins can change them in a group."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1162

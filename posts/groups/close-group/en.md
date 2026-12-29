@@ -1,6 +1,6 @@
 ---
-title: Retire a group permanently
-description: "Check when permanent Velity group closure is appropriate, how it affects pending offers and what to do before the owner confirms."
+title: "What happens when you close a Velity group?"
+description: "Closing a group ends messaging for everyone and cancels a pending ownership offer. Use a sample notice to give members time to finish outstanding tasks."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1123

@@ -1,6 +1,6 @@
 ---
-title: Gönderi okurken ekranı açık tut
-description: "Velity’de yönerge okurken ekranın açık kalmasını sağla. Ayarı sabit bir gönderiyle dene ve işin bitince normal ekran süresine dön."
+title: "Velity’de okurken ekranın kapanması nasıl önlenir?"
+description: "Tarif okurken ekranı sürekli uyandırmak zorunda kalıyorsan Görünüm ayarlarından “Ekranı açık tut” seçeneğini aç. Bir metin gönderisiyle dene."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1230

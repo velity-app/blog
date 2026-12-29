@@ -1,6 +1,6 @@
 ---
-title: "Velity arşivinden bir anı kalıcı olarak nasıl silinir?"
-description: "Filtrelemeyle kalıcı silmeyi ayırt et, benzer hikâyeleri kontrol et ve yalnızca istediğin anının kaldırıldığını doğrula."
+title: "Velity’de arşivden bir anı silince ne olur?"
+description: "Bir anıyı silmek yayındaki gönderiyi ve dosyalarını kalıcı olarak kaldırabilir. Yalnızca eski hikâyelere bakmak için “Süresi dolmuş” filtresini kullan."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1244

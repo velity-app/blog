@@ -1,6 +1,6 @@
 ---
-title: Fix a call blocked by permissions
-description: "Check Velity microphone and camera permissions on iOS or Android, test voice and video separately and identify a recipient privacy restriction."
+title: "Why won’t a Velity video call start on iOS or Android?"
+description: "Voice calls need microphone access. Video calls also need the camera. Test both separately and check when a warning refers to the other person’s privacy settings."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1252

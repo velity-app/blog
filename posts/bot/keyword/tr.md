@@ -1,6 +1,6 @@
 ---
-title: Belirli bir anahtar kelimeyi yanıtla
-description: "Node.js ile Velity özel mesajında tam anahtar kelimeyi eşleştir. Harf büyüklüğü, noktalama ve grup sınırlarını gereksiz yanıt üretmeden sına."
+title: "Bot yalnızca belirli bir kelimeye nasıl yanıt verir?"
+description: "Özel sohbette tek başına yazılan hours sözcüğünü büyük harf ve boşluk farklarına rağmen tanı. Aynı sözcük cümle içinde geçiyorsa yanıt verme."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1205

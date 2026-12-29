@@ -1,6 +1,6 @@
 ---
-title: Yanlışlıkla çift dokunarak tepki vermeyi önle
-description: "Velity’de bir sohbette çift dokunarak kalp göndermeyi kapat. Diğer kişilerin tepkilerine dokunmadan kendi yanlış tepkini geri al."
+title: "Yanlışlıkla gönderilen kalp tepkisi nasıl geri alınır?"
+description: "Tepkiler listesinde kendi tepkini kaldırıp o sohbet için çift dokunarak beğenmeyi kapat. Mesajda hâlâ kalp varsa kimlerin tepki verdiğine bak."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1152

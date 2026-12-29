@@ -1,6 +1,6 @@
 ---
-title: "Velity hikâye kamerasıyla video nasıl çekilir?"
-description: "Kamerayı değiştir, mikrofon izni çıktıktan sonra kaydı başlat ve yanlışlıkla fotoğraf çekmeden 60 saniyeye kadar video kaydet."
+title: "Velity hikâye kamerasında 60 saniyeye kadar video çekme"
+description: "Kısa dokunuş fotoğraf çeker. Video kaydı için deklanşöre basılı tut. Mikrofon izni penceresi açılırsa izin verdikten sonra tekrar basılı tut."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1114

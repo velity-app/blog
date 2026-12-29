@@ -1,6 +1,6 @@
 ---
-title: How to check a message claiming to be Velity support
-description: "Check a Velity support claim against the in-app staff badge. Recognize a request for login codes and report the message without sharing secrets."
+title: "Would Velity support ask for my login code?"
+description: "Velity staff will never ask you to send your password or login code. Check the sender’s badge in the app and report the request without including the code."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1131

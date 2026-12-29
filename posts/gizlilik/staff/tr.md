@@ -1,6 +1,6 @@
 ---
-title: Velity destek ekibi adına gelen mesajı kontrol et
-description: "Velity destek ekibi adına gelen mesajı uygulamadaki yetkili rozetiyle kontrol et. Giriş kodu isteyen mesajı özel bilgilerini paylaşmadan bildir."
+title: "Velity destek ekibi giriş kodumu ister mi?"
+description: "Velity ekibi senden parolanı veya giriş kodunu istemez. Gönderenin rozetini uygulamadan kontrol et ve kodu açıklamaya yazmadan mesajı şikâyet et."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1131

@@ -1,6 +1,6 @@
 ---
-title: "How to finish a pending Velity story after a connection drop"
-description: "Find the original publication, retry it from the same account and tell an interrupted confirmation from a photo that cannot open."
+title: "How to resume a pending Velity story upload"
+description: "Lost your connection after sliding to share? Reopen the editor on the same device and account, then retry the pending story before uploading another copy."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1164

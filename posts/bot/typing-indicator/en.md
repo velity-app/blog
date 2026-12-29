@@ -1,6 +1,6 @@
 ---
-title: Clear typing when work finishes
-description: "Show a typing indicator while a Velity bot prepares a reply. Trace success, lookup failures and cleanup when a send fails."
+title: "Stop a bot’s typing indicator even if a reply fails"
+description: "Show typing while a timetable loads. Put stopTyping in a finally block and check what happens when two requests overlap in one chat."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1255

@@ -1,6 +1,6 @@
 ---
-title: "Velity’de etiket, kelime ve kullanıcı adıyla arama"
-description: "Bir kelimeyle etiketleri keşfet, ilgili gönderilere geç ve kullanıcı adı aramak için @ işaretiyle sonuçları daralt."
+title: "Velity’de # ve @ ile arama sonuçları nasıl değişir?"
+description: "“izmir” yazarak hesapları ve etiket önerilerini gör. Aynı etiketi taşıyan gönderileri bulmak için #izmir, kullanıcı adı aramak için @izmir yaz."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1334

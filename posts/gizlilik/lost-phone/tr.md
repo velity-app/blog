@@ -1,6 +1,6 @@
 ---
-title: Kayıp telefondaki Velity oturumunu kapat
-description: "Kayıp telefondaki Velity oturumunu başka cihazdan kapat. Tek oturumu kaldırma ve diğer oturumları kapatma arasında seçim yap, hesaplarını kontrol et."
+title: "Telefonum kayboldu, Velity oturumunu nasıl kapatırım?"
+description: "Açık oturumlar listesinde kayıp telefonu son kullanım saatinden bul. Cihazları ayırt edemiyorsan elindeki cihaz hariç tüm oturumları kapatabilirsin."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1121

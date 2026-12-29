@@ -1,6 +1,6 @@
 ---
-title: Observe connection recovery
-description: "Read Velity bot disconnect and reconnect logs in Node.js. Distinguish a retry attempt from recovery and check whether login actually failed."
+title: "How to tell if a Velity bot has reconnected"
+description: "Trace disconnect, reconnect and error events. After “Attempt 1”, send a test message to check whether the bot is receiving updates again."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1425

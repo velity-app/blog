@@ -1,6 +1,6 @@
 ---
-title: Inspect why a collector ended
-description: "Tell a timed-out Velity message collector from a completed one. Test zero, one and two answers and decide what to do with partial input."
+title: "Did the message collector finish or time out?"
+description: "Ask for two stops in 15 seconds. Check the collector’s end reason before treating a single message as a complete route."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1385

@@ -1,6 +1,6 @@
 ---
-title: "Velity’de bot silindikten sonra kontenjan ne zaman açılır?"
-description: "Bot sayacını oku, hizmetin kapalı olmasıyla dolu kontenjanı ayırt et ve yeni bir bot oluşturmadan önce silme işlemini doğrula."
+title: "Velity’de botu sildim, kontenjan neden hâlâ dolu?"
+description: "Silme onaylanınca API anahtarı hemen geçersiz olur. Yeni bot için yer, silme işlemi tamamlanıp sayaç düştüğünde açılır. Duraklatılan botlar da yer tutar."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1595

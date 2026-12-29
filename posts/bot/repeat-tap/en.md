@@ -1,6 +1,6 @@
 ---
-title: Make a repeated RSVP harmless
-description: "Handle duplicate RSVP taps in a Velity bot. Test two attendees on one card and design a durable reservation key for multiple cards."
+title: "Prevent double sign-ups from repeated button taps"
+description: "Key an RSVP by chat, message and user. Test a second tap on the same card and see when a Node.js Set can forget an earlier registration."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1165

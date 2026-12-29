@@ -1,6 +1,6 @@
 ---
-title: Sahiplik teklifini kabul et
-description: "Velity’de grup sahipliğini doğru hesaptan kabul et, kaybolan veya süresi geçen teklifi kontrol et ve önceki sahip ayrılmadan yeni rolünü doğrula."
+title: "Grup sahipliği teklifi nereden kabul edilir?"
+description: "Teklifin geldiği hesapla Grup bilgisi ekranını aç. Teklif kaybolduysa süre dolmuş, alıcı değişmiş veya devir tamamlanmış olabilir."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1103

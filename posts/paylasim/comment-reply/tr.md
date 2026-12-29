@@ -1,6 +1,6 @@
 ---
-title: "Velity’de belirli bir yoruma nasıl yanıt verilir?"
-description: "Doğru yorumu seç, yanlış kullanıcı etiketini düzelt ve cevabının ilgili konuşmanın altında yer aldığını doğrula."
+title: "Yorumu yanıtlamakla kişiyi etiketlemek aynı mı?"
+description: "Velity’de Yanıtla seçeneği cevabını ilgili yoruma bağlar. Klavyenin üstünde yanlış isim görünüyorsa yanıt çubuğunu kapatıp doğru soruyu seç."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1274

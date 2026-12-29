@@ -1,6 +1,6 @@
 ---
-title: Tek görüntülemelik fotoğraf gönder
-description: "Velity’de tek görüntülemelik fotoğraf gönder, gönderimden önce modu kontrol et ve görüntüleyiciden ayrılınca içeriğin neden tekrar açılamadığını öğren."
+title: "Velity’de tek seferlik fotoğraf nasıl gönderilir?"
+description: "Fotoğraf önizlemesinde Tek Görünümlük seçeneğini aç. Alıcı fotoğrafa bakarken başka bir uygulamaya geçerse geri döndüğünde fotoğrafı tekrar açamayabilir."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1182

@@ -1,6 +1,6 @@
 ---
-title: Reply to a public comment mention
-description: "Respond to a public Velity comment mention with the parent post’s media count. Test the reply destination and visibility changes."
+title: "Reply when a Velity bot is tagged in a comment"
+description: "Read the post attached to a commentMention event, count its media files and send the answer back to the discussion where the question was asked."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1265

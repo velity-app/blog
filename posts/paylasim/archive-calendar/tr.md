@@ -1,6 +1,6 @@
 ---
-title: "Velity arşivinde tarihe göre hikâye ve gönderi bulma"
-description: "Takvimde yoğun bir günü bul, o güne ait tüm anıları ızgarada aç ve başka bir ayı aramak için tarih seçimini temizle."
+title: "Arşiv takviminde bir günün tüm paylaşımlarını bulma"
+description: "Velity arşivinde takvim tek bir fotoğraf gösterse bile o gün başka kayıtlar olabilir. Tarihe dokunarak paylaştığın hikâyeleri veya gönderileri aç."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1214

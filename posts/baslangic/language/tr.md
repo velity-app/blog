@@ -1,6 +1,6 @@
 ---
-title: Telefonun dilini değiştirmeden Velity’nin dilini seç
-description: "Telefonunun dilini değiştirmeden Velity’de Türkçe ve İngilizce arasında geç. Dil menüsünü iki dilde de bul ve cihaz dili seçimini kontrol et."
+title: "Velity’nin dili İngilizceden Türkçeye nasıl çevrilir?"
+description: "İngilizce menüde Settings → Appearance → Language yolunu izle ve Türkçeyi seç. Velity’nin yeniden telefona uyması için “Cihaz dili” seçeneğini kullan."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1210

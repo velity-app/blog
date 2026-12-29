@@ -1,6 +1,6 @@
 ---
-title: Toplayıcının neden durduğunu incele
-description: "Velity mesaj toplayıcısında süre sonu ile hedefe ulaşmayı ayır. Sıfır, bir ve iki yanıtla dene ve eksik veriyi nasıl işleyeceğini belirle."
+title: "Bot iki yanıtı da aldı mı, yoksa süre mi doldu?"
+description: "Başlangıç ve varış için 15 saniyede iki mesaj iste. Tek durak geldiğinde rotayı tamamlanmış saymamak için mesaj toplamanın neden sona erdiğine bak."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1385

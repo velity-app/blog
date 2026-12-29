@@ -1,6 +1,6 @@
 ---
-title: Okundu bilgisinin neden görünmediğini bul
-description: "Velity sohbetinde görüldü bilgisi eksikse karşılıklı paylaşımı, bekleyen istekleri ve kabul edilmiş bir sohbetteki yeni mesajları kontrol et."
+title: "Velity’de görüldü bilgisi neden görünmüyor?"
+description: "Okundu bilgisini kapatırsan sen de başkalarınınkini göremezsin. Mesaj isteğin kabul edilene kadar ilk mesajının okunup okunmadığı da gizli kalır."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1051

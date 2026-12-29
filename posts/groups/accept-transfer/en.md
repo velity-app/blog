@@ -1,6 +1,6 @@
 ---
-title: Accept an ownership offer
-description: "Accept Velity group ownership from the correct account, troubleshoot an expired or replaced offer and check your new role before the old owner leaves."
+title: "How to accept group ownership in Velity"
+description: "Open Group info with the account that received the offer. If the offer disappears, check the owner badge before asking for a new one."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1103

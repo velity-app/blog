@@ -1,6 +1,6 @@
 ---
-title: Collect two workshop interests
-description: "Require exactly two interests in a Velity menu. Read values.choices, test selection limits and count equivalent pairs consistently."
+title: "Require exactly two choices in a Velity bot menu"
+description: "Set minValues and maxValues for a three-track workshop. Read both selections from values.choices and check what happens with one or three picks."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1135

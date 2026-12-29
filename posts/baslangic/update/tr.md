@@ -1,6 +1,6 @@
 ---
-title: Zorunlu güncelleme ekranı tekrar açılıyorsa
-description: "iPhone veya Android’de Velity güncelleme ekranından ilerle. Mağazada yalnızca Aç seçeneği varsa sürüm bilgisini kontrol et ve sorunu kaydet."
+title: "Velity neden sürekli güncelleme istiyor?"
+description: "App Store veya Google Play’de yalnızca Aç düğmesi görünüyorsa Velity’yi mağazadan başlat. Uyarı tekrarlanırsa ekrandaki sürüm bilgilerini not et."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1100

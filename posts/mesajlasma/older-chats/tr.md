@@ -1,6 +1,6 @@
 ---
-title: Aramada çıkmayan sohbeti bul
-description: "Velity’de eski sohbeti grup adı, kullanıcı adı veya son mesajla bul. Yüklenmiş sohbet uyarısını yorumla ve konuşma içinde ne zaman arama yapacağını öğren."
+title: "Eski sohbetler arama sonuçlarında neden görünmüyor?"
+description: "Mesajlar listesinde aşağı kaydırıp eski sohbetleri yükle. Grubu adıyla bulduktan sonra son mesajda görünmeyen kelimeleri sohbetin içinde ara."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1012

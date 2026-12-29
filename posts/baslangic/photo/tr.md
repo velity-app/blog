@@ -1,6 +1,6 @@
 ---
-title: Profil fotoğrafını küçük boyuta göre kadrajla
-description: "Velity profil fotoğrafını değiştir. Yüzü ve logoyu daireye göre yerleştir, fotoğraf seçme ve yükleme sorunlarını birbirinden ayır."
+title: "Velity profil fotoğrafı daireye nasıl sığdırılır?"
+description: "Kare bir görselde yüzünü veya logonu ortala. Kulüp logosu örneğinde 1024 piksel genişliğindeki görselin her kenarında 192 piksel boşluk bırakmayı dene."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1150

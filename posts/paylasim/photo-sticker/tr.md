@@ -1,6 +1,6 @@
 ---
-title: "Velity hikâyesine fotoğraf çıkartması nasıl eklenir?"
-description: "Geniş kadraja yakın plan ekle, ana görseli koru ve konuyu örten veya yüklenmeyen bir fotoğraf çıkartmasını düzelt."
+title: "Velity hikâyesinde fotoğrafın üstüne fotoğraf ekleme"
+description: "Ana görseli değiştirmeden altı fotoğraf çıkartması ekleyebilirsin. Duvar resmindeki imzayı göstermek için yakın planı boş bir alana taşı ve büyüt."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1144

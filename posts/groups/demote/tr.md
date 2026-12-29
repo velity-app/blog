@@ -1,6 +1,6 @@
 ---
-title: Geçici yöneticiliği sonlandır
-description: "Velity grubunda yöneticiliği kaldırıp üyeliği koru. Eski yöneticinin yazma ve üye ekleme yetkisinin hangi ayarlara bağlı olduğunu öğren."
+title: "Üyeliği koruyarak grup yöneticiliği nasıl kaldırılır?"
+description: "“Yöneticilikten çıkar” seçeneği kişiyi grupta tutar. Eski yönetici hâlâ üye ekleyebiliyorsa gruptaki davet iznini kontrol et."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1073

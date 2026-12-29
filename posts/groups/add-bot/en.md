@@ -1,6 +1,6 @@
 ---
-title: Invite a bot with default access
-description: "Add a bot to an existing Velity group, choose the right slash command and test a reply before granting broader message access."
+title: "How to add a bot to a Velity group and test a command"
+description: "Add the bot by username and type “/” to pick a command. By default, the bot receives commands, mentions and replies addressed to it."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1183

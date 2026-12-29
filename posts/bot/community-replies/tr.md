@@ -1,6 +1,6 @@
 ---
-title: Tek bot gönderisinin yanıtlarını say
-description: "Herkese açık Velity bot gönderisinin yanıtlarını oku. Yorumları postId ile sınırla, boş akış ile yanıtsız gönderiyi ayır."
+title: "Bir bot gönderisinin yorumlarını kimliğe göre getirme"
+description: "Ziyaretçinin sorusunu ve botun yanıtını aynı duyuru altında bul. Yorumları postId ile süz ve sonraki sayfaya geçerken gönderi kimliğini koru."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1535

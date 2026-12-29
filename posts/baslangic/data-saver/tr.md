@@ -1,6 +1,6 @@
 ---
-title: Akışta ve Reels’te mobil veri tüketimini azalt
-description: "Velity’de Veri tasarrufu ile akışta otomatik oynatmayı durdur, Reels ön yüklemesini azalt ve kısa bir denemeyle mobil veri kullanımını hesapla."
+title: "Velity’de veri tasarrufu açıkken Reels neden oynuyor?"
+description: "Veri tasarrufu akışta otomatik oynatmayı durdurur. Reels’te sonraki videonun önceden yüklenmesini sınırlar. Beş dakikalık bir denemeyle tüketimini ölç."
 date: 2026-12-28
 updated: 2026-12-29
 order: 10

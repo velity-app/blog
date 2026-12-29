@@ -1,6 +1,6 @@
 ---
-title: Answer a precise keyword
-description: "Match an exact keyword in a direct Velity message with Node.js. Test case, punctuation and group boundaries without accidental replies."
+title: "Match an exact keyword in a bot’s private chat"
+description: "Answer “hours” even with extra spaces or capitals. Test a longer sentence and a group message to keep the bot out of unrelated conversations."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1205

@@ -1,6 +1,6 @@
 ---
-title: "How to compare Velity post insights without mixing time periods"
-description: "Read impressions, unique accounts, likes and comments, then compare two posts using a worked example and the correct time window."
+title: "Comparing likes per 100 impressions on two posts"
+description: "Velity’s seven-day filter applies to impressions and unique accounts. Likes show the current total, so check the publication dates before comparing posts."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1364

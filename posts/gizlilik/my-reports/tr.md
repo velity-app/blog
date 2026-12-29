@@ -1,6 +1,6 @@
 ---
-title: Velity’de şikâyet sonucunu nerede bulursun?
-description: "Velity şikâyetlerini tarih ve içerik türüne göre bul. İnceleme sonucunu oku ve kendi hesabını etkileyen kararlardan ayırt et."
+title: "Velity’de yaptığım şikâyetin sonucunu nasıl öğrenirim?"
+description: "Şikâyetlerim bölümünde tür ve tarihe göre kaydı bul. “Sonuçlandı” incelemenin bittiğini gösterir. İhlal olup olmadığını alttaki açıklamadan öğrenebilirsin."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1161

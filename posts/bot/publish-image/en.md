@@ -1,6 +1,6 @@
 ---
-title: Prepare a photo for a bot post
-description: "Upload a photo for a public Velity bot post. Set the post purpose, check the publish switch and preserve attachment IDs for retries."
+title: "Attach a photo to a public bot post with Node.js"
+description: "Set the image upload purpose to post. Keep the original attachment ID if publication times out to avoid a 409 on the next attempt."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1505

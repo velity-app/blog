@@ -1,6 +1,6 @@
 ---
-title: Choose an audience for notes
-description: "Pick an audience for a 24-hour Velity note. Check the follower list, write an update that ages well and remove it when plans change."
+title: "Who can see my Velity notes and for how long?"
+description: "A note lasts 24 hours and can stay visible after an event ends. Limit it to followers, update the meeting place or delete an outdated announcement."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1041

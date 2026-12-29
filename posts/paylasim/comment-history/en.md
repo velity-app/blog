@@ -1,6 +1,6 @@
 ---
-title: "How to find your past comments and replies on Velity"
-description: "Locate a conversation by the words you wrote, verify the author and follow a reply back into its original thread."
+title: "Finding a Velity post through your comment history"
+description: "Even if you never saved the post, you can open it from Your comments. Match your words with the author and date to find a particular discussion."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1284

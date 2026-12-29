@@ -1,6 +1,6 @@
 ---
-title: Find every time a team can meet
-description: "Collect several possible meeting times in a Velity chat poll and check whether the people you need can actually attend the winning slot."
+title: "Find a meeting time with a multiple-answer poll"
+description: "The most popular rehearsal time leaves out the singer. Ask each musician to mark every time they can attend, then compare names across the options."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1143

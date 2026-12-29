@@ -1,6 +1,6 @@
 ---
-title: Parse a route with quoted stops
-description: "Parse two multiword stops in a Velity route command. Compare quoted and unquoted STRING options and catch valid but incorrect routes."
+title: "Pass two multiword arguments to a slash command"
+description: "A route from North Pier can start at North even when both fields pass validation. Quote the first stop and check the parsed values in Node.js."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1095

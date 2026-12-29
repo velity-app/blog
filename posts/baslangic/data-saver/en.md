@@ -1,6 +1,6 @@
 ---
-title: Reduce mobile data usage in the feed and Reels
-description: "Turn on Velity Data saver to stop feed autoplay, reduce Reel preloading and estimate mobile data use from a short browsing session."
+title: "What does Velity Data saver do in the feed and Reels?"
+description: "Data saver stops feed videos from autoplaying and limits how much of the next Reel loads in advance. Measure five minutes of scrolling to estimate usage."
 date: 2026-12-28
 updated: 2026-12-29
 order: 10

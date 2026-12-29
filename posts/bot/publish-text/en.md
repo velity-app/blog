@@ -1,6 +1,6 @@
 ---
-title: Publish a text bulletin with a stable key
-description: "Publish a text bulletin with a Velity bot. Review comment settings, interpret held_for_review and distinguish publication conflicts from rate limits."
+title: "Publish a public announcement with a Velity bot"
+description: "Review the text before enabling publishPost, turn off comments and check the returned status. Know when to wait before retrying a bulletin."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1495

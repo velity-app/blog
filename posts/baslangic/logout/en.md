@@ -1,6 +1,6 @@
 ---
-title: Log out of Velity on a borrowed phone
-description: "Log out of Velity on a shared phone, check which account remains active and end the borrowed phone’s session remotely if needed."
+title: "How to sign out of Velity on a shared phone"
+description: "Switching profiles can leave your session open. Sign out of each account you used or find the phone by its last activity if you’ve already returned it."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1090

@@ -1,6 +1,6 @@
 ---
-title: Gizli bir profili takip et
-description: "Velity’de gizli hesaba takip isteği gönder veya isteğini geri çek. İstek gönderildi durumunu ve onaydan sonra gönderilere erişimi kontrol et."
+title: "Gizli hesaba takip isteği gönderme ve iptal etme"
+description: "Velity’de “İstek gönderildi” yazıyorsa hesap sahibi henüz karar vermemiştir. Aynı düğmeye tekrar dokunursan takip isteğini geri çekersin."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1160

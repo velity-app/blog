@@ -1,6 +1,6 @@
 ---
-title: "When a Velity feed poll starts and ends"
-description: "Choose a one-hour, 24-hour or seven-day poll and calculate a deadline from the actual publication time, even after a review delay."
+title: "How long do Velity feed polls stay open?"
+description: "Choose 1 hour, 24 hours or 7 days. Voting starts when the post goes live, so a delay in review can move the closing time past your deadline."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1084

@@ -1,6 +1,6 @@
 ---
-title: End a temporary admin assignment
-description: "Remove admin rights without removing someone from a Velity group. Check how posting and invitations change for the former admin."
+title: "Remove admin rights and keep someone in the group"
+description: "Choose “Remove admin” to keep a volunteer on the member list. If they can still invite people, check whether invitations are open to everyone."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1073

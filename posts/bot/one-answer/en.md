@@ -1,6 +1,6 @@
 ---
-title: Wait for one answer without blocking delivery
-description: "Collect one direct reply in a Velity bot without blocking event delivery. Filter by sender, test the 30-second limit and avoid overlapping prompts."
+title: "Collect one reply without blocking your Node.js bot"
+description: "Ask a question in a private chat, accept the sender’s first reply within 30 seconds and keep the command handler free to receive that reply."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1375

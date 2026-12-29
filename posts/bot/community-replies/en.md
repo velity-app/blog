@@ -1,6 +1,6 @@
 ---
-title: Count replies on one bot publication
-description: "Read visible replies under a public Velity bot post. Scope the comments query by postId and distinguish an empty feed from an empty discussion."
+title: "Read comments on a specific bot post by ID"
+description: "Find a visitor’s question and a bot’s reply under one announcement. Filter comments by postId and keep that filter when requesting the next page."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1535

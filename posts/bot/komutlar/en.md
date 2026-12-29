@@ -1,6 +1,6 @@
 ---
-title: Keep existing commands when adding help
-description: "Add /help to a Velity bot without losing /ping. Generate help from one command list and diagnose a missing menu entry or a silent handler."
+title: "Add /help to a Velity bot without losing /ping"
+description: "Register both commands from one list and use it to write the help reply. Add /room to see why a command can appear in the menu and still stay silent."
 date: 2026-12-28
 updated: 2026-12-29
 order: 11

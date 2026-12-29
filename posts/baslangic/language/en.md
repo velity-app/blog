@@ -1,6 +1,6 @@
 ---
-title: Change Velity’s language without changing your phone
-description: "Switch Velity between English and Turkish on the same phone. Find the language menu in either language and understand Device language."
+title: "How to switch Velity from Turkish to English and back"
+description: "If your menus are in Turkish, open Ayarlar → Görünüm → Dil and select English. Choose Device language to follow your phone’s language settings again."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1210

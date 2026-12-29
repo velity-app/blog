@@ -1,6 +1,6 @@
 ---
-title: Hatalı komut alanlarını göster
-description: "Velity botunda hatalı komut alanlarını adıyla bildir. Alanı hesaplamadan önce eksik tam sayıları, birden çok hatayı ve sınır değerlerini dene."
+title: "Bot komutunda hangi alanın hatalı olduğunu göster"
+description: "/box 6 blue yazan kişiden yalnızca yüksekliği düzeltmesini iste. Eksik ölçüleri ve izin verilen aralığın dışındaki sayıları ayırt et."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1105

@@ -1,6 +1,6 @@
 ---
-title: "How to diagnose storage and memory errors in Velity uploads"
-description: "Match the warning to the right fix, free space for an export and use a small local file to isolate a photo or video problem."
+title: "Why a Velity video upload can fail even with free space"
+description: "An 80 MB clip may need more than 90 MB of free space to process. Check the warning to decide whether to free storage, reduce memory use or trim the file."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1394

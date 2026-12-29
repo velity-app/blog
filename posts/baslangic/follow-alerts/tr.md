@@ -1,6 +1,6 @@
 ---
-title: Gizli hesapta takip isteklerini incele
-description: "Velity’de takip isteği bildirimlerini aç ve bekleyen istekleri incele. Gelen isteği, yeni takipçiyi ve kendi isteğinin onayını ayırt et."
+title: "Velity’de bekleyen takip istekleri nerede görünür?"
+description: "Telefonundaki uyarıyı sildiysen Bildirimler → Takip İstekleri yolunu izle. Buradan profilleri inceleyip istekleri kabul edebilir veya reddedebilirsin."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1270

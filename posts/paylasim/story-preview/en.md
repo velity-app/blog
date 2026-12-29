@@ -1,6 +1,6 @@
 ---
-title: "How to review a Velity story before you slide to share"
-description: "Check text, framing, photo stickers and sound in the editor, compare edits with Undo and Redo and avoid discarding your work."
+title: "How to preview a Velity story and undo edits"
+description: "Compare two caption positions with Undo and Redo. Check what viewers will see near the reply field and listen to the full clip before sliding to share."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1154

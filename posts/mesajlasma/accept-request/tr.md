@@ -1,6 +1,6 @@
 ---
-title: Mesaj isteğini kabul etmeden incele
-description: "Velity mesaj isteğini açıp kabul etmeden önce incele. Okundu ve çevrimiçi bilgilerini kontrol et, yoksayma ile engelleme arasındaki farkı öğren."
+title: "Mesaj isteğini açınca karşı tarafa okundu bilgisi gider mi?"
+description: "İsteği kabul edene kadar gönderen bu istek üzerinden okundu bilgini veya çevrimiçi durumunu göremez. Karar vermeden önce kullanıcı adını doğrula."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1022

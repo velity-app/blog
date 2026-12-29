@@ -1,6 +1,6 @@
 ---
-title: Plan invitations near the group limit
-description: "Calculate open places under Velity’s 1,000-member group limit and handle a full picker or two organizers adding people at once."
+title: "How many people can join a Velity group?"
+description: "The 1,000-member limit includes the owner. Selecting three people won’t reserve the last three spots if another admin is inviting people at the same time."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1033

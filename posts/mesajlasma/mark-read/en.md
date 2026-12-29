@@ -1,6 +1,6 @@
 ---
-title: Clear a thread’s unread count
-description: "Clear one Velity conversation’s unread count, understand what Mark as read covers and check why a badge can appear again straight away."
+title: "What does “Mark as read” do in Velity?"
+description: "Marking a chat as read covers every message through the latest one in the app. If the unread count returns right away, check the time of the newest message."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1122

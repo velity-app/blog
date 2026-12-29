@@ -1,6 +1,6 @@
 ---
-title: Set a bot avatar from a PNG
-description: "Change a Velity bot avatar from a PNG in Node.js. Verify the working directory and 5 MiB limit before updating the public profile."
+title: "Change a Velity bot’s profile picture with setAvatar"
+description: "Load a PNG in Node.js and update the bot’s public avatar. Check the crop on the profile and in a small chat row before settling on a logo."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1485

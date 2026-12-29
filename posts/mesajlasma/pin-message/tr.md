@@ -1,6 +1,6 @@
 ---
-title: Buluşma noktasını sohbette sabitle
-description: "Velity sohbetinde bir mesajı 1, 7 veya 30 gün sabitle. Eski buluşma yerini değiştir ve grupta sabitleme yetkisinin kimde olduğunu doğrula."
+title: "Velity’de bir mesaj kaç gün sabitlenebilir?"
+description: "Duyurunu 1, 7 veya 30 gün boyunca sohbetin üstünde tutabilirsin. Her sohbette tek bir mesaj sabit kalır. Buluşma yeri değişirse yeni duyuruya saati de ekle."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1092

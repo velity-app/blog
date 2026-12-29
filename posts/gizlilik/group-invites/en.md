@@ -1,6 +1,6 @@
 ---
-title: Why an invitation to a group is blocked
-description: "Troubleshoot a Velity group invitation blocked by privacy. Check who follows whom, who may add members and what to do with a partial result."
+title: "Why can’t I add someone to a Velity group?"
+description: "If the person chose People I follow, they must follow the person inviting them. Check that the inviter also has permission to add group members."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1021

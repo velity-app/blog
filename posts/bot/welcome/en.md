@@ -1,6 +1,6 @@
 ---
-title: Welcome a new direct conversation
-description: "Greet a new direct conversation with chatStarted in the Velity Node.js SDK. Test an existing chat separately and avoid repeated introductions."
+title: "Send a welcome message when a bot chat starts"
+description: "Use chatStarted to introduce a Velity bot once the conversation begins. Check for a missing event separately from a greeting that failed to send."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1175

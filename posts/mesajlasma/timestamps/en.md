@@ -1,6 +1,6 @@
 ---
-title: Show times beside messages
-description: "Show Velity message times, compare updates across midnight and distinguish the time a message was sent from editing and read indicators."
+title: "How to show the time a message was sent"
+description: "Turn on message times for a single chat. Check the day labels for updates sent around midnight. The timestamp shows when each message was sent, even after an edit."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1142

@@ -1,6 +1,6 @@
 ---
-title: "How to write and publish a text post on Velity"
-description: "Turn a vague announcement into a useful feed post, check the 3,000-character limit and finish a submission if your connection drops."
+title: "Writing a text announcement on Velity"
+description: "Announce a venue change in one sentence, then add directions. Check the 3,000-character limit and confirm the announcement on your profile."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1004

@@ -1,6 +1,6 @@
 ---
-title: "Velity’de taslağa dönen gönderi nasıl düzeltilir?"
-description: "Gönderim onayı eksikse aynı işlemi tamamla, hatalı fotoğrafı değiştir ve gönderinin ikinci kopyasını oluşturmadan paylaş."
+title: "Velity’de gönderi taslağa dönerse ne yapmalıyım?"
+description: "Sonuç doğrulanamadıysa aynı gönderiden yeniden dene. Gönderi taslağa döndüyse uyarı işareti olan fotoğrafı değiştirip paylaşımı tekrar onayla."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1044

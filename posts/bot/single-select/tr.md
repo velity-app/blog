@@ -1,6 +1,6 @@
 ---
-title: Tek seçimli menüyü yönlendir
-description: "Velity botuyla tek seçimli mekân menüsü gönder. Her seçeneği bir yol tarifine bağla ve yanıtsız kalan seçimleri incele."
+title: "Bot menüsünden seçilen konuma göre yol tarifi gönder"
+description: "Parkı seçene doğu kapısını, iskeleyi seçene buluşma noktasını göster. Menüde görünen ad değişse de values.choice ile seçimi doğru yorumla."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1125

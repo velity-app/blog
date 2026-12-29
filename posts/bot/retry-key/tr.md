@@ -1,6 +1,6 @@
 ---
-title: Yeniden teslimde sabit yanıt anahtarı kullan
-description: "Aynı Velity olayı tekrar geldiğinde gönderim anahtarını koru. Teslim tekrarını iki ayrı komuttan ayır ve destek kaydının iki kez açılmasını önle."
+title: "Aynı olay tekrar geldiğinde botun çift yanıtını önleme"
+description: "/ticket komutunda updateId ile bir idempotencyKey üret. Yeniden iletilen isteği aynı kişinin açtığı ikinci destek talebinden ayır."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1445

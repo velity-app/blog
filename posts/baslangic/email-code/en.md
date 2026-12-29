@@ -1,6 +1,6 @@
 ---
-title: Which code verifies your Velity email?
-description: "Match the Velity registration code to its prompt, request a new email and fix a disabled Continue button without starting over."
+title: "Why hasn’t my Velity sign-up code arrived?"
+description: "Check which inbox Velity sent your code to and request a fresh email. If Continue stays dim, count the boxes and include any leading zero."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1010

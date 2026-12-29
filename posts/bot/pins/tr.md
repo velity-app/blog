@@ -1,6 +1,6 @@
 ---
-title: Sohbeti taramadan sabitlenenleri bul
-description: "Velity sohbet geçmişini baştan taramadan sabit mesajları oku. Sabitleme ve kaldırma işlemlerini, eksik erişimi ve sabitlenen mesajı değiştirmeyi dene."
+title: "Botla sohbette sabitlenen mesajları bulma"
+description: "Haftalar önce sabitlenen toplantı bağlantısını ararken tüm sohbeti taramadan fetchPinned kullan. Boş sonuç ile reddedilen isteği ayırt et."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1355

@@ -1,6 +1,6 @@
 ---
-title: Dinleyici açmadan komutları incele
-description: "İkinci bir alıcı başlatmadan Velity botunun kayıtlı komutlarını incele. Dağıtım öncesinde ve sonrasında sıralı adları karşılaştır."
+title: "Velity botunun kayıtlı komutlarını listeleme"
+description: "Bot çalışırken fetchCommands ile komut adlarını al. Yeni sürümde toplam sayı aynı kalsa bile hangi komutun menüden kaybolduğunu bul."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1115

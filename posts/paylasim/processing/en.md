@@ -1,6 +1,6 @@
 ---
-title: "Why your Velity video still says Processing"
-description: "Recognize the difference between an upload, a processing estimate and a pending publication before retrying a video post."
+title: "Video upload complete but still processing on Velity?"
+description: "A full progress bar can mean the file has arrived while Velity is still preparing it for playback. Check whether you need to tap Share or wait."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1034

@@ -1,6 +1,6 @@
 ---
-title: Reset a forgotten password from sign-in
-description: "Reset your Velity password from the login screen. Match the email to a long reset code or five boxes and check the new sign-in."
+title: "How to reset a forgotten Velity password"
+description: "One field takes the full 43-character reset code. Five boxes take the digits from your reset email. Check for missing characters if the button stays dim."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1070

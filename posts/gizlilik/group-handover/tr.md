@@ -1,6 +1,6 @@
 ---
-title: Hesabını silmeden önce gruplarını devret
-description: "Velity hesabını silmeden önce gruplarını koru. Sahiplik sayısını kontrol et, her grubu devret ve silme talebinden önce kabulü doğrula."
+title: "Velity hesabımı silersem gruplarım kapanır mı?"
+description: "Kurtarma süresi bitince hâlâ sahibi olduğun gruplar kapanır. Silme ekranı ilk 20 grubu listeler. Her grupta yeni sahibin devri kabul ettiğini doğrula."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1191

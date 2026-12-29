@@ -1,6 +1,6 @@
 ---
-title: "Velity’de dört fotoğrafı tek gönderide sıralama"
-description: "Dört karelik bir anlatım hazırla, paylaşmadan önce fotoğrafları sağa sola taşı ve taslakta yer kalmadığında seçimi düzelt."
+title: "Tek gönderiye birden fazla fotoğraf ekleme"
+description: "Velity’de tek gönderiye en fazla dört fotoğraf ekleyebilirsin. Önizlemedeki oklarla sırayı değiştir. Seçim reddedilirse tekrarlanan dosyalara bak."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1014

@@ -1,6 +1,6 @@
 ---
-title: Retry a failed send without duplicates
-description: "Retry a failed Velity message from its original bubble, distinguish queued and sent states and avoid duplicate instructions after reconnecting."
+title: "How to retry a failed message without sending it twice"
+description: "“Waiting to send” means the message is still in the queue. If it changes to “Not sent”, reconnect and tap the original message once to try again."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1042

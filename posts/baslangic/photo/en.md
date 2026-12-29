@@ -1,6 +1,6 @@
 ---
-title: Frame a recognizable profile photo
-description: "Change a Velity profile picture, frame a face or logo for the circular crop and diagnose problems with picking or uploading a photo."
+title: "How to fit a photo or logo into Velity’s round frame"
+description: "Keep a portrait or logo recognizable at chat size. Try a square image with room around the edges and check photo permissions if the picker won’t open."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1150

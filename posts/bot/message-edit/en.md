@@ -1,6 +1,6 @@
 ---
-title: Compare edits with a cached snapshot
-description: "Compare before and after snapshots on a Velity message edit. Handle partial history and test revisions without logging private text."
+title: "Compare a message before and after an edit"
+description: "Use message_edit to detect a changed meeting point without logging the text. Find out what the bot can still tell you when the old version is absent."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1215

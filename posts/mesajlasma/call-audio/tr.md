@@ -1,6 +1,6 @@
 ---
-title: Tek taraflı arama sesini kontrol et
-description: "Velity aramasında tek taraflı ses sorununu çözmek için mikrofon uyarısını, ahizeyi, hoparlörü ve bağlantı durumunu sırayla kontrol et."
+title: "Görüşmede sesim neden karşı tarafa gitmiyor?"
+description: "İki kelimelik bir denemeyle sesin hangi yönde kesildiğini bul. Kendi mikrofonunu ve karşı tarafın ahize, hoparlör veya kulaklık ayarlarını kontrol et."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1262

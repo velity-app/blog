@@ -1,6 +1,6 @@
 ---
-title: Close voting before making a booking
-description: "End a Velity chat poll as its author, verify the closed badge and turn final votes into an unambiguous group booking message."
+title: "Who can close a group poll in Velity?"
+description: "Only the person who sent the poll can end it. Check for the closed badge and count each guest once, even if they voted for both venues."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1173

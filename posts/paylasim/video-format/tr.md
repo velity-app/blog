@@ -1,6 +1,6 @@
 ---
-title: "Velity için uyumlu MP4 video nasıl hazırlanır?"
-description: "H.264 görüntü ve AAC sesle kısa bir deneme videosu oluştur. Gönderiden önce çözünürlüğü, süreyi ve oynatmayı kontrol et."
+title: "Velity için MP4 video ayarları nasıl seçilir?"
+description: "4K kaydın tamamını dönüştürmeden önce on saniyelik bir bölümü 1080p çözünürlükte dışa aktar. H.264 görüntü ve AAC sesi Velity’de yayımlamadan dene."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1384

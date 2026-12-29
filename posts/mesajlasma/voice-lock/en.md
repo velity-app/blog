@@ -1,6 +1,6 @@
 ---
-title: Lock or discard a voice recording
-description: "Lock a Velity voice recording with an upward swipe, cancel before sending and distinguish locked controls from the slide-left gesture."
+title: "Record hands-free or cancel a voice message before it sends"
+description: "Slide up to lock the microphone or slide left to cancel while holding it. Once the recording is locked, use the trash button to discard it."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1242

@@ -1,6 +1,6 @@
 ---
-title: Write a profile bio that works in three lines
-description: "Write a Velity bio that works in three lines, use the 300-character counter and turn a vague introduction into a practical invitation."
+title: "How to write a Velity bio that fits the preview"
+description: "A photo club has 300 characters but only three lines in the preview. Fit the meeting place, skill level and sign-up details into a short invitation."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1130

@@ -1,6 +1,6 @@
 ---
-title: Restore the Send button in chats and comments
-description: "Restore Velity’s Send button in chats and comments. Test multiline drafts and see why an attachment can still show a send control."
+title: "How to start a new line without sending a message"
+description: "Turn off Hide send button in Velity’s Appearance settings. The keyboard can then start a new line while a separate button sends your message or comment."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1220

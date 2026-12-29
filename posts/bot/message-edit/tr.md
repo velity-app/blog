@@ -1,6 +1,6 @@
 ---
-title: Düzenlemeyi önceki kayıtla karşılaştır
-description: "Velity mesajı düzenlendiğinde önceki ve sonraki hâli karşılaştır. Eksik geçmişi ayırt et ve mesaj metnini kaydetmeden değişikliği sına."
+title: "Bot düzenlenen mesajın eski hâlini görebilir mi?"
+description: "Buluşma yerinin değiştiğini mesaj metnini kaydetmeden tespit et. Önceki sürüm önbellekte yoksa yeni bir sorgunun neden yeterli olmadığını öğren."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1215

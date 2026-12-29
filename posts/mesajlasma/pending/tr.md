@@ -1,6 +1,6 @@
 ---
-title: İkinci mesaj neden bekliyor?
-description: "Velity’de bekleyen mesaj isteğini gönderim hatasından ayır. İlk mesajına gerekli bilgileri ekle ve ne zaman alıcının onayını beklemen gerektiğini öğren."
+title: "Velity’de neden ikinci mesajı gönderemiyorum?"
+description: "“İsteğin bekliyor” yazıyorsa konuşmaya devam etmek için alıcının onayı gerekir. İş teklifi ve kayıp eşya için iki örnek ilk mesajı karşılaştır."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1032

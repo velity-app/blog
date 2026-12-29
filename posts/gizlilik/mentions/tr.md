@@ -1,6 +1,6 @@
 ---
-title: Senden kimlerin bahsedebileceğini seç
-description: "Velity’de seni kimlerin etiketleyebileceğini seç. Ekip üyelerini takip listende kontrol et ve hangi durumda Etkileşim bildirimlerini değiştireceğini öğren."
+title: "Velity’de beni kimler etiketleyebilir?"
+description: "Etiketleme iznini takip ettiklerinle sınırladıysan gönderiyi paylaşacak hesabı kontrol et. Fotoğrafçıyı takip etmen stüdyo hesabına da izin vermez."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1031

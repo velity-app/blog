@@ -1,6 +1,6 @@
 ---
-title: Find the sender’s own attachments
-description: "Find the invoking user’s Velity messages with attachments. Combine authorId and hasMedia, compare two accounts and interpret a 50-row page."
+title: "Filter chat attachments by sender with /mine"
+description: "Use authorId and hasMedia together to find the caller’s own submissions in a shared chat. Check why two files can count as a single result."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1325

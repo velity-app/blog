@@ -1,6 +1,6 @@
 ---
-title: Report one message with context
-description: "Report a single Velity message with nearby context. Choose a reason, describe the incident in the details field and verify submission."
+title: "What can reviewers see when I report a Velity message?"
+description: "Reviewers can see the message and up to ten visible messages on either side. Select the original request and explain which nearby replies matter."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1141

@@ -1,6 +1,6 @@
 ---
-title: Keep a meeting point above the chat
-description: "Pin a Velity message for 1, 7 or 30 days, replace an outdated meeting point and check who can manage the group’s pinned message."
+title: "How long can you pin a message in a Velity chat?"
+description: "Pin an announcement for 1, 7 or 30 days. Each chat has room for one pinned message, so include the new meeting time and place when replacing it."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1092

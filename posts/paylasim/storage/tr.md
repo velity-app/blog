@@ -1,6 +1,6 @@
 ---
-title: "Velity yüklemelerinde depolama ve bellek hatalarını giderme"
-description: "Uyarıya göre doğru çözümü seç, dışa aktarma için yer aç ve küçük bir yerel dosyayla fotoğraf veya video sorununu ayır."
+title: "Boş alan varken video neden yüklenmiyor?"
+description: "Velity’de 80 MB’lık bir videoyu hazırlamak için 90 MB boş alan yetmeyebilir. Hataya göre yer açmayı, bellek kullanımını azaltmayı veya klibi kısaltmayı dene."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1394

@@ -1,6 +1,6 @@
 ---
-title: Navigate from a location card
-description: "Open a Velity location in Google Maps, return to the original pin after exploring nearby places and verify the destination before routing."
+title: "Get directions to a shared location in Google Maps"
+description: "Exploring a nearby café can change the destination. Recenter the map on the original pin and check that the route ends at the entrance your friend shared."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1222

@@ -1,6 +1,6 @@
 ---
-title: Yetkin dahilinde bir üyeyi çıkar
-description: "Velity grubundan bir üyeyi çıkarırken sahip ve yönetici izinlerini karşılaştır, işlem sonrası üyeleri ve yeniden davet kuralını kontrol et."
+title: "Yanlışlıkla eklediğin kişiyi gruptan nasıl çıkarırsın?"
+description: "Yöneticiler normal üyeleri çıkarabilir. Bir yöneticiyi gruptan yalnızca grup sahibi çıkarabilir. İşlemden sonra kimlerin tekrar davet gönderebildiğine bak."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1083

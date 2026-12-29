@@ -1,6 +1,6 @@
 ---
-title: Send two different files together
-description: "Send two distinct attachments in one Velity message. Keep upload order predictable and handle partial failures without sending an incomplete kit."
+title: "Attach two files to one Velity bot message"
+description: "Upload a room assignment and a schedule before sending either one. Check both references and handle a failed second upload without sending half the details."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1465

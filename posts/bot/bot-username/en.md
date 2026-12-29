@@ -1,6 +1,6 @@
 ---
-title: "How to choose a public username for a Velity bot"
-description: "Check username rules, write a clear description, validate profile links and review the public identity before creating a bot."
+title: "Velity bot username rules and profile examples"
+description: "Pick a username of 3–30 characters using lowercase a–z, digits and underscores. Check the display name and links before the bot’s profile goes public."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1585

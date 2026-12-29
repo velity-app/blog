@@ -1,6 +1,6 @@
 ---
-title: "How to search Velity by hashtag, keyword or username"
-description: "Use a plain word to discover tags, switch to matching posts and narrow the results to an account with the @ prefix."
+title: "How # and @ change your Velity search results"
+description: "Try izmir to see accounts and suggested tags, #izmir for tagged posts or @izmir for usernames. Tap an event hashtag to find more posts about it."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1334

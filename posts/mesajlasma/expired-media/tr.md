@@ -1,6 +1,6 @@
 ---
-title: Eski ek neden açılmıyor?
-description: "Velity’de medya açılmadığında 15 günlük saklama süresini, gönderenin silmesini, tek görüntülemeyi ve geçici yükleme hatasını birbirinden ayır."
+title: "Sohbetteki fotoğraf veya belge neden açılmıyor?"
+description: "Sohbet eklerinin süresi 15 gün sonra dolabilir. Mesajı sabitlemek bu süreyi uzatmaz. Süresi dolan dosyayı gönderen kişiden tekrar iste."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1192

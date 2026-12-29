@@ -1,6 +1,6 @@
 ---
-title: Komutu tepkiyle onayla
-description: "Velity komutunu onay işaretiyle yanıtla. Doğru mesajı hedefle, tepkiyi geri al ve art arda gelen iki komutu birlikte sına."
+title: "Bot komutuna onay emojisiyle yanıt verme"
+description: "Yoklamada her /seen komutu için ayrı mesaj göndermek yerine komuta onay işareti ekle. Aynı mesajda react ve unreact ile tepkiyi ekleyip geri al."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1245

@@ -1,6 +1,6 @@
 ---
-title: Hesap silme talebini yedi gün içinde iptal et
-description: "Velity hesap silme talebini kurtarma süresi dolmadan iptal et. Mevcut parolanı gir ve profilinin gerçekten açıldığını denetle."
+title: "Velity’de hesap silme talebi nasıl iptal edilir?"
+description: "Yedi günlük süre talebi gönderdiğin saatte başlar. Aynı cihazda kurtarma ekranını aç ve belirtilen saatten önce Velity parolanla iptali onayla."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1211

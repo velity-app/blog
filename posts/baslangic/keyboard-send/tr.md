@@ -1,6 +1,6 @@
 ---
-title: Sohbet ve yorumlarda Gönder düğmesini geri getir
-description: "Velity’de sohbet ve yorumlar için Gönder düğmesini geri getir. Çok satırlı taslağı dene ve ek seçtiğinde düğmenin neden görünebildiğini öğren."
+title: "Velity’de mesajı göndermeden alt satıra nasıl geçilir?"
+description: "Görünüm ayarlarında “Gönder butonunu gizle” seçeneğini kapat. Klavyeden alt satıra geçebilir, mesajı veya yorumu ayrı bir düğmeyle gönderebilirsin."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1220

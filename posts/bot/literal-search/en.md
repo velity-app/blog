@@ -1,6 +1,6 @@
 ---
-title: Search messages for a literal phrase
-description: "Search Velity messages for a literal phrase with Node.js. Compare punctuation, test a known match and report only the current page."
+title: "Search Velity messages for an exact phrase"
+description: "Compare North Pier with North.*Pier in messages.search. See how literal matching works and avoid counting the same message twice across two searches."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1315

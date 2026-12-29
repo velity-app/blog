@@ -1,6 +1,6 @@
 ---
-title: "Why a Velity archive memory can have no photo or video"
-description: "Read Published, Expired and Deleted labels, check whether a post originally had media and distinguish an unavailable file from a loading problem."
+title: "Why is a photo missing from my Velity archive?"
+description: "An expired story may still play, while a deleted one may show only a date. Check the status and see when to look for the original in your backup."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1224

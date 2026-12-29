@@ -1,6 +1,6 @@
 ---
-title: Why Velity notifications aren’t arriving
-description: "Troubleshoot missing Velity notifications. Check phone permissions, the main push switch, message categories and muted chats in order."
+title: "Why do I only get messages when I open Velity?"
+description: "Ask a friend to send one direct message and one group message. If only the direct message triggers an alert, check whether you muted the group."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1250

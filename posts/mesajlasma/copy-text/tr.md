@@ -1,6 +1,6 @@
 ---
-title: Nota verilen yanıtın metnini kopyala
-description: "Velity mesajı ya da not yanıtındaki metni panoya kopyala. Alıntıların hangi bölümünün geldiğini ve anket, konum, belge kartlarında ne yapacağını öğren."
+title: "Mesaj veya not yanıtı panoya nasıl kopyalanır?"
+description: "Notuna gelen yanıtı kopyaladığında ilk soru panoya eklenmez. Siparişi listeye geçirmeden önce yanıtı taslağa yapıştırıp ürün adını ve miktarını kontrol et."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1082

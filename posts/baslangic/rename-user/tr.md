@@ -1,6 +1,6 @@
 ---
-title: 14 günlük sınırı aşmadan kullanıcı adını değiştir
-description: "Velity’de kullanıcı adını 14 günlük değişiklik sınırına göre planla. Yeni yazımı doğrula, eski kullanıcı adının geçtiği bağlantıları güncelle."
+title: "Velity kullanıcı adı kaç kez değiştirilebilir?"
+description: "Kullanıcı adını 14 günde en fazla iki kez değiştirebilirsin. Geçici bir ad da bu hakkı kullanır. Yazım hatasını düzeltmek için bir değişiklik hakkı ayır."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1110

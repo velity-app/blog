@@ -1,6 +1,6 @@
 ---
-title: "How to find a Velity post you liked but forgot to save"
-description: "Retrace a post after your feed refreshes, check your comment history and turn a useful like into a bookmark for later."
+title: "How to find posts you liked on Velity"
+description: "Feed refreshed before you could save a video? Open “Posts I liked” in Your activity. If you only left a question, trace it through your comments."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1264

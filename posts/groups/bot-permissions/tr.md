@@ -1,6 +1,6 @@
 ---
-title: Bota yalnızca gereken izinleri ver
-description: "Velity’de grup botunun okuma, sabitleme, mesaj silme ve üye çıkarma izinlerini ayrı ayrı düzenle. Her botun erişimini sohbet ayarlarından doğrula."
+title: "Grup botunun mesaj ve üye izinleri nasıl ayarlanır?"
+description: "Takvim botun tüm mesajları okumadan da programı sabitleyebilir. Sohbet ayarlarında sabitleme, mesaj silme ve üye çıkarma izinlerini ayrı ayrı düzenle."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1193

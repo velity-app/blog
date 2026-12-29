@@ -1,6 +1,6 @@
 ---
-title: Review follow requests on a private account
-description: "Get Velity follow request alerts and review pending followers. Tell an incoming request apart from a new follower or an accepted request."
+title: "Where to find pending follow requests on Velity"
+description: "Cleared the alert on your phone? Open Follow requests in Notifications to check each profile and accept or dismiss requests to follow your private account."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1270

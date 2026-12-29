@@ -1,6 +1,6 @@
 ---
-title: Remove a member within your role
-description: "Remove a participant from a Velity group, understand admin and owner restrictions, and review invitation rules if someone rejoins."
+title: "How to remove someone from a group chat"
+description: "Admins can remove regular members. Only the owner can remove another admin. After a mistaken invitation, check who can add that person back."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1083

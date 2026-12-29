@@ -1,6 +1,6 @@
 ---
-title: What to do when Update Required keeps appearing
-description: "Resolve a Velity Update Required screen on iPhone or Android. Compare the store button and version label, then retry or document a loop."
+title: "Why does Velity keep asking me to update?"
+description: "If the App Store or Google Play only shows Open, launch Velity there and retry. Record the version labels if the update prompt returns."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1100

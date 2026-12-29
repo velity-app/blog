@@ -1,6 +1,6 @@
 ---
-title: Read your account status and restriction dates
-description: "Read Velity Account status, compare a warning with a publishing restriction and separate the end date from the appeal deadline."
+title: "When does my Velity posting restriction end?"
+description: "Check Account status to see whether a warning affects posts and stories. A restriction can end before the deadline to appeal the decision."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1171

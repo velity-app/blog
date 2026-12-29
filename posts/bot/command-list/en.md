@@ -1,6 +1,6 @@
 ---
-title: Inspect commands without a receiver
-description: "Inspect a Velity bot’s registered commands without starting another receiver. Compare the sorted names before and after a deployment."
+title: "Check a running bot’s commands with fetchCommands"
+description: "Take a list of registered commands before and after a release. Compare names as well as counts to spot a missing shortcut without starting a second receiver."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1115

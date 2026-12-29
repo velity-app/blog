@@ -32,9 +32,11 @@
         - change-vote
         - vote-count
         - end-poll
+        - feed-or-group-poll
     - title:
         en: Group bots
         tr: Grup botları
       posts:
         - add-bot
+        - choose-command
         - bot-permissions

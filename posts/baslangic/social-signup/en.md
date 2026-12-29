@@ -1,6 +1,6 @@
 ---
-title: Finish a Google or Apple sign-up
-description: "Sign up for Velity with Apple or Google. Recognize a new profile form, check the selected account and fix an unavailable sign-up button."
+title: "How to sign up for Velity with Google or Apple"
+description: "Seeing a registration form instead of your old posts? Check which Google or Apple account you chose before picking a new username and Velity password."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1050

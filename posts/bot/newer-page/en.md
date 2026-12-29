@@ -1,6 +1,6 @@
 ---
-title: Count messages after a reply target
-description: "Find Velity messages sent after a quoted update. Follow the forward cursor, recognize a full page and distinguish later activity from replies."
+title: "Count messages since a quoted message with after"
+description: "Reply to a handover note with /newer to count subsequent activity. See why a page of 20 results cannot tell you the full conversation total."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1295

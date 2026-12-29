@@ -1,6 +1,6 @@
 ---
-title: Tek bir mesajı bağlamıyla bildir
-description: "Velity’de tek bir mesajı çevresindeki konuşmayla birlikte şikâyet et. Nedeni seç, açıklamaya somut ayrıntıları yaz ve gönderimi doğrula."
+title: "Bir mesajı şikâyet edersem hangi mesajlar incelenir?"
+description: "Velity ekibi seçtiğin mesajın öncesindeki ve sonrasındaki en fazla onar görünür mesajı da inceleyebilir. Açıklamanda hangi yanıtların önemli olduğunu belirt."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1141

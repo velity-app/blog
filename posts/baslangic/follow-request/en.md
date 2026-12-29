@@ -1,6 +1,6 @@
 ---
-title: Follow a private profile
-description: "Send or cancel a follow request on Velity. See what Requested means on a private profile and check access after approval."
+title: "How to request access to a private profile"
+description: "Tap Follow on a private Velity profile to send a request. Requested means approval is pending. Tap it again if you want to cancel."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1160

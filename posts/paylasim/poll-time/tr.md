@@ -1,6 +1,6 @@
 ---
-title: "Velity anketi ne zaman başlar ve biter?"
-description: "Bir saatlik, 24 saatlik veya yedi günlük anket seç. İnceleme uzasa bile bitiş saatini gerçek yayın zamanına göre hesapla."
+title: "Velity’de akış anketi ne kadar süre açık kalır?"
+description: "Oylama süresi gönderi yayımlandığında başlar. 1 saat, 24 saat ve 7 gün arasından seçim yaparken inceleme süresinin kapanış saatine etkisini hesaba kat."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1084

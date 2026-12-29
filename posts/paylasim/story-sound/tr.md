@@ -1,6 +1,6 @@
 ---
-title: "Velity hikâyesinde müzik çıkartmasını gizleme ve müziği kaldırma"
-description: "Fotoğrafta parça çalmaya devam ederken çıkartmayı gizle veya eklenen müziği kaldırıp videonun kendi sesini ayrıca kontrol et."
+title: "Velity hikâyesinde müzik çıkartması nasıl gizlenir?"
+description: "“Gizli” seçeneğiyle çıkartma kaybolur ve parça çalmaya devam eder. “Müziği Kaldır” eklediğin parçayı siler. Videonun kendi sesini ayrıca ayarlayabilirsin."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1194

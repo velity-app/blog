@@ -1,6 +1,6 @@
 ---
-title: Validate a seat count
-description: "Validate an INTEGER option in a Node.js bot. Calculate tables for one to six guests and test fractions, negative numbers and oversized integers."
+title: "Set a valid range for an INTEGER command option"
+description: "Why does the SDK accept −3 guests? Check the party size in /seats before calculating tables and test what happens with 3.0 or a very large number."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1055

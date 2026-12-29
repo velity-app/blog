@@ -1,6 +1,6 @@
 ---
-title: Grubu duyuru kanalına dönüştür
-description: "Velity grubunda yalnızca yöneticilerin mesaj göndermesini sağla, programı sabitle ve davet ayarını değiştirmeden soru saatini aç."
+title: "Grup mesajlarını yalnızca yöneticilerle sınırlama"
+description: "Grup bilgisinde “Yalnız yöneticiler yazabilir” seçeneğini açıp duyuruyu sabitle. Üyelerin soru sorabilmesi için davet ayarını değiştirmeden yazma kısıtını kaldır."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1043

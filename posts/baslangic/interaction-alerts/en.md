@@ -1,6 +1,6 @@
 ---
-title: Manage alerts for likes, comments and mentions
-description: "Quiet Velity likes and comments without losing chat alerts. Compare Interactions with mention permissions before muting a busy post."
+title: "Can I mute like notifications and still get mentions?"
+description: "Velity groups likes, comments and mentions under Interactions. Turning off those alerts leaves your chat settings and who can mention you unchanged."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1280

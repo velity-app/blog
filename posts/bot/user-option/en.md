@@ -1,6 +1,6 @@
 ---
-title: Parse a user argument without a lookup
-description: "Read a USER argument in a Velity bot, handle an optional @ and distinguish a typed handle from the person who sent the command."
+title: "Read a username from /greet with getUser"
+description: "Ada types /greet @atlas. See what the USER option returns, which spellings fail validation and why the typed name cannot identify the sender."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1085

@@ -1,6 +1,6 @@
 ---
-title: Read percentages in a multiple-answer poll
-description: "Calculate the percentages in Velity group polls, count unique voters across options and explain why rounded results can total 99%."
+title: "How does Velity calculate group poll percentages?"
+description: "Three of four people picked Tuesday. Why does the poll show 50%? Count all six selections, then check the names to see how many seats to book."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1163

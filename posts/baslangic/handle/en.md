@@ -1,6 +1,6 @@
 ---
-title: Choose an available username
-description: "Choose a Velity username that passes the character check and is easy to share. See examples of invalid, taken and reserved names."
+title: "Velity username rules and examples"
+description: "Why does iz_foto pass the format check when iz.foto fails? Check the 3–30 character limit and find an alternative if your username is taken."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1020

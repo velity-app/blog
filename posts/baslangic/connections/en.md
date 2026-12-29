@@ -1,6 +1,6 @@
 ---
-title: Followers and Following in Velity explained
-description: "Compare your Velity Followers and Following lists. Find an account by handle and work out who qualifies for notes and invitations."
+title: "How to tell if someone follows you back on Velity"
+description: "Search for the same username in Followers and Following. The two lists can determine who sees your notes and who can invite you to a group."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1170

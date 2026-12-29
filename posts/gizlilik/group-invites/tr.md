@@ -1,6 +1,6 @@
 ---
-title: Gizlilik ayarları gruba eklemeyi nasıl etkiler?
-description: "Velity’de gizlilik nedeniyle gruba ekleme başarısızsa kimin kimi takip ettiğine, üye ekleme yetkisine ve kısmen tamamlanan işlemlere bak."
+title: "Gruba üye eklerken neden gizlilik uyarısı çıkıyor?"
+description: "Davet edeceğin kişi “Takip ettiklerim” seçeneğini kullanıyorsa seni takip etmesi gerekir. Ayrıca grupta kimlerin üye eklemeye yetkili olduğunu kontrol et."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1021

@@ -1,6 +1,6 @@
 ---
-title: Deliver a generated checklist
-description: "Generate a UTF-8 checklist in memory and attach it to a Velity bot message. Check line breaks, document type and non-English characters."
+title: "Send a text file from memory with a Node.js bot"
+description: "Build a shoot checklist in a Buffer, upload it and send checklist.txt in chat. Decide when to reuse the upload and when a new assignment needs a new file."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1455

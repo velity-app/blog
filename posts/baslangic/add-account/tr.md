@@ -1,6 +1,6 @@
 ---
-title: Telefona ikinci bir hesap ekle
-description: "Tek telefonda ikinci Velity hesabını ekle. Kayıtlı hesaba geçişte yeniden giriş istendiğinde ve paylaşım yapmadan önce hangi profilde olduğunu doğrula."
+title: "Aynı telefonda iki Velity hesabı nasıl kullanılır?"
+description: "Ayarlardan ikinci hesabını ekle. İki profilde de aynı fotoğraf varsa müşterine yanıt vermeden önce etkin kullanıcı adını kontrol et."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1080

@@ -1,6 +1,6 @@
 ---
-title: Convert decimal distances
-description: "Convert kilometres to miles in a Velity bot. Test decimal points, comma input, zero and rounding with the Node.js SDK’s NUMBER option."
+title: "Why does /miles accept 2.5 but reject 2,5?"
+description: "Test how a Velity bot reads decimal distances with getNumber. Reject negative values and round the result only after converting kilometres to miles."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1065

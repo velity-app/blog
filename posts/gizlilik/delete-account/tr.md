@@ -1,6 +1,6 @@
 ---
-title: Velity hesabını sildiğinde ne olur?
-description: "Velity hesabını silmeden önce gruplar, yerel mesajlar ve cihazlarda nelerin değişeceğini öğren. Yedi günlük kurtarma süresini kontrol et."
+title: "Velity hesabı nasıl silinir, onaydan sonra ne olur?"
+description: "Hesabın hemen gizlenir, cihazdaki gönderilmemiş mesajlar silinir. Onaydan önce gruplarını devret. Kalıcı silme yedi gün sonra başlar."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1201

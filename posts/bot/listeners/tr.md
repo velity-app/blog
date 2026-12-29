@@ -1,6 +1,6 @@
 ---
-title: Geçici dinleyiciyi kaldır
-description: "Velity mesaj dinleyicisini aynı fonksiyonla kaldır. İlk olaydan önce ve sonra listenerCount değerini kontrol et, yinelenen kurulumu dene."
+title: "Geçici mesaj dinleyicisini off ile kaldırma"
+description: "Mesajın içeriğini kaydetmeden bota ulaştığını doğrula. on() ile eklediğin işlevi off() çağrısına ver ve ikinci mesajda yeniden çalışmadığını kontrol et."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1435

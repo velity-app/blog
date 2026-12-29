@@ -1,6 +1,6 @@
 ---
-title: Turn a group into an announcement room
-description: "Use Velity’s admin-only posting switch for a group timetable, check what members see and reopen the chat for questions without changing invitations."
+title: "How to let only admins post in a group"
+description: "Pin the latest pickup time and restrict posting to admins. When it’s time for questions, reopen the chat without changing who can invite people."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1043

@@ -1,6 +1,6 @@
 ---
-title: Build an agenda with two buttons
-description: "Send a two-button Velity card with Node.js. Route taps by custom_id, translate labels safely and trace buttons that stop responding."
+title: "Handle button clicks on a Velity bot message"
+description: "Give /agenda separate buttons for time and location. Route each tap by custom_id so changing the label leaves the right reply attached."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1035

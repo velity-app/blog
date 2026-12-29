@@ -1,6 +1,6 @@
 ---
-title: "Velity hikâyesini paylaşmadan önce nasıl kontrol edersin?"
-description: "Düzenleyicide metni, kadrajı, çıkartmaları ve sesi denetle. Geri al ve Yinele ile yerleşimleri karşılaştırırken çalışmanı koru."
+title: "Hikâyeyi önizleme ve değişiklikleri geri alma"
+description: "Velity’de “Geri al” ve “Yinele” ile yazının iki farklı konumunu karşılaştır. Paylaşmadan önce yanıt alanına yakın yazıları ve videonun sesini kontrol et."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1154

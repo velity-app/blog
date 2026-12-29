@@ -1,6 +1,6 @@
 ---
-title: Ödünç telefonda Velity oturumunu kapat
-description: "Paylaşılan bir telefonda Velity oturumunu kapat, açık kalan hesabı kontrol et ve gerekirse ödünç telefonun oturumunu uzaktan sonlandır."
+title: "Başkasının telefonunda Velity oturumu nasıl kapatılır?"
+description: "Hesap değiştirince oturumun açık kalabilir. Her hesabından ayrı ayrı çık. Telefonu geri verdiysen son etkinlik saatine bakarak oturumunu bul."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1090

@@ -1,6 +1,6 @@
 ---
-title: Read a bounded history page
-description: "Count messages with attachments in the latest Velity history page. Check the denominator, handle short pages and distinguish messages from files."
+title: "Count media messages in a bot’s last 10 results"
+description: "A post with four photos is still one message. Use fetchMessages to count contributions with attachments and compare the result with the number of files."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1275

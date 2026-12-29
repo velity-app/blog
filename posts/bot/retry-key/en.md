@@ -1,6 +1,6 @@
 ---
-title: Keep a stable reply key on redelivery
-description: "Reuse a Velity bot send key when the same update returns. Separate delivery retries from two real commands and protect external ticket creation."
+title: "Avoid duplicate bot replies when an update is retried"
+description: "Derive an idempotencyKey from updateId for /ticket. Reuse it after a restart while letting a second request from the same person get its own reply."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1445

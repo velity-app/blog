@@ -1,6 +1,6 @@
 ---
-title: Answer a group mention in context
-description: "Respond to @mentions in a Velity group, target the right bot with /room@username and troubleshoot missing replies without broad read permissions."
+title: "Respond to @mentions and commands in a Velity group"
+description: "Let people ask for directions with /room@username. Use separate listeners for mentions and commands without reading every message in the group."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1045

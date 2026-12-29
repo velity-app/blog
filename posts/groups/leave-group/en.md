@@ -1,6 +1,6 @@
 ---
-title: Leave without closing a group
-description: "Leave a Velity group without closing it for everyone, handle a pending ownership transfer and choose a temporary mute if you plan to return."
+title: "How to leave a group and keep the chat open for others"
+description: "Group owners need to wait for a transfer to go through before leaving. If you only need a break, mute the chat for a week and keep your place."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1113

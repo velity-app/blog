@@ -1,6 +1,6 @@
 ---
-title: Review a message request privately
-description: "Review a Velity message request before accepting, check online and read receipt visibility and choose when to dismiss or block a sender."
+title: "Can someone see that I read their message request?"
+description: "While a request is pending, the sender can’t see your online status or read receipts through it. Check their username before you accept or dismiss it."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1022

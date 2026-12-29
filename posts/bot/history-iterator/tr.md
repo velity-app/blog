@@ -1,6 +1,6 @@
 ---
-title: İlk eşleşmede geçmiş taramasını durdur
-description: "Node.js ile Velity geçmişini gerektiğinde sayfa çekerek tara. İlk belgede dur, istekleri sınırla ve sonuç çıkmadığında kapsamı doğru yorumla."
+title: "Botla sohbet geçmişindeki en son belgeyi bulma"
+description: "En fazla 120 mesajı for await ile tara ve ilk belgede dur. Tarama sınırına ulaştığında kullanıcıya neden “Belge yok” dememen gerektiğini gör."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1305

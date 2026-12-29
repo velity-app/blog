@@ -1,6 +1,6 @@
 ---
-title: Bot sabitlemesini tek düzenleyiciyle sınırla
-description: "Velity botunun sabitleme komutunu tek düzenleyiciyle sınırla. Grup iznini, hedef mesajı ve desteklenen süreleri ayrı ayrı dene."
+title: "Botun mesaj sabitleme komutunu tek kişiye açma"
+description: "Gruptaki mesajı bir günlüğüne sabitlemeden önce komutu gönderen kişinin kimliğini kontrol et. İşlem reddedilirse botun yetkisini ayrıca incele."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1405

@@ -1,6 +1,6 @@
 ---
-title: Yeni özel sohbeti karşıla
-description: "Velity Node.js SDK ile yeni özel sohbeti chatStarted üzerinden karşıla. Mevcut sohbeti ayrı dene ve yinelenen tanıtım mesajlarını önle."
+title: "Botla ilk sohbette karşılama mesajı gönderme"
+description: "Her soruda aynı tanıtımı tekrarlamamak için chatStarted olayını dinle. Mesaj gelmezse olayın bota ulaşıp ulaşmadığını ve gönderim sonucunu kontrol et."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1175

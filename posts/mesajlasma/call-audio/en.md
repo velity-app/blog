@@ -1,6 +1,6 @@
 ---
-title: Troubleshoot one-way call audio
-description: "Troubleshoot one-way sound in a Velity call by checking the muted microphone indicator, earpiece, speaker and connection in order."
+title: "Why can I hear the caller but they can’t hear me?"
+description: "Take turns saying a word and compare what you heard. If the other person missed your word, check your microphone and their speaker or headset."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1262

@@ -1,6 +1,6 @@
 ---
-title: "How to rotate a Velity bot API key and restart the receiver"
-description: "Replace a lost or exposed key, update VELITY_BOT_TOKEN and verify the right bot responds without printing the credential."
+title: "How to replace a lost or exposed Velity bot API key"
+description: "Rotating the key immediately invalidates the old one. Update VELITY_BOT_TOKEN, restart the Node.js receiver and test a command without logging the key."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1555

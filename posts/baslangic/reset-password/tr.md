@@ -1,6 +1,6 @@
 ---
-title: Giriş ekranında unutulan parolayı sıfırla
-description: "Velity giriş ekranından unutulan parolanı sıfırla. Uzun sıfırlama kodunu veya beş haneli kodu doğru alana gir, yeni parolayla girişi doğrula."
+title: "Velity parolamı unuttum, nasıl sıfırlarım?"
+description: "Tek alan görüyorsan 43 karakterlik kodun tamamını kopyala. Beş kutu açıldıysa sıfırlama e-postasındaki rakamları baştaki sıfırı atlamadan gir."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1070

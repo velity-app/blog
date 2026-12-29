@@ -1,6 +1,6 @@
 ---
-title: Keep a conversation within reach
-description: "Pin a Velity conversation to your inbox, manage the ten-chat limit and unpin a finished project without removing the conversation."
+title: "How to pin a conversation to the top of Messages"
+description: "You can pin up to ten chats per account, including muted groups. Unpin a finished project to make room for a new one without losing the conversation."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1102

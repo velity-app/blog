@@ -1,6 +1,6 @@
 ---
-title: Bağlantının toparlanmasını izle
-description: "Node.js ile Velity botunun kopma ve yeniden bağlanma kayıtlarını oku. Bağlantı denemesini toparlanmadan ayır ve giriş hatasını kontrol et."
+title: "Velity botunun yeniden bağlandığını nasıl anlarsın?"
+description: "Günlükte Attempt 1 görmek bağlantının kurulduğunu kanıtlamaz. Bağlantı olaylarını izle ve bir deneme mesajıyla botun tekrar veri aldığını doğrula."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1425

@@ -1,6 +1,6 @@
 ---
-title: Bot gönderisi için fotoğraf hazırla
-description: "Velity botuyla herkese açık gönderiye fotoğraf yükle. Yükleme amacını ve yayın anahtarını belirle, tekrarda aynı ek kimliğini kullan."
+title: "Bot gönderisine fotoğraf ekleme ve 409 hatasını önleme"
+description: "Görseli gönderi için yüklerken purpose alanını post olarak ayarla. Yayın isteği zaman aşımına uğrarsa ilk ekin kimliğini neden koruman gerektiğini gör."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1505

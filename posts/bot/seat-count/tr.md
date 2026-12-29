@@ -1,6 +1,6 @@
 ---
-title: Koltuk sayısını doğrula
-description: "Node.js botunda INTEGER seçeneğini doğrula. Bir ila altı konuk için masa sayısını hesapla, kesirleri, negatif sayıları ve çok büyük girdileri sına."
+title: "Bot komutunda tam sayılara alt ve üst sınır koyma"
+description: "SDK neden −3 değerini kabul ediyor? /seats komutunda kişi sayısını 1 ile 6 arasında tut, ardından kaç masaya ihtiyaç olduğunu hesapla."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1055

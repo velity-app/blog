@@ -1,6 +1,6 @@
 ---
-title: "Velity’de video neden hâlâ işleniyor?"
-description: "Video gönderisini yeniden denemeden önce yükleme, tahmini işleme süresi ve devam eden yayın işlemi arasındaki farkı öğren."
+title: "Velity’de yüklemesi biten video neden hâlâ işleniyor?"
+description: "Tahmini süreyi aşan bir video hâlâ yayına hazırlanıyor olabilir. “Yayını durdur” seçeneği görünüyorsa Paylaş’a tekrar dokunman gerekmez."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1034

@@ -1,6 +1,6 @@
 ---
-title: "Velity gönderisini bir veya birden fazla sohbete iletme"
-description: "On konuşmaya kadar seçim yap, grup ve kullanıcı adını doğrula, gönderim kısmen başarısız olursa yalnızca eksik hedefleri tekrar dene."
+title: "Velity’de aynı gönderiyi birden fazla sohbete iletme"
+description: "“Sohbete gönder” ile profilinde paylaşım yapmadan en fazla on konuşma seçebilirsin. Gönderi bazı sohbetlere ulaşmadıysa yalnızca onlar için tekrar dene."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1324

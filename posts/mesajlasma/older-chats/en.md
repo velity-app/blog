@@ -1,6 +1,6 @@
 ---
-title: Find a conversation missing from search
-description: "Find an older Velity conversation by group name, username or last message. Understand loaded-chat results and when to search inside a thread."
+title: "Why can’t I find an old chat in Velity search?"
+description: "Scroll down in Messages to load older chats, then search by username or group name. For words missing from the latest preview, search inside the chat."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1012

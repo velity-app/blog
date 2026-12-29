@@ -1,6 +1,6 @@
 ---
-title: Ekibin uygun olduğu tüm saatleri bul
-description: "Velity’de çok cevaplı sohbet anketiyle uygun saatleri topla. En çok oy alan saatte gerekli kişilerin gerçekten katılabildiğini kontrol et."
+title: "Grup anketiyle ortak buluşma saati nasıl bulunur?"
+description: "En çok oyu alan saatte solist gelemiyorsa prova ne zaman yapılır? Çok cevaplı ankette her saat için oy verenlerin adlarını karşılaştır."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1143

@@ -1,6 +1,6 @@
 ---
-title: "Velity’de gönderi kaydetme ve kaydedilenleri bulma"
-description: "Yer imi düğmesini kullan, gönderiyi Hareketlerim bölümünden aç ve işin bittiğinde asıl gönderiyi silmeden kaydını kaldır."
+title: "Velity’de kaydettiğim gönderileri nerede bulabilirim?"
+description: "Hareketlerim bölümünde Kaydedilenler’i aç. Yer imi seni asıl gönderiye götürür. Yazar gönderiyi silerse içeriğe erişemeyebilirsin."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1254

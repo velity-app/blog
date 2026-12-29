@@ -1,6 +1,6 @@
 ---
-title: Grup etiketine yerinde yanıt ver
-description: "Velity grubunda bot etiketlerine yanıt ver, /room@username ile doğru botu seç ve tüm sohbeti okuma izni vermeden eksik yanıtları incele."
+title: "Grupta etiketlenen Velity botu nasıl yanıt verir?"
+description: "Birden fazla botun olduğu grupta /room@username ile doğru bota seslen. Tüm mesajları okuma izni vermeden etiketleri ve komutları ayrı ayrı işle."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1045

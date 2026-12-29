@@ -1,6 +1,6 @@
 ---
-title: Change your username within the 14-day limit
-description: "Plan a Velity username change within the two-change limit, check the new spelling and update links after moving to a project handle."
+title: "How often can you change your Velity username?"
+description: "Velity allows two username changes in 14 days. A temporary handle counts, so leave room to fix a typo and update old links once you’ve saved the new name."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1110

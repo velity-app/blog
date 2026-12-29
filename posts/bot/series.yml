@@ -22,6 +22,7 @@
         - quoted-options
         - option-errors
         - command-list
+        - test-commands
     - title:
         en: Menus and forms
         tr: Menüler ve formlar

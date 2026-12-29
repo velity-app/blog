@@ -1,6 +1,6 @@
 ---
-title: Remove a direct chat from your list
-description: "Hide a Velity direct chat from your list, check the confirmation wording and avoid leaving a group or expecting deletion for both people."
+title: "Does deleting a chat remove it for both people?"
+description: "Removing a direct chat from your list leaves the other person’s copy intact. A new message can bring the chat back without restoring your old messages."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1132

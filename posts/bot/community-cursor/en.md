@@ -1,6 +1,6 @@
 ---
-title: Continue a community query safely
-description: "Continue a Velity bot community feed with nextCursor. Keep filters aligned, recognize the last page and budget post and comment reads."
+title: "Load the next page of public bot posts"
+description: "Pass nextCursor into the second request for a digest. Keep the same filters and budget for comment pages before fetching every discussion."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1525

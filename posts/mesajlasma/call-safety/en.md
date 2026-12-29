@@ -1,6 +1,6 @@
 ---
-title: Stop unwanted contact during a call
-description: "End an unwanted Velity call, block the caller from Safety Options, verify the block and decide when to report the account separately."
+title: "How to block a caller and end a Velity call"
+description: "Use Safety Options to block the caller and end the call. Check your blocked list afterwards. To request a review, report the account separately."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1272

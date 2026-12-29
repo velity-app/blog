@@ -1,6 +1,6 @@
 ---
-title: Profiline portfolyo bağlantısı ekle
-description: "Velity profilindeki site bağlantısını ekle, değiştir veya kaldır. Kısaltılmış adresi kontrol et, portfolyonu ziyaretçi olarak açmayı dene."
+title: "Velity profiline site bağlantısı nasıl eklenir?"
+description: "Bağlantılar alanına portfolyonun herkese açık adresini ekle. Portfolyo hesabından çıkış yapıp profildeki kısa bağlantıyı bir ziyaretçi gibi dene."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1140

@@ -1,6 +1,6 @@
 ---
-title: "Yatay fotoğrafı dikey Velity hikâyesine nasıl sığdırırsın?"
-description: "9:16 hikâyede Sığdır ve Doldur seçeneklerini karşılaştır, kenarlarda kesilen yüzleri geri getir ve boş alanı açıklama için kullan."
+title: "Yatay fotoğrafı kırpmadan Velity hikâyesinde paylaşma"
+description: "Takım fotoğrafının kenarındaki oyuncular kesiliyorsa Sığdır’ı seç. Üstte ve altta kalan alana takım adını ve skoru yazabilirsin."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1124

@@ -1,6 +1,6 @@
 ---
-title: Google veya Apple ile kaydı tamamla
-description: "Apple veya Google ile Velity’ye kaydol. Doğru sağlayıcı hesabını seç, yeni profil formunu tanı ve kayıt düğmesi açılmazsa eksik alanı bul."
+title: "Google veya Apple ile Velity hesabı nasıl açılır?"
+description: "Eski gönderilerin yerine kayıt formu açıldıysa seçtiğin Google veya Apple hesabına bak. Yeni profil için kullanıcı adı ve ayrı bir Velity parolası seç."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1050

@@ -1,6 +1,6 @@
 ---
-title: Mesajların yanında saatleri göster
-description: "Velity’de mesaj saatlerini aç, gece yarısını aşan güncellemeleri tarihleriyle karşılaştır ve gönderim saatini düzenleme ya da okundu bilgisinden ayır."
+title: "Mesajların gönderildiği saat nasıl gösterilir?"
+description: "Sohbet ayarlarından mesaj saatlerini aç. Gece yarısında gelen duyuruları sıralamak için saatin yanı sıra “Dün” ve “Bugün” başlıklarına da bak."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1142

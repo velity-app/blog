@@ -1,6 +1,6 @@
 ---
-title: Yanlış sohbete giden mesajı geri çek
-description: "Velity’de yanlış sohbete giden mesajı herkesten geri al. Özel sohbet için süreyi, geri alma işaretini ve Benden sil işleminin etkisini öğren."
+title: "Velity’de gönderilen mesaj herkesten nasıl geri alınır?"
+description: "Bire bir sohbette gönderdiğin mesajı 24 saat içinde herkesten geri alabilirsin. “Benden sil” yalnızca senin kopyanı gizler. Geri alma işaretini kontrol et."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1072

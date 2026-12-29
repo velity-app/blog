@@ -1,6 +1,6 @@
 ---
-title: Velity’de çevrim içi durumunu gizle
-description: "Velity’de aktifliğini gizle ve görüldü bilgisini ayrı ayarla. Bekleyen bir istekte ve kabul edilmiş sohbette nelerin değiştiğini incele."
+title: "Velity’de çevrim içi durum nasıl gizlenir?"
+description: "Gizlilik ayarlarında “Aktifliğimi paylaş” seçeneğini kapat. Mesajı okuduğunu karşı tarafın bilmesini istiyorsan görüldü bilgisini açık bırakabilirsin."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1061

@@ -1,6 +1,6 @@
 ---
-title: Kısa sesli mesaj kaydet
-description: "Velity’de sesli mesaj kaydet ve gönder. Kaydın ne zaman başladığını, mikrofonu bırakınca ne olduğunu ve beş dakika sınırını öğren."
+title: "Velity’de sesli mesaj nasıl kaydedilir ve gönderilir?"
+description: "Mikrofona basılı tutup sayaç ilerleyince konuşmaya başla. Kaydı kilitlemediysen parmağını kaldırdığında mesaj gider. Beş dakika dolunca gönderim otomatik başlar."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1232

@@ -1,6 +1,6 @@
 ---
-title: Send the destination instead of your position
-description: "Send a café or venue in Velity without sharing your current position. Check the selected branch, map and share button before sending."
+title: "Share a meeting place without sending your own location"
+description: "Search by café name and district, then check the street and the Share button. Tapping a selected branch a second time can send the location."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1212

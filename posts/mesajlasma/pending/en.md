@@ -1,6 +1,6 @@
 ---
-title: Why a second message has to wait
-description: "Tell a pending Velity message request from a failed send, write a useful first introduction and know when the recipient must act."
+title: "Why can’t I send a second message in Velity?"
+description: "“Your request is pending” means the recipient needs to accept. See how this differs from a failed send and what to include in a first message."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1032

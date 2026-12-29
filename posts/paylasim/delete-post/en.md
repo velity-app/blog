@@ -1,6 +1,6 @@
 ---
-title: "How to delete your own Velity post from the feed"
-description: "Check the author, identify a saved post or repost and verify what remains in your profile and private archive after deletion."
+title: "How to delete a Velity post from your profile and feed"
+description: "Check the author before you delete a post or undo a repost. A private archive entry can remain after the original disappears from the feed."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1054

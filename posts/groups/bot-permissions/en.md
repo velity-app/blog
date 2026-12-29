@@ -1,6 +1,6 @@
 ---
-title: Grant just the bot permissions you need
-description: "Manage a Velity group bot’s reading, pinning, deletion and member-removal permissions, then verify what each bot can do in Chat settings."
+title: "Which permissions does your group bot need?"
+description: "A bot can pin a schedule without reading every message. Set pinning, message deletion and member removal separately in Chat settings."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1193

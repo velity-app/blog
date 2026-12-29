@@ -1,6 +1,6 @@
 ---
-title: Sign out of Velity on a lost phone
-description: "End a lost phone’s Velity session from another device. Choose between removing one session and revoking all others, then check each account."
+title: "How to sign out remotely if you lose your phone"
+description: "Find the lost phone by its last activity in Velity. If two devices look alike, sign out everywhere except the device you’re using. Repeat for each account."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1121

@@ -1,6 +1,6 @@
 ---
-title: Handle false and omitted flags separately
-description: "Handle an optional BOOLEAN in a Velity slash command. Keep false distinct from an omitted flag and test invalid input with Node.js."
+title: "How to handle an optional BOOLEAN in a bot command"
+description: "Compare /details with /details false and /details TRUE. Check validity before applying a default so an invalid value gets a useful reply."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1075

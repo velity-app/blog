@@ -1,6 +1,6 @@
 ---
-title: Restrict a bot pin to one organizer
-description: "Limit a Velity bot pin command to one organizer. Test group permissions, confirm the exact target and choose a supported duration."
+title: "Limit a bot’s pin command to one organizer"
+description: "Check the caller’s ID before pinning a group message for one day. Verify the bot’s moderation permission separately if the request fails."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1405

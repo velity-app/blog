@@ -1,6 +1,6 @@
 ---
-title: Name the invalid command fields
-description: "Report invalid command arguments by name in a Velity bot. Test missing integers, multiple errors and range limits before calculating an area."
+title: "Show which arguments failed in a Velity command"
+description: "Use CommandOptions.errors to tell a customer which label dimension to fix. Give a different hint when both numbers parse but one is out of range."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1105

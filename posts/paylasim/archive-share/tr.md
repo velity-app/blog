@@ -1,6 +1,6 @@
 ---
-title: "Velity’nin özel arşivinden bir anı nasıl paylaşılır?"
-description: "Arşivden çıkacak metni ve ilk medya bağlantısını incele, alıcıyı seç ve çok fotoğraflı gönderide yanlış görseli göndermeyi önle."
+title: "Velity’de “Anıyı paylaş” alıcıya ne gönderir?"
+description: "Arşivden paylaşırken gönderinin açıklamasıyla ilk fotoğrafın bağlantısı gidebilir. İkinci kareyi göndermek istiyorsan önce mesajı kontrol et."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1234

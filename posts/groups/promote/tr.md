@@ -1,6 +1,6 @@
 ---
-title: İkinci bir yönetici ata
-description: "Velity grubunda bir üyeye yöneticilik ver, hangi izinleri kazandığını kontrol et ve sahipliği değiştirmeden günlük işleri devret."
+title: "Bir grup üyesi nasıl yönetici yapılır?"
+description: "Yalnızca grup sahibi yönetici atayabilir. Üyeler listesinden seçtiğin kişi artık mesaj sabitleyebilir, davet kurallarını değiştirebilir ve üye çıkarabilir."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1063

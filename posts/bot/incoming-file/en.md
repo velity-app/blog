@@ -1,6 +1,6 @@
 ---
-title: Check an incoming attachment during delivery
-description: "Read an incoming Velity document during bot delivery. Find the first file, use the original event and avoid exposing temporary media links."
+title: "Find a document among incoming attachments in Node.js"
+description: "A photo may come before the file you need. Select the document by type and call getMedia while the message handler still has access."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1475

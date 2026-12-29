@@ -1,6 +1,6 @@
 ---
-title: Add a portfolio link to your profile
-description: "Add or replace your Velity profile link, understand the shortened website label and test that visitors can open your public portfolio."
+title: "How to add a website to your Velity profile"
+description: "Paste your published portfolio URL into Links. Velity shortens the label, so open it while signed out of your portfolio to check what visitors see."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1140

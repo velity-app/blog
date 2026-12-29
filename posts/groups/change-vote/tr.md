@@ -1,6 +1,6 @@
 ---
-title: Sohbet anketinde oy değiştir veya geri çek
-description: "Velity sohbet anketinde oyunu başka seçeneğe taşı veya geri çek. Çoklu cevapları kontrol et ve seçiminin neden kaybolduğunu araştır."
+title: "Sohbet anketinde oy nasıl değiştirilir veya geri alınır?"
+description: "Oyunu geri almak için seçili satıra tekrar dokun. Birden fazla yanıtı kabul eden ankette yeni bir vardiya seçtiğinde eski seçimin de geçerli kalır."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1153

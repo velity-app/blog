@@ -1,6 +1,6 @@
 ---
-title: "How to start or stop direct messages from a Velity bot"
-description: "Check what grants a bot permission to contact you, turn off direct messages and distinguish your choice from group permissions."
+title: "When can a Velity bot send me direct messages?"
+description: "Starting a bot or sending it your first direct message grants access. Use “Stop bot” in chat settings to turn off messages without affecting the group."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1575

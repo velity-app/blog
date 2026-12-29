@@ -1,6 +1,6 @@
 ---
-title: Çıkarılan grubun durumunu temizle
-description: "Velity botunun gruplara eklenip çıkarılmasını kanal kimlikleriyle izle. Yeniden başlatmanın sayıyı nasıl etkilediğini ve hangi kayıtların temizleneceğini gör."
+title: "Gruptan çıkarılan bot hangi kayıtları temizlemeli?"
+description: "Gruba eklenme ve gruptan çıkarılma olaylarını grup kimliğiyle izle. Bir grubun kayıtlarını silerken diğerinin zamanlanmış işlerini koru."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1195

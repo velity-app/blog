@@ -1,6 +1,6 @@
 ---
-title: Block private messages from one account
-description: "Block a Velity account, verify it in Blocked accounts and handle messages that are still visible in a group you both belong to."
+title: "What happens when you block someone on Velity?"
+description: "Blocking stops direct messages and follows. You’ll still see messages from the blocked account in shared groups and can report them individually."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1071

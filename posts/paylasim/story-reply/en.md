@@ -1,6 +1,6 @@
 ---
-title: "How to reply to a Velity story in chat"
-description: "Send a message about the right story frame, confirm delivery to the conversation and keep your question useful after the story expires."
+title: "Where does my Velity story reply go?"
+description: "Tap “Send a message” on the frame you’re asking about. Look for your reply in chat and include details that will make sense after the story expires."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1184

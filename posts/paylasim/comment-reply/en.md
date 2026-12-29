@@ -1,6 +1,6 @@
 ---
-title: "How to reply to a specific comment on Velity"
-description: "Choose the right reply target, correct a mistaken mention and find your response under the original discussion."
+title: "How to reply to the right person in a comment thread"
+description: "On Velity, Reply links your answer to a specific comment. Check the name above the keyboard and switch recipients if you picked the wrong question."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1274

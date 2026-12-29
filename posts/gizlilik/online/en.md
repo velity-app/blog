@@ -1,6 +1,6 @@
 ---
-title: Hide your online status in Velity
-description: "Hide Velity activity and decide whether to share read status. Check the difference in a pending request and an accepted conversation."
+title: "How to hide your online status and keep read receipts"
+description: "Turn off Share my activity in Velity’s privacy settings. Leave read receipts on if you still want friends to know when you’ve opened a message."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1061

@@ -1,6 +1,6 @@
 ---
-title: "How to free a Velity bot slot after deletion"
-description: "Read the bot capacity counter, distinguish a disabled service from a full account and verify deletion before creating a replacement."
+title: "Why is my Velity bot quota full after deletion?"
+description: "The API key stops working when you confirm deletion. Wait for the bot to disappear from the list and the counter to drop before creating another one."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1595

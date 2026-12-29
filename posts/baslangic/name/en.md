@@ -1,6 +1,6 @@
 ---
-title: Fix a rejected display name
-description: "Fix a rejected Velity display name with examples for accents, punctuation, numbers and emoji. Keep the same username while editing your byline."
+title: "Why won’t Velity save my display name?"
+description: "Studio 2026 passes the name check because it contains letters. You can keep accents and hyphens, move emoji to your bio and leave your username as it is."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1120

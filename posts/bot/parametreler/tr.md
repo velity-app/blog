@@ -1,6 +1,6 @@
 ---
-title: Birden çok kelimelik başlık al
-description: "Velity botunda çok kelimeli komut girdilerini al. Tırnakları, boşlukları ve eksik başlıkları bota bağlanmadan CommandOptions ile test et."
+title: "Bot komutu neden başlığın yalnızca ilk kelimesini alıyor?"
+description: "Son STRING alanıyla /title komutuna yazılan başlığın tamamını al. Tırnak içindeki boşlukları ve boş başlıkları bota bağlanmadan test et."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1025

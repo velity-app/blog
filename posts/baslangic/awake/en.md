@@ -1,6 +1,6 @@
 ---
-title: Keep the screen awake while reading a post
-description: "Keep the Velity screen awake while reading instructions. Test the switch with a static post and restore your usual timeout after use."
+title: "How to keep your screen on while reading in Velity"
+description: "Following a recipe with both hands busy? Turn on Keep screen awake in Appearance, then test it on a text post for longer than your usual screen timeout."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1230

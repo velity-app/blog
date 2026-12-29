@@ -1,6 +1,6 @@
 ---
-title: Benzer gruplara ayırt edici adlar ver
-description: "Velity’de grup adını, açıklamasını ve fotoğrafını düzenle. Küçük ekranda benzer sohbetleri ayırarak yanlış gruba dosya göndermeyi önle."
+title: "Grup adı, fotoğrafı ve açıklaması nasıl değiştirilir?"
+description: "Mesajlar listesinde iki grup aynı mı görünüyor? Ekip ve duyuru gruplarını küçük ekranda bile ayırt etmek için ad ve fotoğraf örneklerini karşılaştır."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1013

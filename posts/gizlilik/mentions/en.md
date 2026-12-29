@@ -1,6 +1,6 @@
 ---
-title: Control who can mention you
-description: "Set Velity mention permissions for collaborators, check the follow direction and decide when to change Interactions notifications instead."
+title: "How to limit who can mention you on Velity"
+description: "Allow mentions from people you follow and check which account will publish the post. A photographer’s studio and personal profiles need separate checks."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1031

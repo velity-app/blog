@@ -1,6 +1,6 @@
 ---
-title: "How to make Velity story text readable over photos and video"
-description: "Set the size, alignment and background of a story caption, then test it on the brightest and darkest frames of a clip."
+title: "Keeping story captions readable as the light changes"
+description: "A spotlight can wash out a white caption in a Velity story. Add a text background, align the lines and check the time and location on the brightest frame."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1134

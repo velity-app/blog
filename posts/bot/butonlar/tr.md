@@ -1,6 +1,6 @@
 ---
-title: İki düğmeli program kartı oluştur
-description: "Node.js ile Velity sohbetine iki düğmeli kart gönder. Dokunuşları custom_id ile yönlendir, etiketleri çevir ve çalışmayan düğmeleri incele."
+title: "Velity botunda mesaj düğmelerine nasıl yanıt verilir?"
+description: "Atölyenin saatini ve salonunu aynı kartta iki düğmeyle göster. Yanıtı custom_id ile seçerek düğme metnini çevirdiğinde de doğru bilgiyi gönder."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1035

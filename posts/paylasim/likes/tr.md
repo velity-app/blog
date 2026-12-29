@@ -1,6 +1,6 @@
 ---
-title: "Velity’de beğendiğin ama kaydetmediğin gönderiyi bulma"
-description: "Akış yenilendiğinde beğenilerinden gönderiye dön, yorum geçmişini kontrol et ve tekrar kullanacağın içeriği kaydet."
+title: "Velity’de beğendiğim gönderileri nasıl bulurum?"
+description: "Akış yenilenince kaybolan videoyu Hareketlerim’deki Beğendiğim gönderiler listesinde ara. Sadece soru yazdıysan Yorumlarım’dan gönderiye dönebilirsin."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1264

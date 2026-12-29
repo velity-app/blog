@@ -1,6 +1,6 @@
 ---
-title: Rezervasyondan önce oylamayı kapat
-description: "Velity sohbet anketini gönderen hesapla sonlandır, kapanış işaretini doğrula ve kesinleşen kararı gruba açık bir rezervasyon mesajıyla duyur."
+title: "Velity’de grup anketini kim sonlandırabilir?"
+description: "Anketi yalnızca gönderen kişi kapatabilir. Rezervasyondan önce “Anket Kapandı” işaretine bak ve iki mekâna da oy verenleri bir kez say."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1173

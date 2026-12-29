@@ -1,6 +1,6 @@
 ---
-title: Bulunduğun yer yerine hedefi gönder
-description: "Velity’de mevcut konumun yerine kafe veya buluşma yerini gönder. Doğru şubeyi, haritadaki noktayı ve paylaşma düğmesini kontrol et."
+title: "Kendi konumunu paylaşmadan buluşma yeri nasıl gönderilir?"
+description: "Kafeyi adı ve ilçesiyle ara. Seçili şubeye ikinci kez dokunmak konumu gönderebilir. Önce sokak adını ve Paylaş düğmesinde hangi yerin yazdığını kontrol et."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1212

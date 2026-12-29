@@ -1,6 +1,6 @@
 ---
-title: Grup sahipliğini bir üyeye teklif et
-description: "Velity grup sahipliğini başka bir üyeye teklif et, bir günlük kabul süresini takip et ve ayrılmadan önce devrin tamamlandığını doğrula."
+title: "Velity’de grup sahipliği başka bir üyeye nasıl devredilir?"
+description: "Seçtiğin üyenin teklifi kabul etmek için bir günü var. İkinci teklif ilkini geçersiz kılar. Ayrılmadan önce Sahip etiketinin kime geçtiğine bak."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1093

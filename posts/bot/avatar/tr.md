@@ -1,6 +1,6 @@
 ---
-title: PNG dosyasından bot fotoğrafı ayarla
-description: "Node.js ile Velity botunun profil fotoğrafını PNG dosyasından değiştir. Herkese açık profili güncellemeden önce çalışma dizinini ve 5 MiB sınırını doğrula."
+title: "Velity botunun profil fotoğrafını Node.js ile değiştirme"
+description: "PNG logonu setAvatar ile botun profiline yükle. Sohbet listesinde kenarlar kesiliyorsa simgenin çevresindeki boşluğu ayarlayıp tekrar dene."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1485

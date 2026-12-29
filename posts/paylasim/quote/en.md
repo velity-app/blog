@@ -1,6 +1,6 @@
 ---
-title: "How to quote a Velity post without losing your draft"
-description: "Add a source to existing text and photos, decline an unrelated quote and recover when the original post becomes unavailable."
+title: "How to add a quoted post to an existing Velity draft"
+description: "Keep your caption and photos when quoting an update. If the original becomes unavailable, remove the quote and revise any details that relied on it."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1304

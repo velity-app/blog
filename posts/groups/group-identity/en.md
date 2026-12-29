@@ -1,6 +1,6 @@
 ---
-title: Give similar groups distinct names
-description: "Rename a Velity group, edit its description and choose a photo that helps people distinguish staff and guest chats on a small screen."
+title: "How to change a group name, photo and description"
+description: "Two chats look identical in Messages? Put the team name first and choose a photo that stays recognizable even when the title gets cut off."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1013

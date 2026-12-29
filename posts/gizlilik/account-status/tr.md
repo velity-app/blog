@@ -1,6 +1,6 @@
 ---
-title: Hesap durumunu ve kısıtlama tarihlerini incele
-description: "Velity’de hesap durumunu oku, uyarı ile paylaşım kısıtlamasını karşılaştır. Kısıtlamanın bitişini son itiraz tarihinden ayır."
+title: "Velity’de paylaşım kısıtlaması ne zaman kalkar?"
+description: "Hesap Durumu bölümünde gönderi ve hikâye paylaşımını etkileyen bir karar olup olmadığına bak. Kısıtlama, itiraz süresi dolmadan bitebilir."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1171

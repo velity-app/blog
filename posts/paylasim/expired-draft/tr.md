@@ -1,6 +1,6 @@
 ---
-title: "Velity taslağında süresi dolan medya nasıl yenilenir?"
-description: "Yedi günlük süre uyarısında açıklamayı koru, eski yüklemeleri değiştir ve fotoğrafları metinde anlatılan sıraya geri getir."
+title: "Taslakta süresi dolan fotoğraf nasıl yenilenir?"
+description: "Velity taslağa yüklediğin dosyaları yedi gün saklar. Açıklamayı ve yeni fotoğrafları koruyarak süresi dolan görseli galeriden tekrar ekle."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1024

@@ -1,6 +1,6 @@
 ---
-title: "How to read Velity poll results and vote totals"
-description: "Recognize a recorded vote, interpret rounded percentages and tell a live lead from a final result in a Velity feed poll."
+title: "Why poll results can add up to 99% or 101%"
+description: "When six votes split evenly among three choices, Velity shows 33% for each. Check the vote counts and wait for the poll to close before naming a winner."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1094

@@ -1,6 +1,6 @@
 ---
-title: "Why you can’t save or share a Velity feed poll"
-description: "Fix blank rows, repeated answers and the 60-character limit, then check whether a photo or a missing question is blocking Share."
+title: "Why is Done or Share disabled on my feed poll?"
+description: "Velity treats “Park” and “park” as the same choice. Remove duplicate or empty rows, then check that your question is still above the poll."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1074

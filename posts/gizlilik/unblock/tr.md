@@ -1,6 +1,6 @@
 ---
-title: Eski sohbeti bulmadan bir hesabın engelini kaldır
-description: "Velity’de sohbeti açmadan engellenen kişiyi bul ve engeli kaldır. Kullanıcı adını, takip durumunu ve kalan gizlilik sınırlarını denetle."
+title: "Velity’de bir hesabın engeli nasıl kaldırılır?"
+description: "Eski sohbeti bulamıyorsan Gizlilik → Engellenen hesaplar yolunu izle. Gizli bir hesabın gönderilerini görmek için yeni bir takip isteği gerekebilir."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1081

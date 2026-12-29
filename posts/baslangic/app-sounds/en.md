@@ -1,6 +1,6 @@
 ---
-title: Turn off in-app sounds without muting alerts
-description: "Turn off Velity message and reaction sounds without disabling background notifications. Use a short test to identify the sound source."
+title: "Muting Velity’s sound effects while keeping alerts on"
+description: "Turn off In-App Sounds to silence effects while chatting. Compare a reply in an open chat with one on the lock screen to check that alerts still work."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1290

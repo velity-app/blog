@@ -1,6 +1,6 @@
 ---
-title: Clear group state on removal
-description: "Track Velity bot additions and removals with a Set of channel IDs. Understand why a restart changes the count and where to clean up group state."
+title: "What should a bot clear when it leaves a group?"
+description: "Track invitations and removals by group ID. Remove the bot from one of two groups and check which records and scheduled jobs should remain."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1195

@@ -1,6 +1,6 @@
 ---
-title: İzin nedeniyle başlamayan aramayı düzelt
-description: "iOS ve Android’de Velity mikrofon ve kamera izinlerini kontrol et. Sesli ve görüntülü aramayı ayrı dene ve alıcı gizliliği uyarısını ayırt et."
+title: "Velity’de görüntülü arama neden başlamıyor?"
+description: "iOS ve Android’de görüntülü arama için hem kamera hem mikrofon izni gerekir. Sesli arama çalışıyorsa önce kameraya erişimi kontrol et."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1252

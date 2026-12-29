@@ -1,6 +1,6 @@
 ---
-title: Gelen mesaj isteklerini sınırla
-description: "Velity’de mesaj isteği gönderebilen kişileri seç. Herkes, Takip ettiklerim ve Hiç kimse seçeneklerini kitap takası örneğiyle karşılaştır."
+title: "Velity’de mesaj istekleri nasıl kapatılır?"
+description: "Gizlilik ayarlarında “Hiç kimse” seçeneği yeni istekleri durdurur. Mevcut sohbetlerin açık kalabilir. İstersen yalnızca takip ettiklerine izin ver."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1011
@@ -25,6 +25,6 @@ Takas için beş kitabın var. Hafta sonu yeni okurlardan teklif almak, ardında
 
 ## Mevcut sohbet devam ediyorsa
 
-Geri takip etmediğin takipçi ilk grubun dışında kalır. Mevcut konuşma için istek filtresine güvenmeden önce sohbet denetimlerini incele.
+“Takip ettiklerim” seçiliyken seni takip eden ama senin takip etmediğin biri yeni istek gönderemez. Daha önce isteğini kabul ettiysen aynı sohbette yazışmaya devam edebilirsiniz.
 
 Önceden kabul ettiğin bir sohbette teslimatı konuşabilmen, ilk mesaj filtresini sınamak için uygun bir ölçü değildir. Tek kişiden gelen istenmeyen mesajlar için [engellemeye](/privacy/block/) bak. Yararlı bir sohbetin uyarıları fazlaysa diğer okurlara istekleri kapatmadan [o sohbeti sessize al](/messaging/mute/).

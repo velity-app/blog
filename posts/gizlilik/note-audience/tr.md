@@ -1,6 +1,6 @@
 ---
-title: Notların için hedef kitle seç
-description: "Velity’de 24 saatlik notunun hedef kitlesini seç. Takipçileri incele, ertesi gün de anlaşılacak bir not yaz ve plan değişirse notu kaldır."
+title: "Velity notlarımı kimler görebilir ve ne kadar süreyle?"
+description: "Notun 24 saat görünür. Duyuruyu takipçilerinle sınırla, buluşma yeri değişirse güncelle ve etkinlik bittiğinde kaldır."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1041

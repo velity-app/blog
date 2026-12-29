@@ -1,6 +1,6 @@
 ---
-title: Sign in when your email is already registered
-description: "Resolve “An account with this email already exists” in Velity. Identify the matching profile, choose a sign-in method and avoid a duplicate."
+title: "Velity says my email is already registered"
+description: "Find your old username on a previous device, sign in with the Apple or Google account you used before, or request a reset at your registered email."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1040

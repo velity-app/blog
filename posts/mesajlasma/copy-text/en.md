@@ -1,6 +1,6 @@
 ---
-title: Copy the words from a note reply
-description: "Copy text from a Velity message or note reply, verify what reaches the clipboard and handle document, poll and location cards."
+title: "How to copy a message or a reply to a note"
+description: "Copying a note reply puts just the answer on your clipboard. Paste it into a draft to check quantities and add the missing context before sharing."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1082

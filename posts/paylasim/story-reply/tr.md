@@ -1,6 +1,6 @@
 ---
-title: "Velity hikâyesine sohbetten nasıl yanıt verilir?"
-description: "Doğru hikâye karesinden mesaj gönder, sohbeti kontrol et ve hikâyenin süresi dolduktan sonra da anlaşılacak bir soru yaz."
+title: "Velity’de hikâyeye mesajla nasıl yanıt verilir?"
+description: "İlgili kare açıkken mesajını yaz ve sohbette kontrol et. Soruna yer veya etkinlik adı eklersen hikâyenin süresi dolunca da ne sorduğun anlaşılır."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1184

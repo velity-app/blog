@@ -1,6 +1,6 @@
 ---
-title: "Velity’de taslağını kaybetmeden gönderi alıntılama"
-description: "Mevcut metin ve fotoğraflarına kaynak ekle, ilgisiz bir alıntıyı reddet ve asıl gönderi erişime kapanırsa taslağını düzelt."
+title: "Velity’de mevcut taslağa gönderi alıntısı ekleme"
+description: "“Bu gönderiyi alıntıla” seçeneği taslağındaki metni ve fotoğrafları korur. Kaynak açılmıyorsa alıntıyı kaldırıp kalan metni düzenleyebilirsin."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1304

@@ -1,6 +1,6 @@
 ---
-title: Gruba katılım olayında bir kez selamla
-description: "Velity botunu gruba eklendiğinde tanıt. Tek bir groupAdded dinleyicisi seç, çift karşılamanın ve eksik izinlerin nedenini bul."
+title: "Velity botu gruba eklendiğinde kendini nasıl tanıtır?"
+description: "groupAdded ile botun katıldığı gruba kısa bir tanıtım gönder. Ardından yeni bir üye ekleyerek karşılama mesajının tekrarlanmadığını kontrol et."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1185

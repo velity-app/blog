@@ -1,6 +1,6 @@
 ---
-title: Route a single-choice menu
-description: "Send a single-choice venue menu from a Velity bot. Connect each option to directions and diagnose a selection that gets no reply."
+title: "Send directions from a single-choice bot menu"
+description: "Let visitors choose Park or Pier in /venue. Read values.choice to send the right meeting point even if you rename a menu label."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1125

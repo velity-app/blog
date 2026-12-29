@@ -1,6 +1,6 @@
 ---
-title: Compare two form fields
-description: "Compare departure and arrival fields in a Velity bot form. Test whitespace, case and Turkish dotted I before accepting a route."
+title: "Check two form fields together in a Velity bot"
+description: "Catch a route that starts and ends at the same stop. Trim spaces, compare Park with park and handle Turkish casing when the names contain İ or I."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1155

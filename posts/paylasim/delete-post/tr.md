@@ -1,6 +1,6 @@
 ---
-title: "Velity’de kendi gönderini akıştan silme"
-description: "Silmeden önce yazar hesabını kontrol et, kayıt ve yeniden paylaşımı ayırt et, ardından profilinde ve özel arşivinde ne kaldığına bak."
+title: "Gönderi nasıl silinir, arşivde ne kalır?"
+description: "Velity’de bir gönderiyi profilinden ve akıştan kaldırdıktan sonra özel arşivinde kaydını görebilirsin. Bu kayıt takipçilerine görünmez."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1054

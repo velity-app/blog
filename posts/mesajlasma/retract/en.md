@@ -1,6 +1,6 @@
 ---
-title: Retract a message sent to the wrong chat
-description: "Retract a Velity message for everyone within the direct chat time limit, check the removal marker and distinguish retraction from Delete for me."
+title: "How to retract a Velity message for everyone"
+description: "In a direct chat, you can retract your own message within 24 hours. “Delete for me” only hides your copy. Check the chat for the retraction notice."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1072

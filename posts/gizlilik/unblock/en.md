@@ -1,6 +1,6 @@
 ---
-title: Unblock an account without finding the old chat
-description: "Find and unblock a Velity account without opening its chat. Check the saved username, follow status and any remaining privacy limits."
+title: "How to unblock someone on Velity without the old chat"
+description: "Find the username under Privacy → Blocked accounts. After unblocking a private account, you may need to send a new follow request to see its posts."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1081

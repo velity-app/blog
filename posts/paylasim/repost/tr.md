@@ -1,6 +1,6 @@
 ---
-title: "Velity’de gönderi yeniden paylaşma ve repostu kaldırma"
-description: "Bazı gönderi ve Reels videolarında yeniden paylaşımın neden görünmediğini öğren, profilini kontrol et ve işlemi geri al."
+title: "Neden bazı gönderileri yeniden paylaşamıyorum?"
+description: "Velity’de açık bir hesabın gönderisi de sınırlı bir kitleye yönelik olabilir. Profilindeki Repost sekmesinden yeniden paylaşımı geri alabilirsin."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1314

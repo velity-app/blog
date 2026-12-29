@@ -8,6 +8,7 @@
       posts:
         - hesap
         - requests
+        - call-privacy
         - group-invites
         - mentions
         - note-audience

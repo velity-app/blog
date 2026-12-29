@@ -1,6 +1,6 @@
 ---
-title: "How to fix a Velity post that returned to drafts"
-description: "Recover a failed attachment, distinguish a missing confirmation from a rejected upload and retry without creating a second post."
+title: "How to retry a failed post without duplicates"
+description: "If Velity can’t confirm the result, retry the same submission. If the post returns to drafts, replace any flagged photo and tap Share again."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1044

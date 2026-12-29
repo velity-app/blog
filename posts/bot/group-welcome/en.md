@@ -1,6 +1,6 @@
 ---
-title: Greet a group exactly once per join event
-description: "Introduce a Velity bot when it joins a group. Pick one groupAdded listener and diagnose duplicate greetings and missing permissions."
+title: "Introduce a Velity bot when it joins a group"
+description: "Use groupAdded to greet the group when the bot arrives. Invite another member to check that the bot stays quiet as people join."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1185

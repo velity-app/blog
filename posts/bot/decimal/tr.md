@@ -1,6 +1,6 @@
 ---
-title: Ondalıklı mesafeleri dönüştür
-description: "Velity botunda kilometreyi mile çevir. Node.js SDK’sının NUMBER seçeneğinde ondalık nokta, virgül, sıfır ve yuvarlama davranışını dene."
+title: "Bot komutunda ondalık sayılar nasıl okunur?"
+description: "/miles komutunda 2,5 ile 2.5 girdilerini karşılaştır. Virgülü silmenin mesafeyi nasıl değiştirdiğini gör ve sonucu mile çevirdikten sonra yuvarla."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1065

@@ -1,6 +1,6 @@
 ---
-title: Add a second account on one phone
-description: "Add or switch Velity accounts on one phone, handle a sign-in prompt for a saved account and verify which profile will publish a post."
+title: "How to switch between Velity accounts on one phone"
+description: "Add a second profile in Settings and check the active username before replying. If a saved account asks you to sign in again, use its own inbox."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1080

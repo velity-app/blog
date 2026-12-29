@@ -1,6 +1,6 @@
 ---
-title: Tekrarlanan katılım yanıtını yönet
-description: "Velity botunda tekrarlanan katılım dokunuşlarını yönet. Aynı kartta iki katılımcıyı dene ve birden fazla kart için kalıcı kayıt anahtarı tasarla."
+title: "Katıl düğmesine iki kez basılınca çift kaydı önleme"
+description: "Aynı kişinin aynı karta ikinci dokunuşunu sohbet, mesaj ve kullanıcı kimlikleriyle tanı. Bot yeniden başladığında kayıtların neden kaybolduğunu gör."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1165

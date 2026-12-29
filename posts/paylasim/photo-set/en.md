@@ -1,6 +1,6 @@
 ---
-title: "How to order up to four photos in one Velity post"
-description: "Plan a four-frame tutorial, move photos left or right before posting and fix duplicate files or missing space in a draft."
+title: "Can I change the order of photos before posting?"
+description: "Velity lets you add up to four photos. Use the preview arrows to change their order and check for duplicate files if a selection fails."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1014

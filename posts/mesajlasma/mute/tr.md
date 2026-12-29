@@ -1,6 +1,6 @@
 ---
-title: Tek bir grubu gece boyunca sessize al
-description: "Velity’de tek grubu bir saat, gece boyunca veya süresiz sessize al. Bildirimleri erken aç ve tüm sohbetler sessizse genel ayarları kontrol et."
+title: "Diğer bildirimleri kapatmadan bir grubu sessize alma"
+description: "Grubu 23.00’te sekiz saatliğine sessize alırsan bildirimler sabah 07.00 civarında geri gelir. İstersen süre dolmadan sohbet ayarlarından tekrar açabilirsin."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1112

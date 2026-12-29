@@ -1,6 +1,6 @@
 ---
-title: Grup sınırına yaklaşırken davetleri planla
-description: "Velity’de 1.000 kişilik grup sınırını hesapla. Yeni grupta kendini de say ve eş zamanlı davetlerde seçim ekranı dolarsa kalan yerleri kontrol et."
+title: "Velity grupları en fazla kaç kişilik olabilir?"
+description: "Grup sahibi de 1.000 kişilik sınıra dahil. 997 üyeli grupta üç boş yer var ama üç kişiyi seçmek onlara yer ayırmaz. Diğer yöneticilerle davetleri planla."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1033

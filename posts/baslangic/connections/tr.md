@@ -1,6 +1,6 @@
 ---
-title: Takipçi ve Takip listeleri arasındaki fark
-description: "Velity’de Takipçi ve Takip listelerini karşılaştır. Kullanıcı adını ara, notlarını kimin görebileceğini ve seni kimin gruba ekleyebileceğini belirle."
+title: "Velity’de karşılıklı takip nasıl anlaşılır?"
+description: "Aynı kullanıcı adını Takipçi ve Takip listelerinde ara. Notlarını kimlerin göreceği ve seni kimlerin gruba ekleyebileceği bu iki listeye göre değişebilir."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1170

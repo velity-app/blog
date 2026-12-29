@@ -1,6 +1,6 @@
 ---
-title: Giriş koduyla iki aşamalı doğrulamayı tamamla
-description: "Velity’de iki aşamalı doğrulamayı beş haneli giriş koduyla tamamla. Gizlenmiş adresi kontrol et, kodu yeniden iste veya doğru hesaba dön."
+title: "Velity beş haneli giriş kodunu neden kabul etmiyor?"
+description: "Parola sıfırlama kodu da beş haneli olabilir. İki aşamalı doğrulama için e-postanın konusunu ve alıcı adresini kontrol ederek giriş kodunu bul."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1060

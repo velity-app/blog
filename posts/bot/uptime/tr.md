@@ -1,6 +1,6 @@
 ---
-title: Dinleyici çalışma süresini saniye olarak göster
-description: "Velity botunun hazır kaldığı süreyi saniye olarak göster. İki ölçümü karşılaştır, yuvarlamayı dene ve bağlantı süresini süreç yaşından ayır."
+title: "Saatlerdir çalışan bot neden birkaç saniye gösteriyor?"
+description: "/uptime komutunda botun hazır olduğu süreyi saniyeye çevir. Node.js sürecinin başlangıcıyla karşılaştırıp yeniden bağlantının etkisini incele."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1415

@@ -1,6 +1,6 @@
 ---
-title: Yazışmayı açık tutup davetleri sınırla
-description: "Velity’de gruba üye eklemeyi yöneticilerle sınırla, yazışmayı açık tut ve davet engelinin gruptan mı kişisel gizlilikten mi kaynaklandığını ayırt et."
+title: "Velity grubuna kimler üye ekleyebilir?"
+description: "Öğrenciler mesaj göndermeye devam ederken sınıfa yeni üye ekleme yetkisini yöneticilerle sınırla. Bir öğrenci eklenemiyorsa davet tercihlerini kontrol et."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1053

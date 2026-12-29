@@ -1,6 +1,6 @@
 ---
-title: "Velity’nin okuyamadığı bulut fotoğrafı nasıl düzeltilir?"
-description: "Tam dosyanın telefonda açıldığını doğrula, fotoğraf iznini kontrol et ve açıklamanı kaybetmeden okunamayan eki değiştir."
+title: "Galerideki fotoğrafta “Dosya okunamadı” hatası"
+description: "Telefonda yalnızca önizleme varsa fotoğrafın aslını buluttan indir. Velity’ye sınırlı erişim verdiysen fotoğrafın izin verilenler arasında olduğunu doğrula."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1374

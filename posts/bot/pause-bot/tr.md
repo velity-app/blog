@@ -1,6 +1,6 @@
 ---
-title: "Velity botu ne zaman duraklatılır ve nasıl yeniden başlatılır?"
-description: "Dinleyiciyi yeniden başlatma ile botu duraklatmayı karşılaştır, silinecek olayları hesaba kat ve yeni API anahtarıyla hizmeti aç."
+title: "Güncelleme için Velity botunu duraklatmak gerekir mi?"
+description: "Botu duraklatmak bekleyen olayları siler ve yeni API anahtarı gerektirir. Rutin güncellemelerde dinleyiciyi geçerli anahtarla yeniden başlatabilirsin."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1565

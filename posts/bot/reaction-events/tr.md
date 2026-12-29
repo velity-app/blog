@@ -1,6 +1,6 @@
 ---
-title: Tepki ekleme ile kaldırmayı ayır
-description: "Velity botunda başparmak tepkisinin eklenip kaldırılmasını izle. İki kullanıcıyla dene, emojileri süz ve tekrarlanan olayı iki kez sayma."
+title: "Bot bir emoji tepkisinin geri alındığını nasıl anlar?"
+description: "İki kişi aynı mesaja onay verdiğinde biri tepkisini geri çekerse ne olur? reaction_update olayındaki added alanından işlemin yönünü belirle."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1235

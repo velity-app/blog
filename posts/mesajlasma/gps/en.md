@@ -1,6 +1,6 @@
 ---
-title: Share your current coordinates
-description: "Share your current GPS point in Velity, interpret the accuracy in metres and check the pin before sending a meeting location."
+title: "How accurate is the location you share in Velity?"
+description: "If two gates are 40 metres apart and your GPS shows ±60 m, refresh your location and add a landmark. Send a new pin if you move."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1202

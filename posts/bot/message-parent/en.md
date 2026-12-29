@@ -1,6 +1,6 @@
 ---
-title: Resolve a visible reply parent
-description: "Resolve the original message behind a Velity reply. Distinguish an unquoted command, a successful fetch and an unavailable target."
+title: "Find the original message behind a bot command"
+description: "Use replyToMessageId and fetchReference to check what /parent replies to. Distinguish a command sent on its own from an inaccessible original message."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1345

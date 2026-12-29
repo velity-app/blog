@@ -1,6 +1,6 @@
 ---
-title: Check whether history reused an object
-description: "Test object identity in the Velity Node.js message cache. Compare get and fetch, preserve a revision and avoid trusting stale history."
+title: "Why did a cached message change after a second fetch?"
+description: "Compare two JavaScript references to the same Velity message. Save the revision number separately to detect edits when the SDK reuses an object."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1365

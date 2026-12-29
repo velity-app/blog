@@ -1,6 +1,6 @@
 ---
-title: Gruba varsayılan erişimle bot ekle
-description: "Mevcut Velity grubuna bot ekle, eğik çizgiyle doğru komutu seç ve botun mesaj okuma iznini genişletmeden önce yanıtını dene."
+title: "Velity grubuna bot nasıl eklenir ve ilk komut nasıl denenir?"
+description: "Botu kullanıcı adıyla ekleyip “/” yazarak komut listesini aç. Varsayılan izinlerle bot kendisine yöneltilen komutları, etiketleri ve yanıtları alır."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1183

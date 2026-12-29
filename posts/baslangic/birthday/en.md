@@ -1,6 +1,6 @@
 ---
-title: Why Velity won’t accept your date of birth
-description: "Fix a date of birth that Velity won’t accept, check leap days and understand when the minimum registration age of 13 is reached."
+title: "How old do you have to be to join Velity?"
+description: "You can sign up on your 13th birthday. Velity checks the date in UTC, so the age on your screen may take a few hours to change after midnight."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1030

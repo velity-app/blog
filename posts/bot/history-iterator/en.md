@@ -1,6 +1,6 @@
 ---
-title: Stop a lazy scan at the first match
-description: "Find the most recent document in Velity with a lazy Node.js history iterator. Bound requests, stop at the first file and interpret a miss."
+title: "Find the latest document with a bounded chat search"
+description: "Walk through up to 120 messages with a Node.js async iterator. Stop at the first document and tell a partial search from an exhausted history."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1305

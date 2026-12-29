@@ -1,6 +1,6 @@
 ---
-title: "Bağlantı kesilince bekleyen Velity hikâyesi nasıl tamamlanır?"
-description: "İlk yayını aynı hesapta bul, yeniden dene ve onayı yarım kalan bir hikâyeyi açılamayan fotoğraftan ayırt et."
+title: "Velity’de yarım kalan hikâye nasıl yayımlanır?"
+description: "Bağlantı kesildiğinde video Velity’ye ulaşmış olabilir. Aynı cihaz ve hesapta hikâye düzenleyicisini açıp klibi yeniden seçmeden yayını tamamlamayı dene."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1164

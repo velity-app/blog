@@ -1,6 +1,6 @@
 ---
-title: Bir önceki mesaj sayfasını getir
-description: "Velity mesajlarında before ve en eski kimlikle geriye doğru sayfala. Beş satırlık örnekle tekrarlanan sonuçların nedenini bul."
+title: "Sohbet geçmişinde önceki beş mesajı getirme"
+description: "İlk sayfadaki en eski mesajın kimliğini before alanına ver. İki sorgu arasında yeni mesaj gelse bile aynı kayıtları tekrar almadığını kontrol et."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1285

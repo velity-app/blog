@@ -1,6 +1,6 @@
 ---
-title: Yardım eklerken mevcut komutları koru
-description: "Velity botunda /ping komutunu koruyarak /help ekle. Yardım metnini komut listesinden üret ve menüde görünüp yanıt vermeyen komutları düzelt."
+title: "Velity botuna /ping komutunu silmeden /help ekle"
+description: "Komut menüsünü ve yardım metnini aynı listeden oluştur. Menüde göründüğü hâlde yanıt vermeyen /room komutu için eksik kodu tamamla."
 date: 2026-12-28
 updated: 2026-12-29
 order: 11

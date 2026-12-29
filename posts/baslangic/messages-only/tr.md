@@ -1,6 +1,6 @@
 ---
-title: Sadece mesaj ve grup bildirimlerini açık tut
-description: "Velity’de özel mesaj ve grup uyarılarını korurken beğeni, takip isteği ve önerileri kapat. Hareketli tek grubu ayrıca sessize al."
+title: "Velity’de yalnızca mesaj bildirimi nasıl alınır?"
+description: "“Mesajlar ve Sohbetler” açıkken beğeni, takip isteği ve öneri bildirimlerini kapat. Yoğun bir grubu diğer sohbetleri etkilemeden sessize alabilirsin."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1260

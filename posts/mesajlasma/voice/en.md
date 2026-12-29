@@ -1,6 +1,6 @@
 ---
-title: Record a short voice message
-description: "Record and send a Velity voice message, recognize when recording starts and avoid an unexpected send at the five-minute limit."
+title: "How to record and send a voice message in Velity"
+description: "Hold the microphone until the timer starts, then speak. Release to send an unlocked recording. At five minutes, Velity sends it automatically."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1232

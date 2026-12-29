@@ -1,6 +1,6 @@
 ---
-title: Beğeni, yorum ve etiket bildirimlerini yönet
-description: "Velity’de sohbet uyarılarını koruyarak beğeni ve yorum bildirimlerini azalt. Etkileşim ayarının etiketleme izninden farkını incele."
+title: "Beğeni ve etiket bildirimleri ayrı ayrı kapanır mı?"
+description: "Velity’de Etkileşimler ayarı beğeni, yorum ve bahsetme bildirimlerini birlikte kapatır. Sohbet bildirimlerin ve etiketleme izinlerin aynı kalır."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1280

@@ -1,6 +1,6 @@
 ---
-title: Oluşturulan kontrol listesini gönder
-description: "Bellekte UTF-8 kontrol listesi oluşturup Velity bot mesajına ekle. Satır sonlarını, belge türünü ve Türkçe karakterleri kontrol et."
+title: "Node.js botuyla diske yazmadan metin dosyası gönderme"
+description: "Çekim listesini Buffer ile bellekte oluştur ve checklist.txt olarak sohbete gönder. Aynı gönderimi tekrarlarken hangi bilgileri saklaman gerektiğini gör."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1455

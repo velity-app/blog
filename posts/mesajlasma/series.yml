@@ -8,6 +8,7 @@
       posts:
         - sohbette-arama
         - older-chats
+        - notes
         - accept-request
         - pending
         - retry-send

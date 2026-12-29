@@ -1,6 +1,6 @@
 ---
-title: Gönderenin kendi eklerini bul
-description: "Velity komutunu gönderen kişinin ekli mesajlarını bul. authorId ve hasMedia filtrelerini birleştir, iki hesabı karşılaştır ve 50 satırlık sonucu yorumla."
+title: "Botla yalnızca kendi gönderdiğin ekleri bulma"
+description: "/mine komutunda gönderenin kimliğini authorId filtresine ver. hasMedia ile ekli mesajları bul ve iki dosyanın neden tek sonuç sayılabildiğini gör."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1325

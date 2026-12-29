@@ -1,6 +1,6 @@
 ---
-title: Change or withdraw a chat vote
-description: "Move or withdraw your vote in a Velity chat poll, check multiple answers and diagnose a choice that disappears after tapping."
+title: "How to change or withdraw your vote in a chat poll"
+description: "Tap your current choice again to withdraw it. In a poll that allows multiple answers, picking a new shift can leave you signed up for both."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1153

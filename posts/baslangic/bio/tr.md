@@ -1,6 +1,6 @@
 ---
-title: Üç satırda anlaşılır bir profil biyografisi yaz
-description: "Velity biyografini üç satırlık önizlemeye göre yaz. 300 karakterlik alanı kullanarak belirsiz bir tanıtımı net bir davete dönüştür."
+title: "Velity biyografisinin ilk üç satırına ne yazmalı?"
+description: "Biyografin 300 karaktere kadar çıkabilir. İzmir’deki bir fotoğraf yürüyüşü örneğinde buluşma yerini ve katılım koşullarını üç satırlık önizlemeye sığdır."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1130

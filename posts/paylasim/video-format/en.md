@@ -1,6 +1,6 @@
 ---
-title: "How to export a compatible MP4 for Velity"
-description: "Fix a video preparation error with a short H.264 and AAC test export, then check resolution, duration and playback before posting."
+title: "MP4 export settings for Velity videos"
+description: "Test ten seconds of footage with H.264 video and AAC audio. Preview a 1080p copy in Velity before converting an entire 4K recording."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1384

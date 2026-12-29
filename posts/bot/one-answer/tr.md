@@ -1,6 +1,6 @@
 ---
-title: Teslimi durdurmadan tek yanıt bekle
-description: "Velity botunda olay akışını durdurmadan tek özel yanıt al. Göndereni süz, 30 saniyelik süreyi dene ve çakışan soruları önle."
+title: "Bot diğer mesajları işlerken tek bir yanıt bekleme"
+description: "Özel sohbette /ask komutunu gönderen kişiye 30 saniye ver. createMessageCollector ile ilk yanıtı al ve arkasından gelen teşekkür mesajını atla."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1375

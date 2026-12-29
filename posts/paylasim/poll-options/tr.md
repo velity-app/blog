@@ -1,6 +1,6 @@
 ---
-title: "Velity akış anketini neden kaydedemiyorum?"
-description: "Boş satırları, tekrarlanan yanıtları ve 60 karakter sınırını kontrol et. Eksik soru ya da medya eki paylaşımı engelliyorsa düzelt."
+title: "Ankette “Tamam” veya “Paylaş” neden etkinleşmiyor?"
+description: "Velity “Park” ve “park” yanıtlarını aynı seçenek sayar. Boş ve tekrarlanan satırları kaldır. Taslağa dönünce sorunun hâlâ yazılı olduğunu kontrol et."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1074

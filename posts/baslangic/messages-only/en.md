@@ -1,6 +1,6 @@
 ---
-title: Keep chat notifications and silence other alerts
-description: "Keep direct and group message alerts in Velity while pausing likes, follow requests and suggestions. Silence one busy group separately."
+title: "How to get only chat notifications on Velity"
+description: "Keep Messages and Chats on while you pause alerts for likes, follow requests and suggestions. You can mute a busy group and still hear from other chats."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1260

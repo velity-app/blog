@@ -1,6 +1,6 @@
 ---
-title: Cancel account deletion within seven days
-description: "Cancel a pending Velity account deletion before the recovery deadline. Enter the current password and check that your profile actually reopens."
+title: "How to cancel a pending Velity account deletion"
+description: "On the device you used to request deletion, enter your Velity password and confirm cancellation before the exact time shown on the recovery screen."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1211

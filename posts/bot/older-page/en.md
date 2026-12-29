@@ -1,6 +1,6 @@
 ---
-title: Fetch the next older page
-description: "Page backwards through Velity messages using before and the oldest ID. Work through a five-row example and detect overlapping results."
+title: "Load older chat messages with the before cursor"
+description: "Fetch five messages, save the oldest ID and use it for the next page. Check for overlap when someone sends a new message between requests."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1285

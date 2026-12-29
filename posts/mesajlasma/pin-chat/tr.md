@@ -1,6 +1,6 @@
 ---
-title: Bir sohbeti kolay erişimde tut
-description: "Velity’de konuşmayı mesaj listesinin başına sabitle, on sohbetlik sınırı yönet ve proje bitince mesajları silmeden sabitlemeyi kaldır."
+title: "Bir sohbeti mesaj listesinin başına nasıl sabitlersin?"
+description: "Her hesapta en fazla 10 sohbet sabitleyebilirsin. Sessize aldığın gruplar da bu sayıya dahil. Yer açmak için bir sohbeti silmeden sabitlemesini kaldır."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1102

@@ -1,6 +1,6 @@
 ---
-title: "When to pause a Velity bot and how to resume it"
-description: "Choose between restarting a receiver and pausing a bot, account for discarded events and restore service with a fresh API key."
+title: "Should you pause your Velity bot for an update?"
+description: "Pausing clears pending events and requires a new API key. For routine updates, call stop() and restart the receiver with its existing valid key."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1565

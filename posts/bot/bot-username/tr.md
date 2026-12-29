@@ -1,6 +1,6 @@
 ---
-title: "Velity botuna herkese açık kullanıcı adı nasıl seçilir?"
-description: "Kullanıcı adı kurallarını kontrol et, açıklama yaz, profil bağlantılarını doğrula ve botu oluşturmadan önce herkese açık kimliğini incele."
+title: "Velity botları için kullanıcı adı kuralları ve örnekleri"
+description: "Görünen ad “Çınar Atölye Programı” olabilir. Kullanıcı adı için küçük a–z harfleri, rakamlar ve alt çizgiyle 3–30 karakterlik bir ad seç."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1585

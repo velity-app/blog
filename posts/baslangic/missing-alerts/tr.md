@@ -1,6 +1,6 @@
 ---
-title: Velity bildirimleri neden gelmiyor?
-description: "Velity bildirimleri gelmiyorsa telefon iznini, ana bildirim ayarını, mesaj kategorisini ve sessize alınmış sohbetleri sırayla kontrol et."
+title: "Velity kapalıyken neden mesaj bildirimi gelmiyor?"
+description: "Bir arkadaşından hem özel sohbete hem gruba mesaj göndermesini iste. Yalnızca özel mesajın bildirimi gelirse grubu sessize alıp almadığına bak."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1250

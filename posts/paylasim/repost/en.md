@@ -1,6 +1,6 @@
 ---
-title: "How to repost and undo a repost on Velity"
-description: "Check why the repost action is available on some posts and Reels, confirm a repost on your profile and undo it if plans change."
+title: "Why is the Repost option missing on Velity?"
+description: "The author’s privacy settings and the audience for each post affect whether Repost appears. Check your profile to confirm a repost or undo it."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1314

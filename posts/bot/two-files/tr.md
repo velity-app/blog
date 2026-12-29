@@ -1,6 +1,6 @@
 ---
-title: İki farklı dosyayı birlikte gönder
-description: "Tek Velity mesajında iki farklı ek gönder. Yükleme sırasını koru ve yüklemelerden biri başarısız olursa eksik paket göndermeyi önle."
+title: "Botla tek mesajda iki dosya nasıl gönderilir?"
+description: "Salon ve saat bilgisini ayrı dosyalara yaz. İki yükleme de bitince ekleri birlikte gönder ve ikinci yükleme başarısız olursa eksik mesajı önle."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1465

@@ -1,6 +1,6 @@
 ---
-title: "How to permanently delete a Velity archive memory"
-description: "Distinguish filtering from permanent deletion, check duplicate-looking stories and confirm that only the intended memory was removed."
+title: "What happens when you delete a Velity archive memory?"
+description: "Deleting a memory can permanently remove a post and its media even while it’s live. To see only expired stories, use the archive filter instead."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1244

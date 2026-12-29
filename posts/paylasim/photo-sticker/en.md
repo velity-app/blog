@@ -1,6 +1,6 @@
 ---
-title: "How to add a photo sticker to a Velity story"
-description: "Show a close-up over a wider photo, keep the original intact and fix a sticker that hides the main subject or fails to load."
+title: "How to layer photos in a Velity story using stickers"
+description: "Add up to six photo stickers over the main image. Use a close-up to show an artist’s signature and resize it with two fingers to keep the mural visible."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1144

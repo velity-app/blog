@@ -1,6 +1,6 @@
 ---
-title: Ses kaydını kilitle veya iptal et
-description: "Velity’de ses kaydını yukarı kaydırarak kilitle. Göndermeden iptal etmek için sola kaydırma hareketini ve kilitli kaydın silme düğmesini doğru kullan."
+title: "Ses kaydını nasıl kilitler veya göndermeden silersin?"
+description: "Mikrofona basarken yukarı kaydırırsan kayıt kilitlenir, sola kaydırırsan iptal olur. Kilitlediğin kaydı silmek için çöp kutusuna dokun."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1242

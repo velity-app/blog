@@ -1,6 +1,6 @@
 ---
-title: "Velity hikâyelerinde metni fotoğraf ve video üzerinde okunur yapma"
-description: "Yazı boyutunu, hizayı ve metin zeminini ayarla. Ardından klibin en aydınlık ve en karanlık anlarında okunurluğu denetle."
+title: "Velity hikâyesinde yazıya zemin ekleme ve hizalama"
+description: "Işık değiştiğinde beyaz yazı kayboluyorsa metne zemin ekle. Servis duyurusundaki saati ve kapı numarasını yazıyı küçültmeden iki satıra sığdır."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1134

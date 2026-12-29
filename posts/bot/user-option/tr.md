@@ -1,6 +1,6 @@
 ---
-title: Kullanıcı argümanını sorgusuz ayrıştır
-description: "Velity botunda USER parametresini oku, baştaki @ işaretini işle ve yazılan kullanıcı adını komutu gönderen kişinin kimliğinden ayır."
+title: "Bot komutuna yazılan kullanıcı adını getUser ile al"
+description: "Ada, /greet @atlas yazdığında bot kimi selamlar? @ işaretinin nasıl işlendiğini ve yazılan adın neden göndereni doğrulamadığını örneklerle gör."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1085

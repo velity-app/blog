@@ -1,6 +1,6 @@
 ---
-title: Bir grubu kalıcı olarak kapat
-description: "Velity grubunu kalıcı olarak kapatmadan önce bekleyen devirleri, açık işleri ve sohbetin devam etmesini sağlayacak alternatifleri kontrol et."
+title: "Velity’de bir grubu kalıcı olarak kapatınca ne olur?"
+description: "Grubu kapatmak herkes için yazışmayı bitirir ve bekleyen devir teklifini iptal eder. Örnek duyuruyla kapanış saatini ve sonrasında kime ulaşılacağını paylaş."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1123

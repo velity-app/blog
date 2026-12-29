@@ -1,6 +1,6 @@
 ---
-title: "Velity gönderi istatistiklerini aynı dönemle karşılaştırma"
-description: "Gösterim, benzersiz hesap, beğeni ve yorum sayılarını oku. İki gönderiyi doğru tarih aralığında örnek hesapla karşılaştır."
+title: "100 gösterim başına kaç beğeni alıyorsun?"
+description: "Velity’de yedi günlük filtre gösterim ve benzersiz hesap sayılarına uygulanır. Beğeni sayısı toplamı gösterdiği için karşılaştırırken yayın tarihine bak."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1364

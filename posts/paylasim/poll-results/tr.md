@@ -1,6 +1,6 @@
 ---
-title: "Velity anket sonuçları ve oy sayıları nasıl okunur?"
-description: "Oyunun kaydedildiğini doğrula, yuvarlanan yüzdeleri hesapla ve devam eden bir anketteki sıralamayı kesin sonuçtan ayır."
+title: "Ankette yüzdelerin toplamı neden %100 etmiyor?"
+description: "Velity’de altı oy üç seçeneğe eşit dağıldığında her biri %33 görünür. Yakın sonuçlarda kazananı açıklamadan önce oy sayılarını kontrol et."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1094

@@ -1,6 +1,6 @@
 ---
-title: Mute one group overnight
-description: "Mute one Velity group for an hour, overnight or indefinitely, restore notifications early and check broader settings if every chat is silent."
+title: "Mute a group overnight and keep other chat alerts on"
+description: "An eight-hour mute starting at 11 pm lasts until about 7 am. Choose a duration for one group or turn notifications back on early in Chat settings."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1112

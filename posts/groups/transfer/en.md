@@ -1,6 +1,6 @@
 ---
-title: Offer ownership to a successor
-description: "Transfer a Velity group to another member, account for the one-day acceptance window and verify ownership before leaving or deleting your account."
+title: "How to transfer a Velity group to a new owner"
+description: "The member you choose has one day to accept ownership. A second offer replaces the first, so check the owner badge before leaving the group."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1093

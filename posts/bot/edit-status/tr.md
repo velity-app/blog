@@ -1,6 +1,6 @@
 ---
-title: Durum mesajını yerinde güncelle
-description: "Velity botunun tek yanıtını Queued durumundan Ready durumuna getir. Mesaj sürümlerini sırayla kullan, HTTP 409 ve 15 dakika sınırını yönet."
+title: "Rapor ilerledikçe aynı bot mesajını güncelleme"
+description: "Sıraya alınan rapor hazır olana kadar tek mesajı editMessage ile güncelle. Her düzenlemeden dönen revision değerini sonraki istekte kullan."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1395

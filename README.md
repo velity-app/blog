@@ -13,6 +13,16 @@ Each collection has an ordered reading list. Use **Jump to section** to reach a 
 - [Sharing](posts/paylasim/series.yml) covers publishing, stories, archives and discovery.
 - [Bots](posts/bot/series.yml) includes standalone examples for the [Velity Node.js SDK](https://github.com/velity-app/velity-bot-node). Start with [a test bot](posts/bot/ilk-bot/en.md). Live examples need an enabled Bot API account. Run one receiver at a time and review command replacements and public actions before running any example.
 
+## Practical examples
+
+- [Leave a note and find its replies](posts/mesajlasma/notes/en.md) explains where an answer goes when the note is visible to several people.
+- [Compare feed and group polls](posts/groups/feed-or-group-poll/en.md) works through two decisions for a cinema club.
+- [Check call privacy](posts/gizlilik/call-privacy/en.md) explains why an accepted chat can still have a call restriction.
+- [Choose a bot in a group](posts/groups/choose-command/en.md) shows how to address a command shared by two bots.
+- [Test commands offline](posts/bot/test-commands/en.md) uses the SDK parser and Node’s test runner without connecting to a bot.
+
+## Search and navigation
+
 Listings show nine articles per page. Search matches all query words across the selected language and topic. Best match prioritizes a title phrase, then individual words in the title. Select a different sort order to browse matching articles by date or title. The sort and chapter menus support arrow keys, Home, End and Escape. The 404 page offers a search across all topics and a link back to the library.
 
 ## Local development

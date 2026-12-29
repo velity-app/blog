@@ -90,6 +90,26 @@ export const collections = {
 // Only use it on a page that actually contains the article.
 export const features = {
   home: {
+    'paylasim/poll-time': {
+      tr: 'Velity’de akış anketini saat 18.00’de hazırlayıp 19.00’da yayımlarsan oylama ne zaman biter? Süreyi yayına giriş saatinden hesapla.',
+      en: 'You draft a Velity poll at 6 pm and it goes live at 7 pm. Find the closing time for each voting window and allow for publication delays.',
+    },
+    'mesajlasma/view-once': {
+      tr: 'Velity’ye döndüğünde fotoğrafın yerinde “Açıldı” mı yazıyor? Tek görünümlük fotoğrafın ne zaman açılmış sayıldığını incele.',
+      en: 'Why does a photo say “Opened” when you switch back to Velity? See when a view counts and what to send if the recipient needs another look.',
+    },
+    'baslangic/keyboard-send': {
+      tr: 'Adres yazarken ilk satır yanlışlıkla gönderiliyor mu? Velity’de klavyenin satır atlamasını sağlayıp gönder düğmesini yeniden görünür yap.',
+      en: 'Does the first line of an address get sent too soon? Restore the send button in Velity and test a two-line draft before you message someone.',
+    },
+    'paylasim/comment-history': {
+      tr: 'Velity’de kaydetmediğin bir etkinlik duyurusuna yazdığın soruyu bul. Yorum geçmişinden doğru gönderiye dön ve yeni yanıtları oku.',
+      en: 'Find a question you left on an event announcement you forgot to save. Use your Velity comment history to reopen the discussion and check for updates.',
+    },
+    'paylasim/post-insights': {
+      tr: 'Velity’de 400 gösterim kaç farklı hesaba ulaştı? Tekrar görüntülemeleri hesaba kat ve iki gönderinin beğeni oranını aynı süre üzerinden karşılaştır.',
+      en: 'How many people saw a Velity post with 400 impressions? Account for repeat views and compare likes across two posts over the same period.',
+    },
     'baslangic/data-saver': {
       tr: 'Velity’de mobil veri tüketimini nasıl azaltırsın? Veri tasarrufunun akıştaki videoları ve Reels ön yüklemesini nasıl değiştirdiğini ölç.',
       en: 'How much mobile data does Velity use? Try the same browsing session with Data saver on and off to compare feed autoplay and Reels preloading.',

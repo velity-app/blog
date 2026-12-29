@@ -1,6 +1,6 @@
 ---
-title: Send a spreadsheet as a document
-description: "Send an Excel or CSV document in Velity, check the 100 MB file limit, troubleshoot unsupported formats and help recipients find the right version."
+title: "How to send Excel, CSV and PDF files in Velity"
+description: "Choose a format that preserves the formulas or layout your team needs. Check the 100 MB limit and add a searchable note so everyone can find the latest file."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1172

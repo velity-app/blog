@@ -1,6 +1,6 @@
 ---
-title: Prevent accidental double-tap reactions
-description: "Turn off the double-tap heart in one Velity chat and remove an accidental reaction without disturbing other people’s reactions."
+title: "Undo a heart reaction and turn off double tap"
+description: "Remove your name from the list of reactions, then disable double tap for that chat. Hearts from other people can still appear under the message."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1152

@@ -1,6 +1,6 @@
 ---
-title: Report receiver uptime in seconds
-description: "Report a Velity bot’s current ready time in seconds. Compare two samples, check rounding and distinguish connection uptime from process age."
+title: "Why is bot.uptime shorter than the Node.js process age?"
+description: "Build an /uptime command and compare the client’s ready time with process startup. A reconnect can explain a reading of just a few seconds."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1415

@@ -1,6 +1,6 @@
 ---
-title: Sabit anahtarla metin duyurusu yayımla
-description: "Velity botuyla metin duyurusu yayımla. Yorum ayarını ve held_for_review sonucunu incele, yayın çakışmasını hız sınırından ayır."
+title: "Velity botuyla herkese açık duyuru yayımlama"
+description: "Yorumları kapalı bir duyuruyu publishPost ile paylaş. Yayın durumunu kontrol et ve 429 yanıtı alırsan yeniden denemeden önce ne kadar bekleyeceğini hesapla."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1495

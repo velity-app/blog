@@ -1,6 +1,6 @@
 ---
-title: What Velity account badges mean
-description: "Read Velity’s First 1,000, Verified, Official and Bot badges. Check the verification reason before acting on a message or invitation."
+title: "What do Verified and Official mean on Velity?"
+description: "Official identifies a Velity corporate or system account. Open a Verified badge to see whether the account has a subscription or represents a brand."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1200

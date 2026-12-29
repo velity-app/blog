@@ -1,6 +1,6 @@
 ---
-title: Çoklu yanıtta yüzdeleri yorumla
-description: "Velity grup anketlerinde yüzdelerin nasıl hesaplandığını öğren, aynı kişiyi iki kez sayma ve toplamın neden bazen %99 çıktığını gör."
+title: "Grup anketlerinde oy yüzdeleri nasıl hesaplanır?"
+description: "Dört kişiden üçü salı gününü seçtiği hâlde anket neden %50 gösteriyor? Çoklu seçimde yüzdeyi bulmak için salı gününün üç oyunu toplam altı oya böl."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1163

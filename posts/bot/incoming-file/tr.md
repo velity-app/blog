@@ -1,6 +1,6 @@
 ---
-title: Gelen eki teslim sırasında kontrol et
-description: "Velity botuna gelen ilk belgeyi teslim sırasında oku. Özgün olayı kullan, dosyayı görselden ayır ve geçici medya bağlantısını koru."
+title: "Bot gelen mesajdaki belgeyi nasıl bulur?"
+description: "Fotoğraftan sonra eklenen belgeyi dosya türüne göre seç. Mesajı işleyen fonksiyon bitmeden getMedia çağırmanın neden önemli olduğunu gör."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1475

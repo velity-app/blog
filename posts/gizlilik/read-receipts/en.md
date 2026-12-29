@@ -1,6 +1,6 @@
 ---
-title: Understand missing read receipts
-description: "Find out why read receipts are missing in a Velity conversation. Check reciprocal sharing, pending requests and new messages in an accepted chat."
+title: "Why can’t I see read receipts in a Velity chat?"
+description: "Turning off your read receipts hides other people’s receipts from you too. A pending message request also keeps read status private until acceptance."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1051

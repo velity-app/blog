@@ -1,6 +1,6 @@
 ---
-title: Sohbet boyunca tekrarlanan davranışı bildir
-description: "Velity’de tekrarlanan istenmeyen mesajları sohbet düzeyinde şikâyet et. Son 30 görünür mesajı kontrol et ve tek mesaj şikâyetiyle karşılaştır."
+title: "Velity’de bir sohbet nasıl şikâyet edilir?"
+description: "Sohbet şikâyeti görebildiğin son 30 mesajı kapsayabilir. Sorunu en iyi gösteren mesaj daha eskiyse sohbette arayıp doğrudan o mesajı şikâyet edebilirsin."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1151

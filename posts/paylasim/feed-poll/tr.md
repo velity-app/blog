@@ -1,6 +1,6 @@
 ---
-title: "Velity akışında anket nasıl oluşturulur?"
-description: "Tek bir soru yaz, iki ila dört yanıt ekle, oylamanın ne kadar açık kalacağını seç ve yayımlamadan önce anketi kontrol et."
+title: "Akışta tek seçimli anket nasıl oluşturulur?"
+description: "Kitap kulübün için Velity’de iki ila dört seçenekli bir anket aç. “Oylama ekle” düğmesi etkin değilse taslakta fotoğraf olup olmadığına bak."
 date: 2026-12-28
 updated: 2026-12-29
 order: 12

@@ -1,6 +1,6 @@
 ---
-title: Silinen mesajın yerel işaretini kaldır
-description: "Velity botunda silinen mesajların yerel işaretlerini kaldır. Tekrarlanan silmeyi, önbellek eksikliğini ve 200 kayıt sınırını sına."
+title: "Geri çekilen mesajı botun destek kuyruğundan kaldır"
+description: "Metnine artık erişemediğin soruyu message_delete olayıyla kuyruktan çıkar. Düzenlenen bir sorunun ise sıradaki yerini korumasını sağla."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1225

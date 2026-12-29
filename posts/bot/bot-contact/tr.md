@@ -1,6 +1,6 @@
 ---
-title: "Velity botunun sana özel mesaj göndermesini açma ve kapatma"
-description: "Bir botun sana hangi durumda yazabileceğini öğren, özel mesaj iznini kapat ve kendi tercihini grup izinlerinden ayırt et."
+title: "Velity’de bir bot bana ne zaman özel mesaj gönderebilir?"
+description: "Botu başlatınca veya ilk özel mesajı gönderince bota yazma izni verirsin. Sohbet ayarlarından grup izinlerini değiştirmeden bu izni geri alabilirsin."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1575

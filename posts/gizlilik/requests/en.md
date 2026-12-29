@@ -1,6 +1,6 @@
 ---
-title: Limit incoming message requests
-description: "Choose who can send Velity message requests. Compare Everyone, People I follow and Nobody with an example from a book exchange."
+title: "Who can send me message requests on Velity?"
+description: "Limit new requests to people you follow or choose Nobody to pause them. A chat you’ve already accepted can stay active after you change this setting."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1011
@@ -25,6 +25,6 @@ You have five books to exchange. You want to hear from new readers over the week
 
 ## An existing chat is still active
 
-A follower you do not follow back falls outside the first group. For an existing conversation, review its own controls before relying on a request filter.
+With People I follow selected, a follower you do not follow back cannot send a new request. If you already accepted their request, the two of you can keep using that conversation.
 
 A pickup arranged in an accepted conversation is a poor test of a first-contact filter. For unwanted direct contact from one person, review [blocking](/privacy/block/). For too many alerts from a useful chat, [mute it](/messaging/mute/) without closing requests to other readers.

@@ -1,6 +1,6 @@
 ---
-title: Eski bir soruyu bağlamıyla yanıtla
-description: "Velity’de eski bir mesajı yanıtla, göndermeden önce alıntıdaki soruyu kontrol et ve hareketli bir sohbette ilk mesaja geri dön."
+title: "Bir mesajı alıntılayarak nasıl yanıtlarsın?"
+description: "Arka arkaya iki soru geldiğinde doğru mesaja basılı tutup “Yanıtla” seçeneğine dokun. Yanıtı gönderdikten sonra alıntıya dokunarak asıl soruya dön."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1052

@@ -1,6 +1,6 @@
 ---
-title: Tırnaklı durak adlarını ayrıştır
-description: "Velity rota komutunda birden fazla kelimeden oluşan iki durağı ayır. Tırnakların STRING alanlarını nasıl değiştirdiğini örneklerle gör."
+title: "Bot komutunda çok kelimeli durak adlarını ayırma"
+description: "North Pier ile City Park arasındaki rotada ilk durak neden North oluyor? İlk adı tırnak içine alıp her iki alanın değerini Node.js ile kontrol et."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1095

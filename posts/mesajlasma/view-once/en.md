@@ -1,6 +1,6 @@
 ---
-title: Send a photo for one opening
-description: "Send a view-once photo in Velity, verify the mode before sending and understand why leaving the viewer can end the recipient’s only opening."
+title: "How to send a photo that opens only once"
+description: "Turn on View Once in the photo preview. Switching apps can close the viewer and use up the recipient’s only chance to see the photo."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1182

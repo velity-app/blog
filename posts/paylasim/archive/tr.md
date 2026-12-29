@@ -1,6 +1,6 @@
 ---
-title: "Velity arşivinde süresi dolan hikâye nasıl bulunur?"
-description: "Hikâyen sonraki ay sona ermiş veya başka bir hesaptan paylaşılmış olsa bile yayın ayı ve durumuyla doğru kaydı bul."
+title: "Velity hikâyeleri 24 saat sonra nereye gidiyor?"
+description: "Ayarlar’dan Arşiv’i açıp Hikâyeler’de paylaşım yaptığın ayı seç. Örneğin 1 Ocak’ta süresi dolan bir hikâyeyi aralık ayında bulabilirsin."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1204

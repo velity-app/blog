@@ -1,6 +1,6 @@
 ---
-title: Arama sırasında istenmeyen iletişimi durdur
-description: "Velity’de istenmeyen aramayı sonlandır, arayanı Güvenlik Seçenekleri üzerinden engelle ve engelleme ile şikâyet işlemlerini ayrı ayrı kontrol et."
+title: "Velity’de arayan kişi görüşme sırasında nasıl engellenir?"
+description: "Güvenlik Seçenekleri menüsünden arayanı engelleyip görüşmeyi sonlandır. Hesabı engellenenler listesinde doğrula. İnceleme için ayrıca şikâyet gönder."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1272

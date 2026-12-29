@@ -1,6 +1,6 @@
 ---
-title: "How to save a Velity post and find it again"
-description: "Use the bookmark button, reopen a post from Your activity and remove finished references without deleting the original."
+title: "Where are my saved posts in Velity?"
+description: "Tap the bookmark under a post, then open Saved in Your activity. If the author removes the original, the bookmark may no longer open it."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1254

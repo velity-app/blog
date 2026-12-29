@@ -1,6 +1,6 @@
 ---
-title: List pinned items without scanning the chat
-description: "Read pinned Velity messages without walking ordinary chat history. Test pin and unpin changes, missing access and pin replacement."
+title: "Find pinned messages with the Velity Node.js SDK"
+description: "Check for a meeting link pinned weeks ago with fetchPinned. Learn what an empty page means and how it differs from a rejected request."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1355

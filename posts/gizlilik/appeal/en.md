@@ -1,6 +1,6 @@
 ---
-title: Appeal a decision on your Velity account
-description: "Appeal a Velity account decision within 30 days. Match the action, draft a specific 500-character explanation and track its review."
+title: "How to appeal a Velity account decision within 30 days"
+description: "Find the decision in Account status. See how an event organizer can explain a venue change in 500 characters when a post looks like a repeat ad."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1181

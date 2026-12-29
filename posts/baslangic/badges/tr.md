@@ -1,6 +1,6 @@
 ---
-title: Velity hesap rozetleri ne anlama geliyor?
-description: "Velity’de İlk 1000, Doğrulanmış, Yetkili ve Bot rozetlerini ayırt et. Bir mesaja veya davete yanıt vermeden doğrulama gerekçesine bak."
+title: "Velity rozetleri hangi bilgileri doğrular?"
+description: "Yetkili rozeti Velity’nin kurumsal ve sistem hesaplarını gösterir. Doğrulanmış hesaplarda ise gerekçe abonelik veya marka temsilciliği olabilir."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1200

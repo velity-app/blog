@@ -1,6 +1,6 @@
 ---
-title: "How to remove recent searches in Velity"
-description: "Clear one or all of the five recent terms on your device, distinguish popular tags from history and check the active account."
+title: "How to clear your Velity search history"
+description: "Tap × beside each recent search to clear it on this device. Popular tags can still appear after you’ve removed all five recent terms."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1344

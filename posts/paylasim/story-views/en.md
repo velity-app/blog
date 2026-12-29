@@ -1,6 +1,6 @@
 ---
-title: "How to see who viewed each Velity story"
-description: "Open the viewer list for one active story, compare views and likes across frames and understand why archived items behave differently."
+title: "How to see who viewed each frame of your story"
+description: "Tap the eye and heart bar on an active Velity story to see viewers and likes. An archived frame may still show a count even when the names are unavailable."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1174

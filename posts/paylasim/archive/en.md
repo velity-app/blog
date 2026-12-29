@@ -1,6 +1,6 @@
 ---
-title: "How to find an expired story in your Velity archive"
-description: "Find an old story by its publication month and status, even when it expired the following month or you posted from another account."
+title: "Where do Velity stories go after 24 hours?"
+description: "Open Stories in your private archive and filter by the month you shared the story. A story that expired on January 1 may be under December."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1204

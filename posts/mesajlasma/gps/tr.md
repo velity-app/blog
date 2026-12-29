@@ -1,6 +1,6 @@
 ---
-title: Bulunduğun konumu paylaş
-description: "Velity’de bulunduğun GPS noktasını paylaş, metre cinsinden doğruluk değerini yorumla ve buluşma konumunu göndermeden önce iğneyi kontrol et."
+title: "Konum paylaşırken GPS doğruluğu nasıl kontrol edilir?"
+description: "İki kapı arası 40 metreyken GPS ±60 m gösteriyorsa konumunu yenile ve beklediğin kapıyı tarif et. Yer değiştirirsen yeni konumunu paylaş."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1202

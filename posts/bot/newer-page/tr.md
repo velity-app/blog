@@ -1,6 +1,6 @@
 ---
-title: Yanıt hedefinden sonraki mesajları say
-description: "Alıntılanan bir Velity mesajından sonra yazılanları bul. İleri sayfalama sınırını izle, dolu sayfayı yorumla ve sonraki mesajları yanıtlardan ayır."
+title: "Alıntılanan mesajdan sonra kaç mesaj geldi?"
+description: "Devir notunu /newer ile yanıtla ve after ile o noktadan sonraki hareketi say. İlk 20 sonuçtan sohbetin toplamını çıkarıp çıkaramayacağını kontrol et."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1295

@@ -1,6 +1,6 @@
 ---
-title: Konum kartından yol tarifi al
-description: "Velity konum kartını Google Haritalar’da aç. Çevreyi inceledikten sonra ilk iğneye dön ve yol tarifi almadan önce hedefi doğrula."
+title: "Paylaşılan konuma Google Haritalar’da nasıl gidilir?"
+description: "Yakındaki bir kafeyi seçtiğinde rotanın hedefi değişebilir. Yol tarifi almadan önce haritayı yeniden ortala ve iğnenin doğru girişte olduğunu kontrol et."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1222

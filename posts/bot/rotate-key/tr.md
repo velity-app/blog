@@ -1,6 +1,6 @@
 ---
-title: "Velity botunun API anahtarını yenileme ve dinleyiciyi başlatma"
-description: "Kayıp veya açığa çıkan anahtarı değiştir, VELITY_BOT_TOKEN değerini güncelle ve anahtarı yazdırmadan doğru botun yanıt verdiğini doğrula."
+title: "Velity botunun API anahtarı nasıl yenilenir?"
+description: "Eski anahtar hemen geçersiz olur. VELITY_BOT_TOKEN değerini güncelle, Node.js dinleyicisini yeniden başlat ve anahtarı göstermeden bağlantıyı sına."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1555

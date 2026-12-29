@@ -1,6 +1,6 @@
 ---
-title: İki atölye tercihi al
-description: "Velity menüsünde tam iki ilgi alanı seçtir. values.choices dizisini oku, sınırları dene ve aynı ikiliyi farklı sıralarda da doğru say."
+title: "Bot menüsünde tam iki seçim nasıl zorunlu tutulur?"
+description: "Üç atölyeden ikisini seçtirmek için minValues ve maxValues ayarlarını birlikte kullan. Yanıtta iki tercihi de values.choices dizisinden al."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1135

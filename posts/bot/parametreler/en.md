@@ -1,6 +1,6 @@
 ---
-title: Accept a multiword title
-description: "Read multiword titles in a Velity slash command. Test quotes, spaces and empty input with CommandOptions before connecting your Node.js bot."
+title: "Read a full title from a slash command in Node.js"
+description: "Does /title return only the first word? Let the last STRING option capture the rest of the line and test spaces, quotes and empty titles offline."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1025

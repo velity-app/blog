@@ -1,6 +1,6 @@
 ---
-title: Distinguish reaction adds and removals
-description: "Track thumbs-up additions and removals with a Velity bot. Test two users, filter emoji and avoid counting a repeated event twice."
+title: "Detect when someone removes a message reaction"
+description: "Two volunteers give a thumbs-up and one takes it back. Read the added flag on reaction_update to tell which event just reached your bot."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1235

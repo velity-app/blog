@@ -1,6 +1,6 @@
 ---
-title: What happens when you delete your Velity account?
-description: "Review Velity account deletion before you confirm. Learn what happens to groups, local messages and devices, and when the seven-day window ends."
+title: "How to delete a Velity account and what happens next"
+description: "Deletion hides your profile and clears unsent local messages immediately. Transfer any groups you want to keep and note the seven-day recovery deadline."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1201

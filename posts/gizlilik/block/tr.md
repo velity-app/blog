@@ -1,6 +1,6 @@
 ---
-title: Bir hesaptan gelen özel mesajları engelle
-description: "Velity’de bir hesabı engelle, Engellenen hesaplar listesinden sonucu doğrula ve ortak grupta görünmeye devam eden mesajlar için ne yapacağını öğren."
+title: "Velity’de birini engelleyince ne olur?"
+description: "Engellediğin kişiyle özel mesajlaşma ve takip ilişkin sona erer. Ortak gruplarda mesajlarını görmeye devam edersin. Gerekirse ilgili mesajı şikâyet et."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1071

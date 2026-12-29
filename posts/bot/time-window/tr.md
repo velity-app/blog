@@ -1,6 +1,6 @@
 ---
-title: UTC gün başından beri mesajları say
-description: "Velity mesajlarını UTC gününe göre say. Başlangıcı dahil eden ve bitişi dışarıda tutan zaman aralığını gece yarısında sına, 50+ sonucunu yorumla."
+title: "Gece yarısındaki mesaj hangi günün raporuna girer?"
+description: "Günlük mesaj sayısını hesaplarken since ve until sınırlarını UTC’ye göre ayarla. İlk sayfa dolduğunda botun neden 50+ yazdığını incele."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1335

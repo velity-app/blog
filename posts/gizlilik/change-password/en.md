@@ -1,6 +1,6 @@
 ---
-title: Change a password while signed in
-description: "Change a Velity password while signed in, correct mismatched entries and plan which devices need to sign in again after the update."
+title: "How to change your Velity password in Settings"
+description: "Changing your password signs you out on other devices. Start on the phone you’ll keep using and check Active sessions after signing back in on your tablet."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1101

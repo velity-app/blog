@@ -1,6 +1,6 @@
 ---
-title: Add the right person by handle
-description: "Find someone by username, review the selected accounts and recover when only some people join a Velity group after a batch invitation."
+title: "How to add people to a group by username"
+description: "Check each @username before closing the member picker. If your connection drops halfway through, see who joined before adding the rest."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1023

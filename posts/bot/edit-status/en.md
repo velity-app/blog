@@ -1,6 +1,6 @@
 ---
-title: Update a status message in place
-description: "Update one Velity bot reply from Queued to Ready. Chain message revisions, handle HTTP 409 and respect the 15-minute edit window."
+title: "Update one bot message as a report progresses"
+description: "Move a report from queued to ready with editMessage. Pass each returned revision to the next edit and handle a change made in the meantime."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1395

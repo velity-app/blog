@@ -1,6 +1,6 @@
 ---
-title: Sosyal girişten sonra ilk parolayı belirle
-description: "Sosyal girişten sonra ilk Velity parolanı oluştur. Kayıtlı adresi ve e-postadaki kodun biçimini doğrula, yeni parola alanlarını doldur."
+title: "Google veya Apple ile açılan hesaba parola ekleme"
+description: "Güvenlik ayarlarında “Mevcut parola” alanı var mı? Henüz Velity parolan yoksa kayıtlı e-postana gelen kodla hesabına ayrı bir parola belirle."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1111

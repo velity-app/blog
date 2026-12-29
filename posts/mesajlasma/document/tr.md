@@ -1,6 +1,6 @@
 ---
-title: Tabloyu belge olarak gönder
-description: "Velity sohbetinde Excel veya CSV belgesi gönder. 100 MB dosya sınırını kontrol et, biçim hatasını çöz ve alıcının doğru sürümü bulmasını kolaylaştır."
+title: "Velity’de Excel, CSV ve PDF dosyaları nasıl gönderilir?"
+description: "Formüller için XLSX, tek tablo için CSV, sayfa düzenini korumak için PDF seç. 100 MB sınırına dikkat et ve güncel dosyanın adını sohbete yaz."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1172

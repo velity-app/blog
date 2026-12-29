@@ -1,6 +1,6 @@
 ---
-title: Uygun bir kullanıcı adı seç
-description: "Velity kullanıcı adı kurallarını örneklerle uygula. Geçersiz, alınmış ve kullanılamayan adları ayırt et, görünen adında Türkçe karakterleri koru."
+title: "Velity kullanıcı adı kuralları ve örnekleri"
+description: "“İz Fotoğraf” görünen adın olabilir. Kullanıcı adı için iz_fotograf yazımını dene. 3–30 karakter sınırına uyan bir adın neden reddedilebildiğini gör."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1020

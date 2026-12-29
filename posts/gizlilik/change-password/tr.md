@@ -1,6 +1,6 @@
 ---
-title: Oturum açıkken parola değiştir
-description: "Oturumun açıkken Velity parolanı değiştir. Eşleşmeyen girişleri düzelt ve güncellemeden sonra hangi cihazlarda yeniden giriş gerekeceğini kontrol et."
+title: "Velity’de parola değişikliği ve açık oturumlar"
+description: "Parolanı Ayarlar → Güvenlik bölümünden değiştirince diğer cihazlardaki oturumların kapanır. İşlemi kullanmaya devam edeceğin telefondan başlat."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1101

@@ -1,6 +1,6 @@
 ---
-title: Formdan gelen süreyi doğrula
-description: "Velity bot formunda dakika alanını doğrula. Önizlemeden önce üslü gösterimi, baştaki sıfırı ve 1–120 dışındaki değerleri ayıkla."
+title: "Bot formunda dakika girişi nasıl doğrulanır?"
+description: "JavaScript 1e2 değerini 100 olarak okur. Mola süresini sayıya çevirmeden önce yazımını kontrol et ve yalnızca 1 ile 120 arasındaki tam sayıları kabul et."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1145

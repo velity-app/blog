@@ -1,6 +1,6 @@
 ---
-title: Transfer your groups before deleting your account
-description: "Protect Velity groups before deleting your account. Reconcile the ownership count, transfer each group and verify acceptance before proceeding."
+title: "How to keep your groups when deleting a Velity account"
+description: "The deletion screen lists only the first 20 groups you own. Compare that list with the total and check that each new owner has accepted before you proceed."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1191

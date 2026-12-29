@@ -1,6 +1,6 @@
 ---
-title: Açık bot gönderilerinden bir sayfa oku
-description: "Olaylara abone olmadan Velity botlarının herkese açık gönderilerini getir. Kayıt sayısını, devam imlecini ve boş sonucu yorumla."
+title: "Herkese açık bot gönderilerini Node.js ile listeleme"
+description: "Olay dinleyicisi başlatmadan son on gönderiyi iste. Kaç gönderi geldiğini items.length ile kontrol et ve devamı olup olmadığını nextCursor ile belirle."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1515

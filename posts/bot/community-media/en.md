@@ -1,6 +1,6 @@
 ---
-title: Resolve the first visible public attachment
-description: "Find the first attachment among ten visible Velity bot posts. Keep the post and reference paired and handle a short or empty feed."
+title: "Find the first media attachment in recent bot posts"
+description: "Skip text-only posts while scanning up to ten publications. Resolve an attachment with getPostMedia and handle a link that no longer works."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1545

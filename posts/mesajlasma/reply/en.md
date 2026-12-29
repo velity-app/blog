@@ -1,6 +1,6 @@
 ---
-title: Answer an earlier question in context
-description: "Reply to an older Velity message, check the quoted question before sending and return to the original message in a busy conversation."
+title: "How to quote a message in a reply and find the original"
+description: "Press and hold the question you want to answer, then choose Reply. Tap the quote in your sent reply to jump back to the original message."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1052

@@ -1,6 +1,6 @@
 ---
-title: Görünen ad hatasını düzelt
-description: "Velity’de kabul edilmeyen adı düzelt. Türkçe karakterleri, noktalama işaretlerini ve rakamları örneklerle incele, kullanıcı adını değiştirmeden imzanı yenile."
+title: "Velity görünen adımı neden kabul etmiyor?"
+description: "Adında en az bir harf olmalı. “2026” yerine “Stüdyo 2026” yazabilirsin. Türkçe harfleri ve kısa çizgiyi koruyup emojileri biyografine taşı."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1120

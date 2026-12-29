@@ -1,6 +1,6 @@
 ---
-title: "Velity hikâyeni kimlerin gördüğüne nasıl bakarsın?"
-description: "Aktif hikâyenin doğru karesinde görüntüleyenleri aç, beğeni ve görüntülemeleri karşılaştır, arşivdeki farkı öğren."
+title: "Velity’de hikâyemi kimler gördü?"
+description: "Her hikâye karesinin ayrı bir izleyici listesi var. Göz ve kalp simgelerine dokunarak listeyi açabilirsin. Arşivde yalnızca sayı görünebilir."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1174

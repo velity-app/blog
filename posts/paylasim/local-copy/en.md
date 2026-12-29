@@ -1,6 +1,6 @@
 ---
-title: "How to fix a cloud photo Velity can’t read"
-description: "Check whether your phone can open the full file, review photo access and replace one unreadable attachment without losing your caption."
+title: "Why can’t Velity read a photo in my gallery?"
+description: "The preview may be on your phone while the original is in the cloud. Download the full photo and check that Velity has access to that specific image."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1374

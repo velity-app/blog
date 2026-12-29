@@ -1,6 +1,6 @@
 ---
-title: "How to share a memory from your private Velity archive"
-description: "Preview the text and first media link that leave your archive, choose a recipient and avoid sending the wrong photo from a multi-image post."
+title: "What gets sent when you share a Velity memory?"
+description: "Sharing a post from your archive may send its caption and a link to the first photo. Preview the message if you meant to send a different picture."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1234

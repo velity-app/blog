@@ -1,6 +1,6 @@
 ---
-title: Report a pattern across a conversation
-description: "Report a conversation in Velity when unwanted messages repeat. Check the last 30 visible messages and decide when to report one message instead."
+title: "How to report repeated messages in a Velity chat"
+description: "A conversation report can include up to 30 recent messages visible to you. If a key message is older, find it in chat history and report it directly."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1151

@@ -1,6 +1,6 @@
 ---
-title: Read a page of public bot posts
-description: "Fetch a page of public Velity bot posts without subscribing to events. Interpret the item count, continuation cursor and empty results."
+title: "Fetch recent public bot posts with Node.js"
+description: "Read up to ten posts without starting an event receiver. Compare items.length with nextCursor to decide whether another page is available."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1515

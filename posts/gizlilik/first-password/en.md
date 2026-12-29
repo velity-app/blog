@@ -1,6 +1,6 @@
 ---
-title: Set a first password after social login
-description: "Set your first Velity password after social sign-in. Check the registered email, match the reset code format and confirm both password fields."
+title: "Setting a Velity password after Apple or Google sign-in"
+description: "Check whether your account already has a password. If it doesn’t, use the code sent to your registered email to set a separate Velity password."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1111

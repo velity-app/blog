@@ -1,6 +1,6 @@
 ---
-title: Why an old attachment won’t open
-description: "Read Velity’s expired media messages, distinguish the 15-day retention limit from deletion or a view-once opening and decide when to retry."
+title: "Why won’t a photo or document open in my chat?"
+description: "Chat attachments can expire after 15 days, even in pinned messages. Check the notice on the file to decide whether to retry or ask for another copy."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1192

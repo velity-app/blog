@@ -1,6 +1,6 @@
 ---
-title: Velity hesabınla ilgili bir karara itiraz et
-description: "Velity hesap kararına 30 gün içinde itiraz et. İlgili işlemi bul, 500 karaktere sığan somut bir açıklama yaz ve incelemeyi takip et."
+title: "Velity’de hesap kısıtlamasına nasıl itiraz edilir?"
+description: "Karardan itibaren 30 gün içinde itiraz edebilirsin. Salon değişikliği duyurusu üzerinden 500 karakter sınırına uyan bir itiraz örneğini incele."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1181

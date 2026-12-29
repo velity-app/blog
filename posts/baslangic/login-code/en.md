@@ -1,6 +1,6 @@
 ---
-title: Complete two-step verification with a login code
-description: "Finish Velity two-step verification with a five-digit login code. Check the masked email, resend a code or switch to the correct account."
+title: "Why won’t Velity accept my five-digit login code?"
+description: "A five-digit code can be for a password reset or two-step verification. Check the email subject and recipient before asking for a new login code."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1060

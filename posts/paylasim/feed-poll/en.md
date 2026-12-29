@@ -1,6 +1,6 @@
 ---
-title: "How to create a Velity poll in the feed"
-description: "Write one clear question, add two to four answers, choose how long voting stays open and check a poll before publishing it."
+title: "How to add a single-choice poll to a Velity post"
+description: "Let your book club pick its next read from two to four titles. Set the voting period and check for attached photos if Add poll is disabled."
 date: 2026-12-28
 updated: 2026-12-29
 order: 12

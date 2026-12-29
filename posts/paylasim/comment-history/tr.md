@@ -1,6 +1,6 @@
 ---
-title: "Velity’de eski yorumlarını ve yanıtlarını bulma"
-description: "Yazdığın kelimelerden konuşmayı bul, gönderi sahibini doğrula ve bir yanıtın yer aldığı asıl tartışmaya geri dön."
+title: "Velity’de yorum yaptığım gönderileri nerede bulabilirim?"
+description: "Gönderiyi kaydetmediysen Hareketlerim’den Yorumlarım’ı aç. Benzer sorular yazdığın iki gönderiyi yazar adına ve tarihe bakarak ayırt edebilirsin."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1284

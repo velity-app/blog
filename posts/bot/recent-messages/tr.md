@@ -1,6 +1,6 @@
 ---
-title: Sınırlı geçmiş sayfası oku
-description: "Velity geçmişinin son sayfasında ek içeren mesajları say. Kısa sayfalarda toplamı kontrol et ve mesaj sayısıyla dosya sayısını ayır."
+title: "Son 10 mesajın kaçında medya var?"
+description: "Dört fotoğraf içeren tek mesajı dört kez saymamak için fetchMessages sonucunu incele. Dosya sayısıyla medya içeren mesaj sayısını ayrı hesapla."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1275

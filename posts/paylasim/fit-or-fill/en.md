@@ -1,6 +1,6 @@
 ---
-title: "How to fit a landscape photo into a vertical Velity story"
-description: "Compare Fit and Fill on a 9:16 story, rescue cropped faces and use the space around a wide photo for a useful caption."
+title: "How to fit a wide photo in a vertical story"
+description: "In a Velity story, Fit keeps everyone in a group photo visible. Use the extra space for a caption, or switch to Fill and reframe the shot for a portrait."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1124

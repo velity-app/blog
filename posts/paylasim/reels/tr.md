@@ -1,6 +1,6 @@
 ---
-title: "Velity Reels videosunu duraklatma, geri sarma ve açıklamayı okuma"
-description: "Başka videoya geçmeden uzun açıklamayı oku, ilerleme çubuğuyla belirli bir adıma dön ve sesi ayrı kontrol et."
+title: "Velity Reels videosunu duraklatma ve geri sarma"
+description: "Videoya bir kez dokunup açıklamanın tamamını aç. Kaçırdığın hareketi tekrar izlemek için alttaki ilerleme çubuğunu birkaç saniye geri sürükle."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1354

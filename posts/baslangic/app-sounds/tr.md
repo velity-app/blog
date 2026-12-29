@@ -1,6 +1,6 @@
 ---
-title: Bildirimleri koruyarak sohbet seslerini kapat
-description: "Velity’de arka plan bildirimlerini kapatmadan mesaj ve tepki seslerini sustur. Sesin kaynağını kısa bir denemeyle bul."
+title: "Velity’de mesaj ve tepki sesleri nasıl kapatılır?"
+description: "“Uygulama İçi Sesler” seçeneğini kapat. Sohbette gelen yanıtı kilit ekranındaki bildirimle karşılaştır. Her harfte ses duyuyorsan klavye ayarına bak."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1290

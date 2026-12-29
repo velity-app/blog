@@ -1,6 +1,6 @@
 ---
-title: "Velity’de son aramalar nasıl silinir?"
-description: "Cihazındaki son beş aramadan birini veya tamamını kaldır, popüler etiketleri geçmişinden ayırt et ve etkin hesabı kontrol et."
+title: "Velity’de arama geçmişi nasıl temizlenir?"
+description: "Son aramalar’da en fazla beş kayıt görünür. Kelimeyi yeniden aramadan silmek için yanındaki × işaretine dokun. Popüler etiketler ekranda kalabilir."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1344

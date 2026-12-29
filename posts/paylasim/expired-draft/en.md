@@ -1,6 +1,6 @@
 ---
-title: "How to replace expired media in a Velity draft"
-description: "A seven-day expiry warning can block an otherwise complete post. Save the caption, replace old uploads and restore the photo order."
+title: "How to replace expired photos in a draft"
+description: "Velity keeps draft uploads for seven days. If a thumbnail remains after expiry, add the original photo again while keeping the caption and newer images."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1024

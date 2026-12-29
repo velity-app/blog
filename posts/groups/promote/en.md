@@ -1,6 +1,6 @@
 ---
-title: Appoint a second administrator
-description: "Make a Velity group member an admin, check which permissions come with the role and keep ownership with the original organizer."
+title: "How to make a group member an admin"
+description: "Only the owner can appoint an admin. See which tasks you can hand over, from pinning a match schedule to adding players, and which powers stay with you."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1063

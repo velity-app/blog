@@ -1,6 +1,6 @@
 ---
-title: How to read profile reach and impressions
-description: "Read Velity profile impressions and unique accounts over 7, 30 or 90 days. Calculate repeat exposure and interpret the daily chart correctly."
+title: "How can profile reach fall while impressions stay flat?"
+description: "Two weeks, 90 impressions each, but 15 fewer accounts reached. Use Velity profile insights to work out the average number of views per account."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1190

@@ -1,6 +1,6 @@
 ---
-title: Remove a temporary listener
-description: "Remove a temporary Velity message listener by function reference. Check listenerCount before and after the first event and test repeated setup."
+title: "Remove a temporary Node.js bot listener with off"
+description: "Confirm a message arrived without logging its contents. Use the same function reference for on() and off(), then check the listener count."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1435

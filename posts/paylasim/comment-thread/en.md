@@ -1,6 +1,6 @@
 ---
-title: "How to read a long comment thread on Velity"
-description: "Load more replies under one question, follow mentions within the thread and return to other comments without losing the discussion."
+title: "How to read all the replies under one comment"
+description: "In Velity, tap “View more replies” under a question to find later corrections. “Load more comments” expands the main list of conversations."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1294

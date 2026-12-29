@@ -1,6 +1,6 @@
 ---
-title: Profil erişimi ve gösterimi nasıl yorumlanır?
-description: "Velity profilinde 7, 30 ve 90 günlük gösterimlerle benzersiz hesap sayısını karşılaştır. Günlük grafiği ve hesap başına gösterimi örneklerle yorumla."
+title: "Gösterim aynı kalırken profil erişimi neden düşer?"
+description: "İki hafta da 90 gösterim aldın ama ikinci hafta 15 daha az hesaba ulaştın. Velity profil istatistiklerinden hesap başına ortalama gösterimi hesapla."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1190

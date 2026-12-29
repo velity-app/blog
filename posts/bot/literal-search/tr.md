@@ -1,6 +1,6 @@
 ---
-title: Mesajlarda belirli bir ifade ara
-description: "Node.js ile Velity mesajlarında belirli bir ifadeyi ara. Noktalama farklarını dene, bilinen eşleşmeyi doğrula ve sayfa sonucunu doğru aktar."
+title: "Botla sohbet içinde bir ifadeyi aynen arama"
+description: "North Pier ile North.*Pier aramalarının neden farklı sonuç verdiğini gör. İki ayrı sorguda da bulunan mesajları kimliklerine göre tek kez say."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1315

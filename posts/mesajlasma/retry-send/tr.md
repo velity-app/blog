@@ -1,6 +1,6 @@
 ---
-title: Başarısız mesajı çift göndermeden tekrar dene
-description: "Velity’de bekleyen, gönderilemeyen ve gönderilmiş mesajları ayırt et. Bağlantı geri geldiğinde aynı balondan deneyerek çift gönderimi önle."
+title: "Velity’de mesaj gönderilemediğinde ne yapmalısın?"
+description: "“Gönderim bekliyor” yazıyorsa mesaj hâlâ sırada. “Gönderilemedi” uyarısı çıkarsa bağlantı düzelince tekrar denemek için aynı mesaja bir kez dokun."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1042

@@ -1,6 +1,6 @@
 ---
-title: False ile eksik seçeneği ayır
-description: "Velity komutunda isteğe bağlı BOOLEAN alanını işle. Kullanıcının false yazdığı durumla boş bıraktığı durumu ayır ve hatalı girdiyi Node.js ile sına."
+title: "Bot komutunda false ile boş bırakılan alanın farkı"
+description: "Kullanıcı /details yazdığında varsayılan yanıtı ver, /details false yazdığında yalnızca saati göster. Geçersiz değerleri ayrı bir yanıtla karşıla."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1075

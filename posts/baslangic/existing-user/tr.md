@@ -1,6 +1,6 @@
 ---
-title: E-posta zaten kayıtlıysa hesabına nasıl girersin?
-description: "Velity’de “Bu e-posta ile kayıtlı hesap var” uyarısını aldığında doğru profili bul, uygun giriş yöntemini seç ve çift hesap oluşturmaktan kaçın."
+title: "Velity’de “Bu e-posta ile kayıtlı hesap var” uyarısı"
+description: "Eski telefonunda kullanıcı adını bul. Kayıtta seçtiğin Apple veya Google hesabıyla giriş yapabilir ya da kayıtlı e-postanla parolanı sıfırlayabilirsin."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1040

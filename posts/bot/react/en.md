@@ -1,6 +1,6 @@
 ---
-title: Acknowledge a command with a reaction
-description: "Acknowledge a Velity slash command with a check mark. Target the original message, undo the reaction and test two commands side by side."
+title: "React to a slash command with a check mark"
+description: "Keep a roll call in one thread by adding a check mark to each /seen command. Try react and unreact on the same message with the same emoji."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1245

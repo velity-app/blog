@@ -1,6 +1,6 @@
 ---
-title: "How to pause, replay and read a Velity Reel"
-description: "Read a long caption without advancing to another clip, return to a specific step with the progress bar and manage sound separately."
+title: "How to pause a Velity Reel and replay a few seconds"
+description: "Tap the video to pause, expand the caption and drag the progress bar back to the exact step you missed. A swipe up takes you to a different clip."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1354

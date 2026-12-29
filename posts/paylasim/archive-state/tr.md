@@ -1,6 +1,6 @@
 ---
-title: "Velity arşivindeki fotoğraf veya video neden açılmıyor?"
-description: "Paylaşılmış, süresi dolmuş ve silinmiş kayıtları ayırt et. Görselin neden yüklenmediğini adım adım kontrol et."
+title: "Velity arşivinde neden yalnızca tarih görünüyor?"
+description: "Süresi dolan bir hikâye hâlâ açılabilir. Silinen bir kayıtta ise yalnızca tarih kalabilir. Dosyayı yedekte aramadan önce anının durumuna bak."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1224

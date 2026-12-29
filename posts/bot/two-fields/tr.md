@@ -1,6 +1,6 @@
 ---
-title: İki form alanını karşılaştır
-description: "Velity bot formunda kalkış ve varış alanlarını karşılaştır. Rotayı kabul etmeden önce boşluk, harf büyüklüğü ve Türkçe İ ile deneme yap."
+title: "Bot formunda başlangıç ve varış duraklarını karşılaştır"
+description: "Park ve park aynı durağı gösteriyorsa rotayı reddet. Boşlukları temizle ve Türkçe durak adlarında I ile İ harflerini nasıl karşılaştıracağını gör."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1155

@@ -1,6 +1,6 @@
 ---
-title: Geçmişte nesne tekrarını kontrol et
-description: "Velity Node.js mesaj önbelleğinde nesne kimliğini sına. get ve fetch farkını gör, sürüm bilgisini sakla ve eski veriye dayanarak karar verme."
+title: "Önbellekteki eski mesaj neden yeni metni gösteriyor?"
+description: "SDK aynı JavaScript nesnesini güncellediğinde iki değişken de yeni metni gösterebilir. Değişikliği yakalamak için revision değerini ayrı sakla."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1365

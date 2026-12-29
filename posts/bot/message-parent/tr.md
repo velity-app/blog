@@ -1,6 +1,6 @@
 ---
-title: Görünen yanıt hedefini getir
-description: "Velity yanıtının bağlı olduğu mesajı getir. Alıntısız komutu, başarılı sorguyu ve erişilemeyen hedefi birbirinden ayır."
+title: "Bot komutuyla yanıtlanan mesajı bulma"
+description: "/parent komutunun hangi mesaja yanıt olarak yazıldığını fetchReference ile kontrol et. Alıntı olmamasıyla asıl mesaja erişilememesini ayırt et."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1345

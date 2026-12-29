@@ -1,6 +1,6 @@
 ---
-title: "How to find Velity posts and stories by date"
-description: "Use Calendar to locate a busy day, open all its memories in Grid and clear the date when you need to search another month."
+title: "Find posts and stories by date in the archive"
+description: "A single date in Velity’s archive calendar can hold several memories. Tap the day to see the full grid, then clear the filter to browse the month."
 date: 2026-12-28
 updated: 2026-12-29
 order: 1214
