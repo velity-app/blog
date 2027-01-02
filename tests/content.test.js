@@ -188,7 +188,7 @@ test('Renamed sections retain shared links without leaking anchor syntax into se
 
 test('The article graph links to visible sections and cites each reference once', async () => {
   const { seo } = await import('../src/seo.js')
-  const url = 'https://core.telegram.org/bots/api#getupdates'
+  const url = 'https://status.velity.app/'
   const doc = post('bot/demo/en.md', '# Demo\n\n[Guide](' + url + ') and [API](' + url +
     ')\n\n## Compare retries {#try-it}\n\n[Store](https://apps.apple.com/app/id6840405539)')
   const graph = (page) => JSON.parse(seo(page).match(/<script[^>]*>(.*)<\/script>/)[1])['@graph']
@@ -197,5 +197,6 @@ test('The article graph links to visible sections and cites each reference once'
   assert.deepEqual(graph(doc).hasPart, [{
     '@type': 'WebPageElement', name: 'Compare retries', url: 'https://blog.velity.app/bots/demo/#try-it',
   }])
-  assert.equal(graph({ ...doc, links: ['/bots/'] }).citation, undefined)
+  assert.equal(graph({ ...doc, links: ['/bots/', 'https://status.velity.app.example.org/',
+    'https://core.telegram.org/bots/api#getupdates'] }).citation, undefined)
 })
