@@ -34,12 +34,12 @@ test('Site haritasındaki her adres, sosyal önizleme ve yapılandırılmış ve
     descriptions.add(description)
     expect(head).toContain(`property="og:description" content="${description}"`)
     expect(head).toContain(`name="twitter:description" content="${description}"`)
-    const lang = path.match(/-(en|tr)\/$/)?.[1]
+    const lang = path.startsWith('/tr/') ? 'tr' : 'en'
     expect(lang, path).toBeTruthy()
     expect(html).toContain(`<html lang="${lang}">`)
     expect(html).not.toContain('<template id="translation"')
     expect(head).toContain(`property="og:locale" content="${lang === 'en' ? 'en_US' : 'tr_TR'}"`)
-    const neutral = path.replace(/-(en|tr)\/$/, '/')
+    const neutral = path.replace(/^\/tr(?=\/)/, '') || '/'
     for (const code of ['en', 'tr', 'x-default']) {
       const target = 'https://blog.velity.app' + localized(neutral, code === 'tr' ? 'tr' : 'en')
       if (code === 'tr' && !urls.has(target)) {
@@ -62,7 +62,7 @@ test('Site haritasındaki her adres, sosyal önizleme ve yapılandırılmış ve
     expect(head).toContain(`property="og:image" content="${image}"`)
     expect(head).toContain(`name="twitter:image" content="${image}"`)
     expect(doc.inLanguage).toBe(lang)
-    if (neutral !== '/home/') {
+    if (neutral !== '/') {
       const crumbs = graph.find((node) => node['@id'] === doc.breadcrumb['@id'])
       expect(crumbs.itemListElement.at(-1).item).toBe(url)
       for (const { item } of crumbs.itemListElement) expect(urls.has(item)).toBe(true)

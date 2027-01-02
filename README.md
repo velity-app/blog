@@ -1,6 +1,6 @@
 # Velity Blog
 
-[Velity Blog](https://blog.velity.app/) publishes articles in English and Turkish. Each translation has a stable URL and complete HTML that works without JavaScript. The final segment ends in `-en` or `-tr`.
+[Velity Blog](https://blog.velity.app/) publishes articles in English and Turkish. Each translation has a stable URL and complete HTML that works without JavaScript. English pages live at the root (`/`), and Turkish translations live under `/tr/`.
 
 ## Browse the library
 
@@ -45,11 +45,11 @@ The homepage and topic pages share a [transparent illustration](assets/journal.w
 
 ## Deployment
 
-Cloudflare builds the `main` branch from the repository root with `npm run build`. The [build script](src/build.js) writes static files and feed headers to `dist/` and a routing manifest to `generated/routes.json`. The connected build then runs `npx wrangler deploy` to publish the assets and [Worker](src/worker.js) together. [Wrangler](wrangler.jsonc) serves matching files directly. Keep `assets_navigation_has_no_effect` enabled so unmatched browser navigations reach the Worker before the custom 404 page.
+Cloudflare builds the `main` branch from the repository root with `npm run build`. The [build script](src/build.js) writes static files, `_headers` and `_redirects` to `dist/`. The connected build then runs `npx wrangler deploy` to publish pure static assets without a Worker script (`0` Worker invocations, unlimited static traffic). [Wrangler](wrangler.jsonc) serves matching files and static redirects directly at the edge before falling back to the custom 404 page.
 
-[Response headers](src/headers.js) let browsers reuse localized HTML for 60 seconds and shared assets for an hour. Language redirects and in-app responses remain uncached. Keep the blog’s own empty `Speculation-Rules` file in place. It prevents [Cloudflare Speed Brain](https://developers.cloudflare.com/speed/optimization/content/speed-brain/) from adding speculative requests that Cloudflare rejects on Worker routes. The [navigation tests](e2e/navigation.spec.js) check these rules and browser cache reuse.
+[Response headers](src/headers.js) let browsers reuse localized HTML for 60 seconds and shared assets for an hour. Keep the blog’s own empty `Speculation-Rules` file in place. The [navigation tests](e2e/navigation.spec.js) check these rules and browser cache reuse.
 
-Run `npm run check` and `npm run e2e` before pushing. To preview the built site with Cloudflare routing, run `npx wrangler dev --local`. Run `WRANGLER=1 npm run e2e` to test against the local Worker instead of the Node development server.
+Run `npm run check` and `npm run e2e` before pushing. To preview the built site with Cloudflare routing, run `npx wrangler dev --local`. Run `WRANGLER=1 npm run e2e` to test against the local Wrangler asset server instead of the Node development server.
 
 ## Write an article
 
@@ -78,7 +78,7 @@ cover: events
 important: false
 ```
 
-- Choose an English slug. The article folder name is the default. The example above publishes at `/bots/events-en/`. Its Turkish translation uses `/bots/events-tr/`. Set category paths, names and fallback artwork in [topics](src/content.js).
+- Choose an English slug. The article folder name is the default. The example above publishes at `/bots/events/`. Its Turkish translation uses `/tr/bots/events/`. Set category paths, names and fallback artwork in [topics](src/content.js).
 - Add a unique 1200 × 600 WebP cover to [assets/](assets/). Use its filename without the extension for `cover`. Cards, articles and social previews share this file. Keep the subject centered on midnight blue with cool highlights and a small amber accent. Covers named `field-*` use [Lucide](https://lucide.dev/) symbols and a compact banner in the article. The build ships the icon license alongside the images.
 - Set `date` to the publication day in `YYYY-MM-DD` format. Use `updated` for later edits. Lower `order` values appear first on the same day. The default is 100.
 - Write a distinct `description` for each published article in each language. It appears on cards, below the headline, in search metadata and in RSS. Use folder IDs for `related` and neutral paths such as `/bots/first-bot/` in Markdown. The build resolves internal links in the language of the article.
@@ -96,14 +96,14 @@ Add `tr.md` alongside `en.md` with the same publication date, order and heading 
 
 When renaming an English section, preserve its published link by adding the old ID to the heading. For example, `## Open the checklist {#try-it}` keeps links ending in `#try-it` working in both languages. Use a unique lowercase slug and omit the marker from the translation. The visible heading also names the section in the article’s structured data.
 
-| Neutral entry | English | Turkish |
-| --- | --- | --- |
-| `/` | `/home-en/` | `/home-tr/` |
-| `/bots/` | `/bots-en/` | `/bots-tr/` |
-| `/bots/page/2/` | `/bots/page/2-en/` | `/bots/page/2-tr/` |
-| `/bots/first-bot/` | `/bots/first-bot-en/` | `/bots/first-bot-tr/` |
+| English (default) | Turkish |
+| --- | --- |
+| `/` | `/tr/` |
+| `/bots/` | `/tr/bots/` |
+| `/bots/page/2/` | `/tr/bots/page/2/` |
+| `/bots/first-bot/` | `/tr/bots/first-bot/` |
 
-The [language resolver](src/routing.js) sends a temporary, non-cacheable redirect for known neutral paths. It uses the highest-priority supported language in `Accept-Language` and falls back to English. Explicit language links always open the requested edition. The [language menu](assets/app.js) keeps the current query and section when switching. The [legacy redirects](src/redirects.json) preserve links from earlier English and Turkish URL schemes.
+English pages live at the root (`/`), and Turkish translations live under `/tr/` with zero Worker execution. Search engines discover Turkish translations through reciprocal `hreflang` tags and the sitemap, while readers can switch languages from [the language menu](assets/app.js) (which keeps the current query and section) or `<noscript>` links. The [legacy redirects](src/redirects.json) and `_redirects` preserve links from earlier `/*-en/`, `/*-tr/` and Turkish URL schemes.
 
 The sitemap lists each published language separately. Every [page](src/site.js) has a self-referencing canonical URL, reciprocal `hreflang` links, English as `x-default`, and localized social metadata and structured data.
 

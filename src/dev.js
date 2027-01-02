@@ -1,8 +1,8 @@
-import { headers, pageHeaders } from './headers.js'
-import { neutralRoutes } from './build.js'
-import { resolveLanguage } from './routing.js'
+import { headers } from './headers.js'
+import './build.js'
 import { createServer } from 'node:http'
 import { readFile, stat } from 'node:fs/promises'
+import { readFileSync } from 'node:fs'
 import { extname, resolve, sep } from 'node:path'
 
 const types = {
@@ -16,19 +16,29 @@ const types = {
   xml: 'application/xml',
 }
 const root = resolve('dist') + sep
+const redirects = new Map(
+  readFileSync(resolve(root, '_redirects'), 'utf8')
+    .trim()
+    .split('\n')
+    .filter(Boolean)
+    .map((line) => {
+      const [from, to, code = '302'] = line.split(/\s+/)
+      return [from, { to, code: Number(code) }]
+    }),
+)
 const port = Number(process.env.PORT || 4321)
 createServer(async (req, res) => {
   try {
     const url = new URL(req.url, 'http://localhost')
-    const match = resolveLanguage(neutralRoutes, url, new Headers(req.headers))
-    if (match?.location) {
-      res.writeHead(302, { ...match.headers, Location: match.location }).end()
+    const pathname = decodeURIComponent(url.pathname)
+    const rule = redirects.get(pathname)
+    if (rule) {
+      res.writeHead(rule.code, { Location: rule.to + url.search }).end()
       return
     }
-    const path = match?.rewrite ?? decodeURIComponent(url.pathname)
-    const file = resolve(root, '.' + path + (path.endsWith('/') ? 'index.html' : ''))
+    const file = resolve(root, '.' + pathname + (pathname.endsWith('/') ? 'index.html' : ''))
     if (!file.startsWith(root)) throw Error()
-    if (!path.endsWith('/') && (await stat(file)).isDirectory()) {
+    if (!pathname.endsWith('/') && (await stat(file)).isDirectory()) {
       res.writeHead(301, { Location: url.pathname + '/' + url.search }).end()
       return
     }
@@ -37,9 +47,8 @@ createServer(async (req, res) => {
       .writeHead(200, {
         'Content-Type': types[extname(file).slice(1)] ?? 'text/plain; charset=utf-8',
         ...headers['/*'],
-        ...headers[path],
-        ...(/-(en|tr)\/$/.test(path) && pageHeaders),
-        ...match?.headers,
+        ...(pathname.startsWith('/assets/') && headers['/assets/*']),
+        ...headers[pathname],
       })
       .end(data)
   } catch {

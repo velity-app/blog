@@ -1,17 +1,15 @@
-// Publishing our own empty rules prevents Speed Brain from injecting its Worker-incompatible prefetch.
+// Publishing our own empty rules prevents Speed Brain from injecting unsupported prefetch rules.
 export const rulesPath = '/navigation-rules.json'
 export const pageHeaders = { 'Cache-Control': 'public, max-age=60' }
 const feed = { 'X-Robots-Tag': 'noindex' }
 const recent = { ...feed, 'Content-Type': 'application/json' }
 export const headers = {
-  '/*': { 'Speculation-Rules': '"' + rulesPath + '"' },
+  '/*': { 'Speculation-Rules': '"' + rulesPath + '"', ...pageHeaders },
   [rulesPath]: {
     'Content-Type': 'application/speculationrules+json',
     'Cache-Control': 'public, max-age=86400',
     'X-Robots-Tag': 'noindex',
   },
-  '/*-en/': pageHeaders,
-  '/*-tr/': pageHeaders,
   '/assets/*': { 'Cache-Control': 'public, max-age=3600' },
   '/recents': recent,
   '/recents.json': feed,

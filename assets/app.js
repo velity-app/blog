@@ -13,7 +13,7 @@ function warmLinks() {
     if (
       document.hidden || !link.isConnected || link.hasAttribute('download') || link.target ||
       origin !== location.origin || search || pathname === location.pathname ||
-      !/-(en|tr)\/$/.test(pathname) || warmed.has(pathname) || warmed.size >= 4
+      !pathname.endsWith('/') || pathname.startsWith('/assets/') || warmed.has(pathname) || warmed.size >= 4
     ) return
     warmed.add(pathname)
     try {
@@ -106,10 +106,10 @@ function mount() {
   })
   function updateLanguages() {
     if (!document.querySelector('link[rel=canonical]')) return
+    const base = location.pathname.replace(/^\/tr(?=\/)/, '') || '/'
     for (const link of options.querySelectorAll('a')) {
-      // A filtered page can change from /page/2-en/ to /home-en/ without navigating.
-      if (/-(en|tr)\/$/.test(location.pathname))
-        link.pathname = location.pathname.replace(/-(en|tr)\/$/, '-' + link.lang + '/')
+      if (location.pathname.endsWith('/'))
+        link.pathname = link.lang === 'tr' ? '/tr' + base : base
       link.search = location.search
       link.hash = location.hash
     }

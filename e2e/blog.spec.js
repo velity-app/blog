@@ -96,20 +96,20 @@ test('Yazılar, kod blokları, görseller ve bölüm bağlantıları', async ({ 
 test('Sayfalama, sıralama, arama ve çeviri', async ({ page }) => {
   await page.goto('/')
   await page.locator('.pager [rel=next]').click()
-  await expect(page).toHaveURL(/\/page\/2-en\/$/)
+  await expect(page).toHaveURL(/\/page\/2\/$/)
   await switchLanguage(page, 'tr')
   await switchLanguage(page, 'en')
-  await expect(page).toHaveURL(/\/page\/2-en\/$/)
+  await expect(page).toHaveURL(/\/page\/2\/$/)
   await expect(page.locator('.grid .card')).toHaveCount(await pageSize(page))
   await page.getByRole('searchbox').fill('username')
   await expect(page.locator('.card[data-path="/getting-started/first-steps/"]')).toBeVisible()
   await page.getByRole('searchbox').fill('')
   await expect(page.locator('link[rel=canonical]')).toHaveAttribute(
     'href',
-    'https://blog.velity.app/home-en/',
+    'https://blog.velity.app/',
   )
   await expect(page.locator('.grid .card')).toHaveCount(size)
-  await expect(page.locator('.pager [rel=next]')).toHaveAttribute('href', '/page/2-en/')
+  await expect(page.locator('.pager [rel=next]')).toHaveAttribute('href', '/page/2/')
   await page.locator('.sort > button').click()
   await page.locator('.sort [value=az]').click()
   await expect(page).toHaveURL(/s=az/)
@@ -117,7 +117,7 @@ test('Sayfalama, sıralama, arama ve çeviri', async ({ page }) => {
   await expect(page).toHaveURL(/s=az&p=2/)
   await expect(page.locator('.grid .card')).toHaveCount(await pageSize(page))
   await switchLanguage(page, 'tr')
-  await expect(page).toHaveURL(/\/\?s=az&p=2/)
+  await expect(page).toHaveURL(/\/tr\/\?s=az&p=2/)
   await expect(page.locator('.grid .card')).toHaveCount(await pageSize(page))
 })
 test('Seri sırası, ilerleme ve kayıtlar diller arasında korunur', async ({ page }) => {
@@ -126,24 +126,24 @@ test('Seri sırası, ilerleme ve kayıtlar diller arasında korunur', async ({ p
   await page.locator('.post .bookmark').click()
   await page.locator('[data-done]').click()
   await switchLanguage(page, 'tr')
-  await expect(page).toHaveURL(/\/bots\/first-bot-tr\/$/)
+  await expect(page).toHaveURL(/\/tr\/bots\/first-bot\/$/)
   await expect(page.locator('.post .bookmark')).toHaveAttribute('aria-pressed', 'true')
   await expect(page.locator('[data-done]')).toHaveAttribute('aria-pressed', 'true')
   await page.locator('.adjacent a').last().click()
   await expect(page.locator('.outline [aria-current]')).toHaveAttribute('data-step', 'bot/komutlar')
   await page.locator('.crumbs a').last().click()
-  await expect(page.locator('[data-start]')).toHaveAttribute('href', /\/bots\/commands-tr\/$/)
+  await expect(page.locator('[data-start]')).toHaveAttribute('href', /\/tr\/bots\/commands\/$/)
   await page.locator('[data-start]').click()
   await page.locator('.adjacent a').first().click()
-  await expect(page).toHaveURL(/\/first-bot-tr\/$/)
+  await expect(page).toHaveURL(/\/tr\/bots\/first-bot\/$/)
 })
 test('Eski bağlantı ve kayıtlar çalışır', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('blog-saved', '["/posts/gizlilik/hesap/"]'))
   await page.goto('/posts/gizlilik/hesap/#hesabini-gizle')
-  await expect(page).toHaveURL(/4321\/privacy\/account-tr\/#make-your-account-private/)
+  await expect(page).toHaveURL(/4321\/tr\/privacy\/account\/#make-your-account-private/)
   await expect(page.locator('.post .bookmark')).toHaveAttribute('aria-pressed', 'true')
   await page.goto('/?konu=gizlilik')
-  await expect(page).toHaveURL(/\/privacy-en\/$/)
+  await expect(page).toHaveURL(/4321\/privacy\/$/)
 })
 test('JSON, sitemap, RSS ve JavaScript olmadan sayfalama', async ({ page, browser, baseURL }) => {
   for (const base of ['/', '/en/']) {
@@ -166,7 +166,7 @@ test('JSON, sitemap, RSS ve JavaScript olmadan sayfalama', async ({ page, browse
   const urls = [...sitemap.matchAll(/<loc>(.+?)<\/loc>/g)].map((m) => m[1])
   expect(new Set(urls).size).toBe(urls.length)
   expect(sitemap).not.toMatch(
-    /\/(en|tr|posts|sayfa|bot|gizlilik|paylasim|mesajlasma|baslangic)\/|hreflang/,
+    /\/(en|posts|sayfa|bot|gizlilik|paylasim|mesajlasma|baslangic)\/|hreflang/,
   )
   const articles = await (await page.request.get('/search.json')).json()
   const covers = articles.filter((p) => p.topic === 'bot').map((p) => p.cover)
@@ -335,14 +335,14 @@ test('Dar ekranda sayfalama başlığı arama alanını kaydırmaz', async ({ pa
   const top = () => page.locator('form').evaluate((form) => form.getBoundingClientRect().top)
   const original = await top()
   await page.locator('.pager [rel=next]').click()
-  await expect(page).toHaveURL(/\/page\/2-en\/$/)
+  await expect(page).toHaveURL(/\/page\/2\/$/)
   expect(await top()).toEqual(original)
 })
 
 test('Yavaş geçişte ilerleme çizgisi görünür ve gezinme iptalinde temizlenir', async ({ page }) => {
   await page.goto('/')
   // Inspect the pending navigation in the old document. Locator assertions wait for commit.
-  await page.route('**/bots-en/', async (route) => {
+  await page.route('**/bots/', async (route) => {
     await new Promise((resolve) => setTimeout(resolve, 1200))
     await route.abort().catch(() => {})
   })
@@ -358,7 +358,7 @@ test('Yavaş geçişte ilerleme çizgisi görünür ve gezinme iptalinde temizle
   })
   await expect.poll(() => page.evaluate(() => window.observedWaiting)).toBe(true)
   await expect(page.locator('html')).not.toHaveClass(/waiting/)
-  await expect(page).toHaveURL(/4321\/home-en\/$/)
+  await expect(page).toHaveURL(/4321\/$/)
 })
 
 test('Dil menüsü klavyeyle kapanır ve bölüm adresi korunur', async ({ page }) => {
@@ -374,7 +374,7 @@ test('Dil menüsü klavyeyle kapanır ve bölüm adresi korunur', async ({ page 
   await page.locator('.post h1').click()
   await expect(button).toHaveAttribute('aria-expanded', 'false')
   await switchLanguage(page, 'tr')
-  await expect(page).toHaveURL(url.replace('first-bot-en/', 'first-bot-tr/'))
+  await expect(page).toHaveURL(url.replace('/bots/first-bot/', '/tr/bots/first-bot/'))
   await expect(page.locator('.prose :target')).toHaveText('Paketi kur')
   await page.reload()
   await expect(page.locator('html')).toHaveAttribute('lang', 'tr')
@@ -410,21 +410,6 @@ test('Seri kapanışı kesintisiz ve tersine çevrilebilir', async ({ page }) =>
   await summary.click()
   await expect(panel).toHaveJSProperty('open', true)
   await expect(panel).not.toHaveClass(/animating/)
-})
-
-test('WebView dili tarayıcı tercihini değiştirmez', async ({ browser }) => {
-  for (const lang of ['tr', 'en']) {
-    const page = await browser.newPage({ userAgent: 'VelityBlog/' + lang })
-    await page.addInitScript(() => localStorage.setItem('blog-language', 'en'))
-    await page.goto('http://127.0.0.1:4321/bots/commands/')
-    await expect(page.locator('html')).toHaveAttribute('lang', lang)
-    await expect(page).toHaveURL(/bots\/commands\/$/)
-    await expect(page.locator('link[rel=canonical]')).toHaveAttribute(
-      'href', 'https://blog.velity.app/bots/commands-' + lang + '/',
-    )
-    expect(await page.evaluate(() => localStorage.getItem('blog-language'))).toBe('en')
-    await page.close()
-  }
 })
 
 test('Uzun seride bölüme git, seçili adımı görünür tut ve dar ekrana geç', async ({ page }) => {
@@ -463,7 +448,7 @@ test('Başlık eşleşmesi, açık sıralama tercihi ve son sayfa', async ({ pag
   await page.reload()
   await expect(sort).toHaveAttribute('value', 'new')
   await input.fill('')
-  await expect(page).toHaveURL(/4321\/home-en\/$/)
+  await expect(page).toHaveURL(/4321\/$/)
   await page.locator('.pager a:not([rel])').last().click()
   await expect(page.locator('.pager [rel=next]')).toHaveCount(0)
   await expect(page.locator('.pager [rel=prev]')).toBeVisible()

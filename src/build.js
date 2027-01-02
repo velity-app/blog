@@ -1,5 +1,5 @@
 import { size, pagePath, localized } from '../assets/catalog.js'
-import { cpSync, mkdirSync, rmSync, writeFileSync, existsSync } from 'node:fs'
+import { cpSync, mkdirSync, writeFileSync, existsSync, rmSync } from 'node:fs'
 import { dirname } from 'node:path'
 import { loadPosts, escape as e, topics, category, renderIntro } from './content.js'
 import { client, layout, home, article, missing } from './site.js'
@@ -94,14 +94,14 @@ rmSync('dist', { recursive: true, force: true })
 cpSync('assets', 'dist/assets', { recursive: true })
 write('/assets/app.js', client)
 cpSync('node_modules/lucide-static/LICENSE', 'dist/assets/lucide-static-LICENSE.txt')
-export const neutralRoutes = {}
+const neutralRoutes = {}
 const pages = new Map()
 for (const [path, versions] of routes) {
   if (!versions.en) throw Error('Eksik İngilizce sayfa: ' + path)
   const variants = {}
   for (const lang of Object.keys(versions)) {
     const target = localized(path, lang)
-    if (routes.has(target) || pages.has(target) || redirects.aliases[target])
+    if ((target !== path && routes.has(target)) || pages.has(target) || redirects.aliases[target])
       throw Error('Adres çakışması: ' + target)
     variants[lang] = target
     pages.set(target, versions[lang].page)
@@ -112,8 +112,6 @@ for (const [path, versions] of routes) {
     write(variants[page.lang], layout(page, render()))
   }
 }
-mkdirSync('generated', { recursive: true })
-writeFileSync('generated/routes.json', JSON.stringify(neutralRoutes))
 
 function aliasTarget(from, path) {
   const lang = from.startsWith('/en/') ? 'en' : 'tr'
@@ -161,14 +159,20 @@ write(
     )
     .join('\n') + '\n',
 )
+// Preserve permanent redirects from the previous /*-en/ and /*-tr/ URL scheme and legacy aliases.
 // Fragments never reach the server. Keep the HTML remapper for translated section IDs.
-write(
-  '/_redirects',
-  Object.entries(redirects.aliases)
+const redirectLines = [
+  ...Object.entries(neutralRoutes).flatMap(([path, variants]) => {
+    const stem = path === '/' ? '/home' : path.slice(0, -1)
+    const lines = [`${stem}-en/ ${variants.en} 301`, `${stem}-en ${variants.en} 301`]
+    if (variants.tr) lines.push(`${stem}-tr/ ${variants.tr} 301`, `${stem}-tr ${variants.tr} 301`)
+    return lines
+  }),
+  ...Object.entries(redirects.aliases)
     .filter(([from]) => !redirects.headings[from.replace(/^\/posts\//, '/')])
-    .map(([from, to]) => from + ' ' + aliasTarget(from, to) + ' 301')
-    .join('\n') + '\n',
-)
+    .map(([from, to]) => `${from} ${aliasTarget(from, to)} 301`),
+]
+write('/_redirects', redirectLines.join('\n') + '\n')
 for (const lang of languages) {
   const local = posts.filter((p) => p.lang === lang)
   const suffix = lang === 'en' ? '' : '.tr'

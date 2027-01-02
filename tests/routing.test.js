@@ -1,27 +1,32 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { browserLanguage, resolveLanguage } from '../src/routing.js'
+import { execFileSync } from 'node:child_process'
+import { existsSync, readFileSync } from 'node:fs'
+import { localized } from '../assets/catalog.js'
 
-test('Language negotiation respects regional tags, weight, order and unsupported languages', () => {
-  for (const [header, expected] of [
-    ['tr-TR,tr;q=0.9,en-US;q=0.8', 'tr'],
-    ['fr, en-GB;q=0.4, TR;q=0.8', 'tr'],
-    ['en-US, tr-TR', 'en'],
-    ['tr;q=0.5, en;q=0.5', 'tr'],
-    ['tr;q=0, en;q=0.1', 'en'],
-    ['tr;q=0', 'en'],
-    ['zh-Hant, *', 'en'],
-    ['trick, tr;q=bad', 'en'],
-    ['', 'en'],
-  ]) assert.equal(browserLanguage(header), expected, header)
-})
+test('English lives at root and Turkish lives under /tr/, with legacy redirects preserved', () => {
+  assert.equal(localized('/', 'en'), '/')
+  assert.equal(localized('/', 'tr'), '/tr/')
+  assert.equal(localized('/bots/first-bot/', 'en'), '/bots/first-bot/')
+  assert.equal(localized('/bots/first-bot/', 'tr'), '/tr/bots/first-bot/')
 
-test('Only published neutral pages negotiate, including pages with no translation yet', () => {
-  const routes = { '/bots/demo/': { en: '/bots/demo-en/' } }
-  const resolve = (path) => resolveLanguage(routes, new URL(path, 'https://blog.velity.app'),
-    new Headers({ 'Accept-Language': 'tr' }))
-  for (const path of ['/bots/demo/', '/bots/demo', '/bots/demo/index.html'])
-    assert.equal(resolve(path + '?a=1').location, '/bots/demo-en/?a=1')
-  for (const path of ['/bots/demo-en/', '/bots/demo-tr/', '/bots/demo-fr/', '/other/', '/rss.xml'])
-    assert.equal(resolve(path), undefined)
+  execFileSync(process.execPath, ['src/build.js'], { stdio: 'ignore' })
+  assert.equal(existsSync('dist/index.html'), true)
+  assert.equal(existsSync('dist/tr/index.html'), true)
+  assert.equal(existsSync('dist/bots/first-bot/index.html'), true)
+  assert.equal(existsSync('dist/tr/bots/first-bot/index.html'), true)
+
+  const lines = readFileSync('dist/_redirects', 'utf8').trim().split('\n')
+  const map = new Map(
+    lines.map((line) => {
+      const [from, to, code] = line.split(/\s+/)
+      return [from, { to, code: Number(code) }]
+    }),
+  )
+  assert.deepEqual(map.get('/home-en/'), { to: '/', code: 301 })
+  assert.deepEqual(map.get('/home-tr/'), { to: '/tr/', code: 301 })
+  assert.deepEqual(map.get('/bots/first-bot-en/'), { to: '/bots/first-bot/', code: 301 })
+  assert.deepEqual(map.get('/bots/first-bot-tr/'), { to: '/tr/bots/first-bot/', code: 301 })
+  assert.deepEqual(map.get('/en/'), { to: '/', code: 301 })
+  assert.ok(lines.length <= 2000, 'Cloudflare static _redirects limit is 2,000 lines')
 })
